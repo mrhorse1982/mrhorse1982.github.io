@@ -137,6 +137,34 @@
   details.grp .body .flag{padding:8px 10px;gap:9px}
   details.grp .sub2{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;font-weight:600;margin:14px 0 8px}
   .flag.todo.pickable{cursor:pointer}
+  .yrs{display:flex;align-items:flex-end;gap:4px;height:230px;margin-top:6px}
+  .yr{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;cursor:pointer;background:none;border:0;padding:0;color:inherit;font:inherit}
+  .yr[disabled]{cursor:default}
+  .yr .n{font-size:.72rem;font-weight:700;color:var(--muted);margin-bottom:3px}
+  .yr .col{width:100%;max-width:34px;display:flex;flex-direction:column-reverse;border-radius:5px 5px 0 0;overflow:hidden;height:0;transition:height 1s cubic-bezier(.2,.8,.2,1)}
+  .yr .col i{display:block;width:100%}
+  .yr .col .nw{background:var(--c)} .yr .col .rp{background:#3ddc9750}
+  .yr:not([disabled]):hover .col .rp{background:#3ddc9780}
+  .yr .l{font-size:.68rem;color:var(--muted);margin-top:5px;border-top:1px solid var(--line);width:100%;text-align:center;padding-top:4px}
+  .legend{display:flex;gap:14px;font-size:.8rem;color:var(--muted);margin-top:10px;flex-wrap:wrap}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  .yearblk{margin-top:14px;scroll-margin-top:70px}
+  .yhead{display:flex;align-items:baseline;gap:12px;padding:8px 2px;border-bottom:1px solid var(--line);margin-bottom:6px}
+  .yhead b{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:2.1rem;line-height:1;letter-spacing:.03em}
+  .yhead span{color:var(--muted);font-size:.86rem}
+  .mrow{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:8px 0;border-left:2px solid var(--line);margin-left:6px;padding-left:12px;position:relative}
+  .mrow::before{content:"";position:absolute;left:-6px;top:15px;width:10px;height:10px;border-radius:50%;background:var(--c3);box-shadow:0 0 0 3px var(--bg)}
+  .mrow .mon{font-weight:700;font-size:.9rem;padding-top:6px}
+  .mrow .mon small{display:block;color:var(--muted);font-weight:500;font-size:.72rem}
+  .ents{display:flex;flex-wrap:wrap;gap:6px}
+  .ent{display:inline-flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px 10px;cursor:pointer;color:inherit;font:inherit;transition:border-color .15s,transform .15s}
+  .ent:hover{border-color:var(--c);transform:translateY(-1px)}
+  .ent img{width:26px;height:18px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px #ffffff1f;flex:none}
+  .ent .n{font-weight:600;font-size:.92rem}
+  .ent .md{font-size:.85rem;letter-spacing:1px}
+  .ent .d{color:var(--muted);font-size:.78rem}
+  .ent .tag{margin-left:0}
+  .gap{color:var(--muted);font-size:.85rem;padding:10px 0 4px 20px;font-style:italic}
   footer{color:var(--muted);font-size:.85rem;margin-top:48px}
 </style>
 </head>
@@ -144,11 +172,12 @@
 <div class="wrap">
   <a class="back" href="../">← Carl's Stats</a>
   <h1>Places I've <span>Been</span></h1>
-  <p class="sub">Every country and US state I've set foot in.</p>
+  <p class="sub">Every country and US state I've set foot in, and every trip since 2008.</p>
 
   <nav class="tabs" id="tabs">
     <a href="#overview" data-t="overview"><span class="ti">🌍</span> Overview</a>
     <a href="#map" data-t="map"><span class="ti">🗺️</span> World Map</a>
+    <a href="#timeline" data-t="timeline"><span class="ti">🗓️</span> Timeline</a>
     <a href="#countries" data-t="countries"><span class="ti">🏳️</span> Countries</a>
     <a href="#continents" data-t="continents"><span class="ti">🧭</span> Continents</a>
     <a href="#usa" data-t="usa"><span class="ti">🇺🇸</span> USA</a>
@@ -195,6 +224,33 @@
     </div>
   </section>
 
+  <!-- TIMELINE -->
+  <section id="t-timeline">
+    <div class="stats" id="tlstats"></div>
+    <div class="two" style="align-items:start">
+      <div class="card">
+        <h3 style="margin-top:4px">Trips per year</h3>
+        <div class="yrs" id="yrchart"></div>
+        <div class="legend"><span><i style="background:var(--c)"></i>New country</span><span><i style="background:#3ddc9750"></i>Been before</span><span>Tap a year to jump to it</span></div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:4px">How I got there</h3>
+        <div id="modebars"></div>
+      </div>
+    </div>
+    <h2>Every trip</h2>
+    <div class="controls">
+      <input id="tq" type="search" placeholder="Search a country…" autocomplete="off">
+      <select id="tmode"><option value="">Any transport</option></select>
+    </div>
+    <div class="pills" id="tshow">
+      <button class="pill on" data-s="all">All visits</button>
+      <button class="pill" data-s="new">New countries only</button>
+    </div>
+    <div class="controls"><span class="count" id="tcount"></span></div>
+    <div id="tlist"></div>
+  </section>
+
   <!-- COUNTRIES -->
   <section id="t-countries">
     <div class="controls">
@@ -205,6 +261,9 @@
         <option value="near">Nearest to Coventry</option>
         <option value="big">Biggest</option>
         <option value="small">Smallest</option>
+        <option value="most">Most visited</option>
+        <option value="recent">Most recent visit</option>
+        <option value="first">First visited</option>
       </select>
     </div>
     <div class="pills" id="contfilter"></div>
@@ -282,6 +341,7 @@ const COUNTRIES = [
   {name:"Greece",flag:"gr",cont:"Europe",cap:[23.73,37.98],area:131957,map:["300"]},
   {name:"Hungary",flag:"hu",cont:"Europe",cap:[19.04,47.50],area:93028,map:["348"]},
   {name:"Italy",flag:"it",cont:"Europe",cap:[12.50,41.90],area:301340,map:["380"]},
+  {name:"Jersey",flag:"je",cont:"Europe",cap:[-2.11,49.19],area:118,map:["832","Jersey"],nonUN:true},
   {name:"Kosovo",flag:"xk",cont:"Europe",cap:[21.17,42.66],area:10887,map:["Kosovo"],nonUN:true},
   {name:"Laos",flag:"la",cont:"Asia",cap:[102.63,17.98],area:236800,map:["418","Laos","Lao PDR"]},
   {name:"Latvia",flag:"lv",cont:"Europe",cap:[24.11,56.95],area:64589,map:["428"]},
@@ -318,6 +378,115 @@ const COUNTRIES = [
 
 /* US states visited (exact names) */
 const STATES_VISITED = ["Alabama","Arizona","Arkansas","California","Colorado","Georgia","Kansas","Maryland","Mississippi","Nevada","New Jersey","New York","North Carolina","Oklahoma","Pennsylvania","South Carolina","Tennessee","Utah","Virginia","District of Columbia"];
+
+/* =====================================================================
+   TRIPS — every visit, from my travel timeline app. To add a trip, add a line.
+   [country (as named above), "YYYY-MM" start, "YYYY-MM" end or "", how I got there]
+   how: p plane · t train · c car · b boat · f ferry
+   ===================================================================== */
+const TRIPS = [
+ ["United States","2008-07","","p"],
+ ["Egypt","2008-10","","pcb"],
+ ["Thailand","2009-04","2009-05","pt"],
+ ["Laos","2009-04","2009-05","pcb"],
+ ["United States","2009-09","2009-10","p"],
+ ["Spain","2010-06","","p"],
+ ["Sweden","2011-01","","p"],
+ ["Morocco","2011-06","","p"],
+ ["Cuba","2011-09","","p"],
+ ["Spain","2011-10","","p"],
+ ["Spain","2012-04","","p"],
+ ["Italy","2012-08","","ptc"],
+ ["Vatican City","2012-08","",""],
+ ["Scotland","2012-09","","pc"],
+ ["Netherlands","2012-10","","p"],
+ ["Spain","2012-12","","p"],
+ ["Spain","2013-05","","p"],
+ ["Portugal","2013-05","","p"],
+ ["Spain","2013-09","","p"],
+ ["Liechtenstein","2016-11","","c"],
+ ["Luxembourg","2016-11","","c"],
+ ["Austria","2016-11","","c"],
+ ["France","2016-11","","c"],
+ ["Switzerland","2016-11","","c"],
+ ["Belgium","2016-11","","c"],
+ ["Germany","2016-11","","c"],
+ ["Wales","2017-04","","c"],
+ ["Germany","2017-07","","p"],
+ ["North Macedonia","2017-08","","c"],
+ ["Slovenia","2017-08","","c"],
+ ["Montenegro","2017-08","","c"],
+ ["Bosnia & Herzegovina","2017-08","","c"],
+ ["Serbia","2017-08","","c"],
+ ["Croatia","2017-08","","c"],
+ ["Albania","2017-08","","c"],
+ ["Kosovo","2017-08","","c"],
+ ["Wales","2018-06","","c"],
+ ["France","2018-08","","c"],
+ ["Monaco","2018-08","","c"],
+ ["Andorra","2018-08","","c"],
+ ["United States","2018-10","2018-11","pc"],
+ ["Netherlands","2019-11","","p"],
+ ["Scotland","2021-06","","c"],
+ ["Jersey","2022-04","","c"],
+ ["Latvia","2022-05","","p"],
+ ["Norway","2022-07","","c"],
+ ["Latvia","2022-07","","c"],
+ ["Poland","2022-07","","c"],
+ ["Sweden","2022-07","","c"],
+ ["France","2022-07","","c"],
+ ["Germany","2022-07","","c"],
+ ["Lithuania","2022-07","","c"],
+ ["Denmark","2022-07","","c"],
+ ["Netherlands","2022-07","","c"],
+ ["Finland","2022-07","","c"],
+ ["Estonia","2022-07","","c"],
+ ["Bulgaria","2022-09","","p"],
+ ["Latvia","2022-10","","p"],
+ ["Romania","2023-03","","p"],
+ ["Northern Ireland","2023-05","","c"],
+ ["Republic of Ireland","2023-05","","p"],
+ ["Republic of Ireland","2023-06","","p"],
+ ["Republic of Ireland","2023-07","","p"],
+ ["Scotland","2023-08","","c"],
+ ["Republic of Ireland","2023-08","","p"],
+ ["Wales","2023-08","","c"],
+ ["Jersey","2023-09","","p"],
+ ["San Marino","2023-10","","c"],
+ ["Italy","2023-10","","c"],
+ ["Slovakia","2023-10","","c"],
+ ["Slovenia","2023-10","","c"],
+ ["Austria","2023-10","","c"],
+ ["Romania","2023-10","","c"],
+ ["Hungary","2023-10","","c"],
+ ["Switzerland","2023-10","","c"],
+ ["Germany","2023-10","","c"],
+ ["Czech Republic","2023-10","","c"],
+ ["Wales","2023-11","","c"],
+ ["Scotland","2023-11","","c"],
+ ["Republic of Ireland","2024-01","","p"],
+ ["Netherlands","2024-03","","p"],
+ ["Netherlands","2024-06","","p"],
+ ["Jersey","2024-06","","p"],
+ ["Belgium","2024-07","","c"],
+ ["Northern Ireland","2024-07","","c"],
+ ["Netherlands","2024-07","","p"],
+ ["Malta","2024-08","","p"],
+ ["Netherlands","2024-09","","p"],
+ ["Luxembourg","2024-09","","c"],
+ ["Lithuania","2024-10","","p"],
+ ["Netherlands","2024-11","","p"],
+ ["Northern Cyprus","2024-12","","p"],
+ ["Cyprus","2024-12","","p"],
+ ["Turkey","2024-12","","p"],
+ ["Netherlands","2025-02","","p"],
+ ["Italy","2025-03","","p"],
+ ["Hungary","2025-06","","p"],
+ ["Finland","2025-06","","p"],
+ ["Estonia","2025-06","","f"],
+ ["Poland","2025-07","","p"],
+ ["Greece","2025-10","","p"],
+];
 
 /* reference lists */
 const ALL_STATES = [ // name, flag code, census region
@@ -373,6 +542,20 @@ const isVisitedName = n => n === "United Kingdom" ? ukVisited : visitedNames.has
 const stateCode = Object.fromEntries(ALL_STATES.map(s => [s[0], s[1]]));
 const stateRegion = Object.fromEntries(ALL_STATES.map(s => [s[0], s[2]]));
 const stLabel = s => s === "District of Columbia" ? "Washington, D.C." : s;
+/* ===== trips ===== */
+const MODES = {p:["✈️","Plane"], c:["🚗","Car"], t:["🚆","Train"], b:["⛵","Boat"], f:["⛴️","Ferry"]};
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const ymLabel = ym => `${MON[+ym.slice(5,7) - 1]} ${ym.slice(0,4)}`;
+const tripWhen = t => !t.to ? ymLabel(t.from) : t.from.slice(0,4) === t.to.slice(0,4) ? `${MON[+t.from.slice(5,7) - 1]} – ${ymLabel(t.to)}` : `${ymLabel(t.from)} – ${ymLabel(t.to)}`;
+const modeIcons = m => [...m].map(k => MODES[k] ? `<span title="${MODES[k][1]}">${MODES[k][0]}</span>` : "").join("");
+const countryByName = Object.fromEntries(COUNTRIES.map(c => [c.name, c]));
+TRIPS.forEach(t => { if (!countryByName[t[0]]) console.warn("Trip country not in COUNTRIES:", t[0]); });
+const TL = TRIPS.filter(t => countryByName[t[0]]).map((t, i) => ({name:t[0], from:t[1], to:t[2], modes:t[3], i, c:countryByName[t[0]]}))
+  .sort((a,b) => a.from.localeCompare(b.from) || a.i - b.i);
+{ const seen = new Set(); TL.forEach(t => { t.first = !seen.has(t.name); seen.add(t.name); }); }
+COUNTRIES.forEach(c => { c.trips = TL.filter(t => t.name === c.name); c.firstYM = c.trips[0]?.from || ""; c.lastYM = c.trips.length ? c.trips[c.trips.length - 1].from : ""; });
+const tripLine = c => c.trips.length ? `${c.trips.length} visit${c.trips.length > 1 ? "s" : ""} · first ${ymLabel(c.firstYM)}${c.trips.length > 1 ? ` · last ${ymLabel(c.lastYM)}` : ""}` : "";
+
 const growBars = root => setTimeout(() => root.querySelectorAll(".bar i").forEach(b => b.style.width = b.dataset.w + "%"), 60);
 const statTiles = rows => rows.map(([n,l,col]) => `<div class="stat"><b style="color:${col}">${n}</b><span>${l}</span></div>`).join("");
 const progBar = (label, right, pct, col) => `<div class="prog"><div class="top"><span>${label}</span><span>${right}</span></div><div class="bar"><i data-w="${pct}" style="background:${col}"></i></div></div>`;
@@ -419,6 +602,13 @@ const contSlug = c => c.toLowerCase().replace(/ /g, "-");
     ["Closest abroad", near.name, near.flag, `${fmt(near.mi)} miles to the capital`, near.name],
     ["Biggest", big.name, big.flag, `${fmt(big.area)} km²`, big.name],
     ["Smallest", small.name, small.flag, `${fmt(small.area)} km² — smaller than Coventry`, small.name],
+    ...(() => { if (!TL.length) return [];
+      const most = [...abroad].sort((a,b) => b.trips.length - a.trips.length)[0];
+      const newest = [...TL].reverse().find(t => t.first);
+      return [
+        ["Most visited", most.name, most.flag, `${most.trips.length} visits since ${ymLabel(most.firstYM)}`, most.name],
+        ["Newest country", newest.name, newest.c.flag, `first visit ${ymLabel(newest.from)}`, newest.name],
+      ]; })(),
     ["Land covered", `${fmt(areaVisited)} km²`, "🗺️", `about ${Math.round(areaVisited/UK_AREA)}× the size of the UK`, ""],
     ["Round trips", `${fmt(totalMi)} miles`, "✈️", `one there-and-back from Coventry to every capital — ${(totalMi/24901).toFixed(1)}× round the world`, ""],
   ];
@@ -437,6 +627,7 @@ function showTab(t){
   const sec = document.getElementById("t-" + t);
   sec.querySelectorAll(".bar i").forEach(b => b.style.width = 0);
   growBars(sec);
+  sec.querySelectorAll(".yr .col").forEach(c => { c.style.height = 0; setTimeout(() => c.style.height = c.dataset.h + "px", 60); });
   if (t === "map") ensureWorldMap();
   if (t === "usa") ensureUSMap();
   if (t === "continents") renderContinent();
@@ -550,7 +741,7 @@ function ensureWorldMap(){
       if (name === "United Kingdom" && ukVisited) {
         html = `${img("gb")}<div><div class="nm">United Kingdom <span class="tag y">VISITED</span></div><div class="meta">${COUNTRIES.filter(x => x.uk).map(n => n.name).join(" · ")}</div></div>`;
       } else if (c) {
-        html = `${img(c.flag)}<div><div class="nm">${esc(c.name)} <span class="tag y">VISITED</span></div><div class="meta">${c.cont} · ${c.home ? "Home" : fmt(c.mi) + " miles from Coventry"} · ${fmt(c.area)} km²</div></div>`;
+        html = `${img(c.flag)}<div><div class="nm">${esc(c.name)} <span class="tag y">VISITED</span></div><div class="meta">${c.cont} · ${c.home ? "Home" : fmt(c.mi) + " miles from Coventry"} · ${fmt(c.area)} km²${c.trips.length ? "<br>" + tripLine(c) : ""}</div></div>`;
       } else {
         html = `<div><div class="nm">${esc(name)} <span class="tag n">NOT YET</span></div><div class="meta">One for the list?</div></div>`;
       }
@@ -560,7 +751,7 @@ function ensureWorldMap(){
       const c = COUNTRIES.find(x => x.name === name); if (!c) return;
       document.querySelectorAll("#mapviews .pill").forEach(x => x.classList.remove("on"));
       select(c.uk ? "United Kingdom" : c.name);
-      if (c.uk) $("#info").innerHTML = `${img(c.flag)}<div><div class="nm">${esc(c.name)} <span class="tag y">VISITED</span></div><div class="meta">Part of the United Kingdom · ${c.home ? "Home" : fmt(c.mi) + " miles from Coventry"} · ${fmt(c.area)} km²</div></div>`;
+      if (c.uk) $("#info").innerHTML = `${img(c.flag)}<div><div class="nm">${esc(c.name)} <span class="tag y">VISITED</span></div><div class="meta">Part of the United Kingdom · ${c.home ? "Home" : fmt(c.mi) + " miles from Coventry"} · ${fmt(c.area)} km²${c.trips.length ? "<br>" + tripLine(c) : ""}</div></div>`;
       zoomTo(c.name === "United States" ? [-98,39] : c.cap, Math.max(1.6, Math.min(90, 9000 / Math.sqrt(c.area))));
     };
   })();
@@ -574,6 +765,62 @@ async function openCountry(name){
   window.scrollTo({top: $("#tabs").offsetTop, behavior:"smooth"});
 }
 
+/* ===== timeline ===== */
+let tlShow = "all";
+(function timelineSetup(){
+  if (!TL.length) return;
+  const abroad = TL.filter(t => !t.c.home);
+  const years = [...new Set(abroad.map(t => +t.from.slice(0,4)))];
+  const y0 = Math.min(...years), y1 = Math.max(...years);
+  const perYear = {}; for (let y = y0; y <= y1; y++) perYear[y] = {all:0, nw:0};
+  abroad.forEach(t => { const y = +t.from.slice(0,4); perYear[y].all++; if (t.first) perYear[y].nw++; });
+  const busiest = Object.entries(perYear).sort((a,b) => b[1].all - a[1].all)[0];
+  const mostNew = Object.entries(perYear).sort((a,b) => b[1].nw - a[1].nw)[0];
+  const months = new Set(abroad.map(t => t.from)).size;
+  $("#tlstats").innerHTML = statTiles([
+    [abroad.length, "country visits logged", "var(--c)"],
+    [years.length, `years with a trip, ${y0}–${y1}`, "var(--c2)"],
+    [busiest[0], `busiest year · ${busiest[1].all} visits`, "var(--c3)"],
+    [mostNew[0], `most new countries · ${mostNew[1].nw}`, "var(--c4)"],
+  ]);
+  const max = Math.max(...Object.values(perYear).map(v => v.all));
+  $("#yrchart").innerHTML = Object.entries(perYear).map(([y,v]) =>
+    `<button class="yr" data-y="${y}" ${v.all ? "" : "disabled"} title="${y}: ${v.all} visits, ${v.nw} new">${v.all ? `<span class="n">${v.all}</span>` : ""}<span class="col" data-h="${v.all / max * 185}"><i class="nw" style="flex:${v.nw}"></i><i class="rp" style="flex:${v.all - v.nw}"></i></span><span class="l">'${y.slice(2)}</span></button>`).join("");
+  $("#yrchart").onclick = e => { const b = e.target.closest(".yr:not([disabled])"); if (!b) return; tlShow = "all"; $("#tq").value = ""; $("#tmode").value = ""; document.querySelectorAll("#tshow .pill").forEach(x => x.classList.toggle("on", x.dataset.s === "all")); renderTimeline(); document.getElementById("y" + b.dataset.y)?.scrollIntoView({behavior:"smooth"}); };
+  const modeCount = {}; abroad.forEach(t => [...t.modes].forEach(m => modeCount[m] = (modeCount[m] || 0) + 1));
+  const mcols = {p:"var(--c2)", c:"var(--c3)", t:"var(--c4)", b:"#b48cff", f:"#ff8fc7"};
+  $("#modebars").innerHTML = Object.keys(MODES).filter(m => modeCount[m]).map(m => progBar(`${MODES[m][0]} ${MODES[m][1]}`, `${modeCount[m]} visit${modeCount[m] > 1 ? "s" : ""}`, modeCount[m] / abroad.length * 100, mcols[m])).join("")
+    + `<p class="hint" style="text-align:left;margin-top:14px">A trip can count twice if I used more than one. Longest gap: ${(() => { let g = [0,0,0]; for (let i = 1; i < years.length; i++) if (years[i] - years[i-1] > g[0]) g = [years[i] - years[i-1], years[i-1], years[i]]; return g[0] > 1 ? `${g[0] - 1} years without a trip abroad (${g[1] + 1}–${g[2] - 1})` : "never more than a year without a trip"; })()}.</p>`;
+  $("#tmode").innerHTML += Object.keys(MODES).filter(m => modeCount[m]).map(m => `<option value="${m}">${MODES[m][0]} ${MODES[m][1]}</option>`).join("");
+  $("#tq").oninput = renderTimeline; $("#tmode").onchange = renderTimeline;
+  $("#tshow").onclick = e => { const b = e.target.closest(".pill"); if (!b) return; tlShow = b.dataset.s; document.querySelectorAll("#tshow .pill").forEach(x => x.classList.toggle("on", x === b)); renderTimeline(); };
+  $("#tlist").onclick = e => { const b = e.target.closest(".ent"); if (b) openCountry(b.dataset.n); };
+  renderTimeline();
+})();
+function renderTimeline(){
+  const q = norm($("#tq").value), m = $("#tmode").value;
+  const list = TL.filter(t => !t.c.home && (!q || norm(t.name).includes(q)) && (!m || t.modes.includes(m)) && (tlShow === "all" || t.first));
+  const filtered = q || m || tlShow !== "all";
+  $("#tcount").textContent = `${list.length} visit${list.length === 1 ? "" : "s"} · ${new Set(list.map(t => t.name)).size} countries · tap one to see it on the map`;
+  if (!list.length) { $("#tlist").innerHTML = `<div class="empty">No trips match.</div>`; return; }
+  const byYear = new Map();
+  [...list].reverse().forEach(t => { const y = t.from.slice(0,4); if (!byYear.has(y)) byYear.set(y, new Map()); const ym = byYear.get(y); if (!ym.has(t.from)) ym.set(t.from, []); ym.get(t.from).push(t); });
+  let prev = null, html = "";
+  byYear.forEach((mons, y) => {
+    if (!filtered && prev && prev - y > 1) html += `<div class="gap">${prev - y === 2 ? `No trips abroad in ${+y + 1}` : `No trips abroad ${+y + 1}–${prev - 1}`}</div>`;
+    prev = +y;
+    const all = [...mons.values()].flat(), nw = all.filter(t => t.first).length, cs = new Set(all.map(t => t.name)).size;
+    html += `<div class="yearblk" id="y${y}"><div class="yhead"><b>${y}</b><span>${all.length} visit${all.length > 1 ? "s" : ""} · ${cs} countr${cs > 1 ? "ies" : "y"}${nw ? ` · ${nw} new` : ""}</span></div>`;
+    mons.forEach((ts, ym) => {
+      const road = ts.length >= 3 && ts.every(t => t.modes === "c");
+      html += `<div class="mrow"><div class="mon">${MON[+ym.slice(5,7) - 1]}${road ? `<small>🚗 road trip</small>` : ts.length > 1 ? `<small>${ts.length} places</small>` : ""}</div><div class="ents">${ts.map(t =>
+        `<button class="ent" data-n="${esc(t.name)}">${img(t.c.flag)}<span class="n">${esc(t.name)}</span>${t.first ? `<span class="tag y">NEW</span>` : ""}<span class="md">${modeIcons(t.modes)}</span>${t.to ? `<span class="d">${tripWhen(t)}</span>` : ""}</button>`).join("")}</div></div>`;
+    });
+    html += `</div>`;
+  });
+  $("#tlist").innerHTML = html;
+}
+
 /* ===== countries list ===== */
 let contFilter = "All";
 $("#contfilter").innerHTML = ["All", ...conts].map(c => `<button class="pill${c === "All" ? " on" : ""}" data-c="${c}">${c} · ${c === "All" ? COUNTRIES.length : COUNTRIES.filter(x => x.cont === c).length}</button>`).join("");
@@ -582,9 +829,9 @@ $("#q").oninput = renderList; $("#sort").onchange = renderList;
 function renderList(){
   const q = norm($("#q").value), s = $("#sort").value;
   const list = COUNTRIES.filter(c => (contFilter === "All" || c.cont === contFilter) && (!q || norm(c.name).includes(q)));
-  list.sort({ az:(a,b)=>a.name.localeCompare(b.name), far:(a,b)=>b.mi-a.mi, near:(a,b)=>a.mi-b.mi, big:(a,b)=>b.area-a.area, small:(a,b)=>a.area-b.area }[s]);
+  list.sort({ az:(a,b)=>a.name.localeCompare(b.name), far:(a,b)=>b.mi-a.mi, near:(a,b)=>a.mi-b.mi, big:(a,b)=>b.area-a.area, small:(a,b)=>a.area-b.area, most:(a,b)=>b.trips.length-a.trips.length||a.name.localeCompare(b.name), recent:(a,b)=>b.lastYM.localeCompare(a.lastYM), first:(a,b)=>(a.firstYM||"9").localeCompare(b.firstYM||"9") }[s]);
   $("#ccount").textContent = `${list.length} shown · tap one to see it on the map`;
-  $("#clist").innerHTML = list.length ? list.map(c => `<button class="flag" data-n="${esc(c.name)}">${img(c.flag)}<div><div class="n">${esc(c.name)}</div><div class="m">${c.home ? "Home" : fmt(c.mi) + " mi"} · ${fmt(c.area)} km²</div></div></button>`).join("") : `<div class="empty">Not been there yet — check the Still To Go tab.</div>`;
+  $("#clist").innerHTML = list.length ? list.map(c => `<button class="flag" data-n="${esc(c.name)}">${img(c.flag)}<div><div class="n">${esc(c.name)}</div><div class="m">${c.home ? "Home" : fmt(c.mi) + " mi"} · ${fmt(c.area)} km²</div>${c.trips.length ? `<div class="m">${c.trips.length}× · last ${ymLabel(c.lastYM)}</div>` : ""}</div></button>`).join("") : `<div class="empty">Not been there yet — check the Still To Go tab.</div>`;
 }
 $("#clist").onclick = e => { const b = e.target.closest(".flag"); if (b) openCountry(b.dataset.n); };
 renderList();
