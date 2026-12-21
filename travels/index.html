@@ -164,7 +164,16 @@
   .ent .md{font-size:.85rem;letter-spacing:1px}
   .ent .d{color:var(--muted);font-size:.78rem}
   .ent .tag{margin-left:0}
+  .ent{flex-wrap:wrap}
+  .ent.fb{border-color:#3ddc9766}
+  .ent .mx{flex-basis:100%;display:flex;flex-direction:column;gap:2px;font-size:.8rem;color:var(--c);font-weight:600;text-align:left}
+  .ent .mx small{color:var(--muted);font-weight:500}
+  .fbtop{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px}
+  .fbtop a{color:var(--c);text-decoration:none;font-weight:600}
   .gap{color:var(--muted);font-size:.85rem;padding:10px 0 4px 20px;font-style:italic}
+  #backbtn{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:8;font:700 .95rem Inter,sans-serif;color:#0c0b10;background:var(--c);border:0;border-radius:999px;padding:12px 20px;box-shadow:0 6px 20px #0008;cursor:pointer;transition:opacity .2s,transform .2s;white-space:nowrap}
+  #backbtn.on{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+  #backbtn:focus-visible{outline:2px solid #fff;outline-offset:2px}
   footer{color:var(--muted);font-size:.85rem;margin-top:48px}
 </style>
 </head>
@@ -238,6 +247,9 @@
         <div id="modebars"></div>
       </div>
     </div>
+    <h2>Football abroad</h2>
+    <div class="stats" id="fbstats"></div>
+    <p class="hint" style="text-align:left">Matches from my <a href="../football/" style="color:var(--c)">football page</a> that were outside England, shown on the trip they were part of below.</p>
     <h2>Every trip</h2>
     <div class="controls">
       <input id="tq" type="search" placeholder="Search a country…" autocomplete="off">
@@ -246,6 +258,7 @@
     <div class="pills" id="tshow">
       <button class="pill on" data-s="all">All visits</button>
       <button class="pill" data-s="new">New countries only</button>
+      <button class="pill" data-s="fb">⚽ Trips with a match</button>
     </div>
     <div class="controls"><span class="count" id="tcount"></span></div>
     <div id="tlist"></div>
@@ -311,6 +324,7 @@
   <footer>mrhorse1982.github.io/travels</footer>
 </div>
 <div id="tip"></div>
+<button id="backbtn" type="button"></button>
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
@@ -486,6 +500,43 @@ const TRIPS = [
  ["Estonia","2025-06","","f"],
  ["Poland","2025-07","","p"],
  ["Greece","2025-10","","p"],
+ ["Italy","2025-11","",""], // from the football list (Inter v Como), not in the travel app
+];
+
+/* MATCHES ABROAD — from my football page. [date, country, home, score, away, competition]
+   Each one is attached to the trip in that country and month. */
+const MATCHES = [
+ ["2012-12-16","Spain","FC Barcelona","4–1","Atlético de Madrid","La Liga"],
+ ["2013-05-19","Portugal","SL Benfica","3–1","Moreirense","Primeira Liga"],
+ ["2016-11-05","Germany","FC Bayern München","1–1","TSG 1899 Hoffenheim","Bundesliga"],
+ ["2017-08-03","Croatia","Hajduk Split","2–0","Brøndby IF","UEFA Europa League"],
+ ["2018-08-25","France","Paris Saint-Germain","3–1","Angers SCO","Ligue 1"],
+ ["2019-11-08","Netherlands","Jong AFC Ajax","5–1","FC Den Bosch","Eerste Divisie"],
+ ["2019-11-10","Netherlands","AFC Ajax","4–0","FC Utrecht","Eredivisie"],
+ ["2022-05-15","Latvia","FK Metta","0–3","Valmiera","Virslīga"],
+ ["2022-07-30","Germany","SV Straelen","3–4","FC St. Pauli","DFB-Pokal"],
+ ["2023-03-04","Romania","Rapid București","0–1","FC Hermannstadt","Liga I"],
+ ["2023-05-19","Republic of Ireland","Shelbourne","0–1","St Patrick's Athletic","League of Ireland Premier Division"],
+ ["2023-06-23","Republic of Ireland","University College Dublin AFC","2–1","Sligo Rovers","League of Ireland Premier Division"],
+ ["2023-07-05","Republic of Ireland","Bray Wanderers","1–5","Dundee","Friendly"],
+ ["2023-08-15","Scotland","Stirling Albion","0–3","East Kilbride","Challenge Cup"],
+ ["2023-10-22","Slovenia","NK Bravo","2–1","NK Maribor","1. SNL PrvaLiga"],
+ ["2024-01-22","Republic of Ireland","Drogheda United","3–1","Bohemian","Leinster Senior Cup"],
+ ["2024-03-11","Netherlands","FC Eindhoven","3–0","Jong FC Utrecht","Eerste Divisie"],
+ ["2024-07-03","Belgium","KSK Heist","0–8","Oud-Heverlee Leuven","Friendly"],
+ ["2024-07-07","Northern Ireland","Crusaders","1–3","Salford City","Friendly"],
+ ["2024-08-01","Malta","Sliema Wanderers","0–0","FC Noah","UEFA Conference League"],
+ ["2024-09-01","Luxembourg","Racing FC Union Luxembourg","2–1","CS Fola Esch","National Division"],
+ ["2024-10-19","Lithuania","FK Kauno Žalgiris","1–1","FK Banga Gargždai","A Lyga"],
+ ["2024-10-20","Lithuania","FC Hegelmann II","1–0","Minija Kretinga","1 Lyga"],
+ ["2024-12-06","Cyprus","Aris Limassol","2–1","Enosis Neon Paralimni","First Division"],
+ ["2024-12-07","Northern Cyprus","Yonpaş Dumlupınar TSK","2–0","Esentepe KKSK","KTFF Süper Lig"],
+ ["2024-12-12","Turkey","İstanbul Başakşehir FK","3–1","1. FC Heidenheim","UEFA Conference League"],
+ ["2025-03-21","Italy","Italy U21","1–2","Netherlands U21","Friendly"],
+ ["2025-06-27","Finland","IF Gnistan","2–2","FC Inter Turku","Veikkausliiga"],
+ ["2025-06-29","Estonia","FC Flora Tallinn","3–1","JK Tallinna Kalev","Meistriliiga"],
+ ["2025-10-11","Greece","Makedonikos","1–4","POT Iraklis","Super League Greece 2"],
+ ["2025-11-08","Italy","Inter Milan","2–0","Como","Serie A"],
 ];
 
 /* reference lists */
@@ -553,8 +604,12 @@ TRIPS.forEach(t => { if (!countryByName[t[0]]) console.warn("Trip country not in
 const TL = TRIPS.filter(t => countryByName[t[0]]).map((t, i) => ({name:t[0], from:t[1], to:t[2], modes:t[3], i, c:countryByName[t[0]]}))
   .sort((a,b) => a.from.localeCompare(b.from) || a.i - b.i);
 { const seen = new Set(); TL.forEach(t => { t.first = !seen.has(t.name); seen.add(t.name); }); }
+const MX = MATCHES.map(m => ({date:m[0], name:m[1], home:m[2], score:m[3], away:m[4], comp:m[5]}));
+MX.forEach(m => { const t = TL.find(t => t.name === m.name && m.date.slice(0,7) >= t.from && m.date.slice(0,7) <= (t.to || t.from)); if (t) (t.matches ||= []).push(m); else console.warn("Match with no trip:", m.date, m.name); });
+const dLabel = d => `${+d.slice(8)} ${ymLabel(d.slice(0,7))}`;
+COUNTRIES.forEach(c => { c.matches = MX.filter(m => m.name === c.name); });
 COUNTRIES.forEach(c => { c.trips = TL.filter(t => t.name === c.name); c.firstYM = c.trips[0]?.from || ""; c.lastYM = c.trips.length ? c.trips[c.trips.length - 1].from : ""; });
-const tripLine = c => c.trips.length ? `${c.trips.length} visit${c.trips.length > 1 ? "s" : ""} · first ${ymLabel(c.firstYM)}${c.trips.length > 1 ? ` · last ${ymLabel(c.lastYM)}` : ""}` : "";
+const tripLine = c => c.trips.length ? `${c.trips.length} visit${c.trips.length > 1 ? "s" : ""} · first ${ymLabel(c.firstYM)}${c.trips.length > 1 ? ` · last ${ymLabel(c.lastYM)}` : ""}${c.matches.length ? ` · ⚽ ${c.matches.length} match${c.matches.length > 1 ? "es" : ""}` : ""}` : "";
 
 const growBars = root => setTimeout(() => root.querySelectorAll(".bar i").forEach(b => b.style.width = b.dataset.w + "%"), 60);
 const statTiles = rows => rows.map(([n,l,col]) => `<div class="stat"><b style="color:${col}">${n}</b><span>${l}</span></div>`).join("");
@@ -757,7 +812,24 @@ function ensureWorldMap(){
   })();
   return wm.ready;
 }
+/* back button: remembers where you were before a tap jumped you to another tab */
+let backSpot = null;
+const TAB_NAMES = {overview:"Overview", map:"World Map", timeline:"Timeline", countries:"Countries", continents:"Continents", usa:"USA", togo:"Still To Go"};
+function rememberSpot(){
+  if (!current) return;
+  backSpot = {tab: current, y: window.scrollY};
+  const b = $("#backbtn"); b.textContent = `← Back to ${TAB_NAMES[current] || "where I was"}`; b.classList.add("on");
+}
+function clearBack(){ backSpot = null; $("#backbtn").classList.remove("on"); }
+$("#backbtn").onclick = () => {
+  if (!backSpot) return;
+  const {tab, y} = backSpot; clearBack();
+  location.hash = tab; showTab(tab);
+  requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo({top: y, behavior: "instant"})));
+};
+$("#tabs").addEventListener("click", clearBack);
 async function openCountry(name){
+  rememberSpot();
   location.hash = "map";
   showTab("map");
   await ensureWorldMap();
@@ -783,6 +855,14 @@ let tlShow = "all";
     [busiest[0], `busiest year · ${busiest[1].all} visits`, "var(--c3)"],
     [mostNew[0], `most new countries · ${mostNew[1].nw}`, "var(--c4)"],
   ]);
+  const fbC = COUNTRIES.filter(c => c.matches.length).sort((a,b) => b.matches.length - a.matches.length);
+  const goals = MX.reduce((a,m) => a + m.score.split("–").reduce((x,g) => x + (+g || 0), 0), 0);
+  if (MX.length) $("#fbstats").innerHTML = statTiles([
+    [MX.length, "matches abroad", "var(--c)"],
+    [fbC.length, "countries I've seen football in", "var(--c2)"],
+    [fbC[0].matches.length, `most in one country · ${fbC[0].name}`, "var(--c3)"],
+    [goals, `goals · ${(goals / MX.length).toFixed(1)} a game`, "var(--c4)"],
+  ]);
   const max = Math.max(...Object.values(perYear).map(v => v.all));
   $("#yrchart").innerHTML = Object.entries(perYear).map(([y,v]) =>
     `<button class="yr" data-y="${y}" ${v.all ? "" : "disabled"} title="${y}: ${v.all} visits, ${v.nw} new">${v.all ? `<span class="n">${v.all}</span>` : ""}<span class="col" data-h="${v.all / max * 185}"><i class="nw" style="flex:${v.nw}"></i><i class="rp" style="flex:${v.all - v.nw}"></i></span><span class="l">'${y.slice(2)}</span></button>`).join("");
@@ -799,7 +879,7 @@ let tlShow = "all";
 })();
 function renderTimeline(){
   const q = norm($("#tq").value), m = $("#tmode").value;
-  const list = TL.filter(t => !t.c.home && (!q || norm(t.name).includes(q)) && (!m || t.modes.includes(m)) && (tlShow === "all" || t.first));
+  const list = TL.filter(t => !t.c.home && (!q || norm(t.name).includes(q)) && (!m || t.modes.includes(m)) && (tlShow === "all" || (tlShow === "new" ? t.first : t.matches)));
   const filtered = q || m || tlShow !== "all";
   $("#tcount").textContent = `${list.length} visit${list.length === 1 ? "" : "s"} · ${new Set(list.map(t => t.name)).size} countries · tap one to see it on the map`;
   if (!list.length) { $("#tlist").innerHTML = `<div class="empty">No trips match.</div>`; return; }
@@ -810,11 +890,12 @@ function renderTimeline(){
     if (!filtered && prev && prev - y > 1) html += `<div class="gap">${prev - y === 2 ? `No trips abroad in ${+y + 1}` : `No trips abroad ${+y + 1}–${prev - 1}`}</div>`;
     prev = +y;
     const all = [...mons.values()].flat(), nw = all.filter(t => t.first).length, cs = new Set(all.map(t => t.name)).size;
-    html += `<div class="yearblk" id="y${y}"><div class="yhead"><b>${y}</b><span>${all.length} visit${all.length > 1 ? "s" : ""} · ${cs} countr${cs > 1 ? "ies" : "y"}${nw ? ` · ${nw} new` : ""}</span></div>`;
+    const nm = all.reduce((a,t) => a + (t.matches?.length || 0), 0);
+    html += `<div class="yearblk" id="y${y}"><div class="yhead"><b>${y}</b><span>${all.length} visit${all.length > 1 ? "s" : ""} · ${cs} countr${cs > 1 ? "ies" : "y"}${nw ? ` · ${nw} new` : ""}${nm ? ` · ⚽ ${nm} match${nm > 1 ? "es" : ""}` : ""}</span></div>`;
     mons.forEach((ts, ym) => {
       const road = ts.length >= 3 && ts.every(t => t.modes === "c");
       html += `<div class="mrow"><div class="mon">${MON[+ym.slice(5,7) - 1]}${road ? `<small>🚗 road trip</small>` : ts.length > 1 ? `<small>${ts.length} places</small>` : ""}</div><div class="ents">${ts.map(t =>
-        `<button class="ent" data-n="${esc(t.name)}">${img(t.c.flag)}<span class="n">${esc(t.name)}</span>${t.first ? `<span class="tag y">NEW</span>` : ""}<span class="md">${modeIcons(t.modes)}</span>${t.to ? `<span class="d">${tripWhen(t)}</span>` : ""}</button>`).join("")}</div></div>`;
+        `<button class="ent${t.matches ? " fb" : ""}" data-n="${esc(t.name)}">${img(t.c.flag)}<span class="n">${esc(t.name)}</span>${t.first ? `<span class="tag y">NEW</span>` : ""}<span class="md">${modeIcons(t.modes)}</span>${t.to ? `<span class="d">${tripWhen(t)}</span>` : ""}${t.matches ? `<span class="mx">${t.matches.map(m => `<span>⚽ ${esc(m.home)} ${m.score} ${esc(m.away)} <small>· ${dLabel(m.date)} · ${esc(m.comp)}</small></span>`).join("")}</span>` : ""}</button>`).join("")}</div></div>`;
     });
     html += `</div>`;
   });
@@ -975,12 +1056,12 @@ function renderContinent(){
     <div class="flags">${shown.map(([n,f,v,note]) => `<div class="flag ${v ? "got" : "todo"}" ${v ? `data-n="${esc(n)}"` : ""}>${img(f)}<div><div class="n">${esc(n)}</div>${note ? `<div class="m">${note}</div>` : ""}</div></div>`).join("") || `<div class="empty">Nothing here yet.</div>`}</div>`;
   setTimeout(() => document.querySelectorAll("#contbody .arc").forEach(a => a.style.strokeDashoffset = a.dataset.off), 60);
   $("#contshow").onclick = e => { const b = e.target.closest(".pill"); if (b) { contShow = b.dataset.s; renderContinent(); } };
-  $("#contmap").onclick = async () => { location.hash = "map"; showTab("map"); await ensureWorldMap(); if (wm.view) wm.view(m.map); };
+  $("#contmap").onclick = async () => { rememberSpot(); location.hash = "map"; showTab("map"); await ensureWorldMap(); if (wm.view) wm.view(m.map); };
   $("#contbody .flags").onclick = e => { const t = e.target.closest(".flag[data-n]"); if (t) openCountry(t.dataset.n); };
 }
 function openContinent(c){
   contCurrent = c; contShow = "all";
-  if (current === "continents") renderContinent(); else { location.hash = "continents"; showTab("continents"); }
+  if (current === "continents") renderContinent(); else { rememberSpot(); location.hash = "continents"; showTab("continents"); }
   window.scrollTo({top: $("#tabs").offsetTop, behavior:"smooth"});
 }
 
