@@ -174,6 +174,11 @@
   <!-- STATS -->
   <section id="t-stats">
     <div class="card">
+      <h3 style="margin-top:0">Episodes watched per year</h3>
+      <div class="yearbars" id="epyears"></div>
+      <p class="note">A logged season counts all its episodes in the year I logged it, plus episodes of shows I'm partway through. 2019–2022 are the AEW seasons I logged afterwards.</p>
+    </div>
+    <div class="card" style="margin-top:16px">
       <h3 style="margin-top:0">Seasons finished per year</h3>
       <div class="yearbars" id="years"></div>
       <p class="note">2019–2022 are the AEW seasons I logged afterwards.</p>
@@ -184,6 +189,7 @@
       <div class="card"><h3 style="margin-top:0">Most seasons logged</h3><div id="top"></div></div>
       <div class="card"><h3 style="margin-top:0">Biggest binges</h3><div id="binges"></div></div>
     </div>
+    <div class="card" style="margin-top:16px"><h3 style="margin-top:0">Most episodes watched</h3><div id="topeps"></div></div>
     <h2>Format</h2>
     <div class="card" id="formats"></div>
   </section>
@@ -439,7 +445,173 @@ const DIARY = `
 2021-12-31|AEW Rampage|Season 1|aew-rampage--season-1--2021-12-31.jpg
 2020-12-31|AEW Dynamite|Season 2|aew-dynamite--season-2--2020-12-31.jpg
 2019-12-31|AEW Dynamite|Season 1|aew-dynamite--season-1--2019-12-31.jpg
-`.trim().split("\n").map(l => { const [d,n,s,p] = l.split("|"); return {d, date:new Date(d+"T12:00:00"), n, s: s || "Watched", p}; });
+`.trim().split("\n").map(l => { const [d,n,s,p] = l.split("|"); return {d, date:new Date(d+"T12:00:00"), n, s: s || "Watched", k: n + "|" + (s || ""), p}; });
+
+/* EPISODES — how many episodes each logged season has (counts from TVmaze).
+   A diary log means every episode of that season was watched, counted in the year it was logged.
+   Add a line as  show|season|episodes  whenever you add a season to DIARY. */
+const EPISODES = Object.fromEntries(`
+AEW Dynamite|Season 1|12
+AEW Dynamite|Season 2|53
+AEW Dynamite|Season 3|52
+AEW Dynamite|Season 4|52
+AEW Dynamite|Season 5|52
+AEW Dynamite|Season 6|52
+AEW Dynamite|Season 7|53
+AEW Rampage|Season 1|21
+AEW Rampage|Season 2|53
+AEW Rampage|Season 3|53
+AEW Rampage|Season 4|52
+AEW Collision|Season 1|28
+AEW Collision|Season 2|46
+AEW Collision|Season 3|57
+Raw|2023|52
+Raw|2024|53
+Raw|2025|52
+WWE Friday Night SmackDown|Season 25|52
+WWE Friday Night SmackDown|Season 26|52
+WWE Friday Night SmackDown|Season 27|52
+George Carlin's American Dream|Season 1|2
+The Third Day||6
+Black Mirror|Season 1|3
+Black Mirror|Season 2|3
+Black Mirror|Season 3|6
+Black Mirror|Season 4|6
+Black Mirror|Season 5|3
+Black Mirror|Season 6|5
+Black Mirror|Season 7|6
+Wednesday|Season 1|8
+Wednesday|Season 2|8
+Wrestlers|Season 1|7
+The Queen's Gambit|Limited Series|7
+Down to Earth with Zac Efron||16
+Inventing Anna|Limited Series|9
+Mission to Burnley|Season 1|4
+Mission to Burnley|Season 2|4
+Trainwreck: Woodstock '99|Season 1|3
+Welcome to Wrexham|Season 2|15
+Welcome to Wrexham|Season 3|8
+Welcome to Wrexham|Season 4|8
+Welcome to Wrexham|Season 5|8
+George Harrison: Living in the Material World|Season 1|2
+Beckham|Limited Series|4
+Big Vape: The Rise and Fall of Juul|Limited Series|4
+Waco: American Apocalypse|Limited Series|3
+The Gentlemen|Season 1|8
+The Gentlemen|Season 2|8
+Physical: 100|Season 1|9
+Physical: 100|Season 2|9
+Sort Your Life Out|Series 4|6
+Sort Your Life Out|Series 5|7
+Sort Your Life Out|Series 6|6
+Byker Grove|Season 13|20
+Byker Grove|Season 14|20
+Byker Grove|Season 15|20
+Byker Grove|Season 16|20
+Byker Grove|Season 17|20
+Byker Grove|Season 18|20
+The Apprentice|Season 18|12
+The Apprentice|Season 19|12
+The Apprentice|Series 20|12
+Squid Game|Season 1|9
+Squid Game|Season 2|7
+Squid Game|Season 3|6
+Baby Reindeer|Limited Series|7
+Euphoria|Season 1|8
+Euphoria|Specials|2
+Euphoria|Season 2|8
+Euphoria|Season 3|8
+Adam Richman Eats Britain|Season 1|10
+Squid Game: The Challenge||10
+Squid Game: The Challenge|Season 2|9
+Unlocked: A Jail Experiment|Season 1|8
+Tiny House Nation|Season 5|14
+Football Cops|Season 1|4
+Mr Bigstuff|Season 1|6
+Mr Bigstuff|Season 2|6
+Gordon Ramsay's Food Stars|Season 1|10
+Gordon Ramsay's Food Stars|Ramsay vs. Vanderpump|10
+Wise Guy: David Chase and The Sopranos|Miniseries|2
+Mr. McMahon|Limited Series|6
+Exploding Kittens|Season 1|9
+King of Collectibles: The Goldin Touch|Season 1|6
+King of Collectibles: The Goldin Touch|Season 2|8
+King of Collectibles: The Goldin Touch|Season 3|6
+Narcos|Season 1|10
+Narcos|Season 2|10
+Narcos|Season 3|10
+White Lines|Season 1|10
+Adam Richman Eats Football|Season 1|10
+Love on the Spectrum|Season 1|6
+Love on the Spectrum|Season 2|7
+Love on the Spectrum|Season 3|7
+Love on the Spectrum|Season 4|7
+Years and Years|Miniseries|6
+Adolescence|Limited Series|4
+Joe Lycett's United States of Birmingham|Limited Series|4
+Motherland|Series 1|6
+Motherland|Series 2|6
+Motherland|Series 3|5
+Motherland|Specials|3
+WWE: Unreal|Season 1|5
+WWE: Unreal|Season 2|5
+WWE: Unreal|Season 3|5
+Virgin Island|Series 1|6
+Final Draft|Season 1|8
+Bad Thoughts|Season 1|6
+Bad Thoughts|Season 2|6
+aka Charlie Sheen|Miniseries|2
+Slow Horses|Season 1|6
+Victoria Beckham|Season 1|3
+Maid|Limited Series|10
+Monster: The Ed Gein Story|Miniseries|8
+Monster: The Lizzie Borden Story|Miniseries|8
+Brassic|Season 1|6
+Brassic|Season 2|6
+Brassic|Season 3|8
+Brassic|Season 4|8
+Brassic|Season 5|8
+Brassic|Season 6|7
+Brassic|Season 7|6
+Brassic|Specials|1
+Physical: Asia|Season 1|12
+Physical: Welcome to Mongolia|Season 1|4
+Physical 100: Italy|Season 1|8
+Physical 100: Mexico|Season 1|9
+Amandaland|Series 1|6
+Amandaland|Specials|1
+Amandaland||6
+Hulk Hogan: Real American|Limited Series|4
+Kylie|Limited Series|3
+Peaky Blinders|Series 1|6
+Peaky Blinders|Series 2|6
+Peaky Blinders|Series 3|6
+Peaky Blinders|Series 4|6
+Peaky Blinders|Series 5|6
+Peaky Blinders|Series 6|6
+The Amazing Digital Circus|Season 1|9
+MOURINHO|Season 1|3
+Below|Limited Series|6
+East of Eden|Limited Series|7
+`.trim().split("\n").map(l => { const [n,s,c] = l.split("|"); return [n + "|" + s, +c]; }));
+DIARY.forEach(e => e.ep = EPISODES[e.k] || 0);
+const noCount = DIARY.filter(e => !EPISODES[e.k]).map(e => e.k);
+if (noCount.length) console.warn("Diary seasons with no episode count:", noCount);
+
+/* PROGRESS — episodes watched of seasons not finished (or logged) yet.
+   date|show|season|episodes watched|note   (update the numbers as you go) */
+const PROGRESS = `
+2026-12-18|Raw|2026|51|Every episode so far this year
+2026-12-18|WWE Friday Night SmackDown|Season 28|51|Every episode so far this year
+2026-12-18|AEW Dynamite|Season 8|50|Every episode so far this year
+2026-12-18|AEW Collision|Season 4|58|Every episode so far this year
+2026-12-18|Extras|Series 1|1|Episode 1
+2026-12-18|Virgin Island|Series 2|3|Episodes 1–3
+2026-12-18|Beef|Season 1|3|Episodes 1–3
+`.trim().split("\n").map(l => { const [d,n,s,ep,note] = l.split("|"); return {d, date:new Date(d+"T12:00:00"), n, s, ep:+ep, note}; });
+// every episode watched, dated by when it was logged (finished seasons) or last updated (in progress)
+const EPLOG = [...DIARY, ...PROGRESS];
+const epYear = y => EPLOG.filter(e => e.date.getFullYear() === y).reduce((t,e) => t + e.ep, 0);
 
 /* ===== helpers ===== */
 const $ = s => document.querySelector(s);
@@ -452,6 +624,8 @@ const byName = Object.fromEntries(SHOWS.map(s => [s.n, s]));
 SHOWS.forEach(s => {
   s.log = DIARY.filter(e => e.n === s.n).sort((a,b) => a.date - b.date);
   s.first = s.log[0]?.date; s.last = s.log[s.log.length-1]?.date;
+  s.prog = PROGRESS.filter(e => e.n === s.n);
+  s.eps = [...s.log, ...s.prog].reduce((t,e) => t + e.ep, 0);
   s.img = s.log.length ? s.log[s.log.length-1].p : (s.watchingOnly ? slugify(s.n) + "--now.jpg" : null);
 });
 const unknown = [...new Set(DIARY.filter(e => !byName[e.n]).map(e => e.n))];
@@ -478,10 +652,11 @@ $("#stats").innerHTML = statTiles([
   [watched.length, "shows watched", "var(--c2)"],
   [PROFILE.seasons, "seasons", "var(--c3)"],
   [PROFILE.ratings, "ratings given", "var(--c5)"],
+  [fmt(epYear(new Date().getFullYear())), `episodes watched in ${new Date().getFullYear()}`, "#ffa24d"],
   [fmt(PROFILE.hours / (PROFILE.episodes)*60) + "<small> min</small>", "average episode", "#ff8fc7"],
 ]);
 $("#favs").innerHTML = SHOWS.filter(s => s.fav).sort((a,b) => a.fav - b.fav).map(s => poster(s, `#${s.fav} favourite`)).join("");
-$("#now").innerHTML = SHOWS.filter(s => s.now).sort((a,b) => a.now - b.now).map(s => poster(s, "Watching now")).join("");
+$("#now").innerHTML = SHOWS.filter(s => s.now).sort((a,b) => a.now - b.now).map(s => poster(s, s.prog.length ? s.prog.map(p => `${p.s.replace(/^Season |^Series /,"S")}: ${p.note}`).join(" · ") : "Watching now")).join("");
 const recent = [...DIARY].sort((a,b) => b.date - a.date).slice(0, 12);
 $("#recent").innerHTML = recent.map(e => poster(byName[e.n], `${e.s} · ${e.date.getDate()} ${MONTHS[e.date.getMonth()]}`, e.p)).join("");
 
@@ -536,19 +711,24 @@ $("#yfilter").innerHTML = ["All", ...years].map(y => `<button class="pill${y ===
 $("#yfilter").onclick = e => { const b = e.target.closest(".pill"); if (!b) return; yf = b.dataset.y; document.querySelectorAll("#yfilter .pill").forEach(x => x.classList.toggle("on", x === b)); renderDiary(); };
 function renderDiary(){
   const list = DIARY.filter(e => yf === "All" || e.date.getFullYear() === +yf).sort((a,b) => b.date - a.date);
-  $("#dcount").textContent = `${list.length} season${list.length === 1 ? "" : "s"} finished`;
+  $("#dcount").textContent = `${list.length} season${list.length === 1 ? "" : "s"} finished · ${fmt(list.reduce((t,e) => t + e.ep, 0))} episodes`;
   let html = "", lastKey = "";
   list.forEach(e => {
     const key = e.d.slice(0,7);
     if (key !== lastKey) { html += `<div class="month">${MONTHS_LONG[e.date.getMonth()]} ${e.date.getFullYear()}</div>`; lastKey = key; }
     const s = byName[e.n] || {g:"Drama"};
-    html += `<div class="entry" data-n="${esc(e.n)}"><div class="d">${e.date.getDate()}<small>${MONTHS[e.date.getMonth()]}</small></div><img src="posters/${e.p}" alt="" loading="lazy"><div><div class="n">${esc(e.n)}</div><div class="m">${esc(e.s)}</div></div><div class="g">${GENRES[s.g].emo}</div></div>`;
+    html += `<div class="entry" data-n="${esc(e.n)}"><div class="d">${e.date.getDate()}<small>${MONTHS[e.date.getMonth()]}</small></div><img src="posters/${e.p}" alt="" loading="lazy"><div><div class="n">${esc(e.n)}</div><div class="m">${esc(e.s)}${e.ep ? ` · ${e.ep} episode${e.ep === 1 ? "" : "s"}` : ""}</div></div><div class="g">${GENRES[s.g].emo}</div></div>`;
   });
   $("#dlist").innerHTML = html;
 }
 renderDiary();
 
 /* ===== stats ===== */
+const epYears = [...new Set(EPLOG.map(e => e.date.getFullYear()))].sort((a,b) => a-b).map(y => [y, epYear(y)]);
+const maxE = Math.max(...epYears.map(y => y[1]));
+$("#epyears").innerHTML = epYears.map(([y,n]) => `<div><b>${fmt(n)}</b><i data-h="${n/maxE*100}" style="background:${y < 2023 ? "#ffffff26" : "#ffa24d"}"></i><span>${y}</span></div>`).join("");
+const topEps = [...SHOWS].filter(s => s.eps).sort((a,b) => b.eps - a.eps || a.n.localeCompare(b.n)).slice(0, 10);
+$("#topeps").innerHTML = topEps.map((s,i) => `<div class="rank" data-n="${esc(s.n)}"><span class="i">${i+1}</span><span>${GENRES[s.g].emo} ${esc(s.n)}</span><span class="v">${fmt(s.eps)}</span></div>`).join("");
 const yearCounts = [...years].reverse().map(y => [y, DIARY.filter(e => e.date.getFullYear() === y).length]);
 const maxY = Math.max(...yearCounts.map(y => y[1]));
 $("#years").innerHTML = yearCounts.map(([y,n]) => `<div><b>${n}</b><i data-h="${n/maxY*100}" style="${y < 2023 ? "background:#ffffff26" : ""}"></i><span>${y}</span></div>`).join("");
@@ -594,7 +774,7 @@ function openShow(name){
   $("#sheet").innerHTML = `<button class="x" aria-label="Close">×</button>
     <div class="head">${poster(s)}<div><div class="nm">${esc(s.n)}</div>
       <div class="tags"><span class="tag">${GENRES[s.g].emo} ${s.g}</span>${s.fav ? `<span class="tag" style="color:var(--c3)">★ Favourite #${s.fav}</span>` : ""}${s.now ? `<span class="tag" style="color:var(--c5)">▶ Watching now</span>` : ""}</div>
-      <div class="meta">${s.log.length ? `${s.log.length} season${s.log.length === 1 ? "" : "s"} logged · first ${d(s.first)}${span ? ` · over ${span > 400 ? (span/365.25).toFixed(1) + " years" : span + " days"}` : ""}` : "Not finished a season yet"}</div></div></div>
+      <div class="meta">${s.log.length ? `${s.log.length} season${s.log.length === 1 ? "" : "s"} logged · first ${d(s.first)}${span ? ` · over ${span > 400 ? (span/365.25).toFixed(1) + " years" : span + " days"}` : ""}` : "Not finished a season yet"}${s.eps ? ` · ${fmt(s.eps)} episodes watched` : ""}${s.prog.length ? `<br>In progress: ${s.prog.map(p => `${esc(p.s)} (${esc(p.note.toLowerCase())})`).join(", ")}` : ""}</div></div></div>
     ${s.log.length ? `<div class="tl">${[...s.log].reverse().map(e => `<div class="tli"><img src="posters/${e.p}" alt="" loading="lazy"><b>${esc(e.s)}</b><span>${d(e.date)}</span></div>`).join("")}</div>` : ""}`;
   $("#sheetbg").classList.add("on");
 }
