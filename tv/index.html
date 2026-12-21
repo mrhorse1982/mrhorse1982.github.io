@@ -593,6 +593,7 @@ The Amazing Digital Circus|Season 1|9
 MOURINHO|Season 1|3
 Below|Limited Series|6
 East of Eden|Limited Series|7
+The Arena|Season 1|10
 `.trim().split("\n").map(l => { const [n,s,c] = l.split("|"); return [n + "|" + s, +c]; }));
 DIARY.forEach(e => e.ep = EPISODES[e.k] || 0);
 const noCount = DIARY.filter(e => !EPISODES[e.k]).map(e => e.k);
