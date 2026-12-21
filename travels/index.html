@@ -171,6 +171,9 @@
   .fbtop{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px}
   .fbtop a{color:var(--c);text-decoration:none;font-weight:600}
   .gap{color:var(--muted);font-size:.85rem;padding:10px 0 4px 20px;font-style:italic}
+  #backbtn{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:8;font:700 .95rem Inter,sans-serif;color:#0c0b10;background:var(--c);border:0;border-radius:999px;padding:12px 20px;box-shadow:0 6px 20px #0008;cursor:pointer;transition:opacity .2s,transform .2s;white-space:nowrap}
+  #backbtn.on{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+  #backbtn:focus-visible{outline:2px solid #fff;outline-offset:2px}
   footer{color:var(--muted);font-size:.85rem;margin-top:48px}
 </style>
 </head>
@@ -321,6 +324,7 @@
   <footer>mrhorse1982.github.io/travels</footer>
 </div>
 <div id="tip"></div>
+<button id="backbtn" type="button"></button>
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
@@ -808,7 +812,24 @@ function ensureWorldMap(){
   })();
   return wm.ready;
 }
+/* back button: remembers where you were before a tap jumped you to another tab */
+let backSpot = null;
+const TAB_NAMES = {overview:"Overview", map:"World Map", timeline:"Timeline", countries:"Countries", continents:"Continents", usa:"USA", togo:"Still To Go"};
+function rememberSpot(){
+  if (!current) return;
+  backSpot = {tab: current, y: window.scrollY};
+  const b = $("#backbtn"); b.textContent = `← Back to ${TAB_NAMES[current] || "where I was"}`; b.classList.add("on");
+}
+function clearBack(){ backSpot = null; $("#backbtn").classList.remove("on"); }
+$("#backbtn").onclick = () => {
+  if (!backSpot) return;
+  const {tab, y} = backSpot; clearBack();
+  location.hash = tab; showTab(tab);
+  requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo({top: y, behavior: "instant"})));
+};
+$("#tabs").addEventListener("click", clearBack);
 async function openCountry(name){
+  rememberSpot();
   location.hash = "map";
   showTab("map");
   await ensureWorldMap();
@@ -1035,12 +1056,12 @@ function renderContinent(){
     <div class="flags">${shown.map(([n,f,v,note]) => `<div class="flag ${v ? "got" : "todo"}" ${v ? `data-n="${esc(n)}"` : ""}>${img(f)}<div><div class="n">${esc(n)}</div>${note ? `<div class="m">${note}</div>` : ""}</div></div>`).join("") || `<div class="empty">Nothing here yet.</div>`}</div>`;
   setTimeout(() => document.querySelectorAll("#contbody .arc").forEach(a => a.style.strokeDashoffset = a.dataset.off), 60);
   $("#contshow").onclick = e => { const b = e.target.closest(".pill"); if (b) { contShow = b.dataset.s; renderContinent(); } };
-  $("#contmap").onclick = async () => { location.hash = "map"; showTab("map"); await ensureWorldMap(); if (wm.view) wm.view(m.map); };
+  $("#contmap").onclick = async () => { rememberSpot(); location.hash = "map"; showTab("map"); await ensureWorldMap(); if (wm.view) wm.view(m.map); };
   $("#contbody .flags").onclick = e => { const t = e.target.closest(".flag[data-n]"); if (t) openCountry(t.dataset.n); };
 }
 function openContinent(c){
   contCurrent = c; contShow = "all";
-  if (current === "continents") renderContinent(); else { location.hash = "continents"; showTab("continents"); }
+  if (current === "continents") renderContinent(); else { rememberSpot(); location.hash = "continents"; showTab("continents"); }
   window.scrollTo({top: $("#tabs").offsetTop, behavior:"smooth"});
 }
 
