@@ -4,6 +4,7 @@
 <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TV Stats · Carl's Stats</title>
+<meta name="claude:search" content="A preview of a personal TV stats page built from a Serializd diary. It shows posters, a diary of finished seasons, charts by year and genre, filterable show lists, show detail pages with episode history, and a paste-in tool for adding new diary entries. Dark theme with bold condensed headings.">
 <meta name="description" content="Every TV show I've watched, from my Serializd diary.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/tv-32.png"><link rel="icon" type="image/png" sizes="64x64" href="/icons/tv-64.png"><link rel="apple-touch-icon" href="/icons/tv-180.png">
@@ -119,11 +120,60 @@
   .tl b{font-weight:600}.tl span{color:var(--muted);font-size:.85rem;margin-left:8px}
   .note{color:var(--muted);font-size:.82rem;margin-top:10px}
   footer{color:var(--muted);font-size:.85rem;margin-top:48px}
+
+  /* ===== show pages, update tab, extra stats ===== */
+  .new{display:inline-block;font:800 .62rem/1 Inter,sans-serif;letter-spacing:.06em;color:#0c0b10;background:var(--c3);padding:4px 7px;border-radius:99px;vertical-align:middle;margin-left:8px;text-transform:uppercase}
+  h1 .new,h2 .new{font-size:.7rem;-webkit-text-fill-color:#0c0b10}
+  .pv{background:#ffc2471a;border:1px solid #ffc24755;border-radius:14px;padding:12px 16px;margin:0 0 18px;font-size:.92rem}
+  .pv b{color:var(--c3)}
+  .pv ol{margin:6px 0 0;padding-left:20px;color:var(--muted)}
+  .pv ol a{color:var(--text)}
+  .site{display:flex;gap:4px;flex-wrap:wrap;margin:0 0 6px;font-size:.85rem}
+  .site a{color:var(--muted);text-decoration:none;padding:6px 11px;border-radius:999px;border:1px solid transparent;font-weight:600}
+  .site a:hover{color:var(--text);border-color:var(--line)}
+  .site a.me{color:var(--c);border-color:#b48cff55;background:#b48cff14}
+  .controls select{min-height:40px}
+  .stack{display:flex;height:22px;border-radius:6px;overflow:hidden;background:#ffffff0d}
+  .stack i{display:block;height:100%}
+  .srow{display:grid;grid-template-columns:44px 1fr 34px;gap:10px;align-items:center;margin:7px 0;font-size:.85rem}
+  .srow span:last-child{color:var(--muted);text-align:right}
+  .legend{display:flex;gap:12px;flex-wrap:wrap;font-size:.78rem;color:var(--muted);margin-top:10px}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  .dow{display:flex;align-items:flex-end;gap:8px;height:150px}
+  .dow div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:5px;font-size:.78rem;color:var(--muted)}
+  .dow i{display:block;width:100%;border-radius:6px 6px 2px 2px;background:var(--c2)}
+  .dow b{color:var(--text);font-size:.85rem}
+  /* show page */
+  #t-show .hero{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);padding:22px;display:flex;gap:20px;align-items:flex-end;min-height:260px}
+  #t-show .hero .bg{position:absolute;inset:-20px;background-size:cover;background-position:center;filter:blur(24px) brightness(.45);transform:scale(1.1)}
+  #t-show .hero>*:not(.bg){position:relative}
+  #t-show .hero .poster{width:150px;cursor:default}
+  #t-show .hero .poster:hover{transform:none;box-shadow:none}
+  #t-show .nm{font-family:"Bebas Neue",Impact,sans-serif;font-size:clamp(2.4rem,7vw,3.8rem);line-height:.92}
+  @media(max-width:560px){#t-show .hero{flex-direction:column;align-items:flex-start}#t-show .hero .poster{width:120px}}
+  .backbtn{display:inline-block;margin:6px 0 14px;color:var(--muted);text-decoration:none;font-weight:600;font-size:.92rem}
+  .backbtn:hover{color:var(--text)}
+  .eps{display:grid;gap:6px}
+  .ep{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 12px}
+  .ep .no{font-family:"Bebas Neue",Impact,sans-serif;font-size:1.5rem;color:var(--c);line-height:1}
+  .ep .w{color:var(--muted);font-size:.82rem;text-align:right}
+  .empty{border:1px dashed var(--line);border-radius:14px;padding:16px;color:var(--muted);font-size:.9rem}
+  /* update tab */
+  textarea{width:100%;min-height:170px;font:500 .9rem/1.5 ui-monospace,Menlo,monospace;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;outline:none;resize:vertical}
+  textarea:focus{border-color:var(--c)}
+  .btn{font:700 .92rem Inter,sans-serif;color:#0c0b10;background:var(--c);border:0;border-radius:999px;padding:11px 18px;cursor:pointer;min-height:44px}
+  .btn.ghost{background:var(--panel);color:var(--text);border:1px solid var(--line)}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0 0 14px;display:grid;gap:8px}
+  .steps li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;color:var(--muted);font-size:.92rem}
+  .steps li::before{content:counter(s);font-family:"Bebas Neue",Impact,sans-serif;font-size:1.5rem;line-height:1;color:var(--c)}
+  .res{margin-top:14px}
+  .res .ok{color:var(--c5)}.res .warn{color:var(--c3)}
+  pre.out{background:#0006;border:1px solid var(--line);border-radius:12px;padding:12px;overflow-x:auto;font-size:.82rem;white-space:pre}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <a class="back" href="../">← Carl's Stats</a>
+  <nav class="site" aria-label="Carl's Stats"><a href="../">🏠 Home</a><a href="../football/">⚽ Football</a><a href="../movies/">🎬 Films</a><a class="me" href="./">📺 TV</a><a href="../Concerts/">🎸 Gigs</a><a href="../wrestling/">🤼 Wrestling</a><a href="../travels/">✈️ Travels</a></nav>
   <h1>TV <span>Stats</span></h1>
   <p class="sub">Every show I've watched, from my <a href="https://www.serializd.com/user/MrHorse1982/profile" style="color:var(--c)">Serializd</a> diary.</p>
 
@@ -133,6 +183,7 @@
     <a href="#diary" data-t="diary"><span class="ti">📅</span> Diary</a>
     <a href="#stats" data-t="stats"><span class="ti">📊</span> Stats</a>
     <a href="#genres" data-t="genres"><span class="ti">🎭</span> Genres</a>
+    <a href="#update" data-t="update"><span class="ti">🔄</span> Update </a>
   </nav>
 
   <!-- OVERVIEW -->
@@ -159,6 +210,11 @@
         <option value="first">First watched</option>
       </select>
     </div>
+    <div class="controls">
+      <select id="status" aria-label="Status"><option value="all">Any status</option><option value="now">▶ Watching now</option><option value="fav">★ Favourites</option><option value="done">✓ Finished a season</option></select>
+      <select id="yearf" aria-label="Year watched"><option value="all">Any year</option></select>
+      
+    </div>
     <div class="pills" id="gfilter"></div>
     <p class="count" id="scount"></p>
     <div class="grid" id="sgrid"></div>
@@ -184,6 +240,12 @@
       <div class="card"><h3 style="margin-top:0">Most seasons logged</h3><div id="top"></div></div>
       <div class="card"><h3 style="margin-top:0">Biggest binges</h3><div id="binges"></div></div>
     </div>
+    <h2>Genre mix by year</h2>
+    <div class="card"><div id="gmix"></div><div class="legend" id="gleg"></div></div>
+    <div class="two" style="margin-top:16px">
+      <div class="card"><h3 style="margin-top:0">New shows started each year</h3><div id="newper"></div></div>
+      <div class="card"><h3 style="margin-top:0">Day I finish a season</h3><div class="dow" id="dow"></div><p class="note">From diary dates since July 2023.</p></div>
+    </div>
     <h2>Format</h2>
     <div class="card" id="formats"></div>
   </section>
@@ -192,6 +254,24 @@
   <section id="t-genres">
     <div class="card" id="gbars"></div>
     <div id="glists"></div>
+  </section>
+
+  <!-- SHOW PAGE -->
+  <section id="t-show"></section>
+
+  <!-- UPDATE -->
+  <section id="t-update">
+    <h2 style="margin-top:14px">Refresh from Serializd</h2>
+    <div class="card">
+      <ol class="steps">
+        <li>Open your Serializd diary and copy the new entries, or type them one per line as <code>date | show | season</code>.</li>
+        <li>Paste them below. Dates like 2026-12-04, 04/12/2026 or 4 Dec 2026 all work.</li>
+        <li>Check what it found, then press Copy and send the lines to me (or paste them into DIARY yourself).</li>
+      </ol>
+      <textarea id="paste" spellcheck="false" placeholder="2026-12-18 | Slow Horses | Season 5&#10;15 Dec 2026, Extras, Season 1&#10;12/12/2026	Beef	Season 2"></textarea>
+      <div class="controls" style="margin-top:10px"><button class="btn" id="parse">Check</button><button class="btn ghost" id="sample">Try an example</button></div>
+      <div class="res" id="pres"></div>
+    </div>
   </section>
 
   <footer>Data from Serializd · mrhorse1982.github.io/tv</footer>
@@ -468,7 +548,7 @@ function poster(s, sub, img){
   if (img) return `<button class="poster img" data-n="${esc(s.n)}" title="${esc(s.n)}" style="background:${G.col[1]} url('posters/${img}') center/cover no-repeat">${badge}${sub ? `<div class="s">${esc(sub)}</div>` : ""}</button>`;
   return `<button class="poster" data-n="${esc(s.n)}" style="background:linear-gradient(160deg,${G.col[0]},${G.col[1]})"><span class="emo">${G.emo}</span>${badge}<div class="t">${esc(short(s.n))}</div>${sub ? `<div class="s">${esc(sub)}</div>` : ""}</button>`;
 }
-document.addEventListener("click", e => { const p = e.target.closest("[data-n]"); if (p && !p.closest("#sheet")) openShow(p.dataset.n); });
+document.addEventListener("click", e => { const p = e.target.closest("[data-n]"); if (p && !p.closest(".hero")) location.hash = "show-" + slugify(p.dataset.n); });
 
 /* ===== overview ===== */
 const yearsActive = (Date.now() - new Date("2023-09-27")) / (365.25*864e5);
@@ -502,7 +582,8 @@ $("#facts").innerHTML = statTiles([
 /* ===== tabs ===== */
 let current = null;
 function showTab(t){
-  if (!document.getElementById("t-" + t)) t = "overview";
+  if (t.startsWith("show-")) { const s = SHOWS.find(x => "show-" + slugify(x.n) === t); if (s) { renderShowPage(s); current = t; document.querySelectorAll("nav.tabs a").forEach(a => a.classList.remove("on")); document.querySelectorAll("section").forEach(x => x.classList.toggle("on", x.id === "t-show")); scrollTo(0, 0); return; } t = "overview"; }
+  if (!document.getElementById("t-" + t) || t === "show") t = "overview";
   if (t === current) return;
   current = t;
   document.querySelectorAll("nav.tabs a").forEach(a => a.classList.toggle("on", a.dataset.t === t));
@@ -519,10 +600,11 @@ let gf = "All";
 const gNames = Object.keys(GENRES).filter(g => watched.some(s => s.g === g));
 $("#gfilter").innerHTML = ["All", ...gNames].map(g => `<button class="pill${g === "All" ? " on" : ""}" data-g="${g}">${g === "All" ? "All" : GENRES[g].emo + " " + g} · ${g === "All" ? watched.length : watched.filter(s => s.g === g).length}</button>`).join("");
 $("#gfilter").onclick = e => { const b = e.target.closest(".pill"); if (!b) return; gf = b.dataset.g; document.querySelectorAll("#gfilter .pill").forEach(x => x.classList.toggle("on", x === b)); renderShows(); };
-$("#q").oninput = renderShows; $("#sort").onchange = renderShows;
+$("#q").oninput = renderShows; $("#sort").onchange = renderShows; $("#status").onchange = renderShows; $("#yearf").onchange = renderShows;
 function renderShows(){
   const q = $("#q").value.toLowerCase().trim(), srt = $("#sort").value;
-  const list = watched.filter(s => (gf === "All" || s.g === gf) && (!q || s.n.toLowerCase().includes(q)));
+  const st = $("#status").value, yr = $("#yearf").value;
+  const list = SHOWS.filter(s => (st === "now" ? s.now : !s.watchingOnly) && (st !== "fav" || s.fav) && (st !== "done" || s.log.length) && (yr === "all" || s.log.some(e => e.date.getFullYear() === +yr)) && (gf === "All" || s.g === gf) && (!q || s.n.toLowerCase().includes(q)));
   list.sort({ recent:(a,b)=>(b.last||0)-(a.last||0), az:(a,b)=>a.n.localeCompare(b.n), most:(a,b)=>b.log.length-a.log.length||a.n.localeCompare(b.n), first:(a,b)=>(a.first||0)-(b.first||0) }[srt]);
   $("#scount").textContent = `${list.length} show${list.length === 1 ? "" : "s"} · tap one for its history`;
   $("#sgrid").innerHTML = list.map(s => poster(s, `${s.log.length} season${s.log.length === 1 ? "" : "s"} logged`)).join("") || `<p class="count">No match.</p>`;
@@ -600,6 +682,102 @@ function openShow(name){
 }
 $("#sheetbg").onclick = e => { if (e.target.id === "sheetbg" || e.target.closest(".x")) $("#sheetbg").classList.remove("on"); };
 addEventListener("keydown", e => { if (e.key === "Escape") $("#sheetbg").classList.remove("on"); });
+
+
+/* ===== year filter options ===== */
+$("#yearf").innerHTML += years.map(y => `<option value="${y}">Watched in ${y}</option>`).join("");
+
+/* ===== more stats ===== */
+{
+  const gs = Object.keys(GENRES);
+  const ys = [...years].reverse();
+  const yTot = Object.fromEntries(ys.map(y => [y, DIARY.filter(e => e.date.getFullYear() === y).length]));
+  $("#gmix").innerHTML = ys.map(y => `<div class="srow"><span>${y}</span><div class="stack">${gs.map(g => { const n = DIARY.filter(e => e.date.getFullYear() === y && byName[e.n]?.g === g).length; return n ? `<i title="${g}: ${n}" style="width:${n / yTot[y] * 100}%;background:${GENRES[g].col[0]}"></i>` : ""; }).join("")}</div><span>${yTot[y]}</span></div>`).join("");
+  $("#gleg").innerHTML = gs.map(g => `<span><i style="background:${GENRES[g].col[0]}"></i>${g}</span>`).join("");
+
+  const started = {}; watched.forEach(s => { if (s.first) { const y = s.first.getFullYear(); started[y] = (started[y] || 0) + 1; } });
+  const maxS = Math.max(...Object.values(started));
+  $("#newper").innerHTML = ys.filter(y => started[y]).map(y => progBar(String(y), `${started[y]} show${started[y] === 1 ? "" : "s"}`, started[y] / maxS * 100, "var(--c5)")).join("");
+
+  const DAYS = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"], dc = [0,0,0,0,0,0,0];
+  recentLog.forEach(e => dc[(e.date.getDay() + 6) % 7]++);
+  const maxD = Math.max(...dc);
+  $("#dow").innerHTML = DAYS.map((d,i) => `<div><b>${dc[i]}</b><i style="height:${dc[i] / maxD * 100}%;${dc[i] === maxD ? "background:var(--c3)" : ""}"></i>${d}</div>`).join("");
+}
+
+/* ===== EPISODE LOG =====
+   One line per episode watched:  date|show|season number|episode number
+   e.g. 2026-11-30|Monster: The Lizzie Borden Story|1|4
+   Shows with lines here get an Episodes list on their show page. */
+const EP_WATCHED = {};
+`
+`.trim().split("\n").filter(Boolean).forEach(l => { const [d,n,se,ep] = l.split("|"); (EP_WATCHED[n] = EP_WATCHED[n] || []).push([d,se,ep]); });
+
+/* ===== show page ===== */
+function renderShowPage(s){
+  const G = GENRES[s.g] || GENRES.Drama;
+  const d = x => `${x.getDate()} ${MONTHS[x.getMonth()]} ${x.getFullYear()}`;
+  const span = s.first && s.last && s.log.length > 1 ? Math.round((s.last - s.first) / 864e5) : 0;
+  const eps = (EP_WATCHED[s.n] || []).sort((a,b) => a[0].localeCompare(b[0]));
+  const epDays = new Set(eps.map(e => e[0])).size;
+  const more = watched.filter(x => x.g === s.g && x !== s).sort((a,b) => (b.last||0) - (a.last||0)).slice(0, 10);
+  $("#t-show").innerHTML = `<a class="backbtn" href="#shows">← All shows</a>
+    <div class="hero">${s.img ? `<div class="bg" style="background-image:url('posters/${s.img}')"></div>` : `<div class="bg" style="background:linear-gradient(160deg,${G.col[0]},${G.col[1]})"></div>`}
+      ${poster(s)}
+      <div><div class="nm">${esc(s.n)}</div>
+        <div class="tags"><span class="tag">${G.emo} ${s.g}</span>${s.fav ? `<span class="tag" style="color:var(--c3)">★ Favourite #${s.fav}</span>` : ""}${s.now ? `<span class="tag" style="color:var(--c5)">▶ Watching now</span>` : ""}</div>
+      </div></div>
+    <div class="stats" style="margin-top:14px">${statTiles([
+      [s.log.length, `season${s.log.length === 1 ? "" : "s"} logged`, "var(--c)"],
+      [s.first ? `${s.first.getDate()} ${MONTHS[s.first.getMonth()]}<small> ${s.first.getFullYear()}</small>` : "–", "first finished", "var(--c2)"],
+      [s.last ? `${s.last.getDate()} ${MONTHS[s.last.getMonth()]}<small> ${s.last.getFullYear()}</small>` : "–", "last finished", "var(--c4)"],
+      eps.length ? [eps.length, `episodes ticked, over ${epDays} day${epDays === 1 ? "" : "s"}`, "var(--c3)"] : [span ? (span > 400 ? (span/365.25).toFixed(1) + "<small> yrs</small>" : span + "<small> days</small>") : "–", "from first to latest", "var(--c3)"],
+    ])}</div>
+    ${eps.length ? `<h2>Episodes</h2><div class="eps">${[...eps].reverse().map(([dt,se,ep]) => { const x = new Date(dt + "T12:00:00"); return `<div class="ep"><span class="no">${se}×${String(ep).padStart(2,"0")}</span><span>Episode ${ep}</span><span class="w">${DAYS_SHORT[x.getDay()]} ${d(x)}</span></div>`; }).join("")}</div>`
+      : ""}
+    <h2>Seasons</h2>
+    ${s.log.length ? `<div class="tl">${[...s.log].reverse().map(e => `<div class="tli"><img src="posters/${e.p}" alt="" loading="lazy"><b>${esc(e.s)}</b><span>${d(e.date)}</span></div>`).join("")}</div>` : `<div class="empty">Not finished a season yet.</div>`}
+    ${more.length ? `<h2>More ${s.g.toLowerCase()}</h2><div class="row">${more.map(x => poster(x, `${x.log.length} season${x.log.length === 1 ? "" : "s"}`)).join("")}</div>` : ""}`;
+}
+const DAYS_SHORT = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+
+/* ===== update helper ===== */
+{
+  const MON = Object.fromEntries(MONTHS.map((m,i) => [m.toLowerCase(), i + 1]));
+  const pad = n => String(n).padStart(2, "0");
+  const parseDate = t => {
+    t = t.trim(); let m;
+    if (m = t.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/)) return `${m[1]}-${pad(m[2])}-${pad(m[3])}`;
+    if (m = t.match(/^(\d{1,2})[\/.](\d{1,2})[\/.](\d{4})$/)) return `${m[3]}-${pad(m[2])}-${pad(m[1])}`;
+    if (m = t.match(/^(\d{1,2})(?:st|nd|rd|th)? ([a-z]{3})[a-z]* (\d{4})$/i)) return MON[m[2].toLowerCase()] ? `${m[3]}-${pad(MON[m[2].toLowerCase()])}-${pad(m[1])}` : null;
+    if (m = t.match(/^([a-z]{3})[a-z]* (\d{1,2}),? (\d{4})$/i)) return MON[m[1].toLowerCase()] ? `${m[3]}-${pad(MON[m[1].toLowerCase()])}-${pad(m[2])}` : null;
+    return null;
+  };
+  const known = new Set(DIARY.map(e => `${e.d}|${e.n}|${e.s}`));
+  const lower = Object.fromEntries(SHOWS.map(s => [s.n.toLowerCase(), s.n]));
+  function check(){
+    const lines = $("#paste").value.split("\n").map(l => l.trim()).filter(Boolean);
+    const good = [], dup = [], bad = [], newShows = new Set();
+    lines.forEach(l => {
+      const parts = l.split(/\s*[|\t]\s*|\s*,\s*(?=\D)|(?<=\d{4})\s*,\s*/).map(x => x.trim()).filter(Boolean);
+      const date = parts.length >= 2 ? parseDate(parts[0]) : null;
+      if (!date) { bad.push(l); return; }
+      let name = parts[1]; const season = parts[2] || "Watched";
+      if (lower[name.toLowerCase()]) name = lower[name.toLowerCase()]; else newShows.add(name);
+      const key = `${date}|${name}|${season}`;
+      (known.has(key) ? dup : good).push(key);
+    });
+    const res = [];
+    if (good.length) res.push(`<p class="ok">✓ ${good.length} new diary entr${good.length === 1 ? "y" : "ies"} ready.</p><pre class="out" id="outtxt">${esc(good.join("\n"))}</pre><button class="btn" id="copy">Copy lines</button>`);
+    if (newShows.size) res.push(`<p class="warn">New to the page: ${[...newShows].map(esc).join(", ")}. ${newShows.size === 1 ? "It needs" : "They need"} adding to the shows list, with a poster.</p>`);
+    if (dup.length) res.push(`<p class="count">${dup.length} already on the page, skipped.</p>`);
+    if (bad.length) res.push(`<p class="warn">Couldn't read ${bad.length} line${bad.length === 1 ? "" : "s"}: ${bad.map(esc).join(" · ")}</p>`);
+    $("#pres").innerHTML = res.join("") || `<p class="count">Paste some lines first.</p>`;
+  }
+  $("#parse").addEventListener("click", check);
+  $("#sample").addEventListener("click", () => { $("#paste").value = "18 Dec 2026, Slow Horses, Season 5\n2026-12-15 | Extras | Season 1\n12/12/2026\tThe Last of Us\tSeason 1\n2026-12-04 | Monster: The Lizzie Borden Story | Miniseries"; check(); });
+  $("#pres").addEventListener("click", e => { if (e.target.id !== "copy") return; navigator.clipboard.writeText($("#outtxt").textContent).then(() => e.target.textContent = "Copied ✓", () => e.target.textContent = "Select the text above to copy"); });
+}
 
 showTab(location.hash.slice(1) || "overview");
 </script>
