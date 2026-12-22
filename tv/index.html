@@ -729,7 +729,7 @@ const SAVED_PROGRESS = `
 `.trim().split("\n").map(l => { const [d,n,s,ep,note,of] = l.split("|"); return {d, n, s, ep:+ep, note, of:+of || 0}; });
 
 /* EVENTS — WWE premium live events, Saturday Night's Main Event and AEW pay-per-views.
-   date|show|event|watched   (y = watched, ? = not confirmed yet, so not counted)
+   date|show|event|watched   (y = watched, n = not watched, so not counted)
    Two-night events count once per night. */
 const EVENTS = `
 2026-01-31|WWE Premium Live Events|Royal Rumble|y
@@ -749,16 +749,16 @@ const EVENTS = `
 2026-05-23|Saturday Night's Main Event|Saturday Night's Main Event XLIV|y
 2026-07-18|Saturday Night's Main Event|Saturday Night's Main Event XLV|y
 2026-09-06|Saturday Night's Main Event|Sunday Night's Main Event XLVI|y
-2026-03-15|AEW Pay-Per-Views|Revolution|?
-2026-04-12|AEW Pay-Per-Views|Dynasty|?
-2026-05-24|AEW Pay-Per-Views|Double or Nothing|?
-2026-06-28|AEW Pay-Per-Views|Forbidden Door|?
-2026-07-26|AEW Pay-Per-Views|Redemption|?
-2026-08-30|AEW Pay-Per-Views|All In|?
-2026-09-26|AEW Pay-Per-Views|All Out|?
-2026-10-17|AEW Pay-Per-Views|WrestleDream|?
-2026-11-14|AEW Pay-Per-Views|Full Gear|?
-2026-12-19|AEW Pay-Per-Views|Worlds End|?
+2026-03-15|AEW Pay-Per-Views|Revolution|y
+2026-04-12|AEW Pay-Per-Views|Dynasty|y
+2026-05-24|AEW Pay-Per-Views|Double or Nothing|y
+2026-06-28|AEW Pay-Per-Views|Forbidden Door|n
+2026-07-26|AEW Pay-Per-Views|Redemption|n
+2026-08-30|AEW Pay-Per-Views|All In|y
+2026-09-26|AEW Pay-Per-Views|All Out|y
+2026-10-17|AEW Pay-Per-Views|WrestleDream|n
+2026-11-14|AEW Pay-Per-Views|Full Gear|n
+2026-12-19|AEW Pay-Per-Views|Worlds End|n
 `.trim().split("\n").map(l => { const [d,n,name,w] = l.split("|"); return {d, n, name, seen: w === "y"}; });
 
 /* WEEKLY — shows I watch every episode of. When the page opens it asks TVmaze (tvmaze = its show id) what has
