@@ -67,18 +67,29 @@
   .ple:hover{border-color:var(--gold)}
   .ple .pt{font-family:"Bebas Neue",Impact,sans-serif;font-size:1.45rem;line-height:1;color:var(--gold)}
   .ple .pd{color:var(--muted);font-size:.8rem;margin:4px 0 8px}.ple .pm{font-size:.88rem;line-height:1.35}
-  .titleblock{margin-bottom:14px}
-  .chg{display:grid;grid-template-columns:90px 1fr;gap:10px;padding:7px 0;border-bottom:1px solid #ffffff0b;font-size:.92rem}.chg:last-child{border:0}
-  .chg .d{color:var(--muted);font-size:.8rem}
-  .sheet-bg{position:fixed;inset:0;background:#000b;z-index:20;display:none;align-items:flex-end;justify-content:center}.sheet-bg.on{display:flex}
-  .sheet{width:100%;max-width:600px;max-height:82vh;overflow:auto;background:var(--panel2);border:1px solid var(--line);border-radius:22px 22px 0 0;padding:20px;animation:up .25s ease}
-  @media(min-width:700px){.sheet-bg{align-items:center}.sheet{border-radius:22px}}
-  @keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
-  .sheet .x{float:right;background:none;border:0;color:var(--muted);font-size:1.6rem;cursor:pointer}
-  .sheet .big{font-family:"Bebas Neue",Impact,sans-serif;font-size:2.4rem;line-height:1}
-  .rec{display:flex;gap:10px;margin:12px 0}.rec div{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}
-  .rec b{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-size:1.8rem;line-height:1}.rec span{color:var(--muted);font-size:.75rem}
-  .ap{padding:8px 0;border-bottom:1px solid var(--line);font-size:.9rem}.ap:last-child{border:0}.ap small{color:var(--muted)}
+    a.p,a.lk{color:inherit;text-decoration:none;border-bottom:1px dotted #ffffff40}a.p:hover,a.lk:hover{color:var(--c)}
+  a.person,a.ple,a.tcard{text-decoration:none;color:inherit;display:block}a.person{display:grid}
+  .ples+.month,.people+.month{margin-top:28px}
+  .backbtn{display:inline-block;margin:10px 0 4px;font:600 .9rem Inter,sans-serif;color:var(--muted);background:none;border:0;padding:6px 0;cursor:pointer}
+  .hero{display:flex;gap:16px;align-items:center;margin:4px 0 16px}.hero .av{flex:none;width:72px;height:72px;font-size:2.1rem}
+  .hero h2{margin:0;font-size:clamp(2.2rem,8vw,3.4rem);line-height:.95}.hero .how{margin-top:4px}
+  .small .stat b{font-size:2.1rem}.small .stat{padding:11px 14px}.small.stats{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
+  .row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #ffffff0b}.row:last-of-type{border:0}
+  .row .sm{color:var(--muted);font-size:.8rem}.row .nm2{font-weight:600}
+  .cntbtn{font:400 1.35rem "Bebas Neue",Impact,sans-serif;line-height:1;color:var(--gold);background:#ffffff0a;border:1px solid var(--line);border-radius:10px;min-width:44px;min-height:40px;padding:4px 10px;cursor:pointer}.cntbtn:hover{border-color:var(--c)}
+  .ap{padding:10px 0;border-bottom:1px solid var(--line);font-size:.94rem}.ap:last-child{border:0}.ap small{color:var(--muted)}
+  .res{font-weight:700}.res.W{color:var(--c5)}.res.L{color:#ff6b79}.res.D{color:var(--muted)}
+  .fin{font-size:.74rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin-left:6px;white-space:nowrap}
+  .tbl{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;text-align:right;padding:6px 4px}
+  .tbl td{padding:9px 4px;border-top:1px solid #ffffff0b;text-align:right;font-variant-numeric:tabular-nums}.tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:600}
+  .tcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+  .tcard{border:1px solid #ffc24733;background:linear-gradient(160deg,#2a2210,#17161f);border-radius:16px;padding:14px}.tcard:hover{border-color:var(--gold)}
+  .tcard .pt{font-family:"Bebas Neue",Impact,sans-serif;font-size:1.4rem;line-height:1;color:var(--gold)}.tcard .cur{font-weight:700;margin:8px 0 2px}.tcard .sm{color:var(--muted);font-size:.82rem}
+  .tl{position:relative;padding:0 0 16px 22px;border-left:2px solid var(--line);margin-left:7px}.tl:last-child{padding-bottom:0}
+  .tl::before{content:"";position:absolute;left:-7px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--gold)}.tl.vac::before{background:#ff6b79}.tl.off::before{background:var(--panel);border:2px solid var(--gold)}
+  .tl .d{color:var(--muted);font-size:.8rem}.tl .ch{font-weight:700;font-size:1.05rem}
+  .dag{color:#c9c6d6;font-weight:700}.memorial{border-left:3px solid #c9c6d6;margin-bottom:14px}
+  .chip{display:inline-flex;gap:8px;align-items:center}
   .more{display:block;margin:10px auto;font:600 .9rem Inter,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:9px 18px;cursor:pointer}
   .loading{color:var(--muted);padding:60px 0;text-align:center}
   footer{color:var(--muted);font-size:.85rem;margin-top:48px}
@@ -96,7 +107,7 @@
     <a href="#shows" data-t="shows">📺 Episodes</a>
     <a href="#ples" data-t="ples">🏟️ PLEs</a>
     <a href="#wrestlers" data-t="wrestlers">🤼 Wrestlers</a>
-    <a href="#titles" data-t="titles">🏆 Title Changes</a>
+    <a href="#titles" data-t="titles">🏆 Titles</a>
   </nav>
 
   <section id="t-overview"><div class="loading">Loading…</div></section>
@@ -105,17 +116,19 @@
     <div class="pills" id="sf"></div><div class="pills" id="yf"></div>
     <p class="count" id="scount"></p><div id="slist"></div>
   </section>
-  <section id="t-ples"><div class="pills" id="pyf"></div><div class="ples" id="plelist"></div></section>
+  <section id="t-ples"><div class="pills" id="pgf"></div><div class="pills" id="pyf"></div><div id="plelist"></div></section>
   <section id="t-wrestlers">
     <div class="controls"><input id="wq" type="search" placeholder="Search wrestlers…" autocomplete="off">
       <select id="ws"><option value="seen">Most matches</option><option value="wins">Most wins</option><option value="pct">Best win %</option><option value="az">A–Z</option></select></div>
     <p class="count" id="wcount"></p><div class="people" id="wlist"></div>
   </section>
   <section id="t-titles"><div id="tlist"></div></section>
+  <section id="t-wrestler"></section>
+  <section id="t-title"></section>
+  <section id="t-show"></section>
 
-  <footer>WWE results to July 2026: <a href="https://github.com/warner-wvez/wrestling-dashboard" style="color:var(--muted)">wrestling-dashboard</a> (MIT licence); later shows from WWE.com and results sites · mrhorse1982.github.io/watched</footer>
+  <footer>WWE results to July 2026: <a href="https://github.com/warner-wvez/wrestling-dashboard" style="color:var(--muted)">wrestling-dashboard</a> (MIT licence); later shows from WWE.com and results sites; title history from WWE.com and Wikipedia · mrhorse1982.github.io/watched</footer>
 </div>
-<div class="sheet-bg" id="sheetbg"><div class="sheet" id="sheet"></div></div>
 <div class="home-link" style="text-align:center;padding:28px 16px 40px;clear:both"><a href="/" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:#17161f;color:#ecebf0;border:1px solid #3a3746;text-decoration:none;font:600 15px/1.2 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;box-shadow:0 4px 14px #0003"><span aria-hidden="true">🏠</span> Back to Carl's Stats</a></div>
 
 <script>
@@ -135,9 +148,17 @@ const fd = d => `${+d.slice(8,10)} ${MON[+d.slice(5,7)-1]} ${d.slice(0,4)}`;
 const initials = n => n.replace(/^The /,"").split(/[\s-]+/).map(x => x[0]).join("").slice(0,2).toUpperCase();
 const progBar = (l, r, pct, col) => `<div class="prog"><div class="top"><span>${l}</span><span>${r}</span></div><div class="bar"><i data-w="${pct}" style="background:${col}"></i></div></div>`;
 const grow = root => setTimeout(() => root.querySelectorAll(".bar i").forEach(b => b.style.width = b.dataset.w + "%"), 60);
-let D, EV, P = {}, LIVE, MET;
+let D, EV, P = {}, T = {}, SLUG = {}, EVID = {}, LAST, LIVE, MET, DIED;
+const GROUPS = new Set(["The Judgment Day"]);  // a stable credited without naming everyone in it
+const slug = n => n.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[øå]/g, "o").replace(/['’.]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const and = a => a.length < 3 ? a.join(" & ") : a.slice(0,-1).join(", ") + " & " + a[a.length-1];
+const plural = (n, w) => `${n.toLocaleString("en-GB")} ${w}${n === 1 ? "" : "s"}`;
+const pctOf = (w, l) => w + l ? Math.round(w / (w + l) * 100) + "%" : "–";
+const days = (a, b) => Math.round((new Date(b) - new Date(a)) / 864e5);
+const dayTxt = n => n ? plural(n, "day") : "less than a day";
+const tally = (o, k) => o[k] = (o[k] || 0) + 1;
 
-fetch("data.json").then(r => r.json()).then(init).catch(() => { $("#t-overview").innerHTML = '<div class="loading">Couldn\'t load the data — try refreshing.</div>'; showTab(location.hash.slice(1) || "overview"); });
+fetch("data.json").then(r => r.json()).then(init).catch(err => { console.error(err); $("#t-overview").innerHTML = '<div class="loading">Couldn\'t load the data — try refreshing.</div>'; showTab("overview"); });
 
 function label(e){ // night labels for two-night PLEs
   const same = EV.filter(x => x.show === e.show && x.title === e.title && Math.abs(new Date(x.date) - new Date(e.date)) < 3*864e5);
@@ -145,64 +166,79 @@ function label(e){ // night labels for two-night PLEs
 }
 
 function init(data){
-  D = data; EV = data.events; LIVE = new Set(data.live || []); MET = new Set(data.met || []);
+  D = data; EV = data.events; LIVE = new Set(data.live || []); MET = new Set(data.met || []); DIED = data.died || {};
   EV.forEach((e, i) => { e.i = i; e.label = label(e); });
-  // people + title changes
-  const CH = [];
-  EV.forEach(e => e.matches.forEach((m, mi) => {
-    m.teams.forEach(t => t.n.forEach(n => {
-      const p = P[n] || (P[n] = {n, a:[], w:0, l:0, d:0, shows:{}});
-      const res = m.nc ? "D" : t.w ? "W" : "L";
-      p.a.push({e, m, res}); p[res === "W" ? "w" : res === "L" ? "l" : "d"]++; p.shows[e.show] = (p.shows[e.show] || 0) + 1;
-    }));
-    if (m.title && !m.nc && !m.dq) { const champ = m.teams.find(t => t.c), win = m.teams.find(t => t.w);
-      if (win && !win.c && (champ || /vacant/i.test(m.desc))) CH.push({e, m, win, lose: champ}); }
-  }));
-  D.changes = CH;
+  EV.forEach(e => { EVID[e.id] = e; e.matches.forEach((m, mi) => { m.main = mi === e.matches.length - 1; m.teams.forEach(t => t.n.forEach(n => {
+    if (GROUPS.has(n)) return;
+    const p = P[n] || (P[n] = {n, a:[], w:0, l:0, d:0, shows:{}});
+    const res = m.nc ? "D" : t.w ? "W" : "L";
+    p.a.push({e, m, t, res}); p[res === "W" ? "w" : res === "L" ? "l" : "d"]++; tally(p.shows, e.show);
+  })); }); });
+  Object.keys(P).forEach(n => SLUG[slug(n)] = n);
+  D.titles.forEach(t => T[t.id] = t);
+  LAST = EV[EV.length-1].date;
+  D.changes = EV.flatMap(e => e.matches.filter(m => m.out === "new").map(m => ({e, m})));
   const from = EV[0].date, to = EV[EV.length-1].date;
   const shows = [...new Set(EV.map(e => e.show))];
   $("#cover").textContent = `${shows.join(" · ")} · ${fd(from)} to ${fd(to)}` + (shows.some(s => SHOWS[s] && ["Dynamite","Collision","Rampage"].includes(s)) ? "" : " · AEW coming soon");
   renderOverview(); setupShows(); renderPLEs(); renderPeople(); renderTitles();
-  showTab(location.hash.slice(1) || "overview", true);
+  route();
 }
 
 /* ---------- match rendering ---------- */
-const pn = n => `<span class="p" data-p="${esc(n)}">${esc(n)}</span>${LIVE.has(n) ? " 🎟️" : ""}${MET.has(n) ? " 🤝" : ""}`;
-const teamTxt = t => t.n.length > 1 && t.tn && !t.n.includes(t.tn) && t.tn !== t.n.join(" & ") ? `${esc(t.tn)} (${t.n.map(pn).join(" & ")})` : t.n.map(pn).join(" & ");
+const dag = n => DIED[n] ? ' <span class="dag" title="Died ' + fd(DIED[n].date) + '">†</span>' : "";
+const plain = a => and(a.map(n => esc(n) + dag(n)));
+const icons = n => `${dag(n)}${LIVE.has(n) ? " 🎟️" : ""}${MET.has(n) ? " 🤝" : ""}`;
+const pn = n => P[n] ? `<a class="p" href="#wrestler-${slug(n)}">${esc(n)}</a>${icons(n)}` : esc(n);
+const pnames = a => and(a.map(pn));
+const evLink = e => `<a class="lk" href="#show-${e.id}">${esc(e.label)}</a>`;
+const isElim = m => /rumble|battle royal/i.test(m.type);
+// what kind of match it was, worked out from the teams when the source doesn't say
+function kind(m){
+  const big = m.teams.some(t => t.n.length > 1), sizes = m.teams.map(t => t.n.length);
+  if (!big || /\btag\b|wargames|handicap/i.test(m.type)) return "";
+  if (m.teams.some(t => t.n.some(n => GROUPS.has(n)))) return "Tag match";
+  if (m.teams.length > 2) return `${m.teams.length}-way tag match`;
+  if (sizes[0] !== sizes[1]) return "Handicap match";
+  return {2:"Tag team match", 3:"Six-person tag match", 4:"Eight-person tag match", 5:"10-person tag match"}[sizes[0]] || "Tag match";
+}
+const typeTxt = m => [m.type && !/^singles match$/i.test(m.type) ? m.type : "", kind(m)].filter(Boolean).join(" · ");
+const fin = m => m.fin && !m.nc ? `<span class="fin">${esc(m.fin)}</span>` : "";
+const teamTxt = t => t.n.length > 1 && t.tn && !t.n.includes(t.tn) && t.tn !== t.n.join(" & ") ? `${esc(t.tn)} (${pnames(t.n)})` : pnames(t.n);
 function matchRow(m, i){
   let res;
   if (!m.teams.length) res = esc(m.desc);
-  else if (m.nc) res = `${m.teams.map(teamTxt).join(" vs ")} <span class="how">— no contest / no decision</span>`;
+  else if (m.nc) res = `${m.teams.map(teamTxt).join(" vs ")}<span class="fin">${esc(m.fin)}</span>`;
   else { const w = m.teams.filter(t => t.w), l = m.teams.filter(t => !t.w);
-    res = `<span class="w">${w.map(teamTxt).join(", ")}</span> <span class="how">def.${m.dq ? " (DQ)" : ""}</span> ${l.map(teamTxt).join(", ")}`; }
-  const champIn = m.teams.find(t => t.c), win = m.teams.find(t => t.w);
-  const tag = m.title ? (m.nc ? "" : m.dq && champIn && champIn !== win ? `<span class="tag">RETAINED (DQ)</span>` : win && !win.c ? `<span class="tag new">NEW CHAMP</span>` : champIn ? `<span class="tag">RETAINED</span>` : "") : "";
-  const st = [m.title, m.type && !/^singles match$/i.test(m.type) ? m.type : ""].filter(Boolean).join(" · ");
+    res = `<span class="w">${w.map(teamTxt).join(", ")}</span> <span class="how">def.</span> ${l.map(teamTxt).join(", ")}${fin(m)}`; }
+  const tag = {new:`<span class="tag new">NEW CHAMP</span>`, ret:`<span class="tag">RETAINED</span>`, retdq:`<span class="tag">RETAINED (${m.fin === "DQ" ? "DQ" : "COUNT-OUT"})</span>`}[m.out] || "";
+  const st = [m.title, typeTxt(m)].filter(Boolean).join(" · ");
   const dur = m.dur ? ` · ${Math.floor(m.dur/60)}:${String(m.dur%60).padStart(2,"0")}` : "";
-  return `<div class="m"><div class="n">${i+1}</div><div>${st || tag ? `<div class="st${m.title ? " t" : ""}">${esc(st)}${tag}<span style="text-transform:none;font-weight:500">${dur}</span></div>` : dur ? `<div class="st">${dur.slice(3)}</div>` : ""}<div>${res}</div></div></div>`;
+  return `<div class="m"><div class="n">${i+1}</div><div>${st || tag ? `<div class="st${m.belts.length ? " t" : ""}">${esc(st)}${tag}<span style="text-transform:none;font-weight:500">${dur}</span></div>` : dur ? `<div class="st">${dur.slice(3)}</div>` : ""}<div>${res}</div></div></div>`;
 }
 function epCard(e, open){
   const S = SHOWS[e.show] || {short:e.show.slice(0,3), col:["#555","#222"]};
   const main = e.matches[e.matches.length-1];
-  const mainTxt = main ? (main.teams.length ? main.teams.map(t => t.n.join(" & ")).join(" vs ") : main.desc) : "";
-  const titles = e.matches.filter(m => m.title).length;
+  const mainTxt = main ? (main.teams.length ? main.teams.map(t => plain(t.n)).join(" vs ") : esc(main.desc)) : "";
+  const titles = e.matches.filter(m => m.belts.length).length;
   return `<details class="ep" data-i="${e.i}"${open ? " open" : ""}><summary><span class="sb" style="background:linear-gradient(150deg,${S.col[0]},${S.col[1]})"><b>${S.short}</b><small>${+e.date.slice(8,10)} ${MON[+e.date.slice(5,7)-1]}</small></span>
-    <span><div class="nm">${esc(e.label)}</div><div class="meta">${fd(e.date)}${e.city ? " · " + esc(e.city) : ""} · ${e.matches.length} matches${titles ? ` · 🏆 ${titles}` : ""}</div>${mainTxt ? `<div class="meta">Main event: ${esc(mainTxt)}</div>` : ""}</span><span class="chev">▾</span></summary><div class="body">${open ? e.matches.map(matchRow).join("") : ""}</div></details>`;
+    <span><div class="nm">${esc(e.label)}</div><div class="meta">${fd(e.date)}${e.city ? " · " + esc(e.city) : ""} · ${e.matches.length} matches${titles ? ` · 🏆 ${titles}` : ""}</div>${mainTxt ? `<div class="meta">Main event: ${mainTxt}</div>` : ""}</span><span class="chev">▾</span></summary><div class="body">${open ? e.matches.map(matchRow).join("") : ""}</div></details>`;
 }
 document.addEventListener("toggle", ev => { const d = ev.target; if (d.classList && d.classList.contains("ep") && d.open) { const b = d.querySelector(".body"); if (!b.innerHTML) b.innerHTML = EV[d.dataset.i].matches.map(matchRow).join("") || '<p class="how">No matches recorded.</p>'; } }, true);
+
+const tile = p => `<a class="person" href="#wrestler-${slug(p.n)}"><span class="av">${initials(p.n)}</span><span><span class="nm2">${esc(p.n)}${icons(p.n)}</span><br><span class="sm">${p.w}W ${p.l}L${p.d ? ` ${p.d}NC` : ""} · ${pctOf(p.w, p.l)} wins</span></span><span class="ct">${p.a.length}</span></a>`;
 
 /* ---------- overview ---------- */
 function renderOverview(){
   const people = Object.values(P), ples = EV.filter(e => e.show === "WWE PLE");
   const weekly = EV.length - ples.length, nm = EV.reduce((a,e) => a + e.matches.length, 0);
-  const titleM = EV.reduce((a,e) => a + e.matches.filter(m => m.title).length, 0);
+  const titleM = EV.reduce((a,e) => a + e.matches.filter(m => m.belts.length).length, 0);
   const counts = {}; EV.forEach(e => counts[e.show] = (counts[e.show] || 0) + 1);
   const maxC = Math.max(...Object.values(counts));
   const years = {}; EV.forEach(e => { const y = e.date.slice(0,4); years[y] = (years[y] || 0) + 1; });
   const maxY = Math.max(...Object.values(years));
   const top = people.sort((a,b) => b.a.length - a.a.length).slice(0, 12);
   const both = Object.values(P).filter(p => LIVE.has(p.n) || MET.has(p.n)).sort((a,b) => b.a.length - a.a.length);
-  const tile = p => `<button class="person" data-p="${esc(p.n)}"><span class="av">${initials(p.n)}</span><span><span class="nm2">${esc(p.n)}${LIVE.has(p.n) ? " 🎟️" : ""}${MET.has(p.n) ? " 🤝" : ""}</span><br><span class="sm">${p.w}W ${p.l}L${p.d ? ` ${p.d}NC` : ""} · ${Math.round(p.w/Math.max(1,p.w+p.l)*100)}% wins</span></span><span class="ct">${p.a.length}</span></button>`;
   $("#t-overview").innerHTML = `<div class="stats">${[
     [weekly, "weekly episodes", "var(--c)"], [ples.length, "premium live events", "var(--gold)"], [nm.toLocaleString("en-GB"), "matches", "#5bb8ff"],
     [people.length, "wrestlers", "var(--c5)"], [titleM, "title matches", "var(--gold)"], [D.changes.length, "title changes", "#ff4d5e"],
@@ -239,19 +275,37 @@ function renderShows(){
 }
 
 /* ---------- PLEs ---------- */
-let pyf = "All";
-function renderPLEs(){
-  const ples = EV.filter(e => e.show === "WWE PLE");
-  const years = ["All", ...[...new Set(ples.map(e => e.date.slice(0,4)))].reverse()];
-  $("#pyf").innerHTML = years.map(y => `<button class="pill${y === pyf ? " on" : ""}" data-y="${y}">${y}${y === "All" ? " · " + ples.length : ""}</button>`).join("");
-  $("#pyf").onclick = e => { const b = e.target.closest(".pill"); if (!b) return; pyf = b.dataset.y; renderPLEs(); };
-  $("#plelist").innerHTML = ples.filter(e => pyf === "All" || e.date.startsWith(pyf)).reverse().map(e => {
-    const main = e.matches[e.matches.length-1]; const ch = D.changes.filter(c => c.e === e).length;
-    const w = main && main.teams.find(t => t.w), l = main && main.teams.filter(t => !t.w);
-    return `<div class="ple" data-ev="${e.i}"><div class="pt">${esc(e.label)}</div><div class="pd">${fd(e.date)}${e.city ? " · " + esc(e.city) : ""} · ${e.matches.length} matches${ch ? ` · ${ch} title change${ch > 1 ? "s" : ""}` : ""}</div>
-      ${main ? `<div class="pm">${main.title ? `🏆 ${esc(main.title)}<br>` : ""}${main.nc ? esc(main.teams.map(t => t.n.join(" & ")).join(" vs ")) : w ? `<b>${esc(w.n.join(" & "))}</b> def. ${esc(l.map(t => t.n.join(" & ")).join(", "))}` : esc(main.desc)}</div>` : ""}</div>`;
-  }).join("");
+let pyf = "All", pgroup = "year";
+const PRIZE = {"Royal Rumble":/royal rumble match/i, "Elimination Chamber":/^elimination chamber match/i, "Money in the Bank":/money in the bank ladder match$/i};
+function pleName(e){ // the event without its year, number or city
+  const n = e.title.split(":")[0];
+  if (/^WrestleMania/.test(n)) return "WrestleMania";
+  if (/^Backlash/.test(n)) return "Backlash";
+  if (/^Clash /.test(n)) return "Clash (Castle, Paris, Italy)";
+  return n;
 }
+function pleCard(e){
+  const main = e.matches[e.matches.length-1], ch = e.matches.filter(m => m.out === "new").length;
+  const w = main && main.teams.filter(t => t.w), l = main && main.teams.filter(t => !t.w);
+  const prize = PRIZE[pleName(e)], won = prize ? e.matches.filter(m => prize.test(m.type) && !m.nc && !m.belts.length).map(m => plain(m.teams.find(t => t.w).n)) : [];
+  return `<a class="ple" href="#show-${e.id}"><div class="pt">${esc(e.label)}</div><div class="pd">${fd(e.date)}${e.city ? " · " + esc(e.city) : ""} · ${plural(e.matches.length, "match").replace("matchs","matches")}${ch ? ` · ${plural(ch, "title change")}` : ""}</div>
+    ${won.length ? `<div class="pm" style="margin-bottom:6px">🏅 ${pleName(e)} won by <b>${won.join(" and ")}</b></div>` : ""}
+    ${main ? `<div class="pm">${main.belts.length ? `🏆 ${esc(main.title)}<br>` : ""}${main.nc ? main.teams.map(t => plain(t.n)).join(" vs ") : w.length ? `<b>${w.map(t => plain(t.n)).join(", ")}</b> def. ${l.map(t => plain(t.n)).join(", ")}` : esc(main.desc)}</div>` : ""}</a>`;
+}
+function renderPLEs(){
+  const ples = EV.filter(e => e.show === "WWE PLE"), by = {};
+  const key = pgroup === "year" ? e => e.date.slice(0,4) : pleName;
+  ples.slice().reverse().forEach(e => (by[key(e)] = by[key(e)] || []).push(e));
+  const editions = es => new Set(es.map(e => e.date.slice(0,4) + e.title)).size;
+  const keys = Object.keys(by).sort(pgroup === "year" ? (a,b) => b - a : (a,b) => editions(by[b]) - editions(by[a]) || a.localeCompare(b));
+  if (pyf !== "All" && !by[pyf]) pyf = "All";
+  const pill = (k, on, t, attr) => `<button class="pill${on ? " on" : ""}" ${attr}="${esc(k)}">${t}</button>`;
+  $("#pgf").innerHTML = pill("year", pgroup === "year", "📅 By year", "data-g") + pill("event", pgroup === "event", "🏟️ By event", "data-g");
+  $("#pyf").innerHTML = pill("All", pyf === "All", `All · ${ples.length}`, "data-y") + keys.map(k => pill(k, k === pyf, `${esc(k)} · ${pgroup === "year" ? by[k].length : editions(by[k])}`, "data-y")).join("");
+  $("#plelist").innerHTML = keys.filter(k => pyf === "All" || k === pyf).map(k => `<div class="month">${esc(k)}${pgroup === "event" && editions(by[k]) > 1 ? ` · ${editions(by[k])} editions` : ""}</div><div class="ples">${by[k].map(pleCard).join("")}</div>`).join("");
+}
+$("#pgf").onclick = e => { const b = e.target.closest(".pill"); if (b) { pgroup = b.dataset.g; pyf = "All"; renderPLEs(); } };
+$("#pyf").onclick = e => { const b = e.target.closest(".pill"); if (b) { pyf = b.dataset.y; renderPLEs(); } };
 
 /* ---------- wrestlers ---------- */
 function renderPeople(){
@@ -259,49 +313,164 @@ function renderPeople(){
   const list = Object.values(P).filter(p => !q || p.n.toLowerCase().includes(q));
   const pct = p => p.w / Math.max(1, p.w + p.l);
   list.sort(s === "az" ? (a,b) => a.n.localeCompare(b.n) : s === "wins" ? (a,b) => b.w - a.w : s === "pct" ? (a,b) => ((b.a.length >= 10) - (a.a.length >= 10)) || pct(b) - pct(a) : (a,b) => b.a.length - a.a.length);
-  $("#wcount").textContent = `${list.length} wrestlers · 🎟️ also seen live · 🤝 met · tap a name for every match`;
-  $("#wlist").innerHTML = list.slice(0, 300).map(p => `<button class="person" data-p="${esc(p.n)}"><span class="av">${initials(p.n)}</span><span><span class="nm2">${esc(p.n)}${LIVE.has(p.n) ? " 🎟️" : ""}${MET.has(p.n) ? " 🤝" : ""}</span><br><span class="sm">${p.w}W ${p.l}L${p.d ? ` ${p.d}NC` : ""} · ${Math.round(pct(p)*100)}%</span></span><span class="ct">${p.a.length}</span></button>`).join("");
+  $("#wcount").textContent = `${list.length} wrestlers · 🎟️ also seen live · 🤝 met · † has died · tap a name for their page`;
+  $("#wlist").innerHTML = list.map(tile).join("");
 }
 $("#wq").oninput = renderPeople; $("#ws").onchange = renderPeople;
 
 /* ---------- titles ---------- */
+const end = r => r.to || LAST;
+const reignDays = r => days(r.from, end(r));
+const backBtn = (tab, txt) => `<button class="backbtn" data-back="${tab}">← ${txt}</button>`;
 function renderTitles(){
-  const by = {}; D.changes.forEach(c => (by[c.m.title] = by[c.m.title] || []).push(c));
-  const order = Object.entries(by).sort((a,b) => b[1].length - a[1].length);
-  $("#tlist").innerHTML = `<p class="sub">${D.changes.length} title changes I've watched, across ${order.length} championships.</p>` + order.map(([t, cs]) => {
-    const cur = cs[cs.length-1];
-    return `<div class="card titleblock"><h3 style="margin-top:0;color:var(--gold)">🏆 ${esc(t)} · ${cs.length} change${cs.length > 1 ? "s" : ""}</h3><div class="how" style="margin:-4px 0 6px">Latest champion seen crowned: <b style="color:var(--text)">${esc(cur.win.n.join(" & "))}</b></div>
-      ${cs.slice().reverse().map(c => `<div class="chg"><span class="d">${fd(c.e.date)}</span><span><b>${c.win.n.map(pn).join(" & ")}</b> beat ${c.lose ? c.lose.n.map(pn).join(" & ") : "—"}<br><span class="how">${esc(c.e.label)}</span></span></div>`).join("")}</div>`;
-  }).join("");
+  const card = t => {
+    const cur = t.reigns[t.reigns.length-1], won = t.reigns.filter(r => r.champs.length);
+    const line = t.guest ? `${plural(new Set(won.map(r => r.champs.join())).size, "champion")} seen` : t.trophy ? `${won.length} winners` : `${plural(won.length, "reign")} · ${plural(EV.reduce((a,e) => a + e.matches.filter(m => m.belts.includes(t.id)).length, 0), "match").replace("matchs","matches")} watched`;
+    return `<a class="tcard" href="#title-${t.id}"><div class="pt">${esc(t.name)}</div><div class="cur">${cur.champs.length ? plain(cur.champs) : "Vacant"}</div>
+      <div class="sm">${t.guest ? "Last champion seen" : t.trophy ? `Latest winner, ${cur.from.slice(0,4)}` : `Since ${fd(cur.from)}`} · ${line}</div></a>`;
+  };
+  const own = D.titles.filter(t => !t.guest), guest = D.titles.filter(t => t.guest);
+  $("#tlist").innerHTML = `<p class="sub">${D.changes.length} title changes watched. Tap a title for its champions and full history.</p><div class="tcards">${own.map(card).join("")}</div>
+    <h3>Visiting titles</h3><p class="how">NXT and AAA titles that have been defended on Raw, SmackDown or a PLE.</p><div class="tcards">${guest.map(card).join("")}</div>`;
+}
+function holders(t, teams){
+  const H = {};
+  t.reigns.forEach((r, ri) => (r.segs || []).forEach((s, si) => {
+    const d = days(s.from, r.segs[si+1] ? r.segs[si+1].from : end(r));
+    (teams ? [s.n] : s.n.map(n => [n])).forEach(g => {
+      const h = H[g.slice().sort().join("|")] ||= {n:g, by:{}, def:0, now:false};
+      h.by[ri] = (h.by[ri] || 0) + d; h.def += s.def; if (!r.to && !r.segs[si+1]) h.now = true;
+    });
+  }));
+  return Object.values(H).map(h => { const v = Object.values(h.by); return {...h, reigns:v.length, days:v.reduce((a,b) => a+b, 0), best:Math.max(...v)}; }).sort((a,b) => b.days - a.days || b.reigns - a.reigns);
+}
+let hteams = false;
+function holderTable(t){
+  return `<div style="overflow-x:auto"><table class="tbl"><thead><tr><th>${hteams ? "Team" : "Wrestler"}</th><th>Reigns</th><th>Days</th><th>Longest</th><th>Defences</th></tr></thead><tbody>${holders(t, hteams).map(h =>
+    `<tr><td>${pnames(h.n)}${h.now ? ' <span class="tag new">NOW</span>' : ""}</td><td>${h.reigns}</td><td>${h.days.toLocaleString("en-GB")}</td><td>${h.best.toLocaleString("en-GB")}</td><td>${h.def}</td></tr>`).join("")}</tbody></table></div>`;
+}
+function renderTitle(id){
+  const t = T[id], el = $("#t-title"); if (!t) { location.replace("#titles"); return; }
+  const cur = t.reigns[t.reigns.length-1], won = t.reigns.filter(r => r.champs.length), full = !t.guest && !t.trophy;
+  const ms = EV.flatMap(e => e.matches.filter(m => m.belts.includes(id)).map(m => ({e, m})));
+  const hs = holders(t, false), long = won.reduce((a,r) => reignDays(r) > reignDays(a) ? r : a, won[0]);
+  const top = hs.reduce((a,h) => h.reigns > a.reigns ? h : a, hs[0]);
+  const tops = hs.filter(h => h.reigns === top.reigns);
+  const stat = (n, l, c) => `<div class="stat"><b style="color:${c || "var(--gold)"}">${n}</b><span>${l}</span></div>`;
+  const entry = r => {
+    const e = r.ev && EVID[r.ev], where = e ? evLink(e) : esc(r.where || "");
+    if (!r.champs.length) return `<div class="tl vac"><div class="d">${fd(r.from)} · ${where}</div><div class="ch">Title vacated</div><div class="how">${esc(r.note)}${r.to ? ` Vacant for ${dayTxt(reignDays(r))}.` : ""}</div></div>`;
+    const how = r.seenAs ? "Champion when first seen on these shows" : r.beat && r.beat.length ? `beat ${pnames(r.beat)}` : "";
+    const before = r.from < EV[0].date;
+    return `<div class="tl${e ? "" : " off"}"><div class="d">${r.seenAs ? "Seen " : ""}${fd(r.from)} · ${where}</div><div class="ch">${pnames(r.segs[0].n)}</div>${how ? `<div>${how}</div>` : ""}
+      ${full ? `<div class="how">${r.to ? `Held for ${dayTxt(reignDays(r))}` : `Champion for ${dayTxt(reignDays(r))} so far`} · ${plural(r.def, "defence")} watched</div>` : ""}
+      ${r.note ? `<div class="how">${esc(r.note)}</div>` : ""}${r.segs.slice(1).map(s => `<div class="how">${fd(s.from)}: ${esc(s.note)}</div>`).join("")}
+      ${!e ? `<div class="how">${before ? "Already champion when these shows start in January 2023." : "Didn't happen on a Raw, SmackDown or PLE."}</div>` : ""}</div>`;
+  };
+  el.innerHTML = `${backBtn("titles", "All titles")}<h2 style="margin:6px 0 6px;font-size:clamp(2.2rem,8vw,3.4rem);color:var(--gold)">${esc(t.name)}</h2>
+    ${t.about ? `<p class="how" style="margin:0 0 14px">${esc(t.about)}</p>` : ""}
+    <div class="card" style="margin-bottom:12px"><h3 style="margin:0 0 4px">${t.guest ? "Last champion seen" : t.trophy ? "Latest winner" : "Champion now"}</h3><div style="font-size:1.35rem;font-weight:700">${cur.champs.length ? pnames(cur.champs) : "Vacant"}</div>
+      ${t.guest ? "" : `<div class="how">Since ${fd(cur.from)}${full && cur.champs.length ? ` · ${dayTxt(reignDays(cur))} · ${plural(cur.def, "defence")} watched` : ""}</div>`}${cur.champs.length ? "" : `<div class="how">${esc(cur.note)}</div>`}</div>
+    ${full ? `<div class="stats small">${stat(won.length, "reigns")}${stat(hs.length, "different champions", "var(--c5)")}${stat(ms.length, "title matches watched", "#5bb8ff")}${stat(reignDays(long).toLocaleString("en-GB"), `days, longest reign: ${plain(long.champs)}`)}${top.reigns > 1 ? stat(top.reigns, `most reigns: ${tops.length > 3 ? `${tops.length} wrestlers` : esc(and(tops.map(h => h.n[0])))}`, "var(--c)") : ""}</div>
+    <h2>Champions</h2>${t.tag ? `<div class="pills" id="hpills"><button class="pill${hteams ? "" : " on"}" data-h="">Wrestlers</button><button class="pill${hteams ? " on" : ""}" data-h="1">Teams</button></div>` : ""}<div class="card" id="htable">${holderTable(t)}</div>
+    <p class="how">Days run to ${fd(LAST)} and count each reign in full, including any time before 2023. Defences are the ones on shows watched.</p>` : ""}
+    <h2>${t.trophy ? "Winners" : t.guest ? "Champions seen" : "Timeline"}</h2><div class="card">${t.reigns.slice().reverse().map(entry).join("")}</div>
+    <h2>Every title match watched</h2><div class="card" id="tms"></div>`;
+  const hp = $("#hpills"); if (hp) hp.onclick = e => { const b = e.target.closest(".pill"); if (!b) return; hteams = !!b.dataset.h; hp.querySelectorAll(".pill").forEach(x => x.classList.toggle("on", x === b)); $("#htable").innerHTML = holderTable(t); };
+  pager($("#tms"), ms.reverse(), 20, ({e, m}, i) => `${matchRow(m, ms.length - 1 - i)}<div class="how" style="margin:-6px 0 6px 30px">${evLink(e)} · ${fd(e.date)}</div>`);
+}
+function pager(el, list, n, row){
+  let k = n; const draw = () => { el.innerHTML = list.slice(0, k).map(row).join("") + (list.length > k ? `<button class="more">Show more (${list.length - k} left)</button>` : ""); const b = el.querySelector(".more"); if (b) b.onclick = () => { k += 60; draw(); }; };
+  draw();
 }
 
-/* ---------- person sheet ---------- */
-function openPerson(n){
-  const p = P[n]; if (!p) return;
-  $("#sheet").innerHTML = `<button class="x" aria-label="Close">×</button><div class="big">${esc(n)}</div>
-    <div class="how">${LIVE.has(n) ? "🎟️ Also seen live — see Live Events · " : ""}${MET.has(n) ? "🤝 Met in person · " : ""}${Object.entries(p.shows).map(([s,c]) => `${s === "WWE PLE" ? "PLEs" : s} ${c}`).join(" · ")}</div>
-    <div class="rec"><div><b>${p.a.length}</b><span>matches</span></div><div><b style="color:var(--c5)">${p.w}</b><span>wins</span></div><div><b style="color:#ff4d5e">${p.l}</b><span>losses</span></div>${p.d ? `<div><b>${p.d}</b><span>no contest</span></div>` : ""}</div>
-    ${p.a.slice().reverse().map(x => { const mine = x.m.teams.find(t => t.n.includes(n)); const opp = x.m.teams.filter(t => t !== mine).map(t => t.n.join(" & ")).join(", ");
-      return `<div class="ap"><b style="color:${x.res === "W" ? "var(--c5)" : x.res === "L" ? "#ff4d5e" : "var(--muted)"}">${x.res === "W" ? "WON" : x.res === "L" ? "LOST" : "NC"}</b> vs ${esc(opp || "—")}${x.m.title ? ` <span class="tag">${esc(x.m.title)}</span>` : ""}<br><small>${esc(x.e.label)} · ${fd(x.e.date)}</small></div>`; }).join("")}`;
-  $("#sheetbg").classList.add("on");
+/* ---------- wrestler page ---------- */
+function renderWrestler(s){
+  const n = SLUG[s], p = P[n], el = $("#t-wrestler"); if (!p) { location.replace("#wrestlers"); return; }
+  const gone = DIED[n], opp = {}, mate = {}, years = {}, wins = {};
+  let run = 0, best = 0, mains = 0;
+  const rec = f => { const r = {W:0, L:0, D:0}; p.a.filter(f).forEach(x => r[x.res]++); return r; };
+  p.a.forEach(x => {
+    run = x.res === "W" ? run + 1 : 0; best = Math.max(best, run); if (x.m.main) mains++;
+    const y = years[x.e.date.slice(0,4)] ||= {W:0, L:0, D:0}; y[x.res]++;
+    if (x.res === "W" && x.m.fin) tally(wins, x.m.fin.replace(/^Last eliminated.*/, "Last elimination"));
+    if (isElim(x.m)) return;  // a battle royal isn't really facing everyone in it
+    const single = x.m.teams.length === 2 && x.m.teams.every(t => t.n.length === 1);
+    x.m.teams.forEach(t => t.n.forEach(q => {
+      if (q === n || !P[q]) return;
+      const o = (t === x.t ? mate : opp), r = o[q] ||= {n:q, c:0, w:0, l:0, one:0};
+      r.c++; if (t === x.t) { if (x.res === "W") r.w++; if (x.res === "L") r.l++; } else { if (x.res === "W" && !t.w) r.w++; if (x.res === "L" && t.w) r.l++; if (single) r.one++; }
+    }));
+  });
+  const rank = o => Object.values(o).sort((a,b) => b.c - a.c || b.one - a.one || a.n.localeCompare(b.n));
+  const opps = rank(opp), mates = rank(mate), ple = rec(x => x.e.show === "WWE PLE"), tm = rec(x => x.m.belts.length);
+  const held = D.titles.filter(t => !t.guest).map(t => ({t, h:holders(t, false).find(h => h.n[0] === n)})).filter(x => x.h);
+  const stat = (v, l, c) => `<div class="stat"><b${c ? ` style="color:${c}"` : ""}>${v}</b><span>${l}</span></div>`;
+  const first = p.a[0].e, last = p.a[p.a.length-1].e, maxY = Math.max(...Object.values(years).map(y => y.W + y.L + y.D));
+  const rows = (list, type) => `<div class="rl">${list.slice(0, 8).map(o => `<div class="row"><div><span class="nm2">${pn(o.n)}</span><br><span class="sm">${type === "opp" ? `Won ${o.w}, lost ${o.l}${o.one ? ` · ${o.one} one-on-one` : ""}` : `Won ${o.w}, lost ${o.l} together`}</span></div><button class="cntbtn" data-f="${type}" data-n="${esc(o.n)}" aria-label="Show ${o.c} matches ${type === "opp" ? "against" : "with"} ${esc(o.n)}">${o.c}</button></div>`).join("")}</div>`;
+  const known = Object.values(wins).reduce((a,b) => a+b, 0);
+  el.innerHTML = `${backBtn("wrestlers", "All wrestlers")}<div class="hero"><span class="av">${initials(n)}</span><div><h2>${esc(n)}${dag(n)}</h2>
+      <div class="how">${Object.entries(p.shows).map(([k,c]) => `${k === "WWE PLE" ? "PLEs" : k} ${c}`).join(" · ")}</div>
+      ${LIVE.has(n) || MET.has(n) ? `<div class="how">${LIVE.has(n) ? '🎟️ <a class="lk" href="/wrestling/">Seen live</a> ' : ""}${MET.has(n) ? "🤝 Met in person" : ""}</div>` : ""}</div></div>
+    ${gone ? `<div class="card memorial"><b>† Died ${gone.date.slice(8).replace(/^0/, "")} ${MONL[+gone.date.slice(5,7)-1]} ${gone.date.slice(0,4)}, aged ${gone.age}</b><div class="how">${esc(gone.note)} <a class="lk" href="${esc(gone.src)}" rel="noopener">Source</a></div></div>` : ""}
+    <div class="stats small">${stat(p.a.length, "matches watched", "var(--gold)")}${stat(p.w, "wins", "var(--c5)")}${stat(p.l, "losses", "#ff6b79")}${p.d ? stat(p.d, "no contests or draws") : ""}${stat(pctOf(p.w, p.l), "win rate", "var(--c)")}${stat(best, "longest winning run")}${stat(mains, "main events", "#5bb8ff")}
+      ${ple.W + ple.L + ple.D ? stat(`${ple.W}–${ple.L}`, "won–lost at PLEs", "var(--gold)") : ""}${tm.W + tm.L + tm.D ? stat(`${tm.W}–${tm.L}`, "won–lost in title matches", "var(--gold)") : ""}</div>
+    ${held.length ? `<h2>Titles held</h2><div class="tcards">${held.map(({t, h}) => `<a class="tcard" href="#title-${t.id}"><div class="pt">${esc(t.name)}</div><div class="cur">${t.trophy ? plural(h.reigns, "win") : `${plural(h.reigns, "reign")}${h.now ? ' <span class="tag new">CHAMPION NOW</span>' : ""}`}</div>${t.trophy ? "" : `<div class="sm">${dayTxt(h.days)} in total · ${plural(h.def, "defence")} watched</div>`}</a>`).join("")}</div>` : ""}
+    <div class="two">${opps.length ? `<div class="card"><h3 style="margin-top:0">Most faced</h3>${rows(opps, "opp")}</div>` : ""}${mates.length ? `<div class="card"><h3 style="margin-top:0">Most teamed with</h3>${rows(mates, "mate")}</div>` : ""}
+      <div class="card"><h3 style="margin-top:0">By year</h3>${Object.entries(years).map(([y,r]) => progBar(y, `${r.W}W ${r.L}L${r.D ? ` ${r.D}NC` : ""}`, (r.W+r.L+r.D)/maxY*100, "var(--c)")).join("")}<div class="how">First watched ${fd(first.date)}, last ${fd(last.date)}.</div></div>
+      ${known ? `<div class="card"><h3 style="margin-top:0">How they won</h3>${Object.entries(wins).sort((a,b) => b[1]-a[1]).map(([k,c]) => progBar(k, c, c/known*100, "var(--c5)")).join("")}<div class="how">Known for ${known} of ${plural(p.w, "win")}.</div></div>` : ""}</div>
+    <h2 id="wm">Matches</h2><div class="pills" id="mf"></div><p class="count" id="mc"></p><div class="card" id="ml"></div>`;
+  let f = "all", who = null;
+  const F = {all:["All", () => true], one:["Singles", x => x.m.teams.length > 1 && x.m.teams.every(t => t.n.length === 1) && !isElim(x.m)], tag:["Tag", x => x.t.n.length > 1], ple:["PLEs", x => x.e.show === "WWE PLE"], belt:["🏆 Title matches", x => x.m.belts.length]};
+  const draw = () => {
+    const list = p.a.filter(F[f][1]).filter(x => !who || (!isElim(x.m) && (who.f === "mate" ? x.t.n.includes(who.n) : x.m.teams.some(t => t !== x.t && t.n.includes(who.n))))).reverse();
+    $("#mf").innerHTML = (who ? `<button class="pill on chip" data-clear="1">${who.f === "mate" ? "With" : "Against"} ${esc(who.n)} ✕</button>` : "") + Object.entries(F).filter(([k,v]) => k === "all" || p.a.some(v[1])).map(([k,v]) => `<button class="pill${k === f ? " on" : ""}" data-k="${k}">${v[0]}</button>`).join("");
+    $("#mc").textContent = plural(list.length, "match").replace("matchs", "matches");
+    pager($("#ml"), list, 30, x => {
+      const mates = x.t.n.filter(q => q !== n), others = x.m.teams.filter(t => t !== x.t), names = x.m.belts.map(b => T[b].name), type = typeTxt(x.m);
+      const vs = isElim(x.m) && others.length > 3 ? `${others.length} others` : others.map(t => pnames(t.n)).join(", ") || "—";
+      return `<div class="ap">${type ? `<div class="st">${esc(type)}</div>` : ""}<div><span class="res ${x.res}">${x.res === "W" ? "WON" : x.res === "L" ? "LOST" : "NC"}</span> ${mates.length ? `<span class="how">with</span> ${pnames(mates)} ` : ""}<span class="how">vs</span> ${vs}${x.m.fin ? `<span class="fin">${esc(x.m.fin)}</span>` : ""}</div>
+        ${names.length ? `<div>${names.map((b, i) => `<a class="tag" style="margin-left:0;text-decoration:none" href="#title-${x.m.belts[i]}">🏆 ${esc(b)}</a>`).join(" ")}${{new:x.res === "W" ? '<span class="tag new">WON THE TITLE</span>' : "", ret:x.t.c ? '<span class="tag">RETAINED</span>' : "", retdq:x.t.c ? '<span class="tag">RETAINED</span>' : ""}[x.m.out] || ""}</div>` : ""}<small>${evLink(x.e)} · ${fd(x.e.date)}</small></div>`; });
+  };
+  $("#mf").onclick = e => { const b = e.target.closest(".pill"); if (!b) return; if (b.dataset.clear) who = null; else f = b.dataset.k; draw(); };
+  el.querySelectorAll(".cntbtn").forEach(b => b.onclick = () => { who = {f:b.dataset.f, n:b.dataset.n}; f = "all"; draw(); $("#wm").scrollIntoView({behavior:"smooth"}); });
+  draw();
 }
+
+/* ---------- one show ---------- */
+function renderShow(id){
+  const e = EVID[id]; if (!e) { location.replace("#shows"); return; }
+  $("#t-show").innerHTML = (e.show === "WWE PLE" ? backBtn("ples", "All PLEs") : backBtn("shows", "All episodes")) + epCard(e, true);
+}
+
+/* ---------- pages, tabs and the back button ---------- */
+const PAGES = {wrestler:["wrestlers", renderWrestler], title:["titles", renderTitle], show:["shows", renderShow]};
+const scrolls = {}; let here = null, clicked = false, depth = 0;
+history.scrollRestoration = "manual";
+function route(){
+  const h = decodeURIComponent(location.hash.slice(1)) || "overview", [, page, id] = h.match(/^(wrestler|title|show)-(.+)$/) || [0, h, ""], P1 = PAGES[page], first = here === null;
+  if (h === here) return;
+  if (P1 && id) { P1[1](id); if (decodeURIComponent(location.hash.slice(1)) !== h) return; }
+  const tab = page === "show" && EVID[id] && EVID[id].show === "WWE PLE" ? "ples" : P1 ? P1[0] : page;
+  if (!first) depth = clicked ? depth + 1 : Math.max(0, depth - 1);
+  here = h; showTab(P1 && id ? page : P1 ? tab : page, tab);
+  // a tapped link starts at the top of the page; going back returns to where you were
+  if (!first) scrollTo(0, clicked ? Math.min(scrollY, $("#cover").offsetTop + $("#cover").offsetHeight) : scrolls[h] || 0);
+  clicked = false;
+}
+function showTab(sec, tab){
+  if (!document.getElementById("t-" + sec)) sec = tab = "overview";
+  document.querySelectorAll("nav.tabs a").forEach(a => a.classList.toggle("on", a.dataset.t === (tab || sec)));
+  const on = $("nav.tabs a.on"); if (on) $("#tabs").scrollLeft = on.offsetLeft - 60;
+  document.querySelectorAll("section").forEach(s => s.classList.toggle("on", s.id === "t-" + sec));
+  const el = document.getElementById("t-" + sec); el.querySelectorAll(".bar i").forEach(b => b.style.width = 0); grow(el);
+}
+addEventListener("scroll", () => { if (here) scrolls[here] = scrollY; }, {passive:true});
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-p]"); if (t && !t.closest("#sheet")) { e.preventDefault(); openPerson(t.dataset.p); return; }
-  const pl = e.target.closest(".ple"); if (pl) { const ev = EV[pl.dataset.ev]; $("#sheet").innerHTML = `<button class="x" aria-label="Close">×</button>` + epCard(ev, true); $("#sheetbg").classList.add("on"); }
+  const b = e.target.closest("[data-back]"); if (b) { if (depth) history.back(); else { clicked = true; location.hash = b.dataset.back; } return; }
+  const a = e.target.closest('a[href^="#"]'); if (a) clicked = a.getAttribute("href") !== location.hash;
 });
-$("#sheetbg").onclick = e => { if (e.target.id === "sheetbg" || e.target.closest(".x")) $("#sheetbg").classList.remove("on"); };
-addEventListener("keydown", e => { if (e.key === "Escape") $("#sheetbg").classList.remove("on"); });
-
-/* ---------- tabs ---------- */
-let current = null;
-function showTab(t, force){
-  if (!document.getElementById("t-" + t)) t = "overview";
-  if (t === current && !force) return; current = t;
-  document.querySelectorAll("nav.tabs a").forEach(a => a.classList.toggle("on", a.dataset.t === t));
-  document.querySelectorAll("section").forEach(s => s.classList.toggle("on", s.id === "t-" + t));
-  const sec = document.getElementById("t-" + t); sec.querySelectorAll(".bar i").forEach(b => b.style.width = 0); grow(sec);
-}
-addEventListener("hashchange", () => showTab(location.hash.slice(1)));
+addEventListener("hashchange", () => { if (D) route(); });
 </script>
 </body>
 </html>

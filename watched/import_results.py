@@ -11,10 +11,13 @@ dynamite, collision or rampage. Contents:
 
 - winners/losers: teammates joined by " & ", separate opponents with " ; ".
   Winners "-" means no winner (use with result NC).
-- result: def, DQ (win by disqualification), NC (no contest) or draw.
+- result: how it was won. PIN (pinfall), SUB (submission), KO (knockout), REF (referee's
+  stoppage), DQ, CO (count-out), ESC (escaped the cage), BELT (took down the belt or
+  briefcase), ELIM (last one left), NC (no contest) or draw. Use def only when the
+  source doesn't say how it was won.
 - title: championship name, or "-".
 - status: CHANGE (loser was champion), RETAIN (winner was champion),
-  DQRETAIN (champion lost by DQ, keeps title), NEWCJ (new title, no prior champ), or "-".
+  DQRETAIN (champion lost by DQ or count-out, keeps title), NEWCJ (new title, no prior champ), or "-".
 Existing entries in extra.json with the same date and show are replaced.
 """
 import json, os, re, sys
@@ -22,6 +25,8 @@ import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SHOW = {"raw": "Raw", "smackdown": "SmackDown", "ple": "WWE PLE",
         "dynamite": "Dynamite", "collision": "Collision", "rampage": "Rampage"}
+FINISH = {"PIN": "Pinfall", "SUB": "Submission", "KO": "Knockout", "REF": "Referee's stoppage", "DQ": "DQ", "CO": "Count-out",
+          "ESC": "Escaped the cage", "BELT": "Took it down from above the ring", "ELIM": "Last one left"}
 
 
 def sides(s):
@@ -65,10 +70,14 @@ def parse(path):
             if nc:
                 desc = f"{names(teams).replace(', ', ' vs. ')} ends in a No Contest"
             else:
-                desc = f"{names(teams[:len(win)])} defeats {names(teams[len(win):])}" + (" by disqualification" if res == "DQ" else "")
+                desc = f"{names(teams[:len(win)])} defeats {names(teams[len(win):])}" + {"DQ": " by disqualification", "CO": " by count-out"}.get(res, "")
             m = {"type": "" if mtype == "-" else mtype, "title": title, "nc": nc, "dur": dur, "desc": desc, "teams": teams}
-            if res == "DQ":
+            if res in ("DQ", "CO"):
                 m["dq"] = True
+            if res in FINISH:
+                m["fin_src"] = FINISH[res]
+            elif not nc and res != "DEF":
+                print("CHECK", os.path.basename(path), "unknown result code:", f[2])
             ev["matches"].append(m)
     return ev
 

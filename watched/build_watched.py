@@ -8,7 +8,13 @@ Sources
 - Anything else (AEW Dynamite / Collision / Rampage, newer WWE shows): extra.json in this
   folder, a list of events in the same compact format as data.json (see EXTRA FORMAT below).
 
-Usage: python3 build_watched.py /path/to/wrestling-dashboard
+- people.json: wrestlers who have died (dagger and dates on the page).
+- titles.json: hand-kept title history (see its _readme) used for the title pages.
+
+Usage: python3 build_watched.py [/path/to/wrestling-dashboard]
+Without a path, the WWE shows already in data.json are reused, which is all that is needed
+after adding files to results/. Any "CHECK" lines printed mean a champion walked into a match
+who isn't the champion in the title history: a change was missed, or a result is wrong.
 """
 import json, re, sys, glob, os, collections, unicodedata
 
@@ -16,7 +22,20 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 START = "2023-01-01"
 NXT_PLE = re.compile(r"^(NXT\b|Vengeance Day|Stand & Deliver|Battleground|Heatwave|No Mercy|Halloween Havoc|Deadline|The Great American Bash)")
 MAIN_ROSTER_ALWAYS = {"Evolution"}
-ALIASES = {"Rollins": "Seth Rollins", "#DIY Tommaso Ciampa": "Tommaso Ciampa", "Veer": "Veer Mahaan"}
+ALIASES = {"Rollins": "Seth Rollins", "#DIY Tommaso Ciampa": "Tommaso Ciampa", "Veer": "Veer Mahaan",
+           # same person under an earlier or later ring name
+           "Nattie": "Natalya", "Mia Yim": "Michin", "Ron Killings": "R-Truth", "Humberto": "Berto",
+           "Brutus": "Brutus Creed", "Butch": "Pete Dunne", "Riddick Moss": "Madcap Moss", "Zack Ryder": "Matt Cardona"}
+# Source teams that are split or joined wrongly: (date, first winner) -> teams, winners first
+TEAM_FIXES = {
+    ("2023-01-16", "Bobby Lashley"): (1, [["Bobby Lashley"], ["Seth Rollins"], ["Finn Bálor"], ["Baron Corbin"], ["The Miz"], ["Dolph Ziggler"]]),
+    ("2023-03-10", "Drew McIntyre"): (2, [["Drew McIntyre"], ["Sheamus"], ["Karrion Kross"], ["LA Knight"], ["Xavier Woods"]]),
+    ("2025-08-03", "Dexter Lumis"): (1, [["Dexter Lumis", "Joe Gacy"], ["Andrade", "Rey Fenix"], ["Johnny Gargano", "Tommaso Ciampa"], ["Axiom", "Nathan Frazer"], ["Alex Shelley", "Chris Sabin"], ["Angelo Dawkins", "Montez Ford"]]),
+    ("2025-11-29", "Bron Breakker"): (1, [["Bron Breakker", "Bronson Reed", "Logan Paul", "Drew McIntyre", "Brock Lesnar"], ["CM Punk", "Cody Rhodes", "Jey Uso", "Jimmy Uso", "Roman Reigns"]]),
+    ("2026-01-26", "Otis"): (1, [["Otis", "Akira Tozawa"], ["Kofi Kingston", "Xavier Woods"], ["Brutus Creed", "Julius Creed"], ["Bravo Americano", "Rayo Americano"]]),
+    ("2026-04-19", "Penta"): (1, [["Penta"], ["Je'Von Evans"], ["Dragon Lee"], ["JD McDonagh"], ["Rusev"], ["Rey Mysterio"]]),
+    ("2026-05-08", "Jacy Jayne"): (1, [["Jacy Jayne", "Fallon Henley", "Lainey Reid"], ["Rhea Ripley", "Alexa Bliss", "Charlotte Flair"]]),
+}
 
 def clean(txt):
     if not txt: return ""
@@ -80,17 +99,137 @@ def unify_names(events):
             for t in m["teams"]:
                 t["n"] = [best[key(p)] for p in t["n"]]
 
+def fix_teams(events):
+    """Join tag partners the source lists as separate entrants, and apply TEAM_FIXES."""
+    for e in events:
+        for m in e["matches"]:
+            ts = m["teams"]
+            if not ts: continue
+            kind = m["type"].lower()
+            fix = TEAM_FIXES.get((e["date"], ts[0]["n"][0]))
+            if fix and {p for t in ts for p in t["n"]} <= {p for t in fix[1] for p in t}:
+                champs = {p for t in ts if t["c"] for p in t["n"]}
+                m["teams"] = [{"n": n, "w": i < fix[0], "c": bool(set(n) & champs), "tn": ""} for i, n in enumerate(fix[1])]
+            elif "wargames" in kind and len(ts) > 2:
+                m["teams"] = [{"n": [p for t in ts if t["w"] == w for p in t["n"]], "w": w, "c": False, "tn": ""} for w in (True, False)]
+            elif "tag team match" in kind and any(len(t["n"]) == 1 for t in ts) and any(len(t["n"]) == 2 for t in ts):
+                out = []; half = None
+                for t in ts:
+                    if len(t["n"]) > 1: out.append(t)
+                    elif half is None: half = t
+                    else:
+                        out.append({"n": half["n"] + t["n"], "w": half["w"], "c": half["c"] or t["c"], "tn": ""}); half = None
+                m["teams"] = out + ([half] if half else [])
+
+def finish(m):
+    """How the match ended, only where the source says so; "" when it doesn't."""
+    d, w = m["desc"], (m.get("fin_src") or "")
+    if m["nc"]:
+        return "Double count-out" if re.search(r"double count", d, re.I) else "Draw" if re.search(r"\bdraw\b", d, re.I) else "No contest"
+    if w: return w
+    for pat, label in ((r"technical submission", "Technical submission"), (r"\bby submission", "Submission"), (r"\bby pinfall", "Pinfall"),
+                       (r"count-?\s?out", "Count-out"), (r"disqualification|(?<!No )\bDQ\b", "DQ"),
+                       (r"(referee'?s?|match) (stoppage|decision)", "Referee's stoppage"), (r"escaping the cage", "Escaped the cage"),
+                       (r"by retrieving", "Took down the belts"), (r"touching the four corners", "Touched all four corners")):
+        if re.search(pat, d, re.I): return label
+    last = re.search(r"by last eliminating (.+)$", d)
+    return f"Last eliminated {base_name(last.group(1))}" if last else ""
+
+def belts_for(title, titles):
+    """Championship ids a match was for. Qualifiers, contender and tournament matches return []."""
+    t = title.replace("’", "'").replace("Womens", "Women's")
+    t = re.sub(r'^("[^"]*"\s*)+', "", t).strip()
+    t = re.sub(r"^vacant / | / .*$| vs\. .*$| Tournament - Final$", "", t)
+    ids, best = [], 0
+    for d in titles:
+        for name in d["match"]:
+            if (t == name or (t.startswith(name + " ") and "Tournament" not in t)) and len(name) >= best:
+                ids = ids + [d["id"]] if len(name) == best else [d["id"]]
+                best = len(name)
+    return ids
+
+def build_titles(events):
+    """Mark every title match with its outcome and work out each title's reigns."""
+    conf = json.load(open(os.path.join(HERE, "titles.json"), encoding="utf-8"))
+    defs = conf["titles"]
+    for e in events:
+        for m in e["matches"]:
+            m["belts"], m["out"], m["fin"] = belts_for(m["title"], defs), "", finish(m)
+            if m["fin"] in ("DQ", "Count-out"):
+                m["dq"] = True
+    out = []
+    for d in defs:
+        reigns = []
+        def new(champs, date, **kw):
+            if reigns and not reigns[-1].get("to"): reigns[-1]["to"] = date
+            reigns.append({"champs": champs, "from": date, "def": 0, "segs": [{"n": champs, "from": date, "def": 0}], **kw})
+        if d.get("start"):
+            new(d["start"]["champs"], d["start"]["date"], where=d["start"]["where"])
+        todo = sorted(d.get("events", []), key=lambda x: x["date"])
+        def off_show(x):
+            if x["how"] == "partner":
+                reigns[-1]["segs"].append({"n": x["champs"], "from": x["date"], "def": 0, "note": x["note"]}); reigns[-1]["champs"] = x["champs"]
+            elif x["how"] == "vacated":
+                reigns[-1]["to"] = x["date"]
+                reigns.append({"champs": [], "from": x["date"], "to": "", "where": x["where"], "note": x.get("note", "")})
+            else:
+                new(x["champs"], x["date"], where=x["where"], beat=x.get("beat", []), note=x.get("note", ""))
+        for i, e in enumerate(events):
+            while todo and (todo[0]["date"] < e["date"] or (todo[0]["date"] == e["date"] and todo[0]["how"] == "partner")):
+                off_show(todo.pop(0))
+            for k, m in enumerate(e["matches"]):
+                if d["id"] not in m["belts"]: continue
+                cur = reigns[-1]["champs"] if reigns else []
+                win = [t for t in m["teams"] if t["w"]]
+                split = conf["split"].get(e["date"], {}).get(d["id"]) if len(win) > 1 else None
+                if split: win = [t for t in win if set(t["n"]) == set(split)]
+                if d.get("trophy"):
+                    new(win[0]["n"], e["date"], ev=e["id"], beat=[p for t in m["teams"] if not t["w"] for p in t["n"]])
+                    m["out"] = "new"; continue
+                # the champion's side: whoever holds the title now, else whoever the result marks as champion
+                side = next((t for t in m["teams"] if cur and set(t["n"]) & set(cur)), None)
+                marked = [t for t in m["teams"] if t["c"]]
+                if not side and marked:
+                    side = marked[0]
+                    if d.get("guest"): new(side["n"], e["date"], ev=e["id"], seenAs=True)
+                    else: print("CHECK", e["date"], e["show"], d["name"], "champion in match:", side["n"], "title history says:", cur or "vacant")
+                elif cur and not side and not m["title"].startswith("Interim"):
+                    print("CHECK", e["date"], e["show"], d["name"], "no champion in match; title history says:", cur)
+                for t in m["teams"]: t["c"] = t is side or (len(m["belts"]) > 1 and t["c"])
+                if m["nc"]: m["out"] = "nc"
+                elif win and win[0] is side: m["out"] = "ret"
+                elif m.get("dq"): m["out"] = "retdq"
+                else:
+                    beat = side["n"] if side else [p for t in m["teams"] if not t["w"] for p in t["n"]] if len(m["teams"]) == 2 else []
+                    new(win[0]["n"], e["date"], ev=e["id"], beat=beat, note=d.get("notes", {}).get(e["date"], ""))
+                    m["out"] = "new"; continue
+                if reigns and reigns[-1]["champs"]:
+                    reigns[-1]["def"] += 1; reigns[-1]["segs"][-1]["def"] += 1
+        while todo: off_show(todo.pop(0))
+        # a vacancy ends when the next reign starts
+        for a, b in zip(reigns, reigns[1:]):
+            if not a.get("to"): a["to"] = b["from"]
+        out.append({k: d[k] for k in ("id", "name", "about", "tag", "trophy", "guest") if k in d} | {"reigns": reigns})
+    return out
+
 def main():
-    events = load_wwe(sys.argv[1]) if len(sys.argv) > 1 else []
+    path = os.path.join(HERE, "data.json")
+    if len(sys.argv) > 1:
+        events = load_wwe(sys.argv[1])
+    else:
+        events = [e for e in json.load(open(path, encoding="utf-8"))["events"] if e["id"].startswith("wwe")]
     extra_path = os.path.join(HERE, "extra.json")
     if os.path.exists(extra_path):
         extra = json.load(open(extra_path, encoding="utf-8"))
         have = {(e["date"], e["show"]) for e in events}
         events += [e for e in extra if (e["date"], e["show"]) not in have]
-    if not events and os.path.exists(os.path.join(HERE, "data.json")):
-        sys.exit("No source given; data.json left unchanged.")
+    for e in events:
+        for m in e["matches"]:
+            for t in m["teams"]: t["n"] = [ALIASES.get(p, p) for p in t["n"]]
     unify_names(events)
+    fix_teams(events)
     events.sort(key=lambda e: (e["date"], ["WWE PLE", "Raw", "SmackDown", "Dynamite", "Collision", "Rampage"].index(e["show"]) if e["show"] in ["WWE PLE","Raw","SmackDown","Dynamite","Collision","Rampage"] else 9))
+    titles = build_titles(events)
     live, met = set(), set()
     lp = os.path.join(HERE, "..", "wrestling", "index.html")
     if os.path.exists(lp):
@@ -98,8 +237,9 @@ def main():
         for arr in re.findall(r"\b[wl]:\[([^\]]*)\]", txt): live.update(re.findall(r'"([^"]+)"', arr))
         i, j = txt.find("const MEETS"), txt.find("const HOF")
         if i >= 0 and j > i: met.update(re.findall(r'\{n:"([^"]+)"', txt[i:j]))
-    json.dump({"built": __import__("datetime").date.today().isoformat(), "events": events, "live": sorted(live), "met": sorted(met)},
-              open(os.path.join(HERE, "data.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    died = json.load(open(os.path.join(HERE, "people.json"), encoding="utf-8"))["died"]
+    json.dump({"built": __import__("datetime").date.today().isoformat(), "events": events, "titles": titles, "died": died, "live": sorted({ALIASES.get(n, n) for n in live}), "met": sorted(met)},
+              open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     c = collections.Counter(e["show"] for e in events)
     print(len(events), "events,", sum(len(e["matches"]) for e in events), "matches", dict(c))
 

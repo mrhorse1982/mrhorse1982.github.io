@@ -81,7 +81,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "",
@@ -360,7 +361,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "Fatal 4-Way Match",
@@ -897,7 +899,7 @@
        "Charlotte Flair"
       ],
       "w": false,
-      "c": true,
+      "c": false,
       "tn": ""
      },
      {
@@ -1061,7 +1063,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "",
@@ -2029,7 +2032,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "Tag Team Match",
@@ -2233,7 +2237,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "Money in the Bank Qualifying Triple Threat Match",
@@ -2526,7 +2531,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "Money in the Bank Qualifying Triple Threat Match",
@@ -2714,7 +2720,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "Money in the Bank Qualifying Triple Threat Match",
@@ -2842,7 +2849,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "",
@@ -2925,7 +2933,7 @@
        "Trick Williams"
       ],
       "w": true,
-      "c": false,
+      "c": true,
       "tn": ""
      },
      {
@@ -2933,7 +2941,7 @@
        "Baron Corbin"
       ],
       "w": false,
-      "c": true,
+      "c": false,
       "tn": ""
      }
     ]
@@ -3917,7 +3925,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "",
@@ -3943,7 +3952,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    }
   ],
   "src": "wwe.com / results sites"
@@ -4205,7 +4215,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "Six-Man Tag Team Match",
@@ -4373,7 +4384,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    }
   ],
   "src": "wwe.com / results sites"
@@ -4527,10 +4539,11 @@
     "title": "",
     "nc": false,
     "dur": null,
-    "desc": "The Judgment Day defeats Chelsea Green & IYO SKY & Tiffany Stratton",
+    "desc": "Liv Morgan & The Judgment Day defeats Chelsea Green & IYO SKY & Tiffany Stratton",
     "teams": [
      {
       "n": [
+       "Liv Morgan",
        "The Judgment Day"
       ],
       "w": true,
@@ -4862,7 +4875,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "Triple Threat Match",
@@ -5122,7 +5136,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "",
@@ -5263,7 +5278,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "",
@@ -5884,7 +5900,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    },
    {
     "type": "",
@@ -6372,7 +6389,8 @@
       "tn": ""
      }
     ],
-    "dq": true
+    "dq": true,
+    "fin_src": "DQ"
    }
   ],
   "src": "wwe.com / results sites"
@@ -6580,8 +6598,8 @@
     ]
    },
    {
-    "type": "",
-    "title": "World Heavyweight Championship",
+    "type": "Match for possession of Roman Reigns' World Heavyweight Championship belt",
+    "title": "",
     "nc": false,
     "dur": null,
     "desc": "Royce Keys defeats Solo Sikoa",
@@ -6591,7 +6609,7 @@
        "Royce Keys"
       ],
       "w": true,
-      "c": true,
+      "c": false,
       "tn": ""
      },
      {

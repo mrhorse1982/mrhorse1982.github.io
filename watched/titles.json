@@ -1,0 +1,72 @@
+{
+ "_readme": "Hand-kept title history for the Wrestling Watched title pages. build_watched.py works out title changes from the match results; this file adds what results can't show. 'start' = champion going into 1 Jan 2023. 'events' = changes that did not happen in a match on a watched show: won (new reign), vacated, or partner (same reign, new team-mate). 'notes' = a line of context on a change seen in a match. 'split' = matches where two titles went to different winners.",
+ "titles": [
+  {"id": "wwe", "name": "Undisputed WWE Championship", "match": ["Undisputed WWE Championship", "Undisputed WWE Universal Championship"],
+   "about": "Called the Undisputed WWE Universal Championship until WrestleMania XL in April 2024.",
+   "start": {"champs": ["Roman Reigns"], "date": "2022-04-03", "where": "WrestleMania 38"}},
+  {"id": "world", "name": "World Heavyweight Championship", "match": ["World Heavyweight Championship"],
+   "about": "Created in 2023. Seth Rollins won the tournament to become the first champion.",
+   "events": [
+    {"date": "2025-10-20", "how": "vacated", "where": "Raw", "note": "Seth Rollins was stripped of the title after a shoulder injury."},
+    {"date": "2025-11-01", "how": "won", "champs": ["CM Punk"], "beat": ["Jey Uso"], "where": "Saturday Night's Main Event", "note": "Won the vacant title."}]},
+  {"id": "womens", "name": "WWE Women's Championship", "match": ["WWE Women's Championship", "WWE Raw Women's Championship", "Interim WWE Women's Championship"],
+   "about": "Called the Raw Women's Championship until June 2023.",
+   "start": {"champs": ["Bianca Belair"], "date": "2022-04-02", "where": "WrestleMania 38"},
+   "events": [
+    {"date": "2025-11-01", "how": "won", "champs": ["Jade Cargill"], "beat": ["Tiffany Stratton"], "where": "Saturday Night's Main Event"}],
+   "notes": {"2026-08-02": "Won as interim champion while Rhea Ripley was injured. WWE later recognised it as the full title, ending Ripley's reign on this date."}},
+  {"id": "womensworld", "name": "Women's World Championship", "match": ["Women's World Championship", "WWE SmackDown Women's Championship", "Women's World Title"],
+   "about": "Called the SmackDown Women's Championship until June 2023.",
+   "start": {"champs": ["Charlotte Flair"], "date": "2022-12-30", "where": "SmackDown"},
+   "events": [
+    {"date": "2024-04-15", "how": "vacated", "where": "Raw", "note": "Rhea Ripley gave up the title with a shoulder injury."},
+    {"date": "2025-08-18", "how": "vacated", "where": "Raw", "note": "Naomi gave up the title after announcing her pregnancy."},
+    {"date": "2026-09-12", "how": "won", "champs": ["Stephanie Vaquer"], "beat": ["Liv Morgan"], "where": "WWE Live in Santiago, Chile"}],
+   "notes": {"2024-04-22": "Won a battle royal for the vacant title.", "2025-09-20": "Won the vacant title."}},
+  {"id": "ic", "name": "WWE Intercontinental Championship", "match": ["WWE Intercontinental Championship"],
+   "start": {"champs": ["Gunther"], "date": "2022-06-10", "where": "SmackDown"}},
+  {"id": "us", "name": "WWE United States Championship", "match": ["WWE United States Championship"],
+   "start": {"champs": ["Austin Theory"], "date": "2022-11-26", "where": "Survivor Series: WarGames"},
+   "events": [
+    {"date": "2026-09-06", "how": "won", "champs": ["Trick Williams"], "beat": ["Baron Corbin"], "where": "Sunday Night's Main Event"}]},
+  {"id": "womensic", "name": "WWE Women's Intercontinental Championship", "match": ["WWE Women's Intercontinental Championship", "WWE Women's International Championship"],
+   "about": "Created in 2025. Lyra Valkyria won the tournament to become the first champion.",
+   "events": [
+    {"date": "2026-12-21", "how": "vacated", "where": "Raw", "note": "IYO SKY gave up the title after a parking lot attack on NXT. A ladder match on Raw on 11 January will crown the next champion."}]},
+  {"id": "womensus", "name": "WWE Women's United States Championship", "match": ["WWE Women's United States Championship"],
+   "about": "Created in 2024.",
+   "events": [
+    {"date": "2024-12-14", "how": "won", "champs": ["Chelsea Green"], "beat": ["Michin"], "where": "Saturday Night's Main Event", "note": "Won the tournament final to become the first champion."}]},
+  {"id": "worldtag", "name": "World Tag Team Championship", "tag": true, "match": ["World Tag Team Championship", "WWE World Tag Team Championship", "WWE Raw Tag Team Championship", "Undisputed WWE Tag Team Championship"],
+   "about": "Called the Raw Tag Team Championship until April 2024. Held and defended together with the SmackDown titles until WrestleMania XL.",
+   "start": {"champs": ["Jimmy Uso", "Jey Uso"], "date": "2022-05-20", "where": "SmackDown"},
+   "events": [
+    {"date": "2026-05-25", "how": "partner", "champs": ["Bron Breakker", "Austin Theory"], "where": "Raw", "note": "Bron Breakker replaced the injured Logan Paul."}],
+   "notes": {"2024-04-06": "Won the Raw titles in a ladder match for both sets."}},
+  {"id": "wwetag", "name": "WWE Tag Team Championship", "tag": true, "match": ["WWE Tag Team Championship", "WWE SmackDown Tag Team Championship", "Undisputed WWE Tag Team Championship"],
+   "about": "Called the SmackDown Tag Team Championship until April 2024. Held and defended together with the Raw titles until WrestleMania XL.",
+   "start": {"champs": ["Jimmy Uso", "Jey Uso"], "date": "2021-07-18", "where": "Money in the Bank"},
+   "events": [
+    {"date": "2024-08-23", "how": "partner", "champs": ["Tama Tonga", "Tonga Loa"], "where": "SmackDown", "note": "Jacob Fatu handed his half of the title to Tonga Loa."}],
+   "notes": {"2024-04-06": "Won the SmackDown titles in a ladder match for both sets."}},
+  {"id": "womenstag", "name": "WWE Women's Tag Team Championship", "tag": true, "match": ["WWE Women's Tag Team Championship"],
+   "start": {"champs": ["IYO SKY", "Dakota Kai"], "date": "2022-11-05", "where": "Crown Jewel"},
+   "events": [
+    {"date": "2023-05-19", "how": "vacated", "where": "SmackDown", "note": "Given up after Liv Morgan injured her shoulder."},
+    {"date": "2023-08-14", "how": "partner", "champs": ["Chelsea Green", "Piper Niven"], "where": "Raw", "note": "Piper Niven replaced the injured Sonya Deville."},
+    {"date": "2024-12-20", "how": "partner", "champs": ["Bianca Belair", "Naomi"], "where": "SmackDown", "note": "Naomi replaced the injured Jade Cargill."},
+    {"date": "2025-06-30", "how": "won", "champs": ["Raquel Rodriguez", "Roxanne Perez"], "where": "Raw", "note": "Roxanne Perez replaced the injured Liv Morgan. WWE counts it as a new reign."},
+    {"date": "2026-07-18", "how": "won", "champs": ["Fallon Henley", "Lainey Reid"], "beat": ["Brie Bella", "Paige"], "where": "Saturday Night's Main Event"}],
+   "notes": {"2023-05-29": "Won a four-way match for the vacant titles.", "2026-11-27": "Charlotte Flair has filled in for the injured Alexa Bliss since 4 December 2026."}},
+  {"id": "cj", "name": "WWE Crown Jewel Championship", "trophy": true, "match": ["WWE Crown Jewel Championship"],
+   "about": "A yearly prize. Raw's world champion faces SmackDown's at Crown Jewel."},
+  {"id": "womenscj", "name": "WWE Women's Crown Jewel Championship", "trophy": true, "match": ["WWE Women's Crown Jewel Championship"],
+   "about": "A yearly prize. Raw's women's champion faces SmackDown's at Crown Jewel."},
+  {"id": "nxtna", "name": "NXT North American Championship", "guest": true, "match": ["NXT North American Championship"]},
+  {"id": "nxtwomens", "name": "NXT Women's Championship", "guest": true, "match": ["NXT Women's Championship"]},
+  {"id": "aaamega", "name": "AAA Mega Championship", "guest": true, "match": ["AAA Mega Championship"]},
+  {"id": "aaacruiser", "name": "AAA Cruiserweight Championship", "guest": true, "match": ["AAA Cruiserweight Championship"]},
+  {"id": "aaatag", "name": "AAA World Tag Team Championship", "tag": true, "guest": true, "match": ["AAA World Tag Team Championship"]}
+ ],
+ "split": {"2024-04-06": {"worldtag": ["The Miz", "R-Truth"], "wwetag": ["Austin Theory", "Grayson Waller"]}}
+}

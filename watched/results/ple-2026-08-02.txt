@@ -2,7 +2,7 @@ TITLE: SummerSlam
 VENUE: U.S. Bank Stadium, Minneapolis, Minnesota
 M | Kevin Owens | Sami Zayn ; Gunther ; Finn Bálor | def | Fatal 4-Way #1 Contender's Match (Undisputed WWE Championship) | - | - | 08:30
 M | Baron Corbin | Trick Williams | def | - | WWE United States Championship | CHANGE | 09:10
-M | Chelsea Green | Charlotte Flair ; Jade Cargill ; Tiffany Stratton ; Lash Legend | def | Five-Way Ladder Match | Interim WWE Women's Championship | CHANGE | 13:03
+M | Chelsea Green | Charlotte Flair ; Jade Cargill ; Tiffany Stratton ; Lash Legend | def | Five-Way Ladder Match | Interim WWE Women's Championship | NEWCJ | 13:03
 M | Danhausen | Dominik Mysterio | def | Human Monies on a Pole Match | - | - | 06:49
 M | Chad Gable | Penta | def | - | WWE Intercontinental Championship | CHANGE | 11:07
 M | Roman Reigns | Seth Rollins | def | - | World Heavyweight Championship | RETAIN | 33:34
