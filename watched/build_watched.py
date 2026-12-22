@@ -9,6 +9,7 @@ Sources
   folder, a list of events in the same compact format as data.json (see EXTRA FORMAT below).
 
 - people.json: wrestlers who have died (dagger and dates on the page).
+- rumbles.txt: every Royal Rumble entrant, with times and eliminations (the source only has the last two).
 - titles.json: hand-kept title history (see its _readme) used for the title pages.
 
 Usage: python3 build_watched.py [/path/to/wrestling-dashboard]
@@ -22,14 +23,26 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 START = "2023-01-01"
 NXT_PLE = re.compile(r"^(NXT\b|Vengeance Day|Stand & Deliver|Battleground|Heatwave|No Mercy|Halloween Havoc|Deadline|The Great American Bash)")
 MAIN_ROSTER_ALWAYS = {"Evolution"}
-ALIASES = {"Rollins": "Seth Rollins", "#DIY Tommaso Ciampa": "Tommaso Ciampa", "Veer": "Veer Mahaan",
-           # same person under an earlier or later ring name
-           "Nattie": "Natalya", "Mia Yim": "Michin", "Ron Killings": "R-Truth", "Humberto": "Berto",
-           "Brutus": "Brutus Creed", "Butch": "Pete Dunne", "Riddick Moss": "Madcap Moss", "Zack Ryder": "Matt Cardona"}
+ALIASES = {"Rollins": "Seth Rollins", "#DIY Tommaso Ciampa": "Tommaso Ciampa", "Veer": "Veer Mahaan", "Brutus": "Brutus Creed",
+           "Bravo": "Bravo Americano", "Alan": "Akam"}
+# One page per person: name used on the night -> the wrestler's page. The match keeps the name used.
+RENAMES = {
+    "Butch": "Pete Dunne", "Rayo Americano": "Pete Dunne", "Bravo Americano": "Tyler Bate",
+    "Bruto Americano": "Brutus Creed", "Julio Americano": "Julius Creed", '"Original" El Grande Americano': "Chad Gable",
+    "Nattie": "Natalya", "Mia Yim": "Michin", "Ron Killings": "R-Truth", "Humberto": "Berto",
+    "Riddick Moss": "Madcap Moss", "Zack Ryder": "Matt Cardona",
+}
+AMERICANO = "El Grande Americano"
+AMERICANO_SWAP = "2025-06-30"  # Chad Gable was injured and Ludwig Kaiser took over the mask on this Raw
+LIVE_NAMES = {"Nick Nemeth": "Dolph Ziggler"}  # names on the Live Events page
 # Source teams that are split or joined wrongly: (date, first winner) -> teams, winners first
 TEAM_FIXES = {
     ("2023-01-16", "Bobby Lashley"): (1, [["Bobby Lashley"], ["Seth Rollins"], ["Finn Bálor"], ["Baron Corbin"], ["The Miz"], ["Dolph Ziggler"]]),
     ("2023-03-10", "Drew McIntyre"): (2, [["Drew McIntyre"], ["Sheamus"], ["Karrion Kross"], ["LA Knight"], ["Xavier Woods"]]),
+    # 20 women: https://nodq.com/?p=77875
+    ("2025-07-13", "Stephanie Vaquer"): (1, [[n] for n in ("Stephanie Vaquer", "Lash Legend", "Nia Jax", "Nikki Bella", "Piper Niven", "Chelsea Green",
+        "Alba Fyre", "Giulia", "Tatum Paxley", "Izzi Dame", "Ivy Nile", "Natalya", "Maxxine Dupri", "Kelani Jordan", "Jaida Parker", "Lola Vice",
+        "Zelina Vega", "Candice LeRae", "B-Fab", "Michin")]),
     ("2025-08-03", "Dexter Lumis"): (1, [["Dexter Lumis", "Joe Gacy"], ["Andrade", "Rey Fenix"], ["Johnny Gargano", "Tommaso Ciampa"], ["Axiom", "Nathan Frazer"], ["Alex Shelley", "Chris Sabin"], ["Angelo Dawkins", "Montez Ford"]]),
     ("2025-11-29", "Bron Breakker"): (1, [["Bron Breakker", "Bronson Reed", "Logan Paul", "Drew McIntyre", "Brock Lesnar"], ["CM Punk", "Cody Rhodes", "Jey Uso", "Jimmy Uso", "Roman Reigns"]]),
     ("2026-01-26", "Otis"): (1, [["Otis", "Akira Tozawa"], ["Kofi Kingston", "Xavier Woods"], ["Brutus Creed", "Julius Creed"], ["Bravo Americano", "Rayo Americano"]]),
@@ -98,6 +111,49 @@ def unify_names(events):
         for m in e["matches"]:
             for t in m["teams"]:
                 t["n"] = [best[key(p)] for p in t["n"]]
+
+def secs(t):
+    return sum(int(x) * 60 ** i for i, x in enumerate(reversed(t.split(":"))))
+
+def add_rumbles(events):
+    """Put all the entrants from rumbles.txt into their Royal Rumble matches; returns the entrant tables."""
+    out = []
+    for line in open(os.path.join(HERE, "rumbles.txt"), encoding="utf-8"):
+        line = line.strip()
+        if not line or line.startswith("#"): continue
+        if line.startswith("=="):
+            date, who = [x.strip() for x in line[2:].split("|")]
+            out.append({"date": date, "who": who, "rows": []}); continue
+        no, n, order, by, time, elims = line.split("|")
+        out[-1]["rows"].append({"no": int(no), "n": n, "out": int(order) if order.isdigit() else order,
+                                "by": by.split(";") if by else [], "t": secs(time), "el": int(elims)})
+    for i, r in enumerate(out):
+        winner = next(x["n"] for x in r["rows"] if x["out"] == "W")
+        ev, m = next((e, m) for e in events if e["date"] == r["date"] for m in e["matches"]
+                     if m["type"].lower() == "royal rumble match" and m["teams"][0]["n"] == [winner])
+        r["ev"], m["rr"] = ev["id"], i
+        m.pop("as", None)
+        order = sorted((x for x in r["rows"] if x["out"] != "X"), key=lambda x: -99 if x["out"] == "W" else -x["out"])
+        m["teams"] = [{"n": [x["n"]], "w": x["out"] == "W", "c": False, "tn": ""} for x in order]
+    return out
+
+def join_names(events):
+    """Swap each name used on the night for the person's page name, noting the name used in m["as"]."""
+    for e in events:
+        for m in e["matches"]:
+            was = m.pop("as", {})
+            slots = [(t, i) for t in m["teams"] for i in range(len(t["n"]))]
+            names = [was.get(t["n"][i], t["n"][i]) for t, i in slots]
+            if not any(n.startswith('"Original"') for n in names):
+                # the source's text says which Americano is the "Original" one; names come in the same order
+                seen = iter(re.findall(r'("Original" )?El Grande Americano', m["desc"]))
+                names = [next(seen, "") + n if n == AMERICANO else n for n in names]
+            used = {}
+            for (t, i), n in zip(slots, names):
+                who = ("Chad Gable" if e["date"] < AMERICANO_SWAP else "Ludwig Kaiser") if n == AMERICANO else RENAMES.get(n, n)
+                t["n"][i] = who
+                if who != n: used[who] = n
+            if used: m["as"] = used
 
 def fix_teams(events):
     """Join tag partners the source lists as separate entrants, and apply TEAM_FIXES."""
@@ -226,10 +282,17 @@ def main():
     for e in events:
         for m in e["matches"]:
             for t in m["teams"]: t["n"] = [ALIASES.get(p, p) for p in t["n"]]
+    rumbles = add_rumbles(events)
     unify_names(events)
+    join_names(events)
     fix_teams(events)
     events.sort(key=lambda e: (e["date"], ["WWE PLE", "Raw", "SmackDown", "Dynamite", "Collision", "Rampage"].index(e["show"]) if e["show"] in ["WWE PLE","Raw","SmackDown","Dynamite","Collision","Rampage"] else 9))
     titles = build_titles(events)
+    for i, r in enumerate(rumbles):  # point the entrant tables at each person's page
+        used = next(m for e in events if e["id"] == r["ev"] for m in e["matches"] if m.get("rr") == i).get("as", {})
+        who = {v: k for k, v in used.items()}
+        for x in r["rows"]:
+            x["n"], x["by"] = who.get(x["n"], x["n"]), [who.get(b, b) for b in x["by"]]
     live, met = set(), set()
     lp = os.path.join(HERE, "..", "wrestling", "index.html")
     if os.path.exists(lp):
@@ -238,7 +301,7 @@ def main():
         i, j = txt.find("const MEETS"), txt.find("const HOF")
         if i >= 0 and j > i: met.update(re.findall(r'\{n:"([^"]+)"', txt[i:j]))
     died = json.load(open(os.path.join(HERE, "people.json"), encoding="utf-8"))["died"]
-    json.dump({"built": __import__("datetime").date.today().isoformat(), "events": events, "titles": titles, "died": died, "live": sorted({ALIASES.get(n, n) for n in live}), "met": sorted(met)},
+    json.dump({"built": __import__("datetime").date.today().isoformat(), "events": events, "titles": titles, "rumbles": rumbles, "died": died, "live": sorted({LIVE_NAMES.get(n) or RENAMES.get(n, n) for n in live}), "met": sorted(met)},
               open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     c = collections.Counter(e["show"] for e in events)
     print(len(events), "events,", sum(len(e["matches"]) for e in events), "matches", dict(c))

@@ -82,6 +82,7 @@
   .fin{font-size:.74rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin-left:6px;white-space:nowrap}
   .tbl{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;text-align:right;padding:6px 4px}
   .tbl td{padding:9px 4px;border-top:1px solid #ffffff0b;text-align:right;font-variant-numeric:tabular-nums}.tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:600}
+  .tbl.rr td:last-child{white-space:nowrap}.tbl.rr td:nth-child(2),.tbl.rr th:nth-child(2){text-align:left;font-weight:600}.tbl.rr td:first-child{color:var(--muted)}.tbl .sm{font-weight:400;color:var(--muted);font-size:.78rem}
   .tcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
   .tcard{border:1px solid #ffc24733;background:linear-gradient(160deg,#2a2210,#17161f);border-radius:16px;padding:14px}.tcard:hover{border-color:var(--gold)}
   .tcard .pt{font-family:"Bebas Neue",Impact,sans-serif;font-size:1.4rem;line-height:1;color:var(--gold)}.tcard .cur{font-weight:700;margin:8px 0 2px}.tcard .sm{color:var(--muted);font-size:.82rem}
@@ -106,6 +107,7 @@
     <a href="#overview" data-t="overview">📊 Overview</a>
     <a href="#shows" data-t="shows">📺 Episodes</a>
     <a href="#ples" data-t="ples">🏟️ PLEs</a>
+    <a href="#rumbles" data-t="rumbles">👑 Royal Rumbles</a>
     <a href="#wrestlers" data-t="wrestlers">🤼 Wrestlers</a>
     <a href="#titles" data-t="titles">🏆 Titles</a>
   </nav>
@@ -123,11 +125,13 @@
     <p class="count" id="wcount"></p><div class="people" id="wlist"></div>
   </section>
   <section id="t-titles"><div id="tlist"></div></section>
+  <section id="t-rumbles"></section>
+  <section id="t-rumble"></section>
   <section id="t-wrestler"></section>
   <section id="t-title"></section>
   <section id="t-show"></section>
 
-  <footer>WWE results to July 2026: <a href="https://github.com/warner-wvez/wrestling-dashboard" style="color:var(--muted)">wrestling-dashboard</a> (MIT licence); later shows from WWE.com and results sites; title history from WWE.com and Wikipedia · mrhorse1982.github.io/watched</footer>
+  <footer>WWE results to July 2026: <a href="https://github.com/warner-wvez/wrestling-dashboard" style="color:var(--muted)">wrestling-dashboard</a> (MIT licence); later shows from WWE.com and results sites; title history and Royal Rumble entrants from WWE.com and Wikipedia · mrhorse1982.github.io/watched</footer>
 </div>
 <div class="home-link" style="text-align:center;padding:28px 16px 40px;clear:both"><a href="/" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:#17161f;color:#ecebf0;border:1px solid #3a3746;text-decoration:none;font:600 15px/1.2 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;box-shadow:0 4px 14px #0003"><span aria-hidden="true">🏠</span> Back to Carl's Stats</a></div>
 
@@ -149,7 +153,6 @@ const initials = n => n.replace(/^The /,"").split(/[\s-]+/).map(x => x[0]).join(
 const progBar = (l, r, pct, col) => `<div class="prog"><div class="top"><span>${l}</span><span>${r}</span></div><div class="bar"><i data-w="${pct}" style="background:${col}"></i></div></div>`;
 const grow = root => setTimeout(() => root.querySelectorAll(".bar i").forEach(b => b.style.width = b.dataset.w + "%"), 60);
 let D, EV, P = {}, T = {}, SLUG = {}, EVID = {}, LAST, LIVE, MET, DIED;
-const GROUPS = new Set(["The Judgment Day"]);  // a stable credited without naming everyone in it
 const slug = n => n.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[øå]/g, "o").replace(/['’.]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const and = a => a.length < 3 ? a.join(" & ") : a.slice(0,-1).join(", ") + " & " + a[a.length-1];
 const plural = (n, w) => `${n.toLocaleString("en-GB")} ${w}${n === 1 ? "" : "s"}`;
@@ -169,10 +172,9 @@ function init(data){
   D = data; EV = data.events; LIVE = new Set(data.live || []); MET = new Set(data.met || []); DIED = data.died || {};
   EV.forEach((e, i) => { e.i = i; e.label = label(e); });
   EV.forEach(e => { EVID[e.id] = e; e.matches.forEach((m, mi) => { m.main = mi === e.matches.length - 1; m.teams.forEach(t => t.n.forEach(n => {
-    if (GROUPS.has(n)) return;
-    const p = P[n] || (P[n] = {n, a:[], w:0, l:0, d:0, shows:{}});
+    const p = P[n] || (P[n] = {n, a:[], w:0, l:0, d:0, shows:{}, names:{}});
     const res = m.nc ? "D" : t.w ? "W" : "L";
-    p.a.push({e, m, t, res}); p[res === "W" ? "w" : res === "L" ? "l" : "d"]++; tally(p.shows, e.show);
+    p.a.push({e, m, t, res}); p[res === "W" ? "w" : res === "L" ? "l" : "d"]++; tally(p.shows, e.show); (p.names[used(n, m)] ||= []).push(e.date);
   })); }); });
   Object.keys(P).forEach(n => SLUG[slug(n)] = n);
   D.titles.forEach(t => T[t.id] = t);
@@ -181,36 +183,43 @@ function init(data){
   const from = EV[0].date, to = EV[EV.length-1].date;
   const shows = [...new Set(EV.map(e => e.show))];
   $("#cover").textContent = `${shows.join(" · ")} · ${fd(from)} to ${fd(to)}` + (shows.some(s => SHOWS[s] && ["Dynamite","Collision","Rampage"].includes(s)) ? "" : " · AEW coming soon");
-  renderOverview(); setupShows(); renderPLEs(); renderPeople(); renderTitles();
+  renderOverview(); setupShows(); renderPLEs(); renderRumbles(); renderPeople(); renderTitles();
   route();
 }
 
 /* ---------- match rendering ---------- */
 const dag = n => DIED[n] ? ' <span class="dag" title="Died ' + fd(DIED[n].date) + '">†</span>' : "";
-const plain = a => and(a.map(n => esc(n) + dag(n)));
+const plain = (a, m) => and(a.map(n => esc(used(n, m)) + dag(n)));
 const icons = n => `${dag(n)}${LIVE.has(n) ? " 🎟️" : ""}${MET.has(n) ? " 🤝" : ""}`;
-const pn = n => P[n] ? `<a class="p" href="#wrestler-${slug(n)}">${esc(n)}</a>${icons(n)}` : esc(n);
-const pnames = a => and(a.map(pn));
+// pass the match to show the name used that night; the link goes to the person
+const used = (n, m) => m && m.as && m.as[n] || n;
+const pn = (n, m) => P[n] ? `<a class="p" href="#wrestler-${slug(n)}">${esc(used(n, m))}</a>${icons(n)}` : esc(n);
+const pnames = (a, m) => and(a.map(n => pn(n, m)));
 const evLink = e => `<a class="lk" href="#show-${e.id}">${esc(e.label)}</a>`;
-const isElim = m => /rumble|battle royal/i.test(m.type);
+const isElim = m => m.rr != null || /battle royal/i.test(m.type);
+const mmss = t => t >= 3600 ? `${Math.floor(t/3600)}:${String(Math.floor(t%3600/60)).padStart(2,"0")}:${String(t%60).padStart(2,"0")}` : `${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}`;
+const rrSlug = r => `${r.date.slice(0,4)}-${r.who}`;
+const rrName = r => `${r.who === "men" ? "Men's" : "Women's"} Royal Rumble`;
+const nth = n => n + (n % 100 > 10 && n % 100 < 14 ? "th" : ["th","st","nd","rd"][n % 10] || "th");
+const wonBy = (m, f) => `<b>${f(m.teams[0].n, m)}</b> won the ${rrName(D.rumbles[m.rr])}, last throwing out ${f(m.teams[1].n, m)}`;
 // what kind of match it was, worked out from the teams when the source doesn't say
 function kind(m){
   const big = m.teams.some(t => t.n.length > 1), sizes = m.teams.map(t => t.n.length);
   if (!big || /\btag\b|wargames|handicap/i.test(m.type)) return "";
-  if (m.teams.some(t => t.n.some(n => GROUPS.has(n)))) return "Tag match";
   if (m.teams.length > 2) return `${m.teams.length}-way tag match`;
   if (sizes[0] !== sizes[1]) return "Handicap match";
   return {2:"Tag team match", 3:"Six-person tag match", 4:"Eight-person tag match", 5:"10-person tag match"}[sizes[0]] || "Tag match";
 }
 const typeTxt = m => [m.type && !/^singles match$/i.test(m.type) ? m.type : "", kind(m)].filter(Boolean).join(" · ");
 const fin = m => m.fin && !m.nc ? `<span class="fin">${esc(m.fin)}</span>` : "";
-const teamTxt = t => t.n.length > 1 && t.tn && !t.n.includes(t.tn) && t.tn !== t.n.join(" & ") ? `${esc(t.tn)} (${pnames(t.n)})` : pnames(t.n);
+const teamTxt = (t, m) => t.n.length > 1 && t.tn && !t.n.includes(t.tn) && t.tn !== t.n.join(" & ") ? `${esc(t.tn)} (${pnames(t.n, m)})` : pnames(t.n, m);
 function matchRow(m, i){
   let res;
   if (!m.teams.length) res = esc(m.desc);
-  else if (m.nc) res = `${m.teams.map(teamTxt).join(" vs ")}<span class="fin">${esc(m.fin)}</span>`;
+  else if (m.rr != null) res = `${wonBy(m, pnames)}. <a class="lk" href="#rumble-${rrSlug(D.rumbles[m.rr])}">All ${m.teams.length} entrants</a>`;
+  else if (m.nc) res = `${m.teams.map(t => teamTxt(t, m)).join(" vs ")}<span class="fin">${esc(m.fin)}</span>`;
   else { const w = m.teams.filter(t => t.w), l = m.teams.filter(t => !t.w);
-    res = `<span class="w">${w.map(teamTxt).join(", ")}</span> <span class="how">def.</span> ${l.map(teamTxt).join(", ")}${fin(m)}`; }
+    res = `<span class="w">${w.map(t => teamTxt(t, m)).join(", ")}</span> <span class="how">def.</span> ${l.map(t => teamTxt(t, m)).join(", ")}${fin(m)}`; }
   const tag = {new:`<span class="tag new">NEW CHAMP</span>`, ret:`<span class="tag">RETAINED</span>`, retdq:`<span class="tag">RETAINED (${m.fin === "DQ" ? "DQ" : "COUNT-OUT"})</span>`}[m.out] || "";
   const st = [m.title, typeTxt(m)].filter(Boolean).join(" · ");
   const dur = m.dur ? ` · ${Math.floor(m.dur/60)}:${String(m.dur%60).padStart(2,"0")}` : "";
@@ -219,14 +228,15 @@ function matchRow(m, i){
 function epCard(e, open){
   const S = SHOWS[e.show] || {short:e.show.slice(0,3), col:["#555","#222"]};
   const main = e.matches[e.matches.length-1];
-  const mainTxt = main ? (main.teams.length ? main.teams.map(t => plain(t.n)).join(" vs ") : esc(main.desc)) : "";
+  const mainTxt = main ? (main.rr != null ? wonBy(main, plain) : main.teams.length ? main.teams.map(t => plain(t.n, main)).join(" vs ") : esc(main.desc)) : "";
   const titles = e.matches.filter(m => m.belts.length).length;
   return `<details class="ep" data-i="${e.i}"${open ? " open" : ""}><summary><span class="sb" style="background:linear-gradient(150deg,${S.col[0]},${S.col[1]})"><b>${S.short}</b><small>${+e.date.slice(8,10)} ${MON[+e.date.slice(5,7)-1]}</small></span>
     <span><div class="nm">${esc(e.label)}</div><div class="meta">${fd(e.date)}${e.city ? " · " + esc(e.city) : ""} · ${e.matches.length} matches${titles ? ` · 🏆 ${titles}` : ""}</div>${mainTxt ? `<div class="meta">Main event: ${mainTxt}</div>` : ""}</span><span class="chev">▾</span></summary><div class="body">${open ? e.matches.map(matchRow).join("") : ""}</div></details>`;
 }
 document.addEventListener("toggle", ev => { const d = ev.target; if (d.classList && d.classList.contains("ep") && d.open) { const b = d.querySelector(".body"); if (!b.innerHTML) b.innerHTML = EV[d.dataset.i].matches.map(matchRow).join("") || '<p class="how">No matches recorded.</p>'; } }, true);
 
-const tile = p => `<a class="person" href="#wrestler-${slug(p.n)}"><span class="av">${initials(p.n)}</span><span><span class="nm2">${esc(p.n)}${icons(p.n)}</span><br><span class="sm">${p.w}W ${p.l}L${p.d ? ` ${p.d}NC` : ""} · ${pctOf(p.w, p.l)} wins</span></span><span class="ct">${p.a.length}</span></a>`;
+const aka = p => Object.keys(p.names).filter(k => k !== p.n);
+const tile = p => `<a class="person" href="#wrestler-${slug(p.n)}"><span class="av">${initials(p.n)}</span><span><span class="nm2">${esc(p.n)}${icons(p.n)}</span><br><span class="sm">${aka(p).length ? `Also ${esc(aka(p).join(", "))}<br>` : ""}${p.w}W ${p.l}L${p.d ? ` ${p.d}NC` : ""} · ${pctOf(p.w, p.l)} wins</span></span><span class="ct">${p.a.length}</span></a>`;
 
 /* ---------- overview ---------- */
 function renderOverview(){
@@ -265,7 +275,7 @@ function setupShows(){
 function renderShows(){
   const q = $("#q").value.toLowerCase().trim();
   const list = EV.filter(e => (sf === "All" || e.show === sf) && (yf === "All" || e.date.startsWith(yf)) &&
-    (!q || e.label.toLowerCase().includes(q) || e.matches.some(m => m.teams.some(t => t.n.some(n => n.toLowerCase().includes(q))) || (m.title || "").toLowerCase().includes(q)))).reverse();
+    (!q || e.label.toLowerCase().includes(q) || e.matches.some(m => m.teams.some(t => t.n.some(n => n.toLowerCase().includes(q) || used(n, m).toLowerCase().includes(q))) || (m.title || "").toLowerCase().includes(q)))).reverse();
   $("#scount").textContent = `${list.length} show${list.length === 1 ? "" : "s"}${q ? ` featuring “${q}”` : ""} · tap one for the full card`;
   let html = "", last = "";
   list.slice(0, shown).forEach(e => { const k = e.date.slice(0,7); if (k !== last) { html += `<div class="month">${MONL[+k.slice(5)-1]} ${k.slice(0,4)}</div>`; last = k; } html += epCard(e, !!q && list.length <= 3); });
@@ -287,10 +297,10 @@ function pleName(e){ // the event without its year, number or city
 function pleCard(e){
   const main = e.matches[e.matches.length-1], ch = e.matches.filter(m => m.out === "new").length;
   const w = main && main.teams.filter(t => t.w), l = main && main.teams.filter(t => !t.w);
-  const prize = PRIZE[pleName(e)], won = prize ? e.matches.filter(m => prize.test(m.type) && !m.nc && !m.belts.length).map(m => plain(m.teams.find(t => t.w).n)) : [];
+  const prize = PRIZE[pleName(e)], won = prize ? e.matches.filter(m => prize.test(m.type) && !m.nc && !m.belts.length).map(m => plain(m.teams.find(t => t.w).n, m)) : [];
   return `<a class="ple" href="#show-${e.id}"><div class="pt">${esc(e.label)}</div><div class="pd">${fd(e.date)}${e.city ? " · " + esc(e.city) : ""} · ${plural(e.matches.length, "match").replace("matchs","matches")}${ch ? ` · ${plural(ch, "title change")}` : ""}</div>
     ${won.length ? `<div class="pm" style="margin-bottom:6px">🏅 ${pleName(e)} won by <b>${won.join(" and ")}</b></div>` : ""}
-    ${main ? `<div class="pm">${main.belts.length ? `🏆 ${esc(main.title)}<br>` : ""}${main.nc ? main.teams.map(t => plain(t.n)).join(" vs ") : w.length ? `<b>${w.map(t => plain(t.n)).join(", ")}</b> def. ${l.map(t => plain(t.n)).join(", ")}` : esc(main.desc)}</div>` : ""}</a>`;
+    ${main ? `<div class="pm">${main.belts.length ? `🏆 ${esc(main.title)}<br>` : ""}${main.rr != null ? wonBy(main, plain) : main.nc ? main.teams.map(t => plain(t.n, main)).join(" vs ") : w.length ? `<b>${w.map(t => plain(t.n, main)).join(", ")}</b> def. ${l.map(t => plain(t.n, main)).join(", ")}` : esc(main.desc)}</div>` : ""}</a>`;
 }
 function renderPLEs(){
   const ples = EV.filter(e => e.show === "WWE PLE"), by = {};
@@ -307,10 +317,51 @@ function renderPLEs(){
 $("#pgf").onclick = e => { const b = e.target.closest(".pill"); if (b) { pgroup = b.dataset.g; pyf = "All"; renderPLEs(); } };
 $("#pyf").onclick = e => { const b = e.target.closest(".pill"); if (b) { pyf = b.dataset.y; renderPLEs(); } };
 
+/* ---------- Royal Rumbles ---------- */
+let rwho = "men", rsort = "t";
+const rrFinish = x => x.out === "W" ? '<span class="tag new" style="margin:0">WON</span>' : x.out === "X" ? `<span style="white-space:normal">Didn't compete</span>` : `${nth(x.out)} out`;
+const rrMatch = r => EVID[r.ev].matches.find(m => m.rr === D.rumbles.indexOf(r));
+function renderRumbles(){
+  const el = $("#t-rumbles"), rs = D.rumbles.filter(r => r.who === rwho).reverse();
+  const rows = rs.flatMap(r => r.rows.filter(x => x.out !== "X").map(x => ({...x, r}))), T2 = {};
+  rows.forEach(x => { const t = T2[x.n] ||= {n:x.n, c:0, t:0, el:0, w:0}; t.c++; t.t += x.t; t.el += x.el; if (x.out === "W") t.w++; });
+  const top = (f, k) => rows.slice().sort(f).slice(0, 5).map(x => `<div class="row"><div><span class="nm2">${pn(x.n, rrMatch(x.r))}</span><br><span class="sm"><a class="lk" href="#rumble-${rrSlug(x.r)}">${x.r.date.slice(0,4)}</a>, entered at ${x.no}</span></div><b>${k(x)}</b></div>`).join("");
+  const list = Object.values(T2).sort((a,b) => b[rsort] - a[rsort] || b.t - a.t);
+  const pill = (a, k, on, t) => `<button class="pill${on ? " on" : ""}" data-${a}="${k}">${t}</button>`;
+  el.innerHTML = `<div class="pills">${pill("w", "men", rwho === "men", "Men's")}${pill("w", "women", rwho === "women", "Women's")}</div>
+    <div class="ples">${rs.map(r => { const w = r.rows.find(x => x.out === "W"), last = r.rows.find(x => x.out === Math.max(...r.rows.map(y => +y.out || 0)));
+      return `<a class="ple" href="#rumble-${rrSlug(r)}"><div class="pt">${rrName(r)} ${r.date.slice(0,4)}</div><div class="pd">${fd(r.date)}${EVID[r.ev].city ? " · " + esc(EVID[r.ev].city) : ""}</div><div class="pm">🏅 <b>${plain([w.n], rrMatch(r))}</b><br>Entered at ${w.no}, lasted ${mmss(w.t)}, ${plural(w.el, "elimination")}<br><span class="how">Last out: ${plain([last.n], rrMatch(r))}</span></div></a>`; }).join("")}</div>
+    <div class="two"><div class="card"><h3 style="margin-top:0">Longest in one Rumble</h3>${top((a,b) => b.t - a.t, x => mmss(x.t))}</div><div class="card"><h3 style="margin-top:0">Most eliminations in one Rumble</h3>${top((a,b) => b.el - a.el || a.t - b.t, x => x.el)}</div>
+    <div class="card"><h3 style="margin-top:0">Quickest out</h3>${top((a,b) => (a.out === "W") - (b.out === "W") || a.t - b.t, x => mmss(x.t))}</div><div class="card"><h3 style="margin-top:0">Winning entry numbers</h3>${rs.map(r => { const w = r.rows.find(x => x.out === "W"); return `<div class="row"><div><span class="nm2">${pn(w.n, rrMatch(r))}</span><br><span class="sm">${r.date.slice(0,4)}</span></div><b>${w.no}</b></div>`; }).join("")}</div></div>
+    <h2>Everyone's totals</h2><div class="pills">${pill("s", "t", rsort === "t", "Time")}${pill("s", "el", rsort === "el", "Eliminations")}${pill("s", "c", rsort === "c", "Appearances")}</div>
+    <div class="card"><table class="tbl"><thead><tr><th>Wrestler</th><th>Rumbles</th><th>Time</th><th>Threw out</th><th>Wins</th></tr></thead><tbody></tbody></table><div id="rmore"></div></div><p class="how">From the ${rs.length} ${rwho}'s Rumbles watched, 2023 to ${rs[0].date.slice(0,4)}. Shared eliminations count for everyone involved.</p>`;
+  let k = 15; const draw = () => { el.querySelector("tbody").innerHTML = list.slice(0, k).map(t => `<tr><td>${pn(t.n)}</td><td>${t.c}</td><td>${mmss(t.t)}</td><td>${t.el}</td><td>${t.w}</td></tr>`).join("");
+    $("#rmore").innerHTML = list.length > k ? `<button class="more">Show all ${list.length}</button>` : ""; const b = $("#rmore .more"); if (b) b.onclick = () => { k = 999; draw(); }; };
+  draw();
+  el.onclick = e => { const b = e.target.closest(".pill"); if (!b) return; if (b.dataset.w) rwho = b.dataset.w; else rsort = b.dataset.s; const y = scrollY; renderRumbles(); scrollTo(0, y); };
+}
+let rorder = "no";
+function renderRumble(id){
+  const r = D.rumbles.find(x => rrSlug(x) === id), el = $("#t-rumble"); if (!r) { location.replace("#rumbles"); return; }
+  const m = rrMatch(r), inn = r.rows.filter(x => x.out !== "X"), w = r.rows.find(x => x.out === "W");
+  const long = inn.reduce((a,x) => x.t > a.t ? x : a), short = inn.reduce((a,x) => x.t < a.t ? x : a), els = Math.max(...inn.map(x => x.el)), most = inn.filter(x => x.el === els);
+  const stat = (v, l, c) => `<div class="stat"><b style="color:${c}">${v}</b><span>${l}</span></div>`;
+  const pos = x => x.out === "W" ? 99 : x.out === "X" ? -1 : x.out;
+  const rows = r.rows.slice().sort(rorder === "no" ? (a,b) => a.no - b.no : rorder === "out" ? (a,b) => pos(b) - pos(a) : (a,b) => b[rorder] - a[rorder] || a.no - b.no);
+  el.innerHTML = `${backBtn("rumbles", "All Royal Rumbles")}<h2 style="margin:6px 0 6px;font-size:clamp(2.2rem,8vw,3.4rem);color:var(--gold)">${rrName(r)} ${r.date.slice(0,4)}</h2>
+    <p class="how" style="margin:0 0 14px">${fd(r.date)} · ${evLink(EVID[r.ev])}</p>
+    <div class="card" style="margin-bottom:12px"><h3 style="margin:0 0 4px">Winner</h3><div style="font-size:1.35rem;font-weight:700">${pn(w.n, m)}</div><div class="how">Entered at number ${w.no}, lasted ${mmss(w.t)}, ${plural(w.el, "elimination")}. Last out: ${pnames(m.teams[1].n, m)}.</div></div>
+    <div class="stats small">${stat(mmss(long.t), `longest: ${plain([long.n], m)}`, "var(--c5)")}${stat(els, `most eliminations: ${plain(most.map(x => x.n), m)}`, "var(--gold)")}${stat(mmss(short.t), `quickest out: ${plain([short.n], m)}`, "#ff6b79")}</div>
+    <h2>Entrants</h2><div class="pills">${[["no","Entry number"],["out","Finish"],["t","Time"],["el","Eliminations"]].map(([k,t]) => `<button class="pill${k === rorder ? " on" : ""}" data-o="${k}">${t}</button>`).join("")}</div>
+    <div class="card"><table class="tbl rr"><thead><tr><th>#</th><th>Wrestler</th><th>Time</th><th>Threw out</th><th>Finish</th></tr></thead><tbody>${rows.map(x => `<tr><td>${x.no}</td><td>${pn(x.n, m)}${x.by.length ? `<div class="sm">by ${x.by.length > 5 ? `${x.by.length} wrestlers together` : x.by[0] === x.n ? "their own choice" : plain(x.by, m)}</div>` : ""}</td><td>${x.out === "X" ? "–" : mmss(x.t)}</td><td>${x.el}</td><td>${rrFinish(x)}</td></tr>`).join("")}</tbody></table></div>
+    <p class="how">Times are WWE's. Shared eliminations count for everyone involved.</p>`;
+  el.onclick = e => { const b = e.target.closest("[data-o]"); if (b) { rorder = b.dataset.o; const y = scrollY; renderRumble(id); scrollTo(0, y); } };
+}
+
 /* ---------- wrestlers ---------- */
 function renderPeople(){
   const q = $("#wq").value.toLowerCase().trim(), s = $("#ws").value;
-  const list = Object.values(P).filter(p => !q || p.n.toLowerCase().includes(q));
+  const list = Object.values(P).filter(p => !q || p.n.toLowerCase().includes(q) || Object.keys(p.names).some(k => k.toLowerCase().includes(q)));
   const pct = p => p.w / Math.max(1, p.w + p.l);
   list.sort(s === "az" ? (a,b) => a.n.localeCompare(b.n) : s === "wins" ? (a,b) => b.w - a.w : s === "pct" ? (a,b) => ((b.a.length >= 10) - (a.a.length >= 10)) || pct(b) - pct(a) : (a,b) => b.a.length - a.a.length);
   $("#wcount").textContent = `${list.length} wrestlers · 🎟️ also seen live · 🤝 met · † has died · tap a name for their page`;
@@ -405,17 +456,20 @@ function renderWrestler(s){
   const rank = o => Object.values(o).sort((a,b) => b.c - a.c || b.one - a.one || a.n.localeCompare(b.n));
   const opps = rank(opp), mates = rank(mate), ple = rec(x => x.e.show === "WWE PLE"), tm = rec(x => x.m.belts.length);
   const held = D.titles.filter(t => !t.guest).map(t => ({t, h:holders(t, false).find(h => h.n[0] === n)})).filter(x => x.h);
+  const rrs = D.rumbles.flatMap(r => r.rows.filter(x => x.n === n).map(x => ({r, x}))).reverse();
   const stat = (v, l, c) => `<div class="stat"><b${c ? ` style="color:${c}"` : ""}>${v}</b><span>${l}</span></div>`;
   const first = p.a[0].e, last = p.a[p.a.length-1].e, maxY = Math.max(...Object.values(years).map(y => y.W + y.L + y.D));
   const rows = (list, type) => `<div class="rl">${list.slice(0, 8).map(o => `<div class="row"><div><span class="nm2">${pn(o.n)}</span><br><span class="sm">${type === "opp" ? `Won ${o.w}, lost ${o.l}${o.one ? ` · ${o.one} one-on-one` : ""}` : `Won ${o.w}, lost ${o.l} together`}</span></div><button class="cntbtn" data-f="${type}" data-n="${esc(o.n)}" aria-label="Show ${o.c} matches ${type === "opp" ? "against" : "with"} ${esc(o.n)}">${o.c}</button></div>`).join("")}</div>`;
   const known = Object.values(wins).reduce((a,b) => a+b, 0);
   el.innerHTML = `${backBtn("wrestlers", "All wrestlers")}<div class="hero"><span class="av">${initials(n)}</span><div><h2>${esc(n)}${dag(n)}</h2>
       <div class="how">${Object.entries(p.shows).map(([k,c]) => `${k === "WWE PLE" ? "PLEs" : k} ${c}`).join(" · ")}</div>
+      ${aka(p).length ? `<div class="how">Also wrestled as ${esc(and(aka(p).map(k => { const d = p.names[k], a = d[0].slice(0,4), b = d[d.length-1].slice(0,4); return `${k} (${plural(d.length, "match").replace("matchs", "matches")}, ${a === b ? a : a + "–" + b})`; })))}. Each match shows the name used that night.</div>` : ""}
       ${LIVE.has(n) || MET.has(n) ? `<div class="how">${LIVE.has(n) ? '🎟️ <a class="lk" href="/wrestling/">Seen live</a> ' : ""}${MET.has(n) ? "🤝 Met in person" : ""}</div>` : ""}</div></div>
     ${gone ? `<div class="card memorial"><b>† Died ${gone.date.slice(8).replace(/^0/, "")} ${MONL[+gone.date.slice(5,7)-1]} ${gone.date.slice(0,4)}, aged ${gone.age}</b><div class="how">${esc(gone.note)} <a class="lk" href="${esc(gone.src)}" rel="noopener">Source</a></div></div>` : ""}
     <div class="stats small">${stat(p.a.length, "matches watched", "var(--gold)")}${stat(p.w, "wins", "var(--c5)")}${stat(p.l, "losses", "#ff6b79")}${p.d ? stat(p.d, "no contests or draws") : ""}${stat(pctOf(p.w, p.l), "win rate", "var(--c)")}${stat(best, "longest winning run")}${stat(mains, "main events", "#5bb8ff")}
       ${ple.W + ple.L + ple.D ? stat(`${ple.W}–${ple.L}`, "won–lost at PLEs", "var(--gold)") : ""}${tm.W + tm.L + tm.D ? stat(`${tm.W}–${tm.L}`, "won–lost in title matches", "var(--gold)") : ""}</div>
     ${held.length ? `<h2>Titles held</h2><div class="tcards">${held.map(({t, h}) => `<a class="tcard" href="#title-${t.id}"><div class="pt">${esc(t.name)}</div><div class="cur">${t.trophy ? plural(h.reigns, "win") : `${plural(h.reigns, "reign")}${h.now ? ' <span class="tag new">CHAMPION NOW</span>' : ""}`}</div>${t.trophy ? "" : `<div class="sm">${dayTxt(h.days)} in total · ${plural(h.def, "defence")} watched</div>`}</a>`).join("")}</div>` : ""}
+    ${rrs.length ? `<h2>Royal Rumbles</h2><div class="card" style="overflow-x:auto"><table class="tbl"><thead><tr><th>Rumble</th><th>Entered</th><th>Lasted</th><th>Threw out</th><th>Finish</th></tr></thead><tbody>${rrs.map(({r, x}) => `<tr><td><a class="lk" href="#rumble-${rrSlug(r)}">${r.date.slice(0,4)}</a></td><td>${x.no}</td><td>${x.out === "X" ? "–" : mmss(x.t)}</td><td>${x.el}</td><td>${rrFinish(x)}</td></tr>`).join("")}</tbody></table></div>` : ""}
     <div class="two">${opps.length ? `<div class="card"><h3 style="margin-top:0">Most faced</h3>${rows(opps, "opp")}</div>` : ""}${mates.length ? `<div class="card"><h3 style="margin-top:0">Most teamed with</h3>${rows(mates, "mate")}</div>` : ""}
       <div class="card"><h3 style="margin-top:0">By year</h3>${Object.entries(years).map(([y,r]) => progBar(y, `${r.W}W ${r.L}L${r.D ? ` ${r.D}NC` : ""}`, (r.W+r.L+r.D)/maxY*100, "var(--c)")).join("")}<div class="how">First watched ${fd(first.date)}, last ${fd(last.date)}.</div></div>
       ${known ? `<div class="card"><h3 style="margin-top:0">How they won</h3>${Object.entries(wins).sort((a,b) => b[1]-a[1]).map(([k,c]) => progBar(k, c, c/known*100, "var(--c5)")).join("")}<div class="how">Known for ${known} of ${plural(p.w, "win")}.</div></div>` : ""}</div>
@@ -428,9 +482,10 @@ function renderWrestler(s){
     $("#mc").textContent = plural(list.length, "match").replace("matchs", "matches");
     pager($("#ml"), list, 30, x => {
       const mates = x.t.n.filter(q => q !== n), others = x.m.teams.filter(t => t !== x.t), names = x.m.belts.map(b => T[b].name), type = typeTxt(x.m);
-      const vs = isElim(x.m) && others.length > 3 ? `${others.length} others` : others.map(t => pnames(t.n)).join(", ") || "—";
-      return `<div class="ap">${type ? `<div class="st">${esc(type)}</div>` : ""}<div><span class="res ${x.res}">${x.res === "W" ? "WON" : x.res === "L" ? "LOST" : "NC"}</span> ${mates.length ? `<span class="how">with</span> ${pnames(mates)} ` : ""}<span class="how">vs</span> ${vs}${x.m.fin ? `<span class="fin">${esc(x.m.fin)}</span>` : ""}</div>
-        ${names.length ? `<div>${names.map((b, i) => `<a class="tag" style="margin-left:0;text-decoration:none" href="#title-${x.m.belts[i]}">🏆 ${esc(b)}</a>`).join(" ")}${{new:x.res === "W" ? '<span class="tag new">WON THE TITLE</span>' : "", ret:x.t.c ? '<span class="tag">RETAINED</span>' : "", retdq:x.t.c ? '<span class="tag">RETAINED</span>' : ""}[x.m.out] || ""}</div>` : ""}<small>${evLink(x.e)} · ${fd(x.e.date)}</small></div>`; });
+      const rr = x.m.rr != null && D.rumbles[x.m.rr].rows.find(r => r.n === n);
+      const vs = rr ? `${others.length} others` : isElim(x.m) && others.length > 3 ? `${others.length} others` : others.map(t => pnames(t.n, x.m)).join(", ") || "—";
+      return `<div class="ap">${type ? `<div class="st">${esc(type)}</div>` : ""}<div><span class="res ${x.res}">${x.res === "W" ? "WON" : x.res === "L" ? "LOST" : "NC"}</span> ${used(n, x.m) !== n ? `<span class="how">as</span> ${esc(used(n, x.m))} ` : ""}${mates.length ? `<span class="how">with</span> ${pnames(mates, x.m)} ` : ""}<span class="how">vs</span> ${vs}${x.m.fin ? `<span class="fin">${esc(x.m.fin)}</span>` : ""}</div>
+        ${names.length ? `<div>${names.map((b, i) => `<a class="tag" style="margin-left:0;text-decoration:none" href="#title-${x.m.belts[i]}">🏆 ${esc(b)}</a>`).join(" ")}${{new:x.res === "W" ? '<span class="tag new">WON THE TITLE</span>' : "", ret:x.t.c ? '<span class="tag">RETAINED</span>' : "", retdq:x.t.c ? '<span class="tag">RETAINED</span>' : ""}[x.m.out] || ""}</div>` : ""}${rr ? `<div class="how">Entered at number ${rr.no}, lasted ${mmss(rr.t)}, ${plural(rr.el, "elimination")}${rr.out === "W" ? "" : `. ${nth(rr.out)} out, ${rr.by[0] === n ? "eliminated by their own choice" : `thrown out by ${rr.by.length > 5 ? rr.by.length + " wrestlers together" : pnames(rr.by, x.m)}`}`}. <a class="lk" href="#rumble-${rrSlug(D.rumbles[x.m.rr])}">Full Rumble</a></div>` : ""}<small>${evLink(x.e)} · ${fd(x.e.date)}</small></div>`; });
   };
   $("#mf").onclick = e => { const b = e.target.closest(".pill"); if (!b) return; if (b.dataset.clear) who = null; else f = b.dataset.k; draw(); };
   el.querySelectorAll(".cntbtn").forEach(b => b.onclick = () => { who = {f:b.dataset.f, n:b.dataset.n}; f = "all"; draw(); $("#wm").scrollIntoView({behavior:"smooth"}); });
@@ -444,11 +499,11 @@ function renderShow(id){
 }
 
 /* ---------- pages, tabs and the back button ---------- */
-const PAGES = {wrestler:["wrestlers", renderWrestler], title:["titles", renderTitle], show:["shows", renderShow]};
+const PAGES = {wrestler:["wrestlers", renderWrestler], title:["titles", renderTitle], show:["shows", renderShow], rumble:["rumbles", renderRumble]};
 const scrolls = {}; let here = null, clicked = false, depth = 0;
 history.scrollRestoration = "manual";
 function route(){
-  const h = decodeURIComponent(location.hash.slice(1)) || "overview", [, page, id] = h.match(/^(wrestler|title|show)-(.+)$/) || [0, h, ""], P1 = PAGES[page], first = here === null;
+  const h = decodeURIComponent(location.hash.slice(1)) || "overview", [, page, id] = h.match(/^(wrestler|title|show|rumble)-(.+)$/) || [0, h, ""], P1 = PAGES[page], first = here === null;
   if (h === here) return;
   if (P1 && id) { P1[1](id); if (decodeURIComponent(location.hash.slice(1)) !== h) return; }
   const tab = page === "show" && EVID[id] && EVID[id].show === "WWE PLE" ? "ples" : P1 ? P1[0] : page;

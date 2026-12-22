@@ -1,0 +1,259 @@
+# Royal Rumble entrants, one block per match: date | men or women
+# entry number | wrestler (name used that night) | order out, W = winner, X = never got in | thrown out by, joined with ; | time in the match | eliminations
+# Source: Wikipedia's Royal Rumble pages, which use WWE's figures.
+
+== 2023-01-28 | men
+1|Gunther|28|Cody Rhodes|1:11:40|5
+2|Sheamus|20|Gunther|52:33|3
+3|The Miz|1|Sheamus|4:23|0
+4|Kofi Kingston|4|Gunther|14:51|0
+5|Johnny Gargano|13|Dominik Mysterio;Finn Bálor|29:57|0
+6|Xavier Woods|3|Gunther|10:29|0
+7|Karrion Kross|2|Drew McIntyre|4:11|0
+8|Chad Gable|7|Brock Lesnar|8:42|0
+9|Drew McIntyre|21|Gunther|39:10|3
+10|Santos Escobar|5|Brock Lesnar|4:56|0
+11|Angelo Dawkins|6|Brock Lesnar|2:28|0
+12|Brock Lesnar|8|Bobby Lashley|2:28|3
+13|Bobby Lashley|10|Seth Rollins|7:14|1
+14|Baron Corbin|9|Seth Rollins|0:07|0
+15|Seth Rollins|26|Logan Paul|37:18|2
+16|Otis|11|Drew McIntyre;Sheamus|3:08|0
+17|Rey Mysterio|X||0:00|0
+18|Dominik Mysterio|22|Cody Rhodes|25:44|1
+19|Elias|12|Drew McIntyre;Sheamus|0:39|0
+20|Finn Bálor|17|Edge|7:45|2
+21|Booker T|14|Gunther|0:42|0
+22|Damian Priest|16|Edge|4:03|1
+23|Montez Ford|15|Damian Priest|0:44|0
+24|Edge|18|Finn Bálor|1:04|2
+25|Austin Theory|25|Cody Rhodes|15:39|1
+26|Omos|19|Braun Strowman|2:26|0
+27|Braun Strowman|23|Cody Rhodes|11:12|1
+28|Ricochet|24|Austin Theory|9:14|0
+29|Logan Paul|27|Cody Rhodes|10:57|1
+30|Cody Rhodes|W||15:08|5
+
+== 2023-01-28 | women
+1|Rhea Ripley|W||1:01:08|7
+2|Liv Morgan|29|Rhea Ripley|1:01:08|3
+3|Dana Brooke|2|Bayley;Dakota Kai;IYO SKY|11:43|0
+4|Emma|3|Dakota Kai|10:12|0
+5|Shayna Baszler|6|Bayley;Dakota Kai;IYO SKY|13:28|0
+6|Bayley|13|Liv Morgan|27:09|5
+7|B-Fab|1|Rhea Ripley|0:36|0
+8|Roxanne Perez|4|Bayley;Dakota Kai;IYO SKY|4:34|0
+9|Dakota Kai|10|Becky Lynch|22:20|5
+10|IYO SKY|11|Becky Lynch|20:49|5
+11|Natalya|5|Bayley;Dakota Kai;IYO SKY|3:08|0
+12|Candice LeRae|7|IYO SKY|5:11|0
+13|Zoey Stark|16|Sonya Deville|26:34|0
+14|Xia Li|14|Zelina Vega|15:30|0
+15|Becky Lynch|12|Bayley|10:45|2
+16|Tegan Nox|8|Asuka|3:41|0
+17|Asuka|28|Rhea Ripley|33:15|3
+18|Piper Niven|25|Raquel Rodriguez|28:05|2
+19|Tamina|15|Michelle McCool|11:58|0
+20|Chelsea Green|9|Rhea Ripley|0:05|0
+21|Zelina Vega|17|Lacey Evans|11:30|1
+22|Raquel Rodriguez|26|Rhea Ripley|20:40|3
+23|Mia Yim|24|Piper Niven|17:44|2
+24|Lacey Evans|20|Raquel Rodriguez|14:05|2
+25|Michelle McCool|22|Rhea Ripley|13:53|2
+26|Indi Hartwell|18|Sonya Deville|4:51|0
+27|Sonya Deville|21|Asuka|10:17|3
+28|Shotzi|23|Mia Yim|8:39|1
+29|Nikki Cross|27|Liv Morgan|9:16|1
+30|Nia Jax|19|Asuka;Lacey Evans;Liv Morgan;Mia Yim;Michelle McCool;Nikki Cross;Piper Niven;Raquel Rodriguez;Rhea Ripley;Shotzi;Sonya Deville|1:57|0
+
+== 2024-01-27 | men
+1|Jey Uso|23|Gunther|50:55|1
+2|Jimmy Uso|12|Bron Breakker|34:09|0
+3|Grayson Waller|1|Carmelo Hayes|4:05|0
+4|Andrade|8|Bronson Reed|22:59|0
+5|Carmelo Hayes|6|Finn Bálor|17:06|1
+6|Shinsuke Nakamura|9|Cody Rhodes|20:51|0
+7|Santos Escobar|2|Carlito|6:37|0
+8|Karrion Kross|4|Bobby Lashley|6:20|1
+9|Dominik Mysterio|21|CM Punk|33:19|1
+10|Carlito|3|Bobby Lashley|2:23|1
+11|Bobby Lashley|5|Karrion Kross|1:34|2
+12|Ludwig Kaiser|10|Kofi Kingston|9:29|0
+13|Austin Theory|7|Cody Rhodes|3:58|0
+14|Finn Bálor|13|Bron Breakker|11:21|1
+15|Cody Rhodes|W||43:21|4
+16|Bronson Reed|14|Omos|10:39|1
+17|Kofi Kingston|11|Gunther|3:34|1
+18|Gunther|28|Cody Rhodes|30:10|3
+19|Ivar|15|Bron Breakker|4:57|0
+20|Bron Breakker|18|Dominik Mysterio|5:19|4
+21|Omos|17|Bron Breakker|2:43|1
+22|Pat McAfee|16|Pat McAfee|0:38|1
+23|JD McDonagh|19|Jey Uso|0:03|0
+24|R-Truth|20|Damian Priest|2:56|0
+25|The Miz|22|Gunther|6:06|0
+26|Damian Priest|25|Sami Zayn|10:24|1
+27|CM Punk|29|Cody Rhodes|21:45|2
+28|Ricochet|24|Drew McIntyre|5:10|0
+29|Drew McIntyre|27|CM Punk|9:52|2
+30|Sami Zayn|26|Drew McIntyre|3:19|1
+
+== 2024-01-27 | women
+1|Natalya|3|Tegan Nox|20:57|0
+2|Naomi|25|Jade Cargill|1:02:18|2
+3|Bayley|W||1:03:03|7
+4|Candice LeRae|2|Bayley;Asuka;Kairi Sane|15:23|0
+5|Jordynne Grace|7|Bianca Belair|19:10|0
+6|Indi Hartwell|1|Bayley|3:23|0
+7|Asuka|6|Katana Chance;Kayden Carter|12:59|1
+8|Ivy Nile|10|Nia Jax|23:27|0
+9|Katana Chance|13|Nia Jax|25:48|1
+10|Bianca Belair|26|Bayley|47:46|1
+11|Kairi Sane|5|Kayden Carter|5:00|1
+12|Tegan Nox|4|Bayley|1:22|1
+13|Kayden Carter|8|Piper Niven|11:48|2
+14|Chelsea Green|14|Becky Lynch|17:32|0
+15|Piper Niven|12|Nia Jax|12:39|1
+16|Xia Li|9|Nia Jax|6:46|0
+17|Zelina Vega|17|Shayna Baszler;Zoey Stark|20:00|0
+18|Maxxine Dupri|11|Bayley|6:39|0
+19|Nia Jax|21|Jade Cargill|20:15|8
+20|Shotzi|20|Nia Jax|15:14|0
+21|Becky Lynch|24|Jade Cargill;Naomi|22:29|1
+22|Alba Fyre|16|Naomi|6:21|0
+23|Shayna Baszler|18|Nia Jax|8:27|1
+24|Valhalla|15|Nia Jax|0:05|0
+25|Michin|19|Nia Jax|5:02|0
+26|Zoey Stark|22|Liv Morgan|9:58|1
+27|Roxanne Perez|23|Tiffany Stratton|8:29|0
+28|Jade Cargill|28|Liv Morgan|11:03|3
+29|Tiffany Stratton|27|Bayley|6:52|1
+30|Liv Morgan|29|Bayley|6:26|2
+
+== 2025-02-01 | men
+1|Rey Mysterio|6|Jacob Fatu|24:41|0
+2|Penta|14|Finn Bálor|42:05|1
+3|Chad Gable|5|Jacob Fatu|21:38|0
+4|Carmelo Hayes|1|Bron Breakker|6:59|0
+5|Santos Escobar|2|Bron Breakker|5:42|0
+6|Otis|3|Bron Breakker;IShowSpeed|9:43|1
+7|Bron Breakker|12|Roman Reigns|22:26|3
+8|IShowSpeed|4|Otis|0:56|1
+9|Sheamus|10|Roman Reigns|15:38|0
+10|Jimmy Uso|13|Jacob Fatu|15:34|0
+11|Andrade|7|Jacob Fatu|3:17|0
+12|Jacob Fatu|16|Braun Strowman|24:16|4
+13|Ludwig Kaiser|8|Penta|0:06|0
+14|The Miz|9|Roman Reigns|5:25|0
+15|Joe Hendry|11|Roman Reigns|3:35|0
+16|Roman Reigns|26|CM Punk|37:15|4
+17|Drew McIntyre|21|Damian Priest|26:55|0
+18|Finn Bálor|18|John Cena|11:10|1
+19|Shinsuke Nakamura|15|Jey Uso|3:17|0
+20|Jey Uso|W||36:59|3
+21|AJ Styles|24|Logan Paul|21:02|1
+22|Braun Strowman|17|John Cena|2:12|1
+23|John Cena|29|Jey Uso|30:31|3
+24|CM Punk|27|Logan Paul|18:46|2
+25|Seth Rollins|25|CM Punk|17:14|0
+26|Dominik Mysterio|19|Damian Priest|4:09|0
+27|Sami Zayn|20|Jey Uso|5:22|0
+28|Damian Priest|22|LA Knight|6:14|2
+29|LA Knight|23|AJ Styles|5:06|1
+30|Logan Paul|28|John Cena|11:19|2
+
+== 2025-02-01 | women
+1|IYO SKY|21|Nia Jax|1:06:45|1
+2|Liv Morgan|24|Nia Jax|1:07:00|2
+3|Roxanne Perez|29|Charlotte Flair|1:07:47|1
+4|Lyra Valkyria|2|Ivy Nile|16:13|0
+5|Chelsea Green|9|Piper Niven|26:52|2
+6|B-Fab|1|Chelsea Green|7:20|0
+7|Ivy Nile|3|Maxxine Dupri|16:29|1
+8|Zoey Stark|5|Bianca Belair;Naomi|16:58|1
+9|Lash Legend|8|Chelsea Green|17:22|0
+10|Bianca Belair|23|Nia Jax|49:17|1
+11|Shayna Baszler|6|Bayley|10:12|1
+12|Bayley|26|Nikki Bella|46:59|1
+13|Sonya Deville|7|IYO SKY|6:04|1
+14|Maxxine Dupri|4|Shayna Baszler;Sonya Deville;Zoey Stark|1:20|1
+15|Naomi|20|Nia Jax|38:04|1
+16|Jaida Parker|10|Jordynne Grace|6:54|0
+17|Piper Niven|14|Charlotte Flair|24:10|1
+18|Natalya|11|Liv Morgan|17:14|0
+19|Jordynne Grace|15|Giulia|22:41|1
+20|Michin|13|Charlotte Flair|16:59|0
+21|Alexa Bliss|12|Liv Morgan|11:01|0
+22|Zelina Vega|16|Nia Jax|18:04|0
+23|Candice LeRae|17|Trish Stratus|16:32|0
+24|Stephanie Vaquer|19|Nia Jax|19:02|0
+25|Trish Stratus|18|Nia Jax|13:13|1
+26|Raquel Rodriguez|22|Nia Jax|15:02|0
+27|Charlotte Flair|W||15:04|4
+28|Giulia|25|Roxanne Perez|10:08|1
+29|Nia Jax|28|Charlotte Flair|8:13|9
+30|Nikki Bella|27|Nia Jax|3:04|1
+
+== 2026-01-31 | men
+1|Oba Femi|18|Brock Lesnar|39:04|5
+2|Bron Breakker|1|Oba Femi|0:10|0
+3|Solo Sikoa|3|Oba Femi|3:51|0
+4|Rey Mysterio|4|Oba Femi|2:43|0
+5|Rusev|2|Oba Femi|0:32|0
+6|Matt Cardona|5|Oba Femi|0:55|0
+7|Damian Priest|10|Royce Keys|11:06|0
+8|Je'Von Evans|22|Randy Orton|40:58|0
+9|Mr. Iguana|6|Trick Williams|2:05|0
+10|Trick Williams|9|Cody Rhodes|6:19|2
+11|Cody Rhodes|24|Drew McIntyre|36:50|3
+12|El Grande Americano|7|"Original" El Grande Americano|2:45|0
+13|"Original" El Grande Americano|8|Trick Williams|1:21|1
+14|Royce Keys|11|Bronson Reed|9:55|1
+15|Austin Theory|14|LA Knight|10:08|1
+16|Bronson Reed|15|LA Knight|9:02|2
+17|Ilja Dragunov|16|Brock Lesnar|11:00|0
+18|La Parka|12|Austin Theory|4:26|0
+19|Dragon Lee|13|Bronson Reed|3:01|0
+20|Logan Paul|27|Roman Reigns|25:07|0
+21|LA Knight|21|Cody Rhodes|14:25|3
+22|Brock Lesnar|19|Cody Rhodes;LA Knight|5:32|3
+23|The Miz|20|Roman Reigns|7:05|0
+24|Rey Fenix|17|Brock Lesnar|0:28|0
+25|Jey Uso|26|Roman Reigns|13:08|0
+26|Roman Reigns|W||15:48|5
+27|Jacob Fatu|25|Roman Reigns|9:01|0
+28|Penta|23|Gunther|6:01|0
+29|Randy Orton|28|Gunther|7:40|1
+30|Gunther|29|Roman Reigns|7:51|2
+
+== 2026-01-31 | women
+1|Charlotte Flair|23|Lash Legend|59:49|2
+2|Alexa Bliss|5|Charlotte Flair|13:29|0
+3|Kiana James|9|Raquel Rodriguez|27:30|0
+4|Nia Jax|4|Charlotte Flair|9:29|0
+5|Ivy Nile|3|Jordynne Grace|6:24|0
+6|Lola Vice|1|Jordynne Grace|4:32|0
+7|Candice LeRae|2|Jordynne Grace|2:13|0
+8|Jordynne Grace|8|Lash Legend|14:47|3
+9|Becky Lynch|7|Nattie|7:35|1
+10|Sol Ruca|28|Tiffany Stratton|50:47|1
+11|Roxanne Perez|12|Rhea Ripley|22:12|0
+12|Maxxine Dupri|6|Becky Lynch|2:47|0
+13|Nattie|13|Liv Morgan|23:01|1
+14|Liv Morgan|W||43:50|3
+15|Lash Legend|25|Rhea Ripley|38:46|5
+16|Zelina Vega|10|Giulia|10:54|0
+17|Raquel Rodriguez|27|Liv Morgan|35:29|2
+18|Chelsea Green|11|Rhea Ripley|8:35|0
+19|Giulia|14|Lyra Valkyria|15:15|1
+20|IYO SKY|24|Lash Legend|27:31|1
+21|Asuka|15|Kairi Sane|14:36|0
+22|Rhea Ripley|26|Raquel Rodriguez|25:40|3
+23|Bayley|18|Nikki Bella|16:22|0
+24|Jacy Jayne|20|Sol Ruca|16:11|1
+25|Nikki Bella|21|Lash Legend|14:02|1
+26|Lyra Valkyria|17|Brie Bella|10:44|1
+27|Kelani Jordan|19|Jacy Jayne|9:22|0
+28|Kairi Sane|16|IYO SKY|1:36|1
+29|Brie Bella|22|Lash Legend|6:50|1
+30|Tiffany Stratton|29|Liv Morgan|12:48|1

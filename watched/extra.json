@@ -4539,12 +4539,13 @@
     "title": "",
     "nc": false,
     "dur": null,
-    "desc": "Liv Morgan & The Judgment Day defeats Chelsea Green & IYO SKY & Tiffany Stratton",
+    "desc": "Liv Morgan & Raquel Rodriguez & Roxanne Perez defeats Chelsea Green & IYO SKY & Tiffany Stratton",
     "teams": [
      {
       "n": [
        "Liv Morgan",
-       "The Judgment Day"
+       "Raquel Rodriguez",
+       "Roxanne Perez"
       ],
       "w": true,
       "c": false,
@@ -4560,7 +4561,8 @@
       "c": false,
       "tn": ""
      }
-    ]
+    ],
+    "fin_src": "Pinfall"
    },
    {
     "type": "Six-Man Tag Team Match",
