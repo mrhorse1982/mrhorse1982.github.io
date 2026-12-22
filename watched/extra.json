@@ -1,0 +1,6610 @@
+[
+ {
+  "id": "x-smackdown-2026-07-17",
+  "date": "2026-07-17",
+  "show": "SmackDown",
+  "title": "SmackDown #1404",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Finn Bálor defeats Talla Tonga",
+    "teams": [
+     {
+      "n": [
+       "Finn Bálor"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Talla Tonga"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "SummerSlam Ladder Match Qualifier",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Tiffany Stratton defeats Jacy Jayne",
+    "teams": [
+     {
+      "n": [
+       "Tiffany Stratton"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Jacy Jayne"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Jade Cargill defeats Nia Jax by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Jade Cargill"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Nia Jax"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Erik & Ivar defeats Axiom & Nathan Frazer",
+    "teams": [
+     {
+      "n": [
+       "Erik",
+       "Ivar"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Axiom",
+       "Nathan Frazer"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": true,
+    "dur": null,
+    "desc": "Cody Rhodes vs. Gunther ends in a No Contest",
+    "teams": [
+     {
+      "n": [
+       "Cody Rhodes"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Gunther"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-07-20",
+  "date": "2026-07-20",
+  "show": "Raw",
+  "title": "Raw #1730",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Bron Breakker & Austin Theory defeats Je'Von Evans & Dragon Lee",
+    "teams": [
+     {
+      "n": [
+       "Bron Breakker",
+       "Austin Theory"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Je'Von Evans",
+       "Dragon Lee"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Oba Femi defeats JD McDonagh",
+    "teams": [
+     {
+      "n": [
+       "Oba Femi"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "JD McDonagh"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Penta & Chad Gable defeats Rusev & Ethan Page",
+    "teams": [
+     {
+      "n": [
+       "Penta",
+       "Chad Gable"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rusev",
+       "Ethan Page"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Non-Title Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Joe Hendry defeats Dominik Mysterio",
+    "teams": [
+     {
+      "n": [
+       "Joe Hendry"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dominik Mysterio"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Jacob Fatu defeats LA Knight",
+    "teams": [
+     {
+      "n": [
+       "Jacob Fatu"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "LA Knight"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-07-24",
+  "date": "2026-07-24",
+  "show": "SmackDown",
+  "title": "SmackDown #1405",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Brie Bella defeats Lainey Reid",
+    "teams": [
+     {
+      "n": [
+       "Brie Bella"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Lainey Reid"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Ladder Match Qualifier",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Chelsea Green defeats Kiana James",
+    "teams": [
+     {
+      "n": [
+       "Chelsea Green"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Kiana James"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Ladder Match Qualifier",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Charlotte Flair defeats Nia Jax by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Charlotte Flair"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Nia Jax"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "Fatal 4-Way Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Finn Bálor defeats Damian Priest, Trick Williams, Royce Keys",
+    "teams": [
+     {
+      "n": [
+       "Finn Bálor"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Damian Priest"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Trick Williams"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Royce Keys"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-07-27",
+  "date": "2026-07-27",
+  "show": "Raw",
+  "title": "Raw #1731",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Bron Breakker & Austin Theory defeats Otis & Akira Tozawa",
+    "teams": [
+     {
+      "n": [
+       "Bron Breakker",
+       "Austin Theory"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Otis",
+       "Akira Tozawa"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Je'Von Evans defeats Rusev",
+    "teams": [
+     {
+      "n": [
+       "Je'Von Evans"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rusev"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Ethan Page defeats Rey Mysterio",
+    "teams": [
+     {
+      "n": [
+       "Ethan Page"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rey Mysterio"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Women's Intercontinental Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Raquel Rodriguez defeats Sol Ruca",
+    "teams": [
+     {
+      "n": [
+       "Raquel Rodriguez"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Sol Ruca"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-07-31",
+  "date": "2026-07-31",
+  "show": "SmackDown",
+  "title": "SmackDown #1406",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Michin & B-Fab defeats Tiffany Stratton & Chelsea Green",
+    "teams": [
+     {
+      "n": [
+       "Michin",
+       "B-Fab"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Tiffany Stratton",
+       "Chelsea Green"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Title for Title Match",
+    "title": "WWE Tag Team Championship",
+    "nc": true,
+    "dur": null,
+    "desc": "Damian Priest & R-Truth vs. Erik & Ivar ends in a No Contest",
+    "teams": [
+     {
+      "n": [
+       "Damian Priest",
+       "R-Truth"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Erik",
+       "Ivar"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "AAA Cruiserweight Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Rey Fénix defeats JD McDonagh",
+    "teams": [
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "JD McDonagh"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Lash Legend defeats Giulia",
+    "teams": [
+     {
+      "n": [
+       "Lash Legend"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Giulia"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-ple-2026-08-01",
+  "date": "2026-08-01",
+  "show": "WWE PLE",
+  "title": "SummerSlam",
+  "city": "Minneapolis, Minnesota",
+  "venue": "U.S. Bank Stadium",
+  "matches": [
+   {
+    "type": "",
+    "title": "Women's World Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Liv Morgan defeats IYO SKY",
+    "teams": [
+     {
+      "n": [
+       "Liv Morgan"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "IYO SKY"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Six-Man Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "LA Knight & Solo Sikoa & Royce Keys defeats Jey Uso & Jimmy Uso & Jacob Fatu",
+    "teams": [
+     {
+      "n": [
+       "LA Knight",
+       "Solo Sikoa",
+       "Royce Keys"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Jey Uso",
+       "Jimmy Uso",
+       "Jacob Fatu"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Gunther defeats Nick Aldis",
+    "teams": [
+     {
+      "n": [
+       "Gunther"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Nick Aldis"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Six-Woman Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Jacy Jayne & Fallon Henley & Lainey Reid defeats Nikki Bella & Brie Bella & Paige",
+    "teams": [
+     {
+      "n": [
+       "Jacy Jayne",
+       "Fallon Henley",
+       "Lainey Reid"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Nikki Bella",
+       "Brie Bella",
+       "Paige"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "Undisputed WWE Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "CM Punk defeats Cody Rhodes",
+    "teams": [
+     {
+      "n": [
+       "CM Punk"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Cody Rhodes"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Hell in a Cell Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Oba Femi defeats Brock Lesnar",
+    "teams": [
+     {
+      "n": [
+       "Oba Femi"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Brock Lesnar"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-ple-2026-08-02",
+  "date": "2026-08-02",
+  "show": "WWE PLE",
+  "title": "SummerSlam",
+  "city": "Minneapolis, Minnesota",
+  "venue": "U.S. Bank Stadium",
+  "matches": [
+   {
+    "type": "Fatal 4-Way #1 Contender's Match (Undisputed WWE Championship)",
+    "title": "",
+    "nc": false,
+    "dur": 510,
+    "desc": "Kevin Owens defeats Sami Zayn, Gunther, Finn Bálor",
+    "teams": [
+     {
+      "n": [
+       "Kevin Owens"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Sami Zayn"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Gunther"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Finn Bálor"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE United States Championship",
+    "nc": false,
+    "dur": 550,
+    "desc": "Baron Corbin defeats Trick Williams",
+    "teams": [
+     {
+      "n": [
+       "Baron Corbin"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Trick Williams"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Five-Way Ladder Match",
+    "title": "Interim WWE Women's Championship",
+    "nc": false,
+    "dur": 783,
+    "desc": "Chelsea Green defeats Charlotte Flair, Jade Cargill, Tiffany Stratton, Lash Legend",
+    "teams": [
+     {
+      "n": [
+       "Chelsea Green"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Charlotte Flair"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Jade Cargill"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Tiffany Stratton"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Lash Legend"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Human Monies on a Pole Match",
+    "title": "",
+    "nc": false,
+    "dur": 409,
+    "desc": "Danhausen defeats Dominik Mysterio",
+    "teams": [
+     {
+      "n": [
+       "Danhausen"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dominik Mysterio"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Intercontinental Championship",
+    "nc": false,
+    "dur": 667,
+    "desc": "Chad Gable defeats Penta",
+    "teams": [
+     {
+      "n": [
+       "Chad Gable"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Penta"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "World Heavyweight Championship",
+    "nc": false,
+    "dur": 2014,
+    "desc": "Roman Reigns defeats Seth Rollins",
+    "teams": [
+     {
+      "n": [
+       "Roman Reigns"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Seth Rollins"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-08-03",
+  "date": "2026-08-03",
+  "show": "Raw",
+  "title": "Raw #1732",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Je'Von Evans defeats Ethan Page",
+    "teams": [
+     {
+      "n": [
+       "Je'Von Evans"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Ethan Page"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Sol Ruca defeats Roxanne Perez by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Sol Ruca"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Roxanne Perez"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Bron Breakker defeats Joe Hendry",
+    "teams": [
+     {
+      "n": [
+       "Bron Breakker"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Joe Hendry"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Chad Gable & Penta defeats Dominik Mysterio & JD McDonagh",
+    "teams": [
+     {
+      "n": [
+       "Chad Gable",
+       "Penta"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dominik Mysterio",
+       "JD McDonagh"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Street Fight",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Jacob Fatu defeats Royce Keys",
+    "teams": [
+     {
+      "n": [
+       "Jacob Fatu"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Royce Keys"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-08-07",
+  "date": "2026-08-07",
+  "show": "SmackDown",
+  "title": "SmackDown #1407",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "WWE United States Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Baron Corbin defeats Trick Williams",
+    "teams": [
+     {
+      "n": [
+       "Baron Corbin"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Trick Williams"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Women's Tag Team Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Fallon Henley & Lainey Reid defeats Chelsea Green & Tiffany Stratton",
+    "teams": [
+     {
+      "n": [
+       "Fallon Henley",
+       "Lainey Reid"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Chelsea Green",
+       "Tiffany Stratton"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Charlotte Flair defeats Jade Cargill",
+    "teams": [
+     {
+      "n": [
+       "Charlotte Flair"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Jade Cargill"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-08-10",
+  "date": "2026-08-10",
+  "show": "Raw",
+  "title": "Raw #1733",
+  "city": "Norfolk, Virginia",
+  "venue": "",
+  "matches": [
+   {
+    "type": "#1 Contender's Tournament Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Penta defeats Laredo Kid",
+    "teams": [
+     {
+      "n": [
+       "Penta"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Laredo Kid"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Austin Theory defeats Akira Tozawa",
+    "teams": [
+     {
+      "n": [
+       "Austin Theory"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Akira Tozawa"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Dragon Lee defeats Dominik Mysterio",
+    "teams": [
+     {
+      "n": [
+       "Dragon Lee"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dominik Mysterio"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Sol Ruca & IYO SKY defeats Raquel Rodriguez & Roxanne Perez",
+    "teams": [
+     {
+      "n": [
+       "Sol Ruca",
+       "IYO SKY"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Raquel Rodriguez",
+       "Roxanne Perez"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Jey Uso defeats Solo Sikoa",
+    "teams": [
+     {
+      "n": [
+       "Jey Uso"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Solo Sikoa"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-08-14",
+  "date": "2026-08-14",
+  "show": "SmackDown",
+  "title": "SmackDown #1408",
+  "city": "Boston, Massachusetts",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Gunther defeats Matt Cardona",
+    "teams": [
+     {
+      "n": [
+       "Gunther"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Matt Cardona"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE United States Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Baron Corbin defeats Carmelo Hayes",
+    "teams": [
+     {
+      "n": [
+       "Baron Corbin"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Carmelo Hayes"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Triple Threat Tag Team Match",
+    "title": "WWE Tag Team Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Tama Tonga & Talla Tonga defeats Damian Priest & R-Truth, Ivar & Erik",
+    "teams": [
+     {
+      "n": [
+       "Tama Tonga",
+       "Talla Tonga"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Damian Priest",
+       "R-Truth"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Ivar",
+       "Erik"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Women's United States Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Jacy Jayne defeats Tiffany Stratton",
+    "teams": [
+     {
+      "n": [
+       "Jacy Jayne"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Tiffany Stratton"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-08-17",
+  "date": "2026-08-17",
+  "show": "Raw",
+  "title": "Raw #1734",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Je'Von Evans defeats JD McDonagh",
+    "teams": [
+     {
+      "n": [
+       "Je'Von Evans"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "JD McDonagh"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "#1 Contender's Tournament Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Rey Fénix defeats El Fiscal",
+    "teams": [
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "El Fiscal"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Sol Ruca defeats Lyra Valkyria",
+    "teams": [
+     {
+      "n": [
+       "Sol Ruca"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Lyra Valkyria"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "#1 Contender's Tournament Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Dragon Lee defeats El Hijo de Dr. Wagner Jr.",
+    "teams": [
+     {
+      "n": [
+       "Dragon Lee"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "El Hijo de Dr. Wagner Jr."
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Intercontinental Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Chad Gable defeats Rey Mysterio",
+    "teams": [
+     {
+      "n": [
+       "Chad Gable"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rey Mysterio"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-08-21",
+  "date": "2026-08-21",
+  "show": "SmackDown",
+  "title": "SmackDown #1409",
+  "city": "Toronto, Ontario",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "WWE Tag Team Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Tama Tonga & Talla Tonga defeats Damian Priest & R-Truth",
+    "teams": [
+     {
+      "n": [
+       "Tama Tonga",
+       "Talla Tonga"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Damian Priest",
+       "R-Truth"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Lash Legend defeats Tiffany Stratton",
+    "teams": [
+     {
+      "n": [
+       "Lash Legend"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Tiffany Stratton"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "Undisputed WWE Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "CM Punk defeats Kevin Owens",
+    "teams": [
+     {
+      "n": [
+       "CM Punk"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Kevin Owens"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-08-24",
+  "date": "2026-08-24",
+  "show": "Raw",
+  "title": "Raw #1735",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Stephanie Vaquer defeats Roxanne Perez",
+    "teams": [
+     {
+      "n": [
+       "Stephanie Vaquer"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Roxanne Perez"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "#1 Contender's Tournament Semi-final",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Rey Fénix defeats Dragon Lee",
+    "teams": [
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dragon Lee"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Big Cass defeats Je'Von Evans",
+    "teams": [
+     {
+      "n": [
+       "Big Cass"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Je'Von Evans"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "#1 Contender's Tournament Semi-final",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Penta defeats La Parka",
+    "teams": [
+     {
+      "n": [
+       "Penta"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "La Parka"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-08-28",
+  "date": "2026-08-28",
+  "show": "SmackDown",
+  "title": "SmackDown #1410",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Nia Jax & Lash Legend defeats Tiffany Stratton & Chelsea Green",
+    "teams": [
+     {
+      "n": [
+       "Nia Jax",
+       "Lash Legend"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Tiffany Stratton",
+       "Chelsea Green"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Women's United States Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Jacy Jayne defeats Paige",
+    "teams": [
+     {
+      "n": [
+       "Jacy Jayne"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Paige"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Tatum Paxley defeats Michin",
+    "teams": [
+     {
+      "n": [
+       "Tatum Paxley"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Michin"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Triple Threat Match",
+    "title": "",
+    "nc": true,
+    "dur": null,
+    "desc": "Kevin Owens vs. Gunther vs. Finn Bálor ends in a No Contest",
+    "teams": [
+     {
+      "n": [
+       "Kevin Owens"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Gunther"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Finn Bálor"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-08-31",
+  "date": "2026-08-31",
+  "show": "Raw",
+  "title": "Raw #1736",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "WWE Women's Intercontinental Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Raquel Rodriguez defeats Sol Ruca",
+    "teams": [
+     {
+      "n": [
+       "Raquel Rodriguez"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Sol Ruca"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "#1 Contender's Match (Intercontinental)",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Dragon Lee defeats Ethan Page",
+    "teams": [
+     {
+      "n": [
+       "Dragon Lee"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Ethan Page"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Je'Von Evans defeats Dominik Mysterio by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Je'Von Evans"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dominik Mysterio"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Dominik Mysterio & JD McDonagh defeats Je'Von Evans & Joe Hendry",
+    "teams": [
+     {
+      "n": [
+       "Dominik Mysterio",
+       "JD McDonagh"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Je'Von Evans",
+       "Joe Hendry"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "#1 Contender's Tournament Final",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Penta defeats Rey Fénix",
+    "teams": [
+     {
+      "n": [
+       "Penta"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-09-04",
+  "date": "2026-09-04",
+  "show": "SmackDown",
+  "title": "SmackDown #1411",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Charlotte Flair & Tatum Paxley defeats Fallon Henley & Lainey Reid",
+    "teams": [
+     {
+      "n": [
+       "Charlotte Flair",
+       "Tatum Paxley"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Fallon Henley",
+       "Lainey Reid"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Nia Jax defeats Tiffany Stratton",
+    "teams": [
+     {
+      "n": [
+       "Nia Jax"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Tiffany Stratton"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Shinsuke Nakamura & Kyoki defeats The Miz & Kit Wilson",
+    "teams": [
+     {
+      "n": [
+       "Shinsuke Nakamura",
+       "Kyoki"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "The Miz",
+       "Kit Wilson"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "Undisputed WWE Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "CM Punk defeats Johnny Gargano",
+    "teams": [
+     {
+      "n": [
+       "CM Punk"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Johnny Gargano"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-09-07",
+  "date": "2026-09-07",
+  "show": "Raw",
+  "title": "Raw #1737",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Otis defeats Austin Theory by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Otis"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Austin Theory"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "Money in the Bank Qualifying Triple Threat Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Bron Breakker defeats Rey Mysterio, Ethan Page",
+    "teams": [
+     {
+      "n": [
+       "Bron Breakker"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rey Mysterio"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Ethan Page"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Money in the Bank Qualifying Triple Threat Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Sol Ruca defeats Lyra Valkyria, Maxxine Dupri",
+    "teams": [
+     {
+      "n": [
+       "Sol Ruca"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Lyra Valkyria"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Maxxine Dupri"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Joe Hendry defeats JD McDonagh",
+    "teams": [
+     {
+      "n": [
+       "Joe Hendry"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "JD McDonagh"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "Women's World Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Liv Morgan defeats Stephanie Vaquer",
+    "teams": [
+     {
+      "n": [
+       "Liv Morgan"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Stephanie Vaquer"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-09-11",
+  "date": "2026-09-11",
+  "show": "SmackDown",
+  "title": "SmackDown #1412",
+  "city": "Mexico City, Mexico",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "AAA Cruiserweight Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Rey Fénix defeats Ricky Saints",
+    "teams": [
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Ricky Saints"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Nikki Bella defeats Paige",
+    "teams": [
+     {
+      "n": [
+       "Nikki Bella"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Paige"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Women's Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Chelsea Green defeats Nia Jax",
+    "teams": [
+     {
+      "n": [
+       "Chelsea Green"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Nia Jax"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "AAA World Tag Team Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Erik & Ivar defeats Damian Priest & R-Truth",
+    "teams": [
+     {
+      "n": [
+       "Erik",
+       "Ivar"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Damian Priest",
+       "R-Truth"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "Undisputed WWE Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Sami Zayn defeats CM Punk",
+    "teams": [
+     {
+      "n": [
+       "Sami Zayn"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "CM Punk"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-09-14",
+  "date": "2026-09-14",
+  "show": "Raw",
+  "title": "Raw #1738",
+  "city": "Mexico City, Mexico",
+  "venue": "",
+  "matches": [
+   {
+    "type": "Mixed Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "El Grande Americano & Stephanie Vaquer defeats Dominik Mysterio & Liv Morgan by disqualification",
+    "teams": [
+     {
+      "n": [
+       "El Grande Americano",
+       "Stephanie Vaquer"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dominik Mysterio",
+       "Liv Morgan"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "Money in the Bank Qualifying Triple Threat Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Je'Von Evans defeats Austin Theory, Big Cass",
+    "teams": [
+     {
+      "n": [
+       "Je'Von Evans"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Austin Theory"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Big Cass"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Intercontinental Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Chad Gable defeats Dragon Lee",
+    "teams": [
+     {
+      "n": [
+       "Chad Gable"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dragon Lee"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Money in the Bank Qualifying Triple Threat Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Lola Vice defeats Raquel Rodriguez, Kelani Jordan",
+    "teams": [
+     {
+      "n": [
+       "Lola Vice"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Raquel Rodriguez"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Kelani Jordan"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "World Heavyweight Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Roman Reigns defeats Penta",
+    "teams": [
+     {
+      "n": [
+       "Roman Reigns"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Penta"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-09-18",
+  "date": "2026-09-18",
+  "show": "SmackDown",
+  "title": "SmackDown #1413",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "Money in the Bank Qualifying Triple Threat Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Trick Williams defeats Randy Orton, Rey Fénix",
+    "teams": [
+     {
+      "n": [
+       "Trick Williams"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Randy Orton"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Shinsuke Nakamura & Kyoki defeats Tama Tonga & Talla Tonga by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Shinsuke Nakamura",
+       "Kyoki"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Tama Tonga",
+       "Talla Tonga"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "Money in the Bank Qualifying Triple Threat Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Jacy Jayne defeats Jade Cargill, Alexa Bliss",
+    "teams": [
+     {
+      "n": [
+       "Jacy Jayne"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Jade Cargill"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Alexa Bliss"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "Undisputed WWE Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Sami Zayn defeats Kevin Owens",
+    "teams": [
+     {
+      "n": [
+       "Sami Zayn"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Kevin Owens"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-09-21",
+  "date": "2026-09-21",
+  "show": "Raw",
+  "title": "Raw #1739",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "Money in the Bank Qualifying Triple Threat Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Roxanne Perez defeats IYO SKY, La Catalina",
+    "teams": [
+     {
+      "n": [
+       "Roxanne Perez"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "IYO SKY"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "La Catalina"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Je'Von Evans defeats Bron Breakker by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Je'Von Evans"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Bron Breakker"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Lyra Valkyria defeats Bayley",
+    "teams": [
+     {
+      "n": [
+       "Lyra Valkyria"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Bayley"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Money in the Bank Qualifying Triple Threat Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Penta defeats Dragon Lee, Dominik Mysterio",
+    "teams": [
+     {
+      "n": [
+       "Penta"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dragon Lee"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dominik Mysterio"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-09-25",
+  "date": "2026-09-25",
+  "show": "SmackDown",
+  "title": "SmackDown #1414",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "Steel Cage Match",
+    "title": "WWE United States Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Trick Williams defeats Baron Corbin",
+    "teams": [
+     {
+      "n": [
+       "Trick Williams"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Baron Corbin"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Money in the Bank Qualifying Triple Threat Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Lash Legend defeats Charlotte Flair, Giulia",
+    "teams": [
+     {
+      "n": [
+       "Lash Legend"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Charlotte Flair"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Giulia"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Six-Woman Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Jacy Jayne & Fallon Henley & Lainey Reid defeats Tiffany Stratton & Chelsea Green & Paige",
+    "teams": [
+     {
+      "n": [
+       "Jacy Jayne",
+       "Fallon Henley",
+       "Lainey Reid"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Tiffany Stratton",
+       "Chelsea Green",
+       "Paige"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Money in the Bank Qualifying Triple Threat Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "CM Punk defeats Gunther, Finn Bálor",
+    "teams": [
+     {
+      "n": [
+       "CM Punk"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Gunther"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Finn Bálor"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-09-28",
+  "date": "2026-09-28",
+  "show": "Raw",
+  "title": "Raw #1740",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Lola Vice defeats Roxanne Perez",
+    "teams": [
+     {
+      "n": [
+       "Lola Vice"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Roxanne Perez"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Dragon Lee defeats Big Cass",
+    "teams": [
+     {
+      "n": [
+       "Dragon Lee"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Big Cass"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "IYO SKY defeats Lyra Valkyria",
+    "teams": [
+     {
+      "n": [
+       "IYO SKY"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Lyra Valkyria"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Penta & Je'Von Evans defeats Dominik Mysterio & JD McDonagh",
+    "teams": [
+     {
+      "n": [
+       "Penta",
+       "Je'Von Evans"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dominik Mysterio",
+       "JD McDonagh"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-10-02",
+  "date": "2026-10-02",
+  "show": "SmackDown",
+  "title": "SmackDown #1415",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "Triple Threat Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Tiffany Stratton defeats Tatum Paxley, Candice LeRae",
+    "teams": [
+     {
+      "n": [
+       "Tiffany Stratton"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Tatum Paxley"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Candice LeRae"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Six-Man Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Ricky Saints & Erik & Ivar defeats Rey Fénix & Axiom & Nathan Frazer",
+    "teams": [
+     {
+      "n": [
+       "Ricky Saints",
+       "Erik",
+       "Ivar"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rey Fénix",
+       "Axiom",
+       "Nathan Frazer"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Blake Monroe defeats Giulia",
+    "teams": [
+     {
+      "n": [
+       "Blake Monroe"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Giulia"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Triple Threat Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Kevin Owens defeats Johnny Gargano, Cody Rhodes",
+    "teams": [
+     {
+      "n": [
+       "Kevin Owens"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Johnny Gargano"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Cody Rhodes"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-10-05",
+  "date": "2026-10-05",
+  "show": "Raw",
+  "title": "Raw #1741",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Je'Von Evans & Penta defeats Bron Breakker & Austin Theory",
+    "teams": [
+     {
+      "n": [
+       "Je'Von Evans",
+       "Penta"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Bron Breakker",
+       "Austin Theory"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Roxanne Perez & Raquel Rodriguez defeats Sol Ruca & Lola Vice",
+    "teams": [
+     {
+      "n": [
+       "Roxanne Perez",
+       "Raquel Rodriguez"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Sol Ruca",
+       "Lola Vice"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Rey Fénix defeats Ethan Page",
+    "teams": [
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Ethan Page"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Dominik Mysterio & JD McDonagh defeats Rey Mysterio & Dragon Lee",
+    "teams": [
+     {
+      "n": [
+       "Dominik Mysterio",
+       "JD McDonagh"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rey Mysterio",
+       "Dragon Lee"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "#1 Contender's Match",
+    "title": "",
+    "nc": true,
+    "dur": null,
+    "desc": "Becky Lynch vs. Liv Morgan ends in a No Contest",
+    "teams": [
+     {
+      "n": [
+       "Becky Lynch"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Liv Morgan"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-10-09",
+  "date": "2026-10-09",
+  "show": "SmackDown",
+  "title": "SmackDown #1416",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "Six-Woman Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Lash Legend & Tiffany Stratton & Jacy Jayne defeats Roxanne Perez & Sol Ruca & Lola Vice",
+    "teams": [
+     {
+      "n": [
+       "Lash Legend",
+       "Tiffany Stratton",
+       "Jacy Jayne"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Roxanne Perez",
+       "Sol Ruca",
+       "Lola Vice"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Tag Team Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Tama Tonga & Talla Tonga defeats Erik & Ivar",
+    "teams": [
+     {
+      "n": [
+       "Tama Tonga",
+       "Talla Tonga"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Erik",
+       "Ivar"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Women's Tag Team Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Alexa Bliss & Tatum Paxley defeats Fallon Henley & Lainey Reid",
+    "teams": [
+     {
+      "n": [
+       "Alexa Bliss",
+       "Tatum Paxley"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Fallon Henley",
+       "Lainey Reid"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-ple-2026-10-10",
+  "date": "2026-10-10",
+  "show": "WWE PLE",
+  "title": "Money in the Bank",
+  "city": "New Orleans, Louisiana",
+  "venue": "Smoothie King Center",
+  "matches": [
+   {
+    "type": "",
+    "title": "World Heavyweight Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Roman Reigns defeats LA Knight",
+    "teams": [
+     {
+      "n": [
+       "Roman Reigns"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "LA Knight"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Women's Money in the Bank Ladder Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Tiffany Stratton defeats Jacy Jayne, Lash Legend, Roxanne Perez, Sol Ruca, Lola Vice",
+    "teams": [
+     {
+      "n": [
+       "Tiffany Stratton"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Jacy Jayne"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Lash Legend"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Roxanne Perez"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Sol Ruca"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Lola Vice"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Oba Femi defeats Bronson Reed",
+    "teams": [
+     {
+      "n": [
+       "Oba Femi"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Bronson Reed"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Triple Threat Match",
+    "title": "Women's World Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Liv Morgan defeats Stephanie Vaquer, Becky Lynch",
+    "teams": [
+     {
+      "n": [
+       "Liv Morgan"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Stephanie Vaquer"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Becky Lynch"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Men's Money in the Bank Ladder Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Penta defeats CM Punk, Kevin Owens, Trick Williams, Je'Von Evans, Bron Breakker",
+    "teams": [
+     {
+      "n": [
+       "Penta"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "CM Punk"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Kevin Owens"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Trick Williams"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Je'Von Evans"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Bron Breakker"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-10-12",
+  "date": "2026-10-12",
+  "show": "Raw",
+  "title": "Raw #1742",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Rey Mysterio defeats Big Cass",
+    "teams": [
+     {
+      "n": [
+       "Rey Mysterio"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Big Cass"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Roxanne Perez defeats Chelsea Green",
+    "teams": [
+     {
+      "n": [
+       "Roxanne Perez"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Chelsea Green"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Intercontinental Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Chad Gable defeats Rey Fénix",
+    "teams": [
+     {
+      "n": [
+       "Chad Gable"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-10-16",
+  "date": "2026-10-16",
+  "show": "SmackDown",
+  "title": "SmackDown #1417",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "Non-Title Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Trick Williams defeats Johnny Gargano",
+    "teams": [
+     {
+      "n": [
+       "Trick Williams"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Johnny Gargano"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Paige defeats Nikki Bella",
+    "teams": [
+     {
+      "n": [
+       "Paige"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Nikki Bella"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Damian Priest defeats R-Truth",
+    "teams": [
+     {
+      "n": [
+       "Damian Priest"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "R-Truth"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Rey Fénix defeats Ricky Saints by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Ricky Saints"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Cody Rhodes defeats Baron Corbin by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Cody Rhodes"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Baron Corbin"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-10-19",
+  "date": "2026-10-19",
+  "show": "Raw",
+  "title": "Raw #1743",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Penta defeats Bron Breakker",
+    "teams": [
+     {
+      "n": [
+       "Penta"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Bron Breakker"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Chelsea Green & IYO SKY defeats Raquel Rodriguez & Roxanne Perez",
+    "teams": [
+     {
+      "n": [
+       "Chelsea Green",
+       "IYO SKY"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Raquel Rodriguez",
+       "Roxanne Perez"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "JD McDonagh defeats Joe Hendry",
+    "teams": [
+     {
+      "n": [
+       "JD McDonagh"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Joe Hendry"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Lola Vice defeats Lyra Valkyria",
+    "teams": [
+     {
+      "n": [
+       "Lola Vice"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Lyra Valkyria"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Triple Threat Match",
+    "title": "WWE Intercontinental Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Chad Gable defeats Rey Mysterio, Dragon Lee",
+    "teams": [
+     {
+      "n": [
+       "Chad Gable"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rey Mysterio"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dragon Lee"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-10-23",
+  "date": "2026-10-23",
+  "show": "SmackDown",
+  "title": "SmackDown #1418",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "WWE Women's Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Chelsea Green defeats Roxanne Perez",
+    "teams": [
+     {
+      "n": [
+       "Chelsea Green"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Roxanne Perez"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Street Fight",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Blake Monroe defeats Giulia",
+    "teams": [
+     {
+      "n": [
+       "Blake Monroe"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Giulia"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Women's Tag Team Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Michin & B-Fab defeats Alexa Bliss & Tatum Paxley",
+    "teams": [
+     {
+      "n": [
+       "Michin",
+       "B-Fab"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Alexa Bliss",
+       "Tatum Paxley"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Trick Williams & Rey Fénix defeats Sami Zayn & Johnny Gargano by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Trick Williams",
+       "Rey Fénix"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Sami Zayn",
+       "Johnny Gargano"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "Six-Man Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Penta & Trick Williams & Rey Fénix defeats Sami Zayn & Johnny Gargano & Ricky Saints",
+    "teams": [
+     {
+      "n": [
+       "Penta",
+       "Trick Williams",
+       "Rey Fénix"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Sami Zayn",
+       "Johnny Gargano",
+       "Ricky Saints"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-10-26",
+  "date": "2026-10-26",
+  "show": "Raw",
+  "title": "Raw #1744",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "Undisputed WWE Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Sami Zayn defeats Je'Von Evans",
+    "teams": [
+     {
+      "n": [
+       "Sami Zayn"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Je'Von Evans"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "No Disqualification Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Bayley defeats Lyra Valkyria",
+    "teams": [
+     {
+      "n": [
+       "Bayley"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Lyra Valkyria"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "IYO SKY defeats Raquel Rodriguez",
+    "teams": [
+     {
+      "n": [
+       "IYO SKY"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Raquel Rodriguez"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Ethan Page & Big Cass defeats Chad Gable & Dragon Lee",
+    "teams": [
+     {
+      "n": [
+       "Ethan Page",
+       "Big Cass"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Chad Gable",
+       "Dragon Lee"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "Women's World Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Becky Lynch defeats Liv Morgan by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Becky Lynch"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Liv Morgan"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-10-30",
+  "date": "2026-10-30",
+  "show": "SmackDown",
+  "title": "SmackDown #1419",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "WWE Women's Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Chelsea Green defeats Nikki Bella",
+    "teams": [
+     {
+      "n": [
+       "Chelsea Green"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Nikki Bella"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "AAA Cruiserweight Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Rey Fénix defeats Ricky Saints",
+    "teams": [
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Ricky Saints"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Jade Cargill defeats Tatum Paxley",
+    "teams": [
+     {
+      "n": [
+       "Jade Cargill"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Tatum Paxley"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "No Disqualification Match",
+    "title": "Undisputed WWE Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Sami Zayn defeats Trick Williams",
+    "teams": [
+     {
+      "n": [
+       "Sami Zayn"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Trick Williams"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-11-02",
+  "date": "2026-11-02",
+  "show": "Raw",
+  "title": "Raw #1745",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "WWE Intercontinental Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Ethan Page defeats Chad Gable",
+    "teams": [
+     {
+      "n": [
+       "Ethan Page"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Chad Gable"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Six-Woman Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "The Judgment Day defeats Chelsea Green & IYO SKY & Tiffany Stratton",
+    "teams": [
+     {
+      "n": [
+       "The Judgment Day"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Chelsea Green",
+       "IYO SKY",
+       "Tiffany Stratton"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Six-Man Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Bron Breakker & Bronson Reed & Austin Theory defeats Penta & Je'Von Evans & Dragon Lee",
+    "teams": [
+     {
+      "n": [
+       "Bron Breakker",
+       "Bronson Reed",
+       "Austin Theory"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Penta",
+       "Je'Von Evans",
+       "Dragon Lee"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": true,
+    "dur": null,
+    "desc": "Royce Keys vs. Solo Sikoa ends in a No Contest",
+    "teams": [
+     {
+      "n": [
+       "Royce Keys"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Solo Sikoa"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-11-06",
+  "date": "2026-11-06",
+  "show": "SmackDown",
+  "title": "SmackDown #1420",
+  "city": "Brooklyn, New York",
+  "venue": "Barclays Center",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Shinsuke Nakamura defeats Tama Tonga",
+    "teams": [
+     {
+      "n": [
+       "Shinsuke Nakamura"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Tama Tonga"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Damian Priest defeats Nathan Frazer",
+    "teams": [
+     {
+      "n": [
+       "Damian Priest"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Nathan Frazer"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "No Holds Barred Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Kevin Owens defeats CM Punk",
+    "teams": [
+     {
+      "n": [
+       "Kevin Owens"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "CM Punk"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-ple-2026-11-07",
+  "date": "2026-11-07",
+  "show": "WWE PLE",
+  "title": "Crown Jewel",
+  "city": "Riyadh, Saudi Arabia",
+  "venue": "ANB Arena",
+  "matches": [
+   {
+    "type": "Last Man Standing Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Cody Rhodes defeats Randy Orton",
+    "teams": [
+     {
+      "n": [
+       "Cody Rhodes"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Randy Orton"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "World Tag Team Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Penta & Je'Von Evans defeats Bron Breakker & Austin Theory",
+    "teams": [
+     {
+      "n": [
+       "Penta",
+       "Je'Von Evans"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Bron Breakker",
+       "Austin Theory"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Champion vs. Champion Match",
+    "title": "WWE Women's Crown Jewel Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Chelsea Green defeats Liv Morgan",
+    "teams": [
+     {
+      "n": [
+       "Chelsea Green"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Liv Morgan"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Money in the Bank Cash-in",
+    "title": "WWE Women's Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Tiffany Stratton defeats Chelsea Green",
+    "teams": [
+     {
+      "n": [
+       "Tiffany Stratton"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Chelsea Green"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Champion vs. Champion Match",
+    "title": "WWE Crown Jewel Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Roman Reigns defeats Sami Zayn",
+    "teams": [
+     {
+      "n": [
+       "Roman Reigns"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Sami Zayn"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-11-09",
+  "date": "2026-11-09",
+  "show": "Raw",
+  "title": "Raw #1746",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Oba Femi defeats Bron Breakker by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Oba Femi"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Bron Breakker"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "Triple Threat Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Rey Fénix defeats Chad Gable, Big Cass",
+    "teams": [
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Chad Gable"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Big Cass"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Bayley defeats Michin",
+    "teams": [
+     {
+      "n": [
+       "Bayley"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Michin"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "IYO SKY & Becky Lynch defeats Roxanne Perez & Raquel Rodriguez",
+    "teams": [
+     {
+      "n": [
+       "IYO SKY",
+       "Becky Lynch"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Roxanne Perez",
+       "Raquel Rodriguez"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-11-13",
+  "date": "2026-11-13",
+  "show": "SmackDown",
+  "title": "SmackDown #1421",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "WWE Tag Team Championship",
+    "nc": true,
+    "dur": null,
+    "desc": "Tama Tonga & Talla Tonga vs. Shinsuke Nakamura & Kyoki ends in a No Contest",
+    "teams": [
+     {
+      "n": [
+       "Tama Tonga",
+       "Talla Tonga"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Shinsuke Nakamura",
+       "Kyoki"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Damian Priest defeats Axiom",
+    "teams": [
+     {
+      "n": [
+       "Damian Priest"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Axiom"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Non-Title Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Charlotte Flair defeats Jacy Jayne",
+    "teams": [
+     {
+      "n": [
+       "Charlotte Flair"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Jacy Jayne"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Gunther defeats Finn Bálor",
+    "teams": [
+     {
+      "n": [
+       "Gunther"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Finn Bálor"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-11-16",
+  "date": "2026-11-16",
+  "show": "Raw",
+  "title": "Raw #1747",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "LA Knight defeats The Miz",
+    "teams": [
+     {
+      "n": [
+       "LA Knight"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "The Miz"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Stephanie Vaquer defeats Jacy Jayne by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Stephanie Vaquer"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Jacy Jayne"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "",
+    "title": "WWE Women's Intercontinental Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "IYO SKY defeats Raquel Rodriguez",
+    "teams": [
+     {
+      "n": [
+       "IYO SKY"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Raquel Rodriguez"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Cruz Montana & Carmelo Hayes defeats Jey Uso & Jimmy Uso",
+    "teams": [
+     {
+      "n": [
+       "Cruz Montana",
+       "Carmelo Hayes"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Jey Uso",
+       "Jimmy Uso"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-11-20",
+  "date": "2026-11-20",
+  "show": "SmackDown",
+  "title": "SmackDown #1422",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "WarGames Advantage Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Jade Cargill defeats Charlotte Flair",
+    "teams": [
+     {
+      "n": [
+       "Jade Cargill"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Charlotte Flair"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Erik & Ivar defeats Kyoki & Shinsuke Nakamura",
+    "teams": [
+     {
+      "n": [
+       "Erik",
+       "Ivar"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Kyoki",
+       "Shinsuke Nakamura"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Trick Williams defeats Damian Priest by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Trick Williams"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Damian Priest"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Rey Fénix defeats Kit Wilson",
+    "teams": [
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Kit Wilson"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Kevin Owens defeats Gunther",
+    "teams": [
+     {
+      "n": [
+       "Kevin Owens"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Gunther"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-11-23",
+  "date": "2026-11-23",
+  "show": "Raw",
+  "title": "Raw #1748",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "WWE Intercontinental Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Ethan Page defeats Rey Fénix",
+    "teams": [
+     {
+      "n": [
+       "Ethan Page"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Rey Mysterio & El Grande Americano defeats Dominik Mysterio & JD McDonagh",
+    "teams": [
+     {
+      "n": [
+       "Rey Mysterio",
+       "El Grande Americano"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dominik Mysterio",
+       "JD McDonagh"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Sol Ruca defeats Lyra Valkyria",
+    "teams": [
+     {
+      "n": [
+       "Sol Ruca"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Lyra Valkyria"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Stephanie Vaquer & Bayley defeats Fallon Henley & Lainey Reid",
+    "teams": [
+     {
+      "n": [
+       "Stephanie Vaquer",
+       "Bayley"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Fallon Henley",
+       "Lainey Reid"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-11-27",
+  "date": "2026-11-27",
+  "show": "SmackDown",
+  "title": "SmackDown #1423",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "WWE Women's Tag Team Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Alexa Bliss & Tatum Paxley defeats Michin & B-Fab",
+    "teams": [
+     {
+      "n": [
+       "Alexa Bliss",
+       "Tatum Paxley"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Michin",
+       "B-Fab"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Chelsea Green defeats Blake Monroe",
+    "teams": [
+     {
+      "n": [
+       "Chelsea Green"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Blake Monroe"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Sami Zayn & Gunther defeats Kevin Owens & Finn Bálor",
+    "teams": [
+     {
+      "n": [
+       "Sami Zayn",
+       "Gunther"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Kevin Owens",
+       "Finn Bálor"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-ple-2026-11-28",
+  "date": "2026-11-28",
+  "show": "WWE PLE",
+  "title": "Survivor Series: WarGames",
+  "city": "Houston, Texas",
+  "venue": "Daikin Park",
+  "matches": [
+   {
+    "type": "Women's WarGames Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Charlotte Flair & Alexa Bliss & Tatum Paxley & Bayley & Stephanie Vaquer defeats Jade Cargill & Michin & Jacy Jayne & Fallon Henley & Lainey Reid",
+    "teams": [
+     {
+      "n": [
+       "Charlotte Flair",
+       "Alexa Bliss",
+       "Tatum Paxley",
+       "Bayley",
+       "Stephanie Vaquer"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Jade Cargill",
+       "Michin",
+       "Jacy Jayne",
+       "Fallon Henley",
+       "Lainey Reid"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Traditional 5-on-5 Survivor Series Elimination Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Rey Mysterio & Penta & El Grande Americano & Rey Fénix & Dragon Lee defeats Cody Rhodes & CM Punk & Je'Von Evans & LA Knight & Seth Rollins",
+    "teams": [
+     {
+      "n": [
+       "Rey Mysterio",
+       "Penta",
+       "El Grande Americano",
+       "Rey Fénix",
+       "Dragon Lee"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Cody Rhodes",
+       "CM Punk",
+       "Je'Von Evans",
+       "LA Knight",
+       "Seth Rollins"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "Women's World Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Liv Morgan defeats Becky Lynch",
+    "teams": [
+     {
+      "n": [
+       "Liv Morgan"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Becky Lynch"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Men's WarGames Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Roman Reigns & Jey Uso & Jimmy Uso & Solo Sikoa & Jacob Fatu defeats Royce Keys & Lucien Price & Bronco Nima & Carmelo Hayes & Cruz Montana",
+    "teams": [
+     {
+      "n": [
+       "Roman Reigns",
+       "Jey Uso",
+       "Jimmy Uso",
+       "Solo Sikoa",
+       "Jacob Fatu"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Royce Keys",
+       "Lucien Price",
+       "Bronco Nima",
+       "Carmelo Hayes",
+       "Cruz Montana"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-11-30",
+  "date": "2026-11-30",
+  "show": "Raw",
+  "title": "Raw #1749",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "World Tag Team Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Penta & Je'Von Evans defeats Rayo Americano & Bravo Americano",
+    "teams": [
+     {
+      "n": [
+       "Penta",
+       "Je'Von Evans"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rayo Americano",
+       "Bravo Americano"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Chad Gable defeats Big Cass",
+    "teams": [
+     {
+      "n": [
+       "Chad Gable"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Big Cass"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Bronco Nima & Lucien Price defeats Otis & Akira Tozawa",
+    "teams": [
+     {
+      "n": [
+       "Bronco Nima",
+       "Lucien Price"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Otis",
+       "Akira Tozawa"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Women's Intercontinental Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "IYO SKY defeats Sol Ruca",
+    "teams": [
+     {
+      "n": [
+       "IYO SKY"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Sol Ruca"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "LA Knight & Seth Rollins defeats Dominik Mysterio & JD McDonagh",
+    "teams": [
+     {
+      "n": [
+       "LA Knight",
+       "Seth Rollins"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dominik Mysterio",
+       "JD McDonagh"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-12-04",
+  "date": "2026-12-04",
+  "show": "SmackDown",
+  "title": "SmackDown #1424",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Chelsea Green & Paige defeats Tiffany Stratton & Blake Monroe",
+    "teams": [
+     {
+      "n": [
+       "Chelsea Green",
+       "Paige"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Tiffany Stratton",
+       "Blake Monroe"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Women's United States Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Jacy Jayne defeats Tatum Paxley",
+    "teams": [
+     {
+      "n": [
+       "Jacy Jayne"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Tatum Paxley"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Rey Fénix defeats Damian Priest by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Rey Fénix"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Damian Priest"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Cody Rhodes & Penta defeats Sami Zayn & Johnny Gargano",
+    "teams": [
+     {
+      "n": [
+       "Cody Rhodes",
+       "Penta"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Sami Zayn",
+       "Johnny Gargano"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-12-07",
+  "date": "2026-12-07",
+  "show": "Raw",
+  "title": "Raw #1750",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Stephanie Vaquer & Bayley defeats Roxanne Perez & Raquel Rodriguez",
+    "teams": [
+     {
+      "n": [
+       "Stephanie Vaquer",
+       "Bayley"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Roxanne Perez",
+       "Raquel Rodriguez"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Lyra Valkyria defeats Sol Ruca",
+    "teams": [
+     {
+      "n": [
+       "Lyra Valkyria"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Sol Ruca"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Dominik Mysterio defeats LA Knight",
+    "teams": [
+     {
+      "n": [
+       "Dominik Mysterio"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "LA Knight"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "10-Man Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Royce Keys & Cruz Montana & Carmelo Hayes & Lucien Price & Bronco Nima defeats Rey Mysterio & Penta & Rey Fénix & El Grande Americano & Je'Von Evans",
+    "teams": [
+     {
+      "n": [
+       "Royce Keys",
+       "Cruz Montana",
+       "Carmelo Hayes",
+       "Lucien Price",
+       "Bronco Nima"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rey Mysterio",
+       "Penta",
+       "Rey Fénix",
+       "El Grande Americano",
+       "Je'Von Evans"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-12-11",
+  "date": "2026-12-11",
+  "show": "SmackDown",
+  "title": "SmackDown #1425",
+  "city": "Perth, Western Australia",
+  "venue": "RAC Arena",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Montez Ford & Angelo Dawkins defeats The Miz & Kit Wilson",
+    "teams": [
+     {
+      "n": [
+       "Montez Ford",
+       "Angelo Dawkins"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "The Miz",
+       "Kit Wilson"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Paige defeats Blake Monroe",
+    "teams": [
+     {
+      "n": [
+       "Paige"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Blake Monroe"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Cody Rhodes defeats Baron Corbin",
+    "teams": [
+     {
+      "n": [
+       "Cody Rhodes"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Baron Corbin"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-ple-2026-12-12",
+  "date": "2026-12-12",
+  "show": "WWE PLE",
+  "title": "Wrestlepalooza",
+  "city": "Perth, Western Australia",
+  "venue": "RAC Arena",
+  "matches": [
+   {
+    "type": "",
+    "title": "Undisputed WWE Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Sami Zayn defeats Kevin Owens",
+    "teams": [
+     {
+      "n": [
+       "Sami Zayn"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Kevin Owens"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Intercontinental Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Chad Gable defeats Ethan Page",
+    "teams": [
+     {
+      "n": [
+       "Chad Gable"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Ethan Page"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Demon Rules Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Finn Bálor defeats Gunther",
+    "teams": [
+     {
+      "n": [
+       "Finn Bálor"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Gunther"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Women's Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Tiffany Stratton defeats Chelsea Green",
+    "teams": [
+     {
+      "n": [
+       "Tiffany Stratton"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Chelsea Green"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Carmelo Hayes & Cruz Montana defeats Seth Rollins & CM Punk",
+    "teams": [
+     {
+      "n": [
+       "Carmelo Hayes",
+       "Cruz Montana"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Seth Rollins",
+       "CM Punk"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-12-14",
+  "date": "2026-12-14",
+  "show": "Raw",
+  "title": "Raw #1751",
+  "city": "Perth, Western Australia",
+  "venue": "RAC Arena",
+  "matches": [
+   {
+    "type": "#1 Contender's Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Bayley defeats Stephanie Vaquer",
+    "teams": [
+     {
+      "n": [
+       "Bayley"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Stephanie Vaquer"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Carmelo Hayes & Cruz Montana defeats Rayo Americano & Bravo Americano",
+    "teams": [
+     {
+      "n": [
+       "Carmelo Hayes",
+       "Cruz Montana"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Rayo Americano",
+       "Bravo Americano"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "LA Knight defeats JD McDonagh",
+    "teams": [
+     {
+      "n": [
+       "LA Knight"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "JD McDonagh"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Seth Rollins defeats Royce Keys by disqualification",
+    "teams": [
+     {
+      "n": [
+       "Seth Rollins"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Royce Keys"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "dq": true
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-12-18",
+  "date": "2026-12-18",
+  "show": "SmackDown",
+  "title": "SmackDown #1426",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Chelsea Green defeats Blake Monroe",
+    "teams": [
+     {
+      "n": [
+       "Chelsea Green"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Blake Monroe"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Gunther defeats Nathan Frazer",
+    "teams": [
+     {
+      "n": [
+       "Gunther"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Nathan Frazer"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE Women's Tag Team Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Charlotte Flair & Tatum Paxley defeats Nia Jax & Lash Legend",
+    "teams": [
+     {
+      "n": [
+       "Charlotte Flair",
+       "Tatum Paxley"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Nia Jax",
+       "Lash Legend"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "WWE United States Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Damian Priest defeats Trick Williams",
+    "teams": [
+     {
+      "n": [
+       "Damian Priest"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Trick Williams"
+      ],
+      "w": false,
+      "c": true,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-raw-2026-12-21",
+  "date": "2026-12-21",
+  "show": "Raw",
+  "title": "Raw #1752",
+  "city": "",
+  "venue": "",
+  "matches": [
+   {
+    "type": "Eight-Man Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Carmelo Hayes & Cruz Montana & Bronco Nima & Lucien Price defeats Penta & Je'Von Evans & Rayo Americano & Bravo Americano",
+    "teams": [
+     {
+      "n": [
+       "Carmelo Hayes",
+       "Cruz Montana",
+       "Bronco Nima",
+       "Lucien Price"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Penta",
+       "Je'Von Evans",
+       "Rayo Americano",
+       "Bravo Americano"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Becky Lynch defeats Roxanne Perez",
+    "teams": [
+     {
+      "n": [
+       "Becky Lynch"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Roxanne Perez"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Lola Vice defeats Lyra Valkyria",
+    "teams": [
+     {
+      "n": [
+       "Lola Vice"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Lyra Valkyria"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "World Heavyweight Championship",
+    "nc": false,
+    "dur": null,
+    "desc": "Royce Keys defeats Solo Sikoa",
+    "teams": [
+     {
+      "n": [
+       "Royce Keys"
+      ],
+      "w": true,
+      "c": true,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Solo Sikoa"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
+ }
+]

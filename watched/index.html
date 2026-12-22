@@ -113,7 +113,7 @@
   </section>
   <section id="t-titles"><div id="tlist"></div></section>
 
-  <footer>WWE results: <a href="https://github.com/warner-wvez/wrestling-dashboard" style="color:var(--muted)">wrestling-dashboard</a> (MIT licence) · mrhorse1982.github.io/watched</footer>
+  <footer>WWE results to July 2026: <a href="https://github.com/warner-wvez/wrestling-dashboard" style="color:var(--muted)">wrestling-dashboard</a> (MIT licence); later shows from WWE.com and results sites · mrhorse1982.github.io/watched</footer>
 </div>
 <div class="sheet-bg" id="sheetbg"><div class="sheet" id="sheet"></div></div>
 <div class="home-link" style="text-align:center;padding:28px 16px 40px;clear:both"><a href="/" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:#17161f;color:#ecebf0;border:1px solid #3a3746;text-decoration:none;font:600 15px/1.2 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;box-shadow:0 4px 14px #0003"><span aria-hidden="true">🏠</span> Back to Carl's Stats</a></div>
@@ -155,7 +155,7 @@ function init(data){
       const res = m.nc ? "D" : t.w ? "W" : "L";
       p.a.push({e, m, res}); p[res === "W" ? "w" : res === "L" ? "l" : "d"]++; p.shows[e.show] = (p.shows[e.show] || 0) + 1;
     }));
-    if (m.title && !m.nc) { const champ = m.teams.find(t => t.c), win = m.teams.find(t => t.w);
+    if (m.title && !m.nc && !m.dq) { const champ = m.teams.find(t => t.c), win = m.teams.find(t => t.w);
       if (win && !win.c && (champ || /vacant/i.test(m.desc))) CH.push({e, m, win, lose: champ}); }
   }));
   D.changes = CH;
@@ -174,9 +174,9 @@ function matchRow(m, i){
   if (!m.teams.length) res = esc(m.desc);
   else if (m.nc) res = `${m.teams.map(teamTxt).join(" vs ")} <span class="how">— no contest / no decision</span>`;
   else { const w = m.teams.filter(t => t.w), l = m.teams.filter(t => !t.w);
-    res = `<span class="w">${w.map(teamTxt).join(", ")}</span> <span class="how">def.</span> ${l.map(teamTxt).join(", ")}`; }
+    res = `<span class="w">${w.map(teamTxt).join(", ")}</span> <span class="how">def.${m.dq ? " (DQ)" : ""}</span> ${l.map(teamTxt).join(", ")}`; }
   const champIn = m.teams.find(t => t.c), win = m.teams.find(t => t.w);
-  const tag = m.title ? (m.nc ? "" : win && !win.c ? `<span class="tag new">NEW CHAMP</span>` : champIn ? `<span class="tag">RETAINED</span>` : "") : "";
+  const tag = m.title ? (m.nc ? "" : m.dq && champIn && champIn !== win ? `<span class="tag">RETAINED (DQ)</span>` : win && !win.c ? `<span class="tag new">NEW CHAMP</span>` : champIn ? `<span class="tag">RETAINED</span>` : "") : "";
   const st = [m.title, m.type && !/^singles match$/i.test(m.type) ? m.type : ""].filter(Boolean).join(" · ");
   const dur = m.dur ? ` · ${Math.floor(m.dur/60)}:${String(m.dur%60).padStart(2,"0")}` : "";
   return `<div class="m"><div class="n">${i+1}</div><div>${st || tag ? `<div class="st${m.title ? " t" : ""}">${esc(st)}${tag}<span style="text-transform:none;font-weight:500">${dur}</span></div>` : dur ? `<div class="st">${dur.slice(3)}</div>` : ""}<div>${res}</div></div></div>`;
