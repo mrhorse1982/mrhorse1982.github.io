@@ -1,0 +1,390 @@
+# AEW Dynamite 2020, from thesmackdownhotel.com. Same line format as import_results.py.
+
+== 2020-01-01 | Dynamite #13: Homecoming Edition
+M | Cody | Darby Allin | def | - | - | -
+M | Riho | Nyla Rose ; Dr. Britt Baker D.M.D. ; Hikaru Shida | def | Fatal 4-Way Match | AEW Women's World Championship | RETAIN
+M | Jon Moxley | Trent | def | - | - | -
+M | Sammy Guevara | Dustin Rhodes | def | - | - | -
+M | Kenny Omega & Matt Jackson & Nick Jackson | PAC & Pentagón Jr. & Rey Fénix | def | - | - | -
+
+== 2020-01-08 | Dynamite #14: Anniversary Edition
+M | Kenny Omega & Adam Page | Isiah Kassidy & Marq Quen | def | - | - | -
+M | Riho | Kris Statlander | def | - | AEW Women's World Championship | RETAIN
+M | Sammy Guevara | Christopher Daniels | def | - | - | -
+M | Cody & Dustin Rhodes | Pentagón Jr. & Rey Fénix | def | - | - | -
+M | Luchasaurus & Jungle Boy & Marko Stunt | Chuck Taylor & Trent & Orange Cassidy | def | - | - | -
+
+== 2020-01-15 | Dynamite #15: Bash at the Beach
+M | Kenny Omega & Adam Page | Matt Jackson & Nick Jackson ; Santana & Ortiz ; Chuck Taylor & Trent | def | #1 Contenders (AEW World Tag Team Championship) Fatal 4-Way Match | - | -
+M | Kris Statlander & Hikaru Shida | Brandi Rhodes & Mel | def | - | - | -
+M | Jon Moxley | Sammy Guevara | def | - | - | -
+M | MJF & The Butcher & The Blade | Diamond Dallas Page & Dustin Rhodes & QT Marshall | def | - | - | -
+M | PAC | Darby Allin | def | - | - | -
+
+== 2020-01-22 | Dynamite #16
+M | Kenny Omega & Adam Page | Frankie Kazarian & Scorpio Sky | def | - | AEW World Tag Team Championship | CHANGE
+M | Dr. Britt Baker D.M.D. | Priscilla Kelly | def | - | - | -
+M | Chris Jericho & Santana & Ortiz | Luchasaurus & Jungle Boy & Marko Stunt | def | - | - | -
+M | MJF | Joey Janela | def | - | - | -
+M | Jon Moxley | PAC | def | #1 Contenders (AEW World Championship) | - | -
+
+== 2020-01-29 | Dynamite #17
+M | Matt Jackson & Nick Jackson | The Butcher & The Blade | def | - | - | -
+M | Nyla Rose | Big Swole | def | - | - | -
+M | Cody | Kip Sabian | def | - | - | -
+M | Frankie Kazarian & Scorpio Sky | Jack Evans & Angélico | def | - | - | -
+M | Chris Jericho & Santana & Ortiz | Darby Allin & Isiah Kassidy & Marq Quen | def | - | - | -
+
+== 2020-02-05 | Dynamite #18
+M | Jon Moxley | Ortiz | def | - | - | -
+M | Frankie Kazarian & Scorpio Sky | Chuck Taylor & Trent | def | - | - | -
+M | Yuka Sakazaki | Dr. Britt Baker D.M.D. | def | - | - | -
+M | Pentagón Jr. & Rey Fénix & The Butcher & The Blade | Kenny Omega & Adam Page & Matt Jackson & Nick Jackson | def | - | - | -
+M | Kip Sabian | Joey Janela | def | - | - | -
+
+== 2020-02-12 | Dynamite #19
+M | Kenny Omega & Adam Page | Frankie Kazarian & Scorpio Sky | def | - | AEW World Tag Team Championship | RETAIN
+M | Dustin Rhodes | Sammy Guevara | def | - | - | -
+M | Nyla Rose | Riho | def | - | AEW Women's World Championship | CHANGE
+M | MJF | Jungle Boy | def | - | - | -
+M | Jon Moxley | Santana | def | - | - | -
+
+== 2020-02-19 | Dynamite #20
+M | Matt Jackson & Nick Jackson | Santana & Ortiz ; Chuck Taylor & Trent ; The Butcher & The Blade ; Luchasaurus & Jungle Boy ; Jack Evans & Angélico ; Isiah Kassidy & Marq Quen | ELIM | #1 Contenders (AEW World Tag Team Championship) 7-Way Battle Royal | - | -
+M | Kris Statlander | Shanna | def | - | - | -
+M | Jon Moxley | Jeff Cobb | def | - | - | -
+M | Kenny Omega & Adam Page | Pentagón Jr. & Rey Fénix | def | - | AEW World Tag Team Championship | RETAIN
+M | Cody | Wardlow | def | Steel Cage Match | - | -
+
+== 2020-02-26 | Dynamite #21
+M | Kenny Omega | PAC | def | 30-Minute Iron Man Match | - | -
+M | Luchasaurus & Jungle Boy & Marko Stunt | Sammy Guevara & Santana & Ortiz | def | - | - | -
+M | Chuck Taylor & Trent | The Butcher & The Blade | def | - | - | -
+M | Hikaru Shida | Big Swole ; Shanna ; Yuka Sakazaki | def | Fatal 4-Way Match | - | -
+
+== 2020-03-04 | Dynamite #22
+M | Christopher Daniels & Frankie Kazarian & Scorpio Sky & Colt Cabana | Evil Uno & Stu Grayson & Alex Reynolds & John Silver | def | - | - | -
+M | Big Swole | Leva Bates | def | - | - | -
+M | PAC | Chuck Taylor | def | - | - | -
+M | Jake Hager | QT Marshall | def | - | - | -
+M | Chris Jericho & Sammy Guevara | Darby Allin | def | 2-on-1 Handicap Match | - | -
+
+== 2020-03-11 | Dynamite #23
+M | Cody | Ortiz | def | - | - | -
+M | Nyla Rose & Bea Priestley | Kris Statlander & Hikaru Shida | def | - | - | -
+M | MJF & The Butcher & The Blade | Luchasaurus & Jungle Boy & Marko Stunt | def | - | - | -
+M | PAC & Pentagón Jr. & Rey Fénix | Joey Janela & Isiah Kassidy & Marq Quen | def | - | - | -
+M | Adam Page & Dustin Rhodes | Chris Jericho & Sammy Guevara | def | - | - | -
+
+== 2020-03-18 | Dynamite #24
+M | Pentagón Jr. & Rey Fénix | Chuck Taylor & Trent | def | - | - | -
+M | Hikaru Shida | Riho ; Kris Statlander ; Penelope Ford | def | Fatal 4-Way Match | - | -
+M | Luchasaurus & Jungle Boy | The Butcher & The Blade | def | - | - | -
+M | Jake Hager & Santana & Ortiz | Cody & Adam Page & Matt Jackson | def | - | - | -
+
+== 2020-03-25 | Dynamite #25
+M | Cody | Jimmy Havoc | def | - | - | -
+M | Darby Allin | Kip Sabian | def | - | - | -
+M | Jake Hager | Chico Adams | def | - | - | -
+M | Mr. Brodie Lee | QT Marshall | def | - | - | -
+M | Kenny Omega | Sammy Guevara | def | - | AAA Mega Championship | RETAIN
+
+== 2020-04-01 | Dynamite #26
+M | Kenny Omega | Trent | def | - | - | -
+M | Hikaru Shida | Anna Jay | def | - | - | -
+M | Lance Archer | Marko Stunt | def | - | - | -
+M | Dustin Rhodes & QT Marshall | Number 8 & Number 9 | def | - | - | -
+M | Sammy Guevara & Shawn Spears | Cody & Darby Allin | def | - | - | -
+
+== 2020-04-08 | Dynamite #27
+M | Lance Archer | Alan Angels | def | - | - | -
+M | Hikaru Shida | Dr. Britt Baker D.M.D. | def | - | - | -
+M | Chuck Taylor & Trent | Kenny Omega & Michael Nakazawa | def | - | - | -
+M | Mr. Brodie Lee | Lee Johnson | def | - | - | -
+M | Cody | Shawn Spears | def | AEW TNT Championship Tournament - Quarterfinal | - | -
+
+== 2020-04-15 | Dynamite #28
+M | Lance Archer | Colt Cabana | def | AEW TNT Championship Tournament - Quarterfinal | - | -
+M | Dr. Britt Baker D.M.D. | Cassandra Golden | def | - | - | -
+M | Sammy Guevara | Suge D | def | - | - | -
+M | Kip Sabian | Chuck Taylor | def | - | - | -
+M | Shawn Spears | Justin Law | def | - | - | -
+M | Jon Moxley | Jake Hager | def | No Holds Barred Match | AEW World Championship | RETAIN
+
+== 2020-04-22 | Dynamite #29
+M | Darby Allin | Sammy Guevara | def | AEW TNT Championship Tournament - Quarterfinal | - | -
+M | Kenny Omega | Alan Angels | def | - | - | -
+M | Orange Cassidy | Jimmy Havoc | def | - | - | -
+M | Wardlow | Lee Johnson | def | - | - | -
+M | Mr. Brodie Lee | Justin Law | def | - | - | -
+M | Dustin Rhodes | Kip Sabian | def | "If Dustin loses he retires" AEW TNT Championship Tournament - Quarterfinal | - | -
+
+== 2020-04-29 | Dynamite #30
+M | Cody | Darby Allin | def | AEW TNT Championship Tournament - Semifinal | - | -
+M | Wardlow | Musa | def | - | - | -
+M | Chuck Taylor & Trent | Jimmy Havoc & Kip Sabian | def | No DQ & No Count-out Match | - | -
+M | Shawn Spears | Baron Black | def | - | - | -
+M | Mr. Brodie Lee | Marko Stunt | def | - | - | -
+M | Lance Archer | Dustin Rhodes | def | AEW TNT Championship Tournament - Semifinal | - | -
+
+== 2020-05-06 | Dynamite #31
+M | Cody | Joey Janela | def | - | - | -
+M | Nyla Rose | Kenzie Paige | def | - | - | -
+M | Jon Moxley | Frankie Kazarian | def | - | - | -
+M | Lance Archer | QT Marshall | def | - | - | -
+M | Chris Jericho & Sammy Guevara | Kenny Omega & Matt Hardy | def | Street Fight | - | -
+
+== 2020-05-13 | Dynamite #32
+M | Chuck Taylor & Trent | Luchasaurus & Jungle Boy | def | - | - | -
+M | Hikaru Shida | Penelope Ford ; Kris Statlander ; Dr. Britt Baker D.M.D. | def | Fatal 4-Way Match | - | -
+M | Kenny Omega & Matt Hardy | Santana & Ortiz | def | - | - | -
+M | MJF | Lee Johnson | def | - | - | -
+M | Chris Jericho | Pineapple Pete | def | - | - | -
+M | Mr. Brodie Lee | Christopher Daniels | def | - | - | -
+
+== 2020-05-20 | Dynamite #33
+M | Jon Moxley | Preston Vance | def | - | - | -
+M | MJF | Marko Stunt | def | - | - | -
+M | Rey Fénix | Orange Cassidy | def | - | - | -
+M | Nyla Rose & Dr. Britt Baker D.M.D. | Hikaru Shida & Kris Statlander | def | - | - | -
+M | Matt Hardy | Sammy Guevara | def | - | - | -
+
+== 2020-05-27 | Dynamite #34
+M | Matt Hardy & Matt Jackson & Nick Jackson | Joey Janela & Isiah Kassidy & Marq Quen | def | - | - | -
+M | Brian Cage | Lee Johnson | def | - | - | -
+M | Hikaru Shida | Christi Jaynes | def | - | - | -
+M | Jimmy Havoc & Kip Sabian | Frankie Kazarian & Scorpio Sky | def | #1 Contenders (AEW World Tag Team Championship) | - | -
+M | Jungle Boy | MJF ; Christopher Daniels ; Orange Cassidy ; Luchasaurus ; Colt Cabana ; Billy Gunn ; Wardlow ; Peter Avalon ; Brandon Cutler ; Luther ; Marko Stunt ; Sonny Kiss | ELIM | #1 Contender (AEW TNT Championship) 13-Man Dynamite Battle Royal | - | -
+
+== 2020-06-03 | Dynamite #35
+M | Kenny Omega & Adam Page | Jimmy Havoc & Kip Sabian | def | - | AEW World Tag Team Championship | RETAIN
+M | Brian Cage | Shawn Dean | def | - | - | -
+M | Chris Jericho | Colt Cabana | def | - | - | -
+M | Nyla Rose | Big Swole | def | - | - | -
+M | Cody | Jungle Boy | def | - | AEW TNT Championship | RETAIN
+
+== 2020-06-10 | Dynamite #36
+M | Cash Wheeler & Dax Harwood | The Butcher & The Blade | def | - | - | -
+M | Nyla Rose & Penelope Ford | Hikaru Shida & Kris Statlander | def | - | - | -
+M | Chuck Taylor & Trent & Orange Cassidy | Jake Hager & Santana & Ortiz | def | - | - | -
+M | Sammy Guevara | Colt Cabana | def | - | - | -
+M | Cody | Marq Quen | def | Open Challenge | AEW TNT Championship | RETAIN
+
+== 2020-06-17 | Dynamite #37
+M | Kenny Omega & Adam Page | Dustin Rhodes & QT Marshall | def | - | AEW World Tag Team Championship | RETAIN
+M | Abadon | Anna Jay | def | - | - | -
+M | MJF | Billy | def | - | - | -
+M | Cody | Ricky Starks | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Matt Jackson & Nick Jackson | Kip Sabian & Jimmy Havoc | def | - | - | -
+M | Chuck Taylor & Trent | Chris Jericho & Sammy Guevara | def | #1 Contenders (AEW World Tag Team Championship) | - | -
+
+== 2020-06-24 | Dynamite #38
+M | Wardlow | Luchasaurus | def | Lumberjack Match | - | -
+M | Hikaru Shida | Red Velvet | def | - | - | -
+M | Mr. Brodie Lee & Colt Cabana | Joey Janela & Sonny Kiss | def | - | - | -
+M | Cash Wheeler & Dax Harwood | Christopher Daniels & Frankie Kazarian | def | - | - | -
+M | Brian Cage | Jon Cruz | def | - | - | -
+M | Matt Hardy | Santana | def | - | - | -
+
+== 2020-07-01 | Dynamite #39: Fyter Fest 2020 (Night 1)
+M | Luchasaurus & Jungle Boy | MJF & Wardlow | def | - | - | -
+M | Hikaru Shida | Penelope Ford | def | - | AEW Women's World Championship | RETAIN
+M | Cody | Jake Hager | def | - | AEW TNT Championship | RETAIN
+M | Isiah Kassidy & Marq Quen | Santana & Ortiz | def | - | - | -
+M | Kenny Omega & Adam Page | Chuck Taylor & Trent | def | - | AEW World Tag Team Championship | RETAIN
+
+== 2020-07-08 | Dynamite #40: Fyter Fest 2020 (Night 2)
+M | Kenny Omega & Adam Page | Isiah Kassidy & Marq Quen | def | - | AEW World Tag Team Championship | RETAIN
+M | Lance Archer | Joey Janela | def | - | - | -
+M | Pentagón Jr. & Rey Fénix & The Butcher & The Blade | Matt Jackson & Nick Jackson & Cash Wheeler & Dax Harwood | def | - | - | -
+M | Nyla Rose | Kenzie Paige & KiLynn King | def | 2-on-1 Handicap Match | - | -
+M | Colt Cabana & Mr. Brodie Lee & Stu Grayson | Christopher Daniels & Frankie Kazarian & Scorpio Sky | def | - | - | -
+M | Chris Jericho | Orange Cassidy | def | - | - | -
+
+== 2020-07-15 | Dynamite #41: Fight for the Fallen 2020
+M | Cody | Sonny Kiss | def | - | AEW TNT Championship | RETAIN
+M | Cash Wheeler & Dax Harwood | Pentagón Jr. & Rey Fénix | def | - | - | -
+M | Kenny Omega & Matt Jackson & Nick Jackson | Luchasaurus & Jungle Boy & Marko Stunt | def | - | - | -
+M | Brandi Rhodes & Allie | Kenzie Paige & MJ Jenkins | def | - | - | -
+M | Jon Moxley | Brian Cage | REF | - | AEW World Championship | RETAIN
+
+== 2020-07-22 | Dynamite #42
+M | Cody | Eddie Kingston | def | Open Challenge No DQ Match | AEW TNT Championship | RETAIN
+M | MJF | Griff Garrison | def | - | - | -
+M | Matt Jackson & Nick Jackson | The Butcher & The Blade | def | Falls Count Anywhere Match | - | -
+M | Diamanté | Ivelisse | def | - | - | -
+M | Adam Page | Alan Angels | def | - | - | -
+M | Chris Jericho & Jake Hager | Luchasaurus & Jungle Boy | def | - | - | -
+
+== 2020-07-29 | Dynamite #43
+M | Luchasaurus & Jungle Boy & Chuck Taylor & Trent & Orange Cassidy | Chris Jericho & Jake Hager & Sammy Guevara & Santana & Ortiz | def | - | - | -
+M | Cody | Warhorse | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Kenny Omega & Adam Page | Evil Uno & Stu Grayson | def | - | AEW World Tag Team Championship | RETAIN
+M | Hikaru Shida | Diamanté | def | - | - | -
+M | Jon Moxley & Darby Allin | Brian Cage & Ricky Starks | def | No DQ Tornado Match | - | -
+
+== 2020-08-05 | Dynamite #44
+M | Mr. Brodie Lee & Colt Cabana & Evil Uno & Stu Grayson & Alan Angels & Number 9 | Kenny Omega & Adam Page & Matt Jackson & Nick Jackson & Cash Wheeler & Dax Harwood | def | - | - | -
+M | Chuck Taylor & Trent | Santana & Ortiz | def | - | - | -
+M | Cody & Matt Cardona | John Silver & Alex Reynolds | def | - | - | -
+M | Jon Moxley | Darby Allin | def | - | AEW World Championship | RETAIN
+
+== 2020-08-12 | Dynamite #45: Tag Team Appreciation Night
+M | Matt Jackson & Nick Jackson | Evil Uno & Stu Grayson | def | - | - | -
+M | Cody | Scorpio Sky | def | - | AEW TNT Championship | RETAIN
+M | Kenny Omega & Adam Page | Luchasaurus & Jungle Boy | def | - | AEW World Tag Team Championship | RETAIN
+M | Hikaru Shida | Heather Monroe | def | - | - | -
+M | Orange Cassidy | Chris Jericho | def | "The Inner Circle and Best Friends are banned from ringside" $7,000 Obligation Match | - | -
+
+== 2020-08-22 | Dynamite #46: Saturday Night Dynamite
+M | Cash Wheeler & Dax Harwood | Marq Quen & Isiah Kassidy | def | - | - | -
+M | Luchasaurus & Jungle Boy & Dustin Rhodes & QT Marshall | Penta El Zero Miedo & Rey Fénix & The Butcher & The Blade | def | - | - | -
+M | Kenny Omega & Matt Jackson & Nick Jackson | Alex Reynolds & John Silver & Alan Angels | def | - | - | -
+M | Darby Allin | Will Hobbs | def | - | - | -
+M | Ivelisse & Diamanté | Brandi Rhodes & Allie | def | AEW Women's Tag Team Cup Tournament - Final | - | -
+M | Mr. Brodie Lee | Cody | def | - | AEW TNT Championship | CHANGE
+
+== 2020-08-27 | Dynamite #47: Thursday Night Dynamite
+M | Cash Wheeler & Dax Harwood | Dustin Rhodes & QT Marshall ; Matt Jackson & Nick Jackson ; Chuck Taylor & Trent | def | #1 Contenders (AEW World Tag Team Championship) 4-Way Gauntlet Match | - | -
+M | Lance Archer | Sean Maluta | def | - | - | -
+M | Penta El Zero Miedo & Rey Fénix & The Butcher & The Blade | Joey Janela & Sonny Kiss & Brian Pillman Jr. & Griff Garrison | def | - | - | -
+M | Big Swole | Dr. Britt Baker D.M.D. & Penelope Ford & Rebel | def | "If Swole wins she gets a match vs. Britt Baker" 3-on-1 Handicap Match | - | -
+M | Sammy Guevara | Matt Hardy | def | Tables Match | - | -
+
+== 2020-09-02 | Dynamite #48
+M | Santana & Ortiz | Chuck Taylor & Trent | def | - | - | -
+M | Nick Jackson & Matt Jackson & Luchasaurus & Jungle Boy | Christopher Daniels & Frankie Kazarian & Marq Quen & Isiah Kassidy | def | "Winner teams will face each other at All Out" | - | -
+M | Chris Jericho | Joey Janela | def | - | - | -
+M | Thunder Rosa | Serena Deeb | def | - | - | -
+M | Jon Moxley | Mark Sterling | def | - | - | -
+
+== 2020-09-09 | Dynamite #49
+M | Luchasaurus & Jungle Boy | Penta El Zero Miedo & Rey Fénix | def | - | - | -
+M | Orange Cassidy | Angélico | def | - | - | -
+M | Chris Jericho & Jake Hager | Joey Janela & Sonny Kiss | def | No DQ & No Count-out Match | - | -
+M | Nyla Rose | Tay Conti | def | - | - | -
+M | Mr. Brodie Lee | Dustin Rhodes | def | - | AEW TNT Championship | RETAIN
+
+== 2020-09-16 | Dynamite #50
+M | Cash Wheeler & Dax Harwood | Luchasaurus & Jungle Boy | def | - | - | -
+M | Adam Page | Frankie Kazarian | def | - | - | -
+M | MJF | Shawn Dean | def | - | - | -
+M | Chris Jericho & Jake Hager | Marq Quen & Isiah Kassidy | def | - | - | -
+M | Thunder Rosa | Ivelisse | def | - | - | -
+M | Chuck Taylor & Trent | Santana & Ortiz | def | Parking Lot Fight | - | -
+
+== 2020-09-22 | Late Night Dynamite
+M | Scorpio Sky | Ben Carter | def | - | - | -
+M | Anna Jay | Brandi Rhodes | REF | - | - | -
+M | Shawn Spears | Matt Sydal | def | - | - | -
+
+== 2020-09-23 | Dynamite #51
+M | Miro & Kip Sabian | Joey Janela & Sonny Kiss | def | - | - | -
+M | Adam Page | Evil Uno | def | - | - | -
+M | Mr. Brodie Lee | Orange Cassidy | def | - | AEW TNT Championship | RETAIN
+M | Hikaru Shida & Thunder Rosa | Ivelisse & Diamanté | def | - | - | -
+M | Jon Moxley | Eddie Kingston | REF | - | AEW World Championship | RETAIN
+
+== 2020-09-30 | Dynamite #52
+M | Darby Allin | Ricky Starks | def | - | - | -
+M | Cash Wheeler & Dax Harwood | Frankie Kazarian & Scorpio Sky | def | - | AEW World Tag Team Championship | RETAIN
+M | Chris Jericho | Isiah Kassidy | def | - | - | -
+M | Orange Cassidy | Preston Vance | def | - | - | -
+M | Dr. Britt Baker D.M.D. | Red Velvet | def | - | - | -
+M | Jon Moxley | The Butcher | def | - | AEW World Championship | RETAIN
+
+== 2020-10-07 | Dynamite #53: 30 Years of Jericho
+M | Brian Cage | Will Hobbs | def | - | FTW Championship | RETAIN
+M | Cash Wheeler & Dax Harwood | Jack Evans & Angélico | def | "Brush with Greatness" 20-Minute Time Limit Match | AEW World Tag Team Championship | RETAIN
+M | Cody | Mr. Brodie Lee | def | Dog Collar Match | AEW TNT Championship | CHANGE
+M | Big Swole | Serena Deeb | def | - | - | -
+M | Chris Jericho & Jake Hager | Luther & Serpentico | def | "30 Years in the Making" | - | -
+
+== 2020-10-14 | Dynamite #54: Anniversary Show
+M | Cash Wheeler & Dax Harwood | Chuck Taylor & Trent | def | - | AEW World Tag Team Championship | RETAIN
+M | Miro & Kip Sabian | Sean Maluta & Lee Johnson | def | - | - | -
+M | - | Cody ; Orange Cassidy | DRAW | Dog Collar Match | AEW TNT Championship | DQRETAIN
+M | Hikaru Shida | Big Swole | def | - | AEW Women's World Championship | RETAIN
+M | Jon Moxley | Lance Archer | def | No DQ Match | AEW World Championship | RETAIN
+
+== 2020-10-21 | Dynamite #55
+M | Wardlow | Jungle Boy | def | #1 Contender (AEW World Championship) Eliminator Tournament - Quarterfinal | - | -
+M | Kenny Omega | Sonny Kiss | def | #1 Contender (AEW World Championship) Eliminator Tournament - Quarterfinal | - | -
+M | Rey Fénix | Penta El Zero Miedo | PIN | #1 Contender (AEW World Championship) Eliminator Tournament - Quarterfinal | - | -
+M | Adam Page | Colt Cabana | def | #1 Contender (AEW World Championship) Eliminator Tournament - Quarterfinal | - | -
+M | Dr. Britt Baker D.M.D. | KiLynn King | def | - | - | -
+M | Matt Jackson & Nick Jackson | The Butcher & The Blade ; Alex Reynolds & John Silver ; Marq Quen & Isiah Kassidy | def | #1 Contenders (AEW World Tag Team Championship) 4-Way Match | - | -
+
+== 2020-10-28 | Dynamite #56
+M | Adam Page | Wardlow | def | #1 Contender (AEW World Championship) Eliminator Tournament - Semifinal | - | -
+M | Eddie Kingston | Matt Sydal | def | - | - | -
+M | Cody | Orange Cassidy | def | Lumberjack Match | AEW TNT Championship | RETAIN
+M | Serena Deeb | Leyla Hirsch | def | - | - | -
+M | Shawn Spears | VSK | def | - | - | -
+M | Kenny Omega | Penta El Zero Miedo | def | #1 Contender (AEW World Championship) Eliminator Tournament - Semifinal | - | -
+
+== 2020-11-04 | Dynamite #57
+M | MJF & Wardlow | Sammy Guevara & Ortiz | def | - | - | -
+M | Miro | Trent | def | - | - | -
+M | Nyla Rose | Red Velvet | def | - | - | -
+M | Cody & Billy Gunn & Austin Gunn | Colt Cabana & John Silver & Preston Vance | def | - | - | -
+
+== 2020-11-11 | Dynamite #58
+M | Brian Cage | Matt Sydal | def | - | - | -
+M | Dustin Rhodes & QT Marshall | The Butcher & The Blade | def | Bunkhouse Match | - | -
+M | Shawn Spears | Scorpio Sky | def | - | - | -
+M | Tay Conti | Red Velvet | def | - | - | -
+M | Penta El Zero Miedo | Rey Fénix | def | - | - | -
+
+== 2020-11-18 | Dynamite #59
+M | Matt Jackson & Nick Jackson | Darius Martin & Dante Martin | def | - | - | -
+M | Orange Cassidy | Kip Sabian | def | - | - | -
+M | PAC | The Blade | def | - | - | -
+M | Serena Deeb | Thunder Rosa | def | - | NWA World Women's Championship | RETAIN
+M | Brian Cage & Ricky Starks | Cody Rhodes & Darby Allin | def | - | - | -
+
+== 2020-11-25 | Dynamite #60
+M | Adam Page | John Silver | def | - | - | -
+M | Powerhouse Hobbs | Lee Johnson | def | - | - | -
+M | Jack Evans & Angélico | Darius Martin & Dante Martin | def | - | - | -
+M | Chris Jericho & Jake Hager | Christopher Daniels & Frankie Kazarian | def | - | - | -
+M | Hikaru Shida | Anna Jay | def | - | AEW Women's World Championship | RETAIN
+M | The Butcher & The Blade | PAC & Rey Fénix | def | - | - | -
+
+== 2020-12-02 | Dynamite #61: Winter is Coming
+M | MJF ; Orange Cassidy | Adam Page ; Sammy Guevara ; Matt Hardy ; Miro ; Kip Sabian ; Scorpio Sky ; Shawn Spears ; Jungle Boy ; Wardlow ; Joey Janela ; Matt Sydal ; Alex Reynolds ; John Silver ; Marq Quen ; Isiah Kassidy ; Luther ; Serpentico ; Lee Johnson | ELIM | "Winners face off next week for the Dynamite Diamond Ring" AEW Dynamite Diamond Ring 20-man Battle Royale | - | -
+M | Chris Jericho | Frankie Kazarian | def | - | - | -
+M | Dr. Britt Baker D.M.D. | Leyla Hirsch | def | - | - | -
+M | Darby Allin & Cody Rhodes | Ricky Starks & Powerhouse Hobbs | def | - | - | -
+M | Kenny Omega | Jon Moxley | def | - | AEW World Championship | CHANGE
+
+== 2020-12-09 | Dynamite #62
+M | Matt Jackson & Nick Jackson | Jack Evans & Angélico | def | - | AEW World Tag Team Championship | RETAIN
+M | Cash Wheeler & Dax Harwood | Brian Pillman Jr. & Griff Garrison | def | - | - | -
+M | Dustin Rhodes | Preston Vance | def | - | - | -
+M | Eddie Kingston & The Butcher & The Blade | Lance Archer & Penta El Zero Miedo & Rey Fénix | def | - | - | -
+M | Abadon | Tesha Price | def | - | - | -
+M | MJF | Orange Cassidy | def | "Winner gets the AEW Dynamite Diamond Ring" | - | -
+
+== 2020-12-16 | Dynamite #63
+M | Matt Hardy & Marq Quen & Isiah Kassidy | Adam Page & Alex Reynolds & John Silver | def | - | - | -
+M | Cody Rhodes | Angélico | def | - | - | -
+M | Chris Jericho & MJF & Sammy Guevara & Jake Hager & Santana & Ortiz | Chuck Taylor & Trent & Darius Martin & Dante Martin & Brian Pillman Jr. & Griff Garrison | def | - | - | -
+M | Anthony Bowens & Max Caster | Christopher Daniels & Frankie Kazarian | def | - | - | -
+M | Serena Deeb & Big Swole | Ivelisse & Diamanté | def | - | - | -
+M | Kenny Omega | Joey Janela | def | AEW World Championship Eliminator Match | - | -
+
+== 2020-12-23 | Dynamite #64: Holiday Bash
+M | Chris Jericho & MJF | Dante Martin & Darius Martin | def | - | - | -
+M | Luchasaurus & Jungle Boy & Marko Stunt | Colt Cabana & Alan Angels & Preston Vance | def | - | - | -
+M | PAC | The Butcher | def | - | - | -
+M | Dustin Rhodes | Evil Uno | def | - | - | -
+M | Hikaru Shida | Alex Gracia | def | - | - | -
+M | Matt Jackson & Nick Jackson | Anthony Bowens & Max Caster | def | - | AEW World Tag Team Championship | RETAIN
+
+== 2020-12-30 | Dynamite #65: Brodie Lee Celebration of Life
+M | Colt Cabana & Matt Jackson & Nick Jackson | Matt Hardy & Isiah Kassidy & Marq Quen | def | - | - | -
+M | Lance Archer & Evil Uno & Stu Grayson | Eddie Kingston & The Butcher & The Blade | def | - | - | -
+M | Adam Page & Alex Reynolds & John Silver | MJF & Santana & Ortiz | def | - | - | -
+M | Anna Jay & Tay Conti | Dr. Britt Baker D.M.D. & Penelope Ford | def | - | - | -
+M | Cody Rhodes & Orange Cassidy & Preston Vance | Brian Cage & Ricky Starks & Powerhouse Hobbs | def | "Brodie Lee Jr. Dream Match" | - | -

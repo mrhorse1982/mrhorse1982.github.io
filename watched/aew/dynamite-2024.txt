@@ -1,0 +1,372 @@
+# AEW Dynamite 2024, from thesmackdownhotel.com. Same line format as import_results.py.
+
+== 2024-01-03 | Dynamite #222
+M | Orange Cassidy | Dante Martin | def | - | AEW International Championship | RETAIN
+M | Mariah May | Queen Aminata | def | - | - | -
+M | Konosuke Takeshita | Darby Allin | def | - | - | -
+M | Trent Beretta | Brian Cage ; El Hijo del Vikingo ; Bryan Keith | def | #1 Contender (Continental Crown Championship) 4-Way Eliminator Match | - | -
+M | Swerve Strickland | Daniel Garcia | def | - | - | -
+
+== 2024-01-10 | Dynamite #223: Homecoming
+M | Adam Page | Claudio Castagnoli | def | - | - | -
+M | Adam Copeland & Orange Cassidy & Dustin Rhodes & Preston Vance | Lance Archer & Brian Cage & Bishop Kaun & Toa Liona | def | "Match in Honor of Mr. Brodie Lee" | - | -
+M | Sammy Guevara | Ricky Starks | def | - | - | -
+M | Thunder Rosa & Kris Statlander & Willow Nightingale & Anna Jay | Saraya & Ruby Soho & Julia Hart & Skye Blue | def | "Match in Honor of Mr. Brodie Lee" | - | -
+M | Roderick Strong | Bryan Keith | def | - | - | -
+M | Sting & Darby Allin | Konosuke Takeshita & Powerhouse Hobbs | def | Texas Tornado Match | - | -
+
+== 2024-01-17 | Dynamite #224
+M | Christian Cage | Dustin Rhodes | def | - | AEW TNT Championship | RETAIN
+M | Orange Cassidy & Trent Beretta | Penta El Zero Miedo & Komander | def | - | - | -
+M | Jay White & Austin Gunn & Colten Gunn | Brian Cage & Bishop Kaun & Toa Liona | def | Trios Match | ROH World Six-Man Tag Team Championship | CHANGE
+M | Deonna Purrazzo | Anna Jay | def | - | - | -
+M | Isiah Kassidy & Marq Quen | Dante Martin & Darius Martin | def | - | - | -
+M | Samoa Joe | HOOK | KO | - | AEW World Championship | RETAIN
+
+== 2024-01-24 | Dynamite #225
+M | Adam Page | Penta El Zero Miedo | def | - | - | -
+M | Wardlow | Trent Beretta | def | - | - | -
+M | Swerve Strickland | Jeff Hardy | def | - | - | -
+M | Thunder Rosa | Red Velvet | def | - | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn | Brian Cage & Bishop Kaun & Toa Liona | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Adam Copeland | Minoru Suzuki | def | - | - | -
+
+== 2024-01-31 | Dynamite #226
+M | Jon Moxley | Jeff Hardy | REF | - | - | -
+M | Adam Page | Toa Liona | def | "Swerve Strickland chose Page's opponent" "Dealer's Choice" Match | - | -
+M | Wardlow | Komander | def | - | - | -
+M | Chris Jericho | Kyle Fletcher | def | - | - | -
+M | Deonna Purrazzo | Taya Valkyrie | def | - | - | -
+M | Swerve Strickland | Rob Van Dam | def | "Adam Page chose Strickland's opponent and the stipulation" "Dealer's Choice" Hardcore Match | - | -
+
+== 2024-02-07 | Dynamite #227
+M | - | Swerve Strickland ; Adam Page | DRAW | #1 Contender (AEW World Championship) | - | -
+M | Toni Storm | Red Velvet | def | "If Velvet wins she gets a shot at AEW Women's World Championship" Eliminator Match | - | -
+M | Bryan Danielson & Jon Moxley & Claudio Castagnoli | Máscara Dorada & Volador Jr. & Hechicero | def | Trios Match | - | -
+M | Konosuke Takeshita | Chris Jericho | def | - | - | -
+M | Sting & Darby Allin | Ricky Starks & Big Bill | def | Tornado Match | AEW World Tag Team Championship | CHANGE
+
+== 2024-02-14 | Dynamite #228
+M | Jon Moxley | Dax Harwood | def | - | - | -
+M | Wardlow | Barrett Brown | def | - | - | -
+M | - | Adam Copeland ; Daniel Garcia | NC | #1 Contender (AEW TNT Championship) | - | -
+M | Matt Jackson & Nick Jackson | Dante Martin & Darius Martin | def | - | - | -
+M | Willow Nightingale | Skye Blue | def | - | - | -
+M | Orange Cassidy | Matt Taven | KO | Texas Death Match | - | -
+
+== 2024-02-21 | Dynamite #229
+M | - | Jon Moxley & Claudio Castagnoli ; Dax Harwood & Cash Wheeler | DRAW | - | - | -
+M | Orange Cassidy | Mike Bennett | def | - | - | -
+M | Toni Storm | Sydni Winnell | def | - | - | -
+M | Deonna Purrazzo | Madison Rayne | def | - | - | -
+M | Samoa Joe & Swerve Strickland & Brian Cage | Adam Page & HOOK & Rob Van Dam | def | Trios Match | - | -
+
+== 2024-02-28 | Dynamite #230
+M | Bryan Danielson & Jon Moxley & Claudio Castagnoli | Eddie Kingston & Dax Harwood & Cash Wheeler | REF | Trios Match | - | -
+M | Orange Cassidy | Nick Wayne | def | Open Challenge | AEW International Championship | RETAIN
+M | Skye Blue | Kris Statlander | def | - | - | -
+M | Chris Jericho | Atlantis Jr. | def | - | - | -
+
+== 2024-03-06 | Dynamite #231
+M | Samoa Joe & Swerve Strickland | Matt Taven & Mike Bennett | def | - | - | -
+M | HOOK | Brian Cage | REF | - | FTW Championship | RETAIN
+M | Killswitch | Matt Menard | def | - | - | -
+M | Riho | Kris Statlander | def | - | - | -
+M | Will Ospreay | Kyle Fletcher | def | - | - | -
+
+== 2024-03-13 | Dynamite #232: Big Business
+M | Samoa Joe | Wardlow | def | - | AEW World Championship | RETAIN
+M | Kazuchika Okada & Matt Jackson & Nick Jackson | Eddie Kingston & PAC & Penta El Zero Miedo | def | Trios Match | - | -
+M | Jay White | Darby Allin | def | - | - | -
+M | Chris Jericho & HOOK | Bishop Kaun & Toa Liona | def | - | - | -
+M | Willow Nightingale | Riho | def | - | - | -
+
+== 2024-03-20 | Dynamite #233
+M | Kazuchika Okada | Eddie Kingston | def | - | AEW Continental Championship | CHANGE
+M | HOOK | Chris Jericho | def | - | - | -
+M | Deonna Purrazzo & Thunder Rosa | Toni Storm & Mariah May | def | - | - | -
+M | Swerve Strickland | The Butcher | def | - | - | -
+M | Adam Copeland | Christian Cage | def | I Quit Match | AEW TNT Championship | CHANGE
+
+== 2024-03-27 | Dynamite #234
+M | Will Ospreay | Katsuyori Shibata | def | - | - | -
+M | Matt Jackson & Nick Jackson | Isiah Kassidy & Marq Quen | def | AEW World Tag Team Championship Tournament - West Bracket Quarterfinal | - | -
+M | Willow Nightingale | Kris Statlander ; Skye Blue ; Anna Jay | def | #1 Contender (AEW TBS Championship) 4-Way Match | - | -
+M | Orange Cassidy & Trent Beretta | Matt Taven & Mike Bennett | def | AEW World Tag Team Championship Tournament - West Bracket Quarterfinal | - | -
+M | Swerve Strickland | Konosuke Takeshita | def | - | - | -
+
+== 2024-04-03 | Dynamite #235
+M | Will Ospreay | Powerhouse Hobbs | def | - | - | -
+M | Bryan Danielson | Lance Archer | def | - | - | -
+M | Billy Gunn | Jay White | DQ | - | - | -
+M | Matt Jackson & Nick Jackson | Orange Cassidy & Trent Beretta | def | AEW World Tag Team Championship Tournament - West Bracket Semifinal | - | -
+M | Thunder Rosa | Mariah May | def | #1 Contender (AEW Women's World Championship) 4-Way Match | - | -
+
+== 2024-04-10 | Dynamite #236
+M | Adam Copeland | Penta El Zero Miedo | def | - | AEW TNT Championship | RETAIN
+M | Shane Taylor & Lee Moriarty & Anthony Ogogo | Chris Jericho & HOOK & Katsuyori Shibata | def | Trios Match | - | -
+M | Kazuchika Okada | Cristiano Argento | def | - | - | -
+M | Mariah May | Anna Jay | def | - | - | -
+M | Samoa Joe | Dustin Rhodes | def | "If Rhodes wins he gets a shot at AEW World Championship" Eliminator Match | - | -
+
+== 2024-04-17 | Dynamite #237
+M | Brody King & Julia Hart | Adam Copeland & Willow Nightingale | REF | - | - | -
+M | Kazuchika Okada & Matt Jackson & Nick Jackson | PAC & Penta El Zero Miedo & Daniel Garcia | def | Trios Match | - | -
+M | Deonna Purrazzo | Mariah May | def | - | - | -
+M | Orange Cassidy | Shane Taylor | def | - | - | -
+M | Will Ospreay | Claudio Castagnoli | def | - | - | -
+
+== 2024-04-24 | Dynamite #238
+M | Swerve Strickland | Kyle Fletcher | def | "If Fletcher wins he gets a shot at AEW World Championship" Eliminator Match | - | -
+M | Mina Shirakawa | Anna Jay | def | - | - | -
+M | Will Ospreay | Jay White ; Dante Martin ; Penta El Zero Miedo ; Kyle O'Reilly ; Lance Archer ; Komander ; Jay Lethal | def | #1 Contender (AEW International Championship) Casino Gauntlet Match | - | -
+M | Jon Moxley | Powerhouse Hobbs | REF | - | IWGP World Heavyweight Championship | RETAIN
+
+== 2024-05-01 | Dynamite #239
+M | Adam Copeland | Buddy Matthews | def | "Cope Open" Open Challenge | AEW TNT Championship | RETAIN
+M | Samoa Joe | Isiah Kassidy | def | - | - | -
+M | Chris Jericho | Katsuyori Shibata | def | FTW Rules Match | FTW Championship | RETAIN
+M | Claudio Castagnoli | Brian Cage | def | - | - | -
+M | Serena Deeb | Mariah May | REF | - | - | -
+
+== 2024-05-08 | Dynamite #240
+M | Orange Cassidy | Trent Beretta | def | - | - | -
+M | Mariah May | Harley Cameron | def | - | - | -
+M | Jay White | Rocky Romero | def | "If Romero wins he gets a shot at AEW World Trios Championship with Orange Cassidy & a partner of their choice" | - | -
+M | Chris Jericho & Big Bill | Mo Jabari & Harlon Abbott | def | - | - | -
+M | Adam Copeland | Brody King | def | "Cope Open" No DQ Match | AEW TNT Championship | RETAIN
+
+== 2024-05-15 | Dynamite #241
+M | Bryan Danielson & Jon Moxley | Kyle Fletcher & Jeff Cobb | def | - | - | -
+M | Matt Jackson & Nick Jackson | Christopher Daniels & Matt Sydal | def | "If Daniels & Sydal win they get a shot at AEW World Tag Team Championship" Eliminator Match | - | -
+M | HOOK | Sebastian Wolfe | def | - | - | -
+M | Swerve Strickland | Brian Cage | def | "If Cage wins he gets a shot at AEW World Championship" Eliminator Match | - | -
+M | Toni Storm | Harley Cameron | def | "Mariah May, Luther and Saraya are banned from ringside" "Grudge Match" | - | -
+M | Kazuchika Okada | Dax Harwood | def | - | AEW Continental Championship | RETAIN
+
+== 2024-05-22 | Dynamite #242
+M | Roderick Strong & Trent Beretta | Will Ospreay & Orange Cassidy | def | - | - | -
+M | HOOK & Katsuyori Shibata | Bryan Keith | def | #1 Contender (FTW Championship) 3-Way Eliminator Match | - | -
+M | Konosuke Takeshita | Matt Sydal | def | - | - | -
+M | Swerve Strickland | Nick Wayne | def | - | - | -
+M | Malakai Black | Kyle O'Reilly | def | - | - | -
+M | Toni Storm & Mariah May | Saraya & Harley Cameron | def | - | - | -
+M | Bryan Danielson | Satnam Singh | DQ | - | - | -
+
+== 2024-05-29 | Dynamite #243
+M | Swerve Strickland | Killswitch | def | "House of the Dragon Whose House Match" | - | -
+M | Jon Moxley | Rocky Romero | def | "If Romero wins he gets a shot at IWGP World Heavyweight Championship" Eliminator Match | - | -
+M | Mercedes Moné | Skye Blue | def | - | AEW TBS Championship | RETAIN
+M | Will Ospreay | Jay White ; PAC ; Místico ; Shota Umino ; Claudio Castagnoli ; Lio Rush ; Orange Cassidy ; Hechicero | def | #1 Contender (AEW World Championship) Casino Gauntlet Match | - | -
+
+== 2024-06-05 | Dynamite #244
+M | Rey Fénix | Orange Cassidy ; Kyle O'Reilly ; Jay Lethal | def | #1 Contender (AEW International Championship) 4-Way Match | - | -
+M | Mark Briscoe | Brian Cage | def | "Winner qualifies for vacant AEW TNT Championship Ladder Match at Forbidden Door" Eliminator Match | - | -
+M | Bryan Danielson & Jon Moxley & Claudio Castagnoli & Wheeler Yuta | Volador Jr. & Esfinge & Magnus & Rugido | def | "Grudge Match" | - | -
+M | Saraya | Mariah May | def | - | - | -
+M | Swerve Strickland | Roderick Strong | def | - | AEW World Championship | RETAIN
+
+== 2024-06-12 | Dynamite #245
+M | Jack Perry | Dustin Rhodes | def | "Winner qualifies for vacant AEW TNT Championship Ladder Match at Forbidden Door" Eliminator Match | - | -
+M | Rush | Deonn Rusman | def | - | - | -
+M | Roderick Strong & Konosuke Takeshita & Kyle Fletcher | Orange Cassidy & Kyle O'Reilly & Mark Briscoe | def | Trios Match | - | -
+M | Samoa Joe & HOOK | Tony Nese & Ariya Daivari | def | - | - | -
+M | Mercedes Moné | Zeuxis | def | - | AEW TBS Championship | RETAIN
+M | Daniel Garcia | Nick Comoroto | def | - | - | -
+M | Will Ospreay | Rey Fénix | def | - | AEW International Championship | RETAIN
+
+== 2024-06-19 | Dynamite #246
+M | MJF | Rush | def | - | - | -
+M | Orange Cassidy & Kyle O'Reilly & Mark Briscoe & Dante Martin | Zack Sabre Jr. & Roderick Strong & Konosuke Takeshita & Kyle Fletcher | def | "All Star Match" | - | -
+M | Max Caster & Anthony Bowens | Matt Jackson & Nick Jackson | def | "If The Acclaimed win they get a shot at AEW World Tag Team Championship" Eliminator Match | - | -
+M | Kris Statlander | Nyla Rose | def | Owen Hart Foundation Women's Tournament - Quarterfinal | - | -
+M | Daniel Garcia | Rhett Titus | def | - | - | -
+M | PAC | Claudio Castagnoli | def | Owen Hart Foundation Men's Tournament - Quarterfinal | - | -
+
+== 2024-06-26 | Dynamite #247
+M | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | Shingo Takagi & Hiromu Takahashi & Titán | DQ | Trios Match | - | -
+M | Jay White | Rey Fénix | def | Owen Hart Foundation Men's Tournament - Quarterfinal | - | -
+M | MJF | Rush | def | - | - | -
+M | Toni Storm & Mina Shirakawa & Mariah May | Saraya & Anna Jay & Harley Cameron | def | Trios Match | - | -
+M | Zack Sabre Jr. | Kyle O'Reilly | def | - | - | -
+M | Swerve Strickland & Will Ospreay | Bishop Kaun & Toa Liona | def | - | - | -
+
+== 2024-07-03 | Dynamite #248: Beach Break
+M | Bryan Danielson | PAC | def | Owen Hart Foundation Men's Tournament - Semifinal | - | -
+M | Willow Nightingale | Kris Statlander | def | Owen Hart Foundation Women's Tournament - Semifinal | - | -
+M | Samoa Joe & HOOK & Katsuyori Shibata | Brian Cage & Bishop Kaun & Toa Liona | def | Trios Match | - | -
+M | Adam Page | Jeff Jarrett | def | Owen Hart Foundation Men's Tournament - Quarterfinal | - | -
+M | Will Ospreay | Daniel Garcia | def | - | AEW International Championship | RETAIN
+
+== 2024-07-10 | Dynamite #249
+M | Bryan Danielson | Adam Page | def | Owen Hart Foundation Men's Tournament - Final | - | -
+M | Chris Jericho | Samoa Joe | REF | Stampede Street Fight | - | -
+M | PAC | Claudio Castagnoli ; Kyle Fletcher ; Tomohiro Ishii | def | #1 Contender (AEW International Championship) "Global Glory" 4-Way Match | - | -
+M | Mariah May | Willow Nightingale | def | Owen Hart Foundation Women's Tournament - Final | - | -
+
+== 2024-07-17 | Dynamite #250
+M | MJF | Will Ospreay | def | - | AEW International Championship | CHANGE
+M | Mercedes Moné | Nyla Rose | def | Open Challenge | AEW TBS Championship | RETAIN
+M | Swerve Strickland | Kazuchika Okada | DQ | "Champion vs. Champion" | - | -
+
+== 2024-07-24 | Dynamite #251: Blood & Guts
+M | Chris Jericho | Minoru Suzuki | def | "Big Bill & Bryan Keith are barred from ringside" FTW Rules Match | FTW Championship | RETAIN
+M | Dr. Britt Baker D.M.D. | Hikaru Shida | def | - | - | -
+M | PAC | Bear Boulder | def | - | - | -
+M | Mariah May | Kaitland Alexis | def | - | - | -
+M | Swerve Strickland & Mark Briscoe & Darby Allin & Max Caster & Anthony Bowens | Matt Jackson & Nick Jackson & Kazuchika Okada & Adam Page & Jack Perry | def | Blood & Guts Match | - | -
+
+== 2024-07-31 | Dynamite #252
+M | Will Ospreay | Lance Archer | def | - | - | -
+M | Kris Statlander | Willow Nightingale | def | "If Statlander wins she gets a shot at CMLL World Women's Championship" Eliminator Match | - | -
+M | Roderick Strong & Rush & The Beast Mortos | Mark Briscoe & Orange Cassidy & Tomohiro Ishii | def | Trios Match | - | -
+M | Kamille | Brittany Jade | def | - | - | -
+M | Darby Allin | Adam Page | def | - | - | -
+
+== 2024-08-07 | Dynamite #253
+M | MJF | Kyle Fletcher | def | "If Fletcher wins he gets a shot at AEW American Championship" Eliminator Match | - | -
+M | Mariah May | Viva Van | def | - | - | -
+M | Katsuyori Shibata | Bryan Keith | def | - | - | -
+M | Orange Cassidy & Dax Harwood & Cash Wheeler | Roderick Strong & Rush & The Beast Mortos | def | Trios Match | - | -
+M | Kamille | Jazmyne Hao & Clara Carter | def | 2-on-1 Handicap Match | - | -
+M | Bryan Danielson | Jeff Jarrett | def | Anything Goes Match | - | -
+
+== 2024-08-14 | Dynamite #254
+M | Mercedes Moné | Hikaru Shida | def | - | AEW TBS Championship | RETAIN
+M | Adam Page | Jay Lethal | def | - | - | -
+M | Orange Cassidy | Kyle O'Reilly ; Roderick Strong | def | "Winner enters as #1 in Casino Gauntlet Match at All In" 3-Way Match | - | -
+M | Matt Jackson & Nick Jackson | Max Caster & Anthony Bowens | DQ | - | AEW World Tag Team Championship | RETAIN
+M | Swerve Strickland | Wheeler Yuta | REF | - | - | -
+
+== 2024-08-21 | Dynamite #255
+M | Chris Jericho | Tommy Billington | def | - | - | -
+M | Toni Storm | Saraya | def | - | AEW Women's World Championship | RETAIN
+M | - | Kazuchika Okada ; Claudio Castagnoli | DRAW | - | AEW Continental Championship | DQRETAIN
+M | Dax Harwood & Cash Wheeler & Darby Allin | Matt Jackson & Nick Jackson & Jack Perry | def | Trios Match | - | -
+
+== 2024-08-28 | Dynamite #256
+M | Adam Page | Tomohiro Ishii | def | - | - | -
+M | Jamie Hayter | Harley Cameron | def | - | - | -
+M | HOOK & Orange Cassidy & Mark Briscoe & Kyle O'Reilly | Roderick Strong & Chris Jericho & Big Bill & Bryan Keith | def | "All Star Match" | - | -
+M | Ricochet | Kyle Fletcher | def | - | - | -
+
+== 2024-09-04 | Dynamite #257
+M | Kazuchika Okada | Kyle Fletcher | def | - | AEW Continental Championship | RETAIN
+M | Jamie Hayter | Robyn Renegade | def | - | - | -
+M | Mariah May | Nyla Rose | def | - | AEW Women's World Championship | RETAIN
+M | PAC & Claudio Castagnoli & Wheeler Yuta | Will Ospreay & Orange Cassidy & Kyle O'Reilly | def | Trios Match | - | -
+
+== 2024-09-11 | Dynamite #258
+M | Jack Perry | Lio Rush | def | - | AEW TNT Championship | RETAIN
+M | Ricochet | Sammy Guevara | def | - | - | -
+M | Mariah May | Queen Aminata | def | "If Aminata wins she gets a shot at AEW Women's World Championship" Eliminator Match | - | -
+M | Chris Jericho & Big Bill & Bryan Keith | Bear Boulder & Bear Bronson & Jacked Jameson | def | Trios Match | - | -
+M | Will Ospreay & Kyle Fletcher | Cash Wheeler & Dax Harwood ; Vincent & Dutch ; Matt Taven & Mike Bennett ; Mason Madden & Mansoor ; Darius Martin & Dante Martin ; Max Caster & Anthony Bowens ; Truth Magnum & Turbo Floyd ; Zack Gibson & James Drake | def | #1 Contenders (AEW World Tag Team Championship) 9-Tag Team Casino Gauntlet Match | - | -
+
+== 2024-09-18 | Dynamite #259
+M | Orange Cassidy | Chris Jericho | def | - | - | -
+M | HOOK | JD Ink | def | - | - | -
+M | Queen Aminata & Yuka Sakazaki | Mariah May & Serena Deeb | DQ | - | - | -
+M | Ricochet | The Beast Mortos | def | - | - | -
+M | Will Ospreay & Konosuke Takeshita & Kyle Fletcher | Matt Jackson & Nick Jackson & Kazuchika Okada | def | Trios Match | - | -
+
+== 2024-09-25 | Dynamite #260: Grand Slam
+M | Bryan Danielson | Nigel McGuinness | def | - | - | -
+M | HOOK | Roderick Strong | def | FTW Rules Match | FTW Championship | RETAIN
+M | Matt Jackson & Nick Jackson | Will Ospreay & Kyle Fletcher | def | - | AEW World Tag Team Championship | RETAIN
+M | Mariah May | Yuka Sakazaki | def | - | AEW Women's World Championship | RETAIN
+M | Jon Moxley | Darby Allin | def | "Winner will face Bryan Danielson at WrestleDream" #1 Contender (AEW World Championship) | - | -
+
+== 2024-10-02 | Dynamite #261: 5 Year Anniversary
+M | Will Ospreay | Ricochet | DQ | - | AEW International Championship | RETAIN
+M | Adam Page | Juice Robinson | def | - | - | -
+M | Dr. Britt Baker D.M.D. | Serena Deeb | def | "Doctor vs. Professor" | - | -
+M | Isiah Kassidy & Marq Quen | Bear Boulder & Bear Bronson | def | - | - | -
+M | Bryan Danielson | Kazuchika Okada | def | "AEW Continental Championship will be at stake for the first 20 minutes of the match" "If Danielson loses the title, he retires from full-time in-ring competition" vs. AEW Continental Championship "Title vs. Title" | AEW World Championship | RETAIN
+
+== 2024-10-08 | Dynamite #262: Title Tuesday
+M | Hologram | Komander | def | - | - | -
+M | Willow Nightingale | Saraya ; Jamie Hayter ; Nyla Rose | def | "Winner gets an AEW Women's World Championship at WrestleDream" 4-Way Eliminator Match | - | -
+M | Jay White | Cody Chhun | def | - | - | -
+M | Mercedes Moné | Emi Sakura | def | & NJPW Strong Women's Championship | AEW TBS Championship | RETAIN
+M | Bryan Danielson & Wheeler Yuta | PAC & Claudio Castagnoli | def | "Match of Champions" | - | -
+
+== 2024-10-16 | Dynamite #263
+M | Dax Harwood & Cash Wheeler | Big Bill & Bryan Keith | def | - | - | -
+M | Mercedes Moné | Queen Aminata | def | - | AEW TBS Championship | RETAIN
+M | Orange Cassidy & Kyle O'Reilly & Rocky Romero | Matt Jackson & Nick Jackson & Kazuchika Okada | DQ | Trios Match | - | -
+M | Shelton Benjamin | Lio Rush | def | - | - | -
+M | Christian Cage | Jay White | def | - | - | -
+
+== 2024-10-23 | Dynamite #264
+M | Shelton Benjamin | Sammy Guevara | def | - | - | -
+M | Lance Archer & Brian Cage | Hunter Grey & Parviz | def | - | - | -
+M | Chris Jericho | Mark Briscoe | def | Ladder War | ROH World Championship | CHANGE
+M | Malakai Black & Brody King & Buddy Matthews | Jaden Monroe & Kevin Koa & Pirata de la Muerte | def | Trios Match | - | -
+M | Kamille | Queen Aminata | def | - | - | -
+M | Daniel Garcia & Isiah Kassidy & Marq Quen | Matt Jackson & Nick Jackson & Kazuchika Okada | def | Trios Match | - | -
+
+== 2024-10-30 | Dynamite #265: Fright Night
+M | Adam Cole | Buddy Matthews | def | - | - | -
+M | Zay & Marq Quen | Matt Jackson & Nick Jackson | def | "If Private Party lose they must disband" | AEW World Tag Team Championship | CHANGE
+M | Kris Statlander | Kamille | def | - | - | -
+M | Swerve Strickland | Shelton Benjamin | def | - | - | -
+
+== 2024-11-06 | Dynamite #266
+M | - | Claudio Castagnoli & PAC ; Orange Cassidy & Darby Allin | NC | - | - | -
+M | Mark Briscoe & Kyle O'Reilly & Tomohiro Ishii | Chris Jericho & Big Bill & Bryan Keith | def | Fight Without Honor Trios Match | - | -
+M | Adam Cole | Malakai Black | def | - | - | -
+M | Jamie Hayter | Penelope Ford | def | - | - | -
+M | Ricochet & Powerhouse Hobbs | Konosuke Takeshita & Kyle Fletcher | def | - | - | -
+
+== 2024-11-13 | Dynamite #267
+M | Adam Page & Christian Cage | Jay White & Juice Robinson | def | - | - | -
+M | Roderick Strong | Lance Archer | def | Falls Count Anywhere Match | - | -
+M | Konosuke Takeshita | Adam Cole | def | - | - | -
+M | Dr. Britt Baker D.M.D. | Penelope Ford | def | - | - | -
+M | Swerve Strickland | Lio Rush | def | - | - | -
+M | Malakai Black & Brody King | Cash Wheeler & Dax Harwood | def | "Winners qualify for AEW World Tag Team Championship 4-Way Match at Full Gear" "Contenders Series" | - | -
+
+== 2024-11-20 | Dynamite #268
+M | Konosuke Takeshita & Kyle Fletcher & Lance Archer & Brian Cage | Will Ospreay & Ricochet & Powerhouse Hobbs & Mark Davis | def | "All Star Match" | - | -
+M | Kris Statlander | Hikaru Shida | def | - | - | -
+M | Bobby Lashley | Joe Keys & Cheeseburger | def | 2-on-1 Handicap Match | - | -
+M | Claudio Castagnoli | Darby Allin | def | - | - | -
+M | Orange Cassidy | Wheeler Yuta | def | "Teacher vs. Student" | - | -
+
+== 2024-11-27 | Dynamite #269: Thanksgiving Eve
+M | Shelton Benjamin | Mark Briscoe | def | Continental Classic - Blue League | - | -
+M | Chris Jericho | Tomohiro Ishii | def | - | ROH World Championship | RETAIN
+M | Claudio Castagnoli | Ricochet | def | Continental Classic - Gold League | - | -
+M | Jamie Hayter | Queen Aminata | def | "Winner goes on to Winter Is Coming to qualify for Wrestle Dynasty 2025 International Women's Cup" | - | -
+M | Brody King | Darby Allin | def | Continental Classic - Gold League | - | -
+
+== 2024-12-04 | Dynamite #270
+M | Kyle Fletcher | Shelton Benjamin | def | Continental Classic - Blue League | - | -
+M | Adam Cole ; Kyle O'Reilly | Brian Cage ; Lance Archer ; Mark Davis ; Lio Rush ; Dante Martin ; Darius Martin ; Action Andretti ; Evil Uno ; Rocky Romero ; The Butcher | ELIM | "Last two will face next week for a shot at MJF for the Dynamite Diamond Ring at Worlds End" 12-Man "Dynamite Dozen" Battle Royale | - | -
+M | Swerve Strickland | Max Caster | def | - | - | -
+M | Anna Jay | Penelope Ford | def | - | - | -
+M | Jay White | PAC | def | - | - | -
+M | Claudio Castagnoli | Brody King | def | Continental Classic - Gold League | - | -
+
+== 2024-12-11 | Dynamite #271: Winter Is Coming
+M | Jon Moxley & PAC | Orange Cassidy & Jay White | DQ | - | - | -
+M | Will Ospreay | Claudio Castagnoli | def | Continental Classic - Gold League | - | -
+M | Adam Cole | Kyle O'Reilly | def | "Winner will face MJF for the Dynamite Diamond Ring at Worlds End" | - | -
+M | Ricochet | Brody King | def | Continental Classic - Gold League | - | -
+M | Mariah May | Mina Shirakawa | def | - | AEW Women's World Championship | RETAIN
+
+== 2024-12-18 | Dynamite #272: Holiday Bash
+M | Mercedes Moné | Anna Jay | def | - | AEW TBS Championship | RETAIN
+M | Christian Cage & Nick Wayne | HOOK & Katsuyori Shibata | def | - | - | -
+M | Shelton Benjamin | The Beast Mortos | def | Continental Classic - Blue League | - | -
+M | Darby Allin | Will Ospreay | def | Continental Classic - Gold League | - | -
+M | Jon Moxley & PAC & Wheeler Yuta | Adam Page & Jay White & Orange Cassidy | def | - | - | -
+
+== 2024-12-25 | Dynamite #273: Dynamite on 34th Street
+M | Will Ospreay | Brody King | def | Continental Classic - Gold League | - | -
+M | - | Ricochet ; Darby Allin | DRAW | Continental Classic - Gold League | - | -
+M | Komander | Claudio Castagnoli | def | Continental Classic - Gold League | - | -
+M | Kazuchika Okada | Shelton Benjamin | def | Continental Classic - Blue League | - | -
+M | Toni Storm | Taya Valkyrie | def | - | - | -
+M | Kyle Fletcher | Daniel Garcia | def | Continental Classic - Blue League | - | -

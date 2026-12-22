@@ -1,0 +1,315 @@
+# AEW Rampage 2022, from thesmackdownhotel.com. Same line format as import_results.py.
+
+== 2022-01-07 | Rampage #22
+M | Adam Cole | Jake Atlas | def | - | - | -
+M | HOOK | Aaron Solo | def | - | - | -
+M | Riho & Ruby Soho | Dr. Britt Baker D.M.D. & Jamie Hayter | def | - | - | -
+M | Eddie Kingston & Santana & Ortiz | Daniel Garcia & Matt Lee & Jeff Parker | def | No DQ, No Rules, No Holds Barred Match | - | -
+
+== 2022-01-14 | Rampage #23
+M | Adam Cole | Trent Beretta | def | - | - | -
+M | Shawn Spears | Andrew Everett | def | - | - | -
+M | Nyla Rose & Penelope Ford & The Bunny | Kris Statlander & Red Velvet & Leyla Hirsch | def | Trios Match | - | -
+M | Jungle Boy & Luchasaurus | Alex Reynolds & John Silver | def | - | AEW World Tag Team Championship | RETAIN
+
+== 2022-01-21 | Rampage #24
+M | Jon Moxley | Ethan Page | def | - | - | -
+M | Trent Beretta | Nick Jackson | def | - | - | -
+M | HOOK | Serpentico | def | - | - | -
+M | Jade Cargill | Anna Jay | def | - | AEW TBS Championship | RETAIN
+
+== 2022-01-28 | Rampage #25: Beach Break (Championship Friday)
+M | Jon Moxley | Anthony Bowens | def | - | - | -
+M | Cash Wheeler & Dax Harwood | Lee Johnson & Brock Anderson | def | - | - | -
+M | Jade Cargill | Julia Hart | def | - | AEW TBS Championship | RETAIN
+M | Jungle Boy & Luchasaurus | Isiah Kassidy & Marq Quen | def | - | AEW World Tag Team Championship | RETAIN
+
+== 2022-02-04 | Rampage #26
+M | Adam Cole | Evil Uno | def | - | - | -
+M | Sammy Guevara | Isiah Kassidy | def | - | AEW TNT Championship | RETAIN
+M | Thunder Rosa | Mercedes Martinez | DQ | - | - | -
+M | Ricky Starks | Jay Lethal | def | - | FTW Championship | RETAIN
+
+== 2022-02-11 | Rampage #27
+M | Matt Jackson & Nick Jackson | Trent Beretta & Rocky Romero | def | - | - | -
+M | Dr. Britt Baker D.M.D. | Robyn Renegade | def | - | - | -
+M | HOOK | Blake Li | def | - | - | -
+M | Jungle Boy & Luchasaurus | Austin Gunn & Colten Gunn | def | - | AEW World Tag Team Championship | RETAIN
+
+== 2022-02-18 | Rampage #28: Slam Dunk
+M | Adam Cole | Preston Vance | def | - | - | -
+M | Powerhouse Hobbs | Dante Martin | def | Face of the Revolution - Qualifying Match | - | -
+M | Serena Deeb | Angelica Risk | def | "The Professor's 5-Minute Rookie Challenge" | - | -
+M | Jay White | Trent Beretta | def | - | - | -
+
+== 2022-02-25 | Rampage #29
+M | Sammy Guevara | Andrade El Idolo | def | - | AEW TNT Championship | RETAIN
+M | Wardlow | Nick Comoroto | def | - | - | -
+M | Serena Deeb | Kayla Sparks | def | "The Professor's 5-Minute Rookie Challenge" | - | -
+M | Orange Cassidy | Anthony Bowens | def | Face of the Revolution - Qualifying Match | - | -
+
+== 2022-03-04 | Rampage #30
+M | Sammy Guevara | Andrade El Idolo ; Darby Allin | def | Triple Threat Match | AEW TNT Championship | RETAIN
+M | Keith Lee | JD Drake | def | - | - | -
+M | Serena Deeb | Leila Grey | def | "The Professor's 5-Minute Rookie Challenge" | - | -
+M | Christian Cage | Ethan Page | def | Face of the Revolution - Qualifying Match | - | -
+
+== 2022-03-11 | Rampage #31
+M | Darby Allin | Marq Quen | def | - | - | -
+M | Jamie Hayter | Mercedes Martinez | def | - | - | -
+M | Keith Lee | QT Marshall | def | - | - | -
+M | Swerve Strickland | Tony Nese | def | - | - | -
+
+== 2022-03-18 | Rampage #32
+M | Darby Allin | The Butcher | CO | - | - | -
+M | Red Velvet | Leyla Hirsch | def | - | - | -
+M | Malakai Black & Brody King & Buddy Matthews | Bear Bronson & Bear Boulder & Fuego Del Sol | def | Trios Match | - | -
+M | Keith Lee | Max Caster | def | - | - | -
+
+== 2022-03-25 | Rampage #33
+M | Dustin Rhodes | Lance Archer | def | - | - | -
+M | Bobby Fish & Kyle O'Reilly | Alan Angels & Preston Vance | def | - | - | -
+M | Nyla Rose | Madi Wrenkowski | def | - | - | -
+M | Ricky Starks | Swerve Strickland | def | - | FTW Championship | RETAIN
+
+== 2022-04-01 | Rampage #34
+M | Matt Jackson & Nick Jackson | Darius Martin & Dante Martin | def | - | - | -
+M | Malakai Black & Brody King & Buddy Matthews | Evil Uno & Stu Grayson & Fuego Del Sol | def | Trios Match | - | -
+M | Jamie Hayter | Skye Blue | def | Owen Hart Foundation Women's Tournament - Qualifier Match | - | -
+M | Keith Lee | Powerhouse Hobbs | def | - | - | -
+
+== 2022-04-08 | Rampage #35
+M | Bryan Danielson | Trent Beretta | def | - | - | -
+M | Swerve Strickland | QT Marshall | def | - | - | -
+M | Red Velvet | Willow Nightingale | def | Owen Hart Foundation Women's Tournament - Qualifier Match | - | -
+M | Jon Moxley | Wheeler Yuta | REF | - | - | -
+
+== 2022-04-15 | Rampage #36: Championship Week
+M | Jon Moxley & Bryan Danielson & Wheeler Yuta | Billy Gunn & Austin Gunn & Colten Gunn | def | Trios Match | - | -
+M | The Butcher | Barrett Brown | def | - | - | -
+M | Ruby Soho | Robyn Renegade | def | Owen Hart Foundation Women's Tournament - Qualifier Match | - | -
+M | Adam Page | Adam Cole | def | Texas Deathmatch | AEW World Championship | RETAIN
+
+== 2022-04-22 | Rampage #37
+M | Adam Cole | Tomohiro Ishii | def | Owen Hart Foundation Men's Tournament - Qualifier Match | - | -
+M | Lance Archer | Serpentico | def | - | - | -
+M | Eddie Kingston | Daniel Garcia | def | "Everyone is banned from ringside" | - | -
+M | Jade Cargill | Marina Shafir | def | - | AEW TBS Championship | RETAIN
+
+== 2022-04-29 | Rampage #38
+M | Darby Allin | Swerve Strickland | def | Owen Hart Foundation Men's Tournament - Qualifier Match | - | -
+M | Jade Cargill & Red Velvet & Kiera Hogan | Skye Blue & Willow Nightingale & Trish Adora | def | Trios Match | - | -
+M | Keith Lee | Colten Gunn | def | - | - | -
+M | Samoa Joe | Trent Beretta | def | - | ROH World Television Championship | RETAIN
+
+== 2022-05-06 | Rampage #39
+M | Toni Storm & Ruby Soho | Dr. Britt Baker D.M.D. & Jamie Hayter | def | - | - | -
+M | HOOK | JD Drake | def | - | - | -
+M | Riho | Yuka Sakazaki | def | Owen Hart Foundation Women's Tournament - Qualifier Match | - | -
+M | Jay Lethal | Konosuke Takeshita | def | - | - | -
+
+== 2022-05-13 | Rampage #40
+M | PAC & Rey Fénix & Penta Oscuro | The Butcher & The Blade & Marq Quen | def | Trios Match | - | -
+M | Shawn Spears | Bear Boulder | def | - | - | -
+M | Ruby Soho | Riho | def | Owen Hart Foundation Women's Tournament - Quarterfinal | - | -
+M | Scorpio Sky | Frankie Kazarian | def | - | AEW TNT Championship | RETAIN
+
+== 2022-05-20 | Rampage #41
+M | Malakai Black & Brody King & Buddy Matthews | Evil Uno & Preston Vance & Fuego Del Sol | def | Trios Match | - | -
+M | Shawn Spears | Big Damo | def | - | - | -
+M | Kris Statlander | Red Velvet | def | Owen Hart Foundation Women's Tournament - Quarterfinal | - | -
+M | Jon Moxley & Bryan Danielson | Dante Martin & Matt Sydal | def | - | - | -
+
+== 2022-05-27 | Rampage #42
+M | Bryan Danielson | Matt Sydal | def | - | - | -
+M | Matt Jackson & Nick Jackson | Taylor Rust & Jon Cruz | def | - | - | -
+M | Dante Martin | Max Caster | def | - | - | -
+M | Ruby Soho | Kris Statlander | def | Owen Hart Foundation Women's Tournament - Semifinal | - | -
+
+== 2022-06-03 | Rampage #43
+M | Matt Jackson & Nick Jackson | Penta Oscuro & Rey Fénix | def | - | - | -
+M | Athena | Kiera Hogan | def | - | - | -
+M | Scorpio Sky | Dante Martin | def | - | AEW TNT Championship | RETAIN
+
+== 2022-06-10 | Rampage #44
+M | Eddie Kingston | Jake Hager | def | - | - | -
+M | Jay Lethal & Satnam Singh | Stevie Vega & Matt Fletcher | def | - | - | -
+M | Kris Statlander | Red Velvet | def | - | - | -
+M | Dax Harwood & Cash Wheeler & Trent Beretta | Will Ospreay & Mark Davis & Kyle Fletcher | def | Trios Match | - | -
+
+== 2022-06-17 | Rampage #45: Road Rager
+M | Jon Moxley | Dante Martin | def | - | - | -
+M | Max Caster & Austin Gunn & Colten Gunn | Leon Ruffin & Bear Bronson & Bear Boulder | def | Trios Match | - | -
+M | Jade Cargill | Willow Nightingale | def | - | AEW TBS Championship | RETAIN
+M | Darby Allin | Bobby Fish | def | - | - | -
+
+== 2022-06-24 | Rampage #46
+M | Andrade El Idolo | Rey Fénix | def | - | - | -
+M | Mercedes Martinez & Serena Deeb | Laynie Luck & Sierra | def | - | - | -
+M | HOOK | The DKC | def | - | - | -
+M | Jeff Cobb | Cash Wheeler | def | - | - | -
+
+== 2022-07-01 | Rampage #47: Royal Rampage
+M | Brody King | Adam Page ; Darby Allin ; Penta Oscuro ; Orange Cassidy ; Keith Lee ; Swerve Strickland ; Matt Hardy ; Rush ; Dustin Rhodes ; Ricky Starks ; Powerhouse Hobbs ; Dante Martin ; Max Caster ; Frankie Kazarian ; Tony Nese ; John Silver ; The Butcher ; The Blade ; Konosuke Takeshita | ELIM | #1 Contender (Interim AEW World Championship) 20-Man Royal Rampage Match | - | -
+M | Matt Jackson & Nick Jackson | Hirooki Goto & YOSHI-HASHI | def | "If Bishamon win they get a shot at AEW World Tag Team Championship" Eliminator Match | - | -
+M | Toni Storm | Nyla Rose | def | - | - | -
+
+== 2022-07-08 | Rampage #48
+M | Eddie Kingston | Konosuke Takeshita | def | - | - | -
+M | Bishop Kaun & Toa Liona | Jonathan Gresham & Lee Moriarty | def | - | - | -
+M | Mercedes Martinez & Serena Deeb | Kayla Sparks & Christina Marie | def | - | - | -
+M | Orange Cassidy | Tony Nese | def | - | - | -
+
+== 2022-07-15 | Rampage #49: Fyter Fest (Week 1)
+M | Malakai Black & Brody King | Alex Reynolds & John Silver | def | - | - | -
+M | Jonathan Gresham | Lee Moriarty | def | - | ROH World Championship | RETAIN
+M | Athena & Kris Statlander | Robyn Renegade & Charlette Renegade | def | - | - | -
+M | Penta Oscuro & Rey Fénix | Isiah Kassidy & Marq Quen | def | - | - | -
+
+== 2022-07-22 | Rampage #50: Fyter Fest (Week 2)
+M | Adam Page & John Silver | The Butcher & The Blade | def | - | - | -
+M | Lee Moriarty | Dante Martin | def | - | - | -
+M | Dr. Britt Baker D.M.D. & Jamie Hayter | Skye Blue & Ashley D'Amboise | def | - | - | -
+M | Jay Lethal | Christopher Daniels | def | - | - | -
+
+== 2022-07-29 | Rampage #51: Fight for the Fallen
+M | Chuck Taylor & Trent Beretta & Orange Cassidy | Jay Lethal & Sonjay Dutt & Satnam Singh | def | Trios Match | - | -
+M | Ethan Page | Leon Ruffin | def | - | - | -
+M | Lee Moriarty | Matt Sydal | def | "Teacher vs. Student" | - | -
+M | Anna Jay | Ruby Soho | def | - | - | -
+
+== 2022-08-05 | Rampage #52
+M | Jon Moxley | Mance Warner | def | "If Warner wins he gets a shot at Interim AEW World Championship" Eliminator Match | - | -
+M | Konosuke Takeshita | Ryan Nemeth | def | - | - | -
+M | Madison Rayne | Leila Grey | def | - | - | -
+M | Keith Lee & Swerve Strickland | Tony Nese & Josh Woods | def | Friday Night Street Fight | - | -
+
+== 2022-08-12 | Rampage #53: Quake by the Lake
+M | Sammy Guevara & Tay Melo | Dante Martin & Skye Blue | def | - | AAA World Mixed Tag Team Championship | RETAIN
+M | Parker Boudreaux | Sonny Kiss | def | - | - | -
+M | Austin Gunn & Colten Gunn | Erick Redbeard & Danhausen | def | - | - | -
+M | Orange Cassidy | Ariya Daivari | def | - | - | -
+
+== 2022-08-19 | Rampage #54
+M | Keith Lee & Swerve Strickland | Isiah Kassidy & Marq Quen | def | - | AEW World Tag Team Championship | RETAIN
+M | HOOK | Zack Clayton | def | - | FTW Championship | RETAIN
+M | Buddy Matthews | Serpentico | def | - | - | -
+M | Athena | Penelope Ford | def | - | - | -
+M | Chuck Taylor & Trent Beretta & Orange Cassidy | Ariya Daivari & Parker Boudreaux & Slim J | def | AAA World Trios Championship Tournament - Rampage Bracket Quarterfinal Trios Match | - | -
+
+== 2022-08-26 | Rampage #55
+M | Alex Reynolds & John Silver & Preston Vance | Malakai Black & Brody King & Buddy Matthews | def | AAA World Trios Championship Tournament - Rampage Bracket Quarterfinal Trios Match | - | -
+M | Wardlow | Ryan Nemeth | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Powerhouse Hobbs | Ashton Day | def | - | - | -
+M | Sammy Guevara & Tay Melo | Ortiz & Ruby Soho | def | - | - | -
+M | Claudio Castagnoli | Dustin Rhodes | def | - | ROH World Championship | RETAIN
+
+== 2022-09-02 | Rampage #56
+M | Adam Page & Alex Reynolds & John Silver | Chuck Taylor & Trent Beretta & Orange Cassidy | def | AAA World Trios Championship Tournament - Rampage Bracket Semifinal Trios Match | - | -
+M | Rey Fénix | Blake Christian | def | - | - | -
+M | Ortiz & Ruby Soho | Sammy Guevara & Tay Melo | def | - | - | -
+M | Ricky Starks | QT Marshall | def | - | - | -
+
+== 2022-09-09 | Rampage #57
+M | Sammy Guevara | Darby Allin | def | AEW World Championship "Grand Slam Tournament of Champions" - Quarterfinal | - | -
+M | Serena Deeb | Madison Rayne | def | - | - | -
+M | Claudio Castagnoli | Dax Harwood | def | - | ROH World Championship | RETAIN
+
+== 2022-09-16 | Rampage #58
+M | Darby Allin | Matt Hardy | def | - | - | -
+M | Penelope Ford | Willow Nightingale | def | - | - | -
+M | Ethan Page | Danhausen | def | - | - | -
+M | Samoa Joe | Josh Woods | def | - | ROH World Television Championship | RETAIN
+
+== 2022-09-23 | Rampage #59: Grand Slam
+M | Sting & Darby Allin | Brody King & Buddy Matthews | def | No DQ Match | - | -
+M | HOOK & Action Bronson | Matt Menard & Angelo Parker | def | - | - | -
+M | Wardlow & Samoa Joe | Tony Nese & Josh Woods | def | - | - | -
+M | Jack Perry | Rey Fénix | def | - | - | -
+M | Sammy Guevara | Eddie Kingston | def | - | - | -
+M | Jade Cargill | Diamanté | def | - | AEW TBS Championship | RETAIN
+M | Adam Page | Rush ; Daniel Garcia ; Penta El Zero Miedo ; Jay Lethal ; Lance Archer ; Matt Hardy ; Dante Martin ; Jake Hager ; W. Morrissey ; Lee Moriarty ; Brian Cage ; Chuck Taylor ; Trent Beretta ; The Butcher ; The Blade ; Isiah Kassidy ; Marq Quen ; Evil Uno ; John Silver ; Alex Reynolds ; Preston Vance ; Ariya Daivari ; Dalton Castle ; Brandon ; Brent ; Cole Karter ; Danhausen | ELIM | "Winner receives a future AEW World Championship match" "Golden Ticket" 28-Man Battle Royale | - | -
+M | Ricky Starks | Powerhouse Hobbs | def | Unsanctioned Lights Out Match | - | -
+
+== 2022-09-30 | Rampage #60
+M | Max Caster & Anthony Bowens | Isiah Kassidy & Marq Quen ; The Butcher & The Blade | def | 3-Way Match | AEW World Tag Team Championship | RETAIN
+M | Lee Moriarty | Fuego Del Sol | def | - | - | -
+M | Jamie Hayter | Willow Nightingale | def | - | - | -
+M | Rush | John Silver | def | - | - | -
+
+== 2022-10-07 | Rampage #61
+M | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | Rush & Isiah Kassidy & Marq Quen | def | Trios Match | - | -
+M | Tony Nese & Josh Woods | Brian Pillman Jr. & Griff Garrison | def | - | - | -
+M | Tay Melo & Anna Jay A.S. | Madison Rayne & Skye Blue | def | - | - | -
+M | PAC & Penta El Zero Miedo & Rey Fénix | Alex Reynolds & John Silver & Preston Vance | def | Trios Match | AEW World Trios Championship | RETAIN
+
+== 2022-10-14 | Rampage #62
+M | Jon Moxley & Claudio Castagnoli | The Butcher & The Blade | def | - | - | -
+M | Nyla Rose | Anna Jay A.S. | def | - | - | -
+M | Ethan Page | Isiah Kassidy | def | "If Kassidy wins Private Party's contract held by The Firm will be null and void, if Page wins Matt Hardy must join The Firm" | - | -
+M | Cash Wheeler & Dax Harwood & Shawn Spears | Brian Cage & Bishop Kaun & Toa Liona | def | Trios Match | - | -
+
+== 2022-10-21 | Rampage #63
+M | Max Caster & Anthony Bowens | Tony Nese & Josh Woods | def | "If The Acclaimed win they regain their trademark from Sterling" | AEW World Tag Team Championship | RETAIN
+M | HOOK | Ariya Daivari | def | - | FTW Championship | RETAIN
+M | Willow Nightingale | Leila Grey | def | - | - | -
+M | Orange Cassidy | Rush ; Preston Vance | def | 3-Way Match | AEW All-Atlantic Championship | RETAIN
+
+== 2022-10-28 | Rampage #64
+M | Jon Moxley | Matt Menard | def | "If Menard wins he gets a shot at AEW World Championship" Eliminator Match | - | -
+M | Keith Lee | Serpentico | def | - | - | -
+M | Tay Melo | Madison Rayne | def | - | - | -
+M | Wardlow | Matt Taven | def | - | AEW TNT Championship | RETAIN
+
+== 2022-11-04 | Rampage #65
+M | Orange Cassidy | Katsuyori Shibata | def | "All-Atlantic City Dream Match" | AEW All-Atlantic Championship | RETAIN
+M | Dr. Britt Baker D.M.D. & Jamie Hayter | Madison Rayne & Skye Blue | def | - | - | -
+M | Wardlow & Samoa Joe | Bishop Kaun & Toa Liona | def | - | - | -
+
+== 2022-11-11 | Rampage #66
+M | Brian Cage | Dante Martin | def | AEW World Championship Eliminator Tournament - Quarterfinal | - | -
+M | Bandido | Rush | def | AEW World Championship Eliminator Tournament - Quarterfinal | - | -
+M | Nyla Rose | Kayla Sparks | def | - | - | -
+M | Orange Cassidy | Lee Johnson | def | - | AEW All-Atlantic Championship | RETAIN
+
+== 2022-11-18 | Rampage #67
+M | Ricky Starks | Lance Archer | def | AEW World Championship Eliminator Tournament - Quarterfinal | - | -
+M | HOOK | Lee Moriarty | def | - | FTW Championship | RETAIN
+M | Athena | Madison Rayne | def | - | - | -
+M | Jun Akiyama & Konosuke Takeshita | Eddie Kingston & Ortiz | def | - | - | -
+
+== 2022-11-25 | Rampage #68: Black Friday
+M | Cash Wheeler & Dax Harwood | Darius Martin & Dante Martin | def | - | ROH World Tag Team Championship | RETAIN
+M | Darby Allin | Anthony Henry | def | - | - | -
+M | Hikaru Shida | Queen Aminata | def | - | - | -
+M | Rush & The Butcher & The Blade | Alex Reynolds & John Silver & Preston Vance | def | Trios Match | - | -
+
+== 2022-12-02 | Rampage #69
+M | Darby Allin | Cole Karter | def | - | - | -
+M | Jeff Jarrett & Jay Lethal | Isiah Kassidy & Marq Quen | def | - | - | -
+M | Athena | Dani Mo | def | - | - | -
+M | Orange Cassidy | QT Marshall | def | Lumberjack Match | AEW All-Atlantic Championship | RETAIN
+
+== 2022-12-09 | Rampage #70
+M | Jon Moxley | Konosuke Takeshita | REF | - | - | -
+M | Hikaru Shida | The Bunny | def | #1 Contender (AEW Women's World Championship) Regina Di WAVE Championship | - | -
+M | Lee Moriarty & Big Bill Morrissey | Izzy James & Clayton Bloodstone | def | - | - | -
+M | Athena | Dani Mo | def | - | - | -
+M | Orange Cassidy | Trent Seven | def | "Kip Sabian chooses Cassidy's opponent" | AEW All-Atlantic Championship | RETAIN
+
+== 2022-12-16 | Rampage #71
+M | Jon Moxley | Sammy Guevara | REF | - | - | -
+M | Dr. Britt Baker D.M.D. | Skye Blue | def | - | - | -
+M | Wardlow | Exodus Prime | def | - | - | -
+M | Orange Cassidy & Chuck Taylor & Trent Beretta & Dustin Rhodes | Kip Sabian & Trent Seven & The Butcher & The Blade | def | - | - | -
+
+== 2022-12-23 | Rampage #72: Holiday Bash
+M | Dante Martin & Darius Martin & AR Fox | Jon Moxley & Claudio Castagnoli & Wheeler Yuta ; Rush & Dralístico & Preston Vance ; Orange Cassidy & Chuck Taylor & Trent Beretta ; Evil Uno & Alex Reynolds & John Silver ; The Butcher & The Blade & Kip Sabian ; Tony Nese & Josh Woods & Ariya Daivari ; Angélico & Luther & Serpentico | ELIM | "Winners get $300.000" 8-Trios "Three Kings Christmas" Casino Trios Royale | - | -
+M | Jade Cargill | VertVixen | def | "If VertVixen wins, she gets a shot at AEW TBS Championship" Eliminator Match | - | -
+M | Jeff Jarrett & Jay Lethal | Billy Gunn & Anthony Bowens | def | "Grudge Match" | - | -
+
+== 2022-12-30 | Rampage #73: New Year's Smash
+M | Orange Cassidy | Trent Beretta | def | "Best Friends Collide" | AEW All-Atlantic Championship | RETAIN
+M | Kip Sabian | Atiba | def | - | - | -
+M | Jade Cargill | Kiera Hogan | def | - | AEW TBS Championship | RETAIN
+M | Swerve Strickland | Wheeler Yuta | def | - | - | -

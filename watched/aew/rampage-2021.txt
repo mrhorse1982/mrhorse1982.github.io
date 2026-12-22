@@ -1,0 +1,116 @@
+# AEW Rampage 2021, from thesmackdownhotel.com. Same line format as import_results.py.
+
+== 2021-08-13 | Rampage #1
+M | Christian Cage | Kenny Omega | def | - | Impact World Championship | CHANGE
+M | Miro | Fuego Del Sol | def | - | AEW TNT Championship | RETAIN
+M | Dr. Britt Baker D.M.D. | Red Velvet | def | - | AEW Women's World Championship | RETAIN
+
+== 2021-08-20 | Rampage #2: The First Dance
+M | Luchasaurus & Jungle Boy | Isiah Kassidy & Marq Quen | def | #1 Contender (AEW World Tag Team Championship) Eliminator Tournament - Semifinal | - | -
+M | Jade Cargill | Kiera Hogan | def | - | - | -
+M | Jon Moxley | Daniel Garcia | def | - | - | -
+
+== 2021-08-27 | Rampage #3
+M | Penta El Zero Miedo & Rey Fénix | Luchasaurus & Jungle Boy | def | #1 Contender (AEW World Tag Team Championship) Eliminator Tournament - Final | - | -
+M | The Bunny | Tay Conti | def | - | - | -
+M | Christian Cage & Frankie Kazarian | Kenny Omega & Brandon Cutler | def | "Grudge Match" | - | -
+
+== 2021-09-03 | Rampage #4
+M | Malakai Black | Lee Johnson | def | - | - | -
+M | Kris Statlander | Jamie Hayter & Rebel | def | 2-on-1 Handicap Match | - | -
+M | Darby Allin | Daniel Garcia | def | - | - | -
+
+== 2021-09-10 | Rampage #5
+M | Andrade El Idolo | PAC | def | - | - | -
+M | Ruby Soho & Kris Statlander & Riho | Dr. Britt Baker D.M.D. & Jamie Hayter & Rebel | def | - | - | -
+M | Brian Pillman Jr. | Max Caster | def | - | - | -
+
+== 2021-09-17 | Rampage #6
+M | Penta El Zero Miedo & Rey Fénix | The Butcher & The Blade | def | - | AEW World Tag Team Championship | RETAIN
+M | Anna Jay | The Bunny | def | - | - | -
+M | Miro | Fuego Del Sol | def | "If Miro wins he gets Fuego Del Sol's new car" | AEW TNT Championship | RETAIN
+
+== 2021-09-24 | Rampage #7: Grand Slam
+M | CM Punk | Powerhouse Hobbs | def | - | - | -
+M | Adam Cole & Matt Jackson & Nick Jackson | Christian Cage & Jungle Boy & Luchasaurus | def | Trios Match | - | -
+M | Ethan Page & Scorpio Sky | Chris Jericho & Jake Hager | def | - | - | -
+M | Penta El Zero Miedo & Rey Fénix & Ortiz & Santana | Isiah Kassidy & Marq Quen & The Butcher & The Blade | def | - | - | -
+M | Penelope Ford | Anna Jay | def | - | - | -
+M | Jon Moxley & Eddie Kingston | Minoru Suzuki & Lance Archer | def | Lights Out Match | - | -
+
+== 2021-10-01 | Rampage #8
+M | Bryan Danielson | Nick Jackson | def | - | - | -
+M | Jade Cargill | Nyla Rose ; Thunder Rosa | def | 3-Way Match | - | -
+M | Orange Cassidy | Jack Evans | def | Hair vs. Hair Match | - | -
+
+== 2021-10-08 | Rampage #9
+M | CM Punk | Daniel Garcia | def | - | - | -
+M | Penta El Zero Miedo & Rey Fénix | Max Caster & Anthony Bowens | def | - | AEW World Tag Team Championship | RETAIN
+M | Jade Cargill | Skye Blue | def | - | - | -
+M | Ricky Starks | Brian Cage | def | Philly Street Fight | FTW Championship | RETAIN
+
+== 2021-10-15 | Rampage #10
+M | Tay Conti | Santana Garrett | def | [The Buy-In] | - | -
+M | Bobby Fish | Lee Moriarty | def | [The Buy-In] | - | -
+M | Bryan Danielson | Minoru Suzuki | def | [The Buy-In] | - | -
+M | CM Punk | Matt Sydal | def | - | - | -
+M | Ruby Soho | The Bunny | def | - | - | -
+M | Ethan Page & Scorpio Sky & Junior Dos Santos | Chris Jericho & Sammy Guevara & Jake Hager | def | Trios Match | - | -
+
+== 2021-10-22 | Rampage #11
+M | Orange Cassidy | Will Hobbs | def | AEW World Title Eliminator Tournament - Quarterfinal | - | -
+M | Dr. Britt Baker D.M.D. | Anna Jay | def | - | - | -
+M | PAC | Andrade El Idolo | def | - | - | -
+
+== 2021-10-29 | Rampage #12: Halloween Special
+M | Bryan Danielson | Eddie Kingston | def | AEW World Title Eliminator Tournament - Semifinal | - | -
+M | Dante Martin | Matt Sydal | def | - | - | -
+M | Dr. Britt Baker D.M.D. | Abadon | def | "If Abadon wins she gets a AEW Women's World Title match" Trick or Treat Match | - | -
+
+== 2021-11-05 | Rampage #13
+M | Bryan Danielson | Anthony Bowens | def | - | - | -
+M | Red Velvet | The Bunny | def | AEW TBS Women's Championship Tournament - Round 1 | - | -
+M | Adam Cole | John Silver | def | - | - | -
+
+== 2021-11-12 | Rampage #14
+M | Jungle Boy | Bobby Fish | def | - | - | -
+M | Jade Cargill | Santana Garrett | def | - | - | -
+M | Dante Martin | Ariya Daivari | def | - | - | -
+M | Matt Hardy | Orange Cassidy | def | Lumberjack Match | - | -
+
+== 2021-11-19 | Rampage #15
+M | Darby Allin | Billy Gunn | def | - | - | -
+M | Jade Cargill | Red Velvet | def | AEW TBS Women's Championship Tournament - Quarterfinal | - | -
+M | Jungle Boy & Luchasaurus | Adam Cole & Bobby Fish | def | - | - | -
+
+== 2021-11-26 | Rampage #16: Black Friday
+M | Adam Cole & Bobby Fish | Orange Cassidy & Wheeler Yuta | def | - | - | -
+M | Riho | Dr. Britt Baker D.M.D. | def | "If Riho wins she earns a future AEW Women's World Championship shot" Black Friday Deal Match | - | -
+M | Eddie Kingston | Daniel Garcia | def | - | - | -
+
+== 2021-12-03 | Rampage #17
+M | Sammy Guevara | Tony Nese | def | - | AEW TNT Championship | RETAIN
+M | Jade Cargill | Janai Kai | def | - | - | -
+M | Cash Wheeler & Dax Harwood | PAC & Penta El Zero Miedo | def | - | - | -
+
+== 2021-12-10 | Rampage #18
+M | Penta El Zero Miedo & Rey Fénix | Dax Harwood & Cash Wheeler | def | - | AEW World Tag Team Championship | RETAIN
+M | Nyla Rose & The Bunny & Penelope Ford | Ruby Soho & Tay Conti & Anna Jay | def | Trios Match | - | -
+M | HOOK | Fuego Del Sol | def | - | - | -
+M | Adam Cole | Wheeler Yuta | def | - | - | -
+
+== 2021-12-17 | Rampage #19
+M | Chuck Taylor & Trent Beretta & Orange Cassidy & Rocky Romero | Adam Cole & Matt Jackson & Nick Jackson & Bobby Fish | def | - | - | -
+M | Tay Conti | Penelope Ford | def | Submission Match | - | -
+M | Daniel Garcia & Matt Lee & Jeff Parker & Max Caster & Anthony Bowens | Eddie Kingston & Penta El Zero Miedo & Rey Fénix & Santana & Ortiz | def | - | - | -
+
+== 2021-12-25 | Rampage #20: Holiday Bash
+M | Jungle Boy | Isiah Kassidy | def | - | - | -
+M | HOOK | Bear Bronson | def | - | - | -
+M | Kris Statlander | Leyla Hirsch | def | - | - | -
+M | Cody Rhodes | Sammy Guevara | def | - | AEW TNT Championship | CHANGE
+
+== 2021-12-31 | Rampage #21: New Year's Smash
+M | Darby Allin | Anthony Bowens | def | - | - | -
+M | Tay Conti & Anna Jay | The Bunny & Penelope Ford | def | Street Fight | - | -
+M | Cody Rhodes | Ethan Page | def | - | AEW TNT Championship | RETAIN

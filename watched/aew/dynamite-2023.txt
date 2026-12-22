@@ -1,0 +1,382 @@
+# AEW Dynamite 2023, from thesmackdownhotel.com. Same line format as import_results.py.
+
+== 2023-01-04 | Dynamite #170
+M | Ricky Starks | Chris Jericho | def | - | - | -
+M | Max Caster & Anthony Bowens | Jay Lethal & Jeff Jarrett | def | - | AEW World Tag Team Championship | RETAIN
+M | Bryan Danielson | Tony Nese | REF | - | - | -
+M | Swerve Strickland | AR Fox | def | - | - | -
+M | Jade Cargill & Red Velvet | Kiera Hogan & Skye Blue | def | - | - | -
+M | Darby Allin | Samoa Joe | def | - | AEW TNT Championship | CHANGE
+
+== 2023-01-11 | Dynamite #171
+M | Adam Page | Jon Moxley | def | - | - | -
+M | Jack Perry & HOOK | Big Bill & Lee Moriarty | def | - | - | -
+M | Bryan Danielson | Konosuke Takeshita | REF | "If Danielson loses he will not face MJF for the AEW World Title at Revolution" | - | -
+M | Jamie Hayter & Dr. Britt Baker D.M.D. | Saraya & Toni Storm | def | - | - | -
+M | Kenny Omega & Matt Jackson & Nick Jackson | PAC & Penta El Zero Miedo & Rey Fénix | def | Best of 7 Series - Escalera de la Muerte II Trios Match #7 | AEW World Trios Championship | CHANGE
+
+== 2023-01-18 | Dynamite #172
+M | Orange Cassidy | Jay Lethal | def | "If Sonjay Dutt, Jeff Jarrett & Satnam Singh will interfere, Dutt will be fired" | AEW All-Atlantic Championship | RETAIN
+M | Dante Martin & Darius Martin | Matt Jackson & Nick Jackson | def | - | - | -
+M | Ricky Starks | Jake Hager | def | - | - | -
+M | Bryan Danielson | Bandido | def | "If Danielson loses he will not face MJF for the AEW World Title at Revolution" | - | -
+M | Toni Storm | Willow Nightingale | def | - | - | -
+M | Darby Allin | Kushida | def | Open Challenge | AEW TNT Championship | RETAIN
+
+== 2023-01-25 | Dynamite #173
+M | Chris Jericho & Sammy Guevara | Ricky Starks & Action Andretti | def | - | - | -
+M | Darby Allin | Buddy Matthews | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Jack Perry & HOOK | Ethan Page & Matt Hardy | def | - | - | -
+M | Bryan Danielson | Brian Cage | def | "If Danielson loses he will not face MJF for the AEW World Title at Revolution" | - | -
+M | Ruby Soho | Toni Storm | def | - | - | -
+M | Mark Briscoe | Jay Lethal | def | - | - | -
+
+== 2023-02-01 | Dynamite #174
+M | Jon Moxley | Adam Page | def | - | - | -
+M | Max Caster & Anthony Bowens | Turbo Floyd & Truth Magnum | def | - | - | -
+M | Konosuke Takeshita | Brian Cage | def | - | - | -
+M | Bryan Danielson | Timothy Thatcher | def | "If Danielson loses he will not face MJF for the AEW World Title at Revolution" | - | -
+M | Jade Cargill | Red Velvet | def | - | AEW TBS Championship | RETAIN
+M | Samoa Joe | Darby Allin | def | No Holds Barred Match | AEW TNT Championship | CHANGE
+
+== 2023-02-08 | Dynamite #175: Championship Fight Night
+M | MJF | Konosuke Takeshita | def | "If Takeshita wins he gets a shot at AEW World Championship" Eliminator Match | - | -
+M | Jamie Hayter | The Bunny | def | "If Bunny wins he gets a shot at AEW Women's World Championship" Eliminator Match | - | -
+M | Sammy Guevara & Daniel Garcia & Angelo Parker & Matt Menard | Ricky Starks | def | "If Starks wins he gets a match against Chris Jericho" 4-on-1 Handicap "Garcia-Guevara" Gauntlet Match | - | -
+M | Bryan Danielson | Rush | def | "If Danielson loses he will not face MJF for the AEW World Title at Revolution" | - | -
+M | Kenny Omega & Matt Jackson & Nick Jackson | Dante Martin & Darius Martin & AR Fox | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Austin Gunn & Colten Gunn | Max Caster & Anthony Bowens | def | - | AEW World Tag Team Championship | CHANGE
+
+== 2023-02-15 | Dynamite #176
+M | Orange Cassidy & Max Caster & Anthony Bowens & Billy Gunn | Jay Lethal & Jeff Jarrett & Satnam Singh & Sonjay Dutt | def | - | - | -
+M | Jon Moxley & Claudio Castagnoli | Rush & Preston Vance | def | Texas Tornado Match | - | -
+M | Mark Briscoe | Josh Woods | def | - | - | -
+M | Jack Perry | Brian Cage | def | - | - | -
+M | Adam Page | Kip Sabian | def | - | - | -
+M | Ruby Soho | Toni Storm ; Dr. Britt Baker D.M.D. | def | 3-Way Match | - | -
+
+== 2023-02-22 | Dynamite #177
+M | Orange Cassidy | Wheeler Yuta | def | - | AEW All-Atlantic Championship | RETAIN
+M | Max Caster & Anthony Bowens | Big Bill & Lee Moriarty | def | - | - | -
+M | Saraya | Skye Blue | def | - | - | -
+M | Jeff Jarrett & Jay Lethal | Rush & Preston Vance ; Penta El Zero Miedo & Rey Fénix ; Dante Martin & Darius Martin ; Chuck Taylor & Trent Beretta ; Angelo Parker & Matt Menard ; The Butcher & The Blade ; Alex Reynolds & John Silver ; Mark Davis & Kyle Fletcher ; Tony Nese & Ariya Daivari | ELIM | "Winners qualify for AEW World Tag Team Titles match at Revolution" 10-Tag Team Battle Royale | - | -
+M | Jon Moxley | Evil Uno | REF | - | - | -
+
+== 2023-03-01 | Dynamite #178
+M | Orange Cassidy | Big Bill | def | - | AEW All-Atlantic Championship | RETAIN
+M | Powerhouse Hobbs | Sammy Guevara ; Eddie Kingston ; Ortiz ; AR Fox ; Konosuke Takeshita ; Action Andretti ; Komander | def | #1 Contender (AEW TNT Championship) "Face of the Revolution" 8-Way Ladder Match | - | -
+M | Chris Jericho | Peter Avalon | def | - | - | -
+M | HOOK | Matt Hardy | def | - | FTW Championship | RETAIN
+M | Riho | Toni Storm | def | - | - | -
+M | Orange Cassidy & Danhausen | Alex Reynolds & John Silver ; Claudio Castagnoli & Wheeler Yuta ; Rush & Preston Vance ; Penta El Zero Miedo & Rey Fénix ; Mark Davis & Kyle Fletcher ; Dante Martin & Darius Martin ; Matt Taven & Mike Bennett ; Angelo Parker & Matt Menard ; The Butcher & The Blade | ELIM | "Winners qualify for AEW World Tag Team Titles match at Revolution" 10-Tag Team Casino Battle Royale | - | -
+
+== 2023-03-08 | Dynamite #179
+M | Orange Cassidy | Jay Lethal | def | - | AEW All-Atlantic Championship | RETAIN
+M | Ruby Soho | Skye Blue | def | - | - | -
+M | Chris Jericho & Daniel Garcia & Sammy Guevara | AR Fox & Dante Martin & Darius Martin | def | Trios Match | - | -
+M | Jon Moxley & Claudio Castagnoli | Alex Reynolds & John Silver | def | - | - | -
+M | Powerhouse Hobbs | Wardlow | KO | Falls Count Anywhere Anything Goes Match | AEW TNT Championship | CHANGE
+
+== 2023-03-15 | Dynamite #180
+M | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | Adam Page & Evil Uno & Stu Grayson | def | Trios Match | - | -
+M | Jade Cargill | Nicole Matthews | def | Canadian Open Challenge | AEW TBS Championship | RETAIN
+M | Orange Cassidy | Jeff Jarrett | def | - | AEW International Championship | RETAIN
+M | Malakai Black & Brody King & Buddy Matthews | Kenny Omega & Matt Jackson & Nick Jackson ; Chris Jericho & Sammy Guevara & Daniel Garcia | def | 3-Way Trios Match | AEW World Trios Championship | RETAIN
+
+== 2023-03-22 | Dynamite #181
+M | Orange Cassidy & Sting & Darby Allin | Kip Sabian & The Butcher & The Blade | def | Trios Match | - | -
+M | Austin Gunn & Colten Gunn | Dante Martin & Darius Martin | def | - | AEW World Tag Team Championship | RETAIN
+M | HOOK | Stokely Hathaway | def | No DQ Match | - | -
+M | Jon Moxley | Stu Grayson | def | - | - | -
+M | Toni Storm | Skye Blue | def | - | - | -
+M | Kenny Omega | El Hijo del Vikingo | def | - | - | -
+
+== 2023-03-29 | Dynamite #182
+M | Jack Perry | Matt Hardy | def | - | - | -
+M | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | Dalton Castle & Brandon & Brent | def | Trios Match | - | -
+M | Kenny Omega | Jeff Cobb | def | - | IWGP United States Heavyweight Championship | RETAIN
+M | Orange Cassidy | The Butcher | def | - | AEW International Championship | RETAIN
+M | Adam Cole | Daniel Garcia | def | - | - | -
+
+== 2023-04-05 | Dynamite #183
+M | Malakai Black & Brody King & Buddy Matthews | Orange Cassidy & Chuck Taylor & Trent Beretta | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Jamie Hayter | Riho | def | - | AEW Women's World Championship | RETAIN
+M | Sammy Guevara | Komander | def | - | - | -
+M | HOOK | Ethan Page | def | - | FTW Championship | RETAIN
+M | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | Aaron Rourke & Alvin Alvarez & Brother Greatness | def | Trios Match | - | -
+M | Cash Wheeler & Dax Harwood | Austin Gunn & Colten Gunn | def | "If FTR don't win the titles, their AEW career is over" | AEW World Tag Team Championship | CHANGE
+
+== 2023-04-12 | Dynamite #184
+M | Darby Allin | Swerve Strickland | def | - | - | -
+M | Powerhouse Hobbs | Silas Young | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Orange Cassidy | Buddy Matthews | def | - | AEW International Championship | RETAIN
+M | Jon Moxley & Claudio Castagnoli | Brandon Cutler & Michael Nakazawa | REF | - | - | -
+M | Toni Storm & Ruby Soho | Riho & Skye Blue | def | - | - | -
+M | Chris Jericho | Keith Lee | def | - | - | -
+
+== 2023-04-19 | Dynamite #185
+M | Jamie Hayter & Dr. Britt Baker D.M.D. | Toni Storm & Ruby Soho | def | - | - | -
+M | Wardlow | Powerhouse Hobbs | def | - | AEW TNT Championship | CHANGE
+M | Jay White | Komander | def | - | - | -
+M | Anthony Bowens & Max Caster & Billy Gunn | Jake Hager & Angelo Parker & Matt Menard | def | "If The Acclaimed lose, they must join The Jericho Appreciation Society until Double or Nothing" Trios Match | - | -
+M | Sammy Guevara | Jack Perry | CO | "Winner faces Darby Allin next week for a AEW World Title shot at Double or Nothing" "Four Pillars Tournament" | - | -
+
+== 2023-04-26 | Dynamite #186
+M | Orange Cassidy | Bandido | def | - | AEW International Championship | RETAIN
+M | Jeff Jarrett | Dax Harwood | def | - | - | -
+M | Wardlow | Ariel Levy | def | - | - | -
+M | Sammy Guevara | Darby Allin | DQ | "Winner gets an AEW World Title shot at Double or Nothing" "Four Pillars Tournament - Final" | - | -
+M | Jade Cargill | Taya Valkyrie | def | "Taya can't use her Road to Valhalla finisher" | AEW TBS Championship | RETAIN
+M | Kenny Omega & Konosuke Takeshita | The Butcher & The Blade | def | - | - | -
+
+== 2023-05-03 | Dynamite #187
+M | Adam Cole & Roderick Strong & Orange Cassidy & Bandido | Daniel Garcia & Jake Hager & Angelo Parker & Matt Menard | def | - | - | -
+M | Saraya | Willow Nightingale | def | - | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn | Penta El Zero Miedo & Rey Fénix & El Hijo del Vikingo ; QT Marshall & Powerhouse Hobbs & Aaron Solo ; Kip Sabian & The Butcher & The Blade ; Evil Uno & Alex Reynolds & John Silver ; Tony Nese & Josh Woods & Ariya Daivari | ELIM | "Tres De Mayo" 6-Way Trios Battle Royale | - | -
+M | Wardlow | Logan | def | - | - | -
+M | Ricky Starks | Juice Robinson | def | - | - | -
+M | Darby Allin & Jack Perry | MJF & Sammy Guevara | def | If Allin & Perry win, they get added to the AEW World Title match at Double or Nothing" "Four Pillars Tag Match" | - | -
+
+== 2023-05-10 | Dynamite #188
+M | Claudio Castagnoli | Rey Fénix | def | "Winner earns a shot at the other man's title" "Double Jeopardy" | - | -
+M | Orange Cassidy | Daniel Garcia | def | - | AEW International Championship | RETAIN
+M | Julia Hart | Anna Jay A.S. | def | No Holds Barred Match | - | -
+M | Malakai Black & Brody King & Buddy Matthews | Chuck Taylor & Trent Beretta & Bandido | def | Open House Trios Match | AEW World Trios Championship | RETAIN
+M | Jon Moxley | Kenny Omega | def | Steel Cage Match | - | -
+
+== 2023-05-17 | Dynamite #189
+M | Orange Cassidy & Darby Allin | Big Bill & Lee Moriarty | def | - | - | -
+M | Sammy Guevara | Exodus Prime | def | - | - | -
+M | Toni Storm & Ruby Soho | Dr. Britt Baker D.M.D. & Hikaru Shida | def | - | - | -
+M | Roderick Strong | Chris Jericho | def | "Adam Cole and The Jericho Appreciation Society are banned from the building" Falls Count Anywhere Match | - | -
+M | Jack Perry | Rush | def | - | - | -
+M | Jay White | Ricky Starks | DQ | - | - | -
+
+== 2023-05-24 | Dynamite #190
+M | Orange Cassidy | Kyle Fletcher | def | - | AEW International Championship | RETAIN
+M | Malakai Black & Brody King & Buddy Matthews | AR Fox & Blake Christian & Metalik | def | Open House Trios Match | AEW World Trios Championship | RETAIN
+M | Taya Valkyrie | Lady Frost | def | - | - | -
+M | Roderick Strong | Daniel Garcia | def | - | - | -
+M | Penta El Zero Miedo & Rey Fénix | Claudio Castagnoli & Wheeler Yuta | def | - | ROH World Tag Team Championship | RETAIN
+
+== 2023-05-31 | Dynamite #191
+M | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | Penta El Zero Miedo & Rey Fénix & Bandido | def | Trios Match | - | -
+M | Swerve Strickland | Big Bill ; Trent Beretta | def | 3-Way Match | - | -
+M | Orange Cassidy & Darby Allin | Bishop Kaun & Toa Liona | def | - | - | -
+M | Kris Statlander | Nyla Rose | def | Open Challenge | AEW TBS Championship | RETAIN
+M | Adam Cole & Dr. Britt Baker D.M.D. | Chris Jericho & Saraya | def | "Grudge Match" | - | -
+
+== 2023-06-07 | Dynamite #192
+M | Orange Cassidy | Swerve Strickland | def | - | AEW International Championship | RETAIN
+M | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | Rocky Romero & Chuck Taylor & Trent Beretta | def | Trios Match | - | -
+M | Jack Perry & HOOK | Dralístico & Preston Vance | def | Texas Tornado Match | - | -
+M | Konosuke Takeshita | Damon Ace | def | - | - | -
+M | Kris Statlander | Anna Jay A.S. | def | Open Challenge | AEW TBS Championship | RETAIN
+M | Jay White | Ricky Starks | def | - | - | -
+
+== 2023-06-14 | Dynamite #193
+M | - | MJF ; Adam Cole | DRAW | "If Cole wins he gets a shot at AEW World Championship" Eliminator Match | - | -
+M | Sting & Darby Allin & Orange Cassidy & Keith Lee | Swerve Strickland & Brian Cage & Bishop Kaun & Toa Liona | def | - | - | -
+M | Wardlow | Jake Hager | def | - | AEW TNT Championship | RETAIN
+M | Toni Storm | Skye Blue | def | - | AEW Women's World Championship | RETAIN
+M | Adam Page & Matt Jackson & Nick Jackson | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | def | Trios Match | - | -
+
+== 2023-06-21 | Dynamite #194
+M | Austin Gunn & Colten Gunn | Matt Hardy & Jeff Hardy | def | - | - | -
+M | Mark Briscoe | Jeff Jarrett | def | Concession Stand Brawl | - | -
+M | Chris Jericho & Sammy Guevara & Minoru Suzuki | AR Fox & Darius Martin & Action Andretti | def | Trios Match | - | -
+M | Daniel Garcia & Zack Sabre Jr. | Orange Cassidy & Katsuyori Shibata | def | - | - | -
+M | Kris Statlander | Taya Valkyrie | def | - | AEW TBS Championship | RETAIN
+
+== 2023-06-28 | Dynamite #195
+M | Jon Moxley | Tomohiro Ishii | def | - | - | -
+M | Orange Cassidy & Keith Lee & El Hijo del Vikingo | Daniel Garcia & Matt Menard & Angelo Parker | def | Trios Match | - | -
+M | Adam Page & Matt Jackson & Nick Jackson | Evil Uno & Alex Reynolds & John Silver | def | Open Challenge Trios Match | - | -
+M | Ruby Soho | Alexia Nicole | def | - | - | -
+M | Sting & Darby Allin | Chris Jericho & Sammy Guevara | def | Tornado "Grudge" Match | - | -
+
+== 2023-07-05 | Dynamite #196
+M | Orange Cassidy & Darby Allin | Keith Lee & Swerve Strickland | def | Blind Eliminator Tag Team Tournament - Quarterfinal | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn | The Blade & Gurv Sihra & Harv Sihra | def | Trios Match | - | -
+M | MJF & Adam Cole | Matt Menard & The Butcher | def | Blind Eliminator Tag Team Tournament - Quarterfinal | - | -
+M | Ruby Soho | Dr. Britt Baker D.M.D. | def | Owen Hart Foundation Women's Tournament - Quarterfinal | - | -
+M | Kenny Omega | Wheeler Yuta | def | - | - | -
+
+== 2023-07-12 | Dynamite #197
+M | Chris Jericho | Komander | def | - | - | -
+M | Sammy Guevara & Daniel Garcia | Orange Cassidy & Darby Allin | def | Blind Eliminator Tag Team Tournament - Semifinal | - | -
+M | MJF & Adam Cole | Brian Cage & Big Bill | def | Blind Eliminator Tag Team Tournament - Semifinal | - | -
+M | Ruby Soho | Skye Blue | def | Owen Hart Foundation Women's Tournament - Semifinal | - | -
+M | Swerve Strickland | Nick Wayne | def | - | - | -
+
+== 2023-07-19 | Dynamite #198: Blood & Guts
+M | Jack Perry | HOOK | def | - | FTW Championship | CHANGE
+M | Dr. Britt Baker D.M.D. | Kayla Sparks | def | - | - | -
+M | MJF & Adam Cole | Sammy Guevara & Daniel Garcia | def | #1 Contenders (AEW World Tag Team Championship) Blind Eliminator Tag Team Tournament - Final | - | -
+M | Kenny Omega & Kota Ibushi & Adam Page & Matt Jackson & Nick Jackson | Jon Moxley & Claudio Castagnoli & Wheeler Yuta & PAC & Konosuke Takeshita | REF | Blood & Guts Match | - | -
+
+== 2023-07-26 | Dynamite #199
+M | Orange Cassidy | AR Fox | def | - | AEW International Championship | RETAIN
+M | PAC | Gravity | def | - | - | -
+M | Swerve Strickland | Darby Allin | def | - | - | -
+M | Dr. Britt Baker D.M.D. | Taya Valkyrie | def | - | - | -
+M | Penta El Zero Miedo & Rey Fénix | Jon Moxley & Claudio Castagnoli ; Chuck Taylor & Trent Beretta | def | 3-Way Match | - | -
+
+== 2023-08-02 | Dynamite #200: Dynamite 200
+M | Chris Jericho & Konosuke Takeshita | Sammy Guevara & Daniel Garcia | def | - | - | -
+M | Trent Beretta | Jon Moxley ; Penta El Zero Miedo | def | 3-Way Anything Goes Match | - | -
+M | Kenny Omega & Matt Jackson & Nick Jackson | Jay Lethal & Jeff Jarrett & Satnam Singh | def | Trios Match | - | -
+M | Mark Davis & Kyle Fletcher | El Hijo del Vikingo & Komander | def | - | ROH World Tag Team Championship | RETAIN
+M | Hikaru Shida | Toni Storm | def | - | AEW Women's World Championship | CHANGE
+
+== 2023-08-09 | Dynamite #201
+M | Matt Jackson & Nick Jackson | Matt Hardy & Jeff Hardy | def | - | - | -
+M | Jack Perry | Rob Van Dam | def | FTW Rules Match | FTW Championship | RETAIN
+M | Jon Moxley & Claudio Castagnoli | Penta El Zero Miedo & Rey Fénix | def | - | - | -
+M | Hikaru Shida | Anna Jay | def | - | AEW Women's World Championship | RETAIN
+
+== 2023-08-16 | Dynamite #202: Fight for the Fallen
+M | Orange Cassidy | Wheeler Yuta | def | - | AEW International Championship | RETAIN
+M | Darby Allin & Nick Wayne | Bishop Kaun & Toa Liona | def | - | - | -
+M | Jeff Jarrett | Jeff Hardy | def | Texas Chainsaw Massacre Deathmatch | - | -
+M | Dr. Britt Baker D.M.D. | The Bunny | def | "Winner gets a spot into AEW Women's Championship 4-Way Match at All In" | - | -
+M | Matt Jackson & Nick Jackson | Austin Gunn & Colten Gunn | def | - | - | -
+
+== 2023-08-23 | Dynamite #203: Fyter Fest
+M | Jon Moxley | Rey Fénix | def | - | - | -
+M | Darby Allin & Nick Wayne | Swerve Strickland & AR Fox | def | - | - | -
+M | Ruby Soho | Skye Blue | def | - | - | -
+M | Mark Davis & Kyle Fletcher | Matt Hardy & Jeff Hardy | def | - | ROH World Tag Team Championship | RETAIN
+
+== 2023-08-30 | Dynamite #204
+M | Jon Moxley | Komander | def | - | - | -
+M | Eddie Kingston | Wheeler Yuta | def | - | NJPW Strong Openweight Championship | RETAIN
+M | Kris Statlander & Dr. Britt Baker D.M.D. & Hikaru Shida | Nyla Rose & Marina Shafir & Emi Sakura | def | Trios Match | - | -
+M | Orange Cassidy | Penta El Zero Miedo | def | - | AEW International Championship | RETAIN
+
+== 2023-09-06 | Dynamite #205
+M | Jon Moxley | AR Fox | def | Open Challenge | AEW International Championship | RETAIN
+M | Kris Statlander | Emi Sakura | def | Open Challenge | AEW TBS Championship | RETAIN
+M | Chris Jericho & Sammy Guevara | Mark Davis & Kyle Fletcher | def | - | - | -
+M | Roderick Strong | Trent Beretta | def | #1 Contender (AEW World Championship) Grand Slam Eliminator Tournament - Quarterfinal | - | -
+M | Darby Allin | Nick Wayne | def | #1 Contender (AEW World Championship) Grand Slam Eliminator Tournament - Quarterfinal | - | -
+
+== 2023-09-13 | Dynamite #206
+M | Jon Moxley | Big Bill | def | - | AEW International Championship | RETAIN
+M | Toni Storm | Dr. Britt Baker D.M.D. ; Hikaru Shida ; Nyla Rose | def | #1 Contender (AEW Women's World Championship) Eliminator 4-Way Match | - | -
+M | Adam Page | Brian Cage | def | - | - | -
+M | Darby Allin & Nick Wayne | Matt Menard & Angelo Parker | def | - | - | -
+M | Samoa Joe | Roderick Strong | def | #1 Contender (AEW World Championship) Grand Slam Eliminator Tournament - Final | - | -
+
+== 2023-09-20 | Dynamite #207: Grand Slam
+M | Eddie Kingston | Claudio Castagnoli | def | "If Castagnoli wins, Kingston must shake his hand and say that he respects him" vs. NJPW Strong Openweight Championship Winner Takes All | ROH World Championship | CHANGE
+M | Chris Jericho | Sammy Guevara | def | - | - | -
+M | Rey Fénix | Jon Moxley | def | - | AEW International Championship | CHANGE
+M | Saraya | Toni Storm | def | - | AEW Women's World Championship | RETAIN
+M | MJF | Samoa Joe | REF | - | AEW World Championship | RETAIN
+
+== 2023-09-27 | Dynamite #208
+M | Rey Fénix | Jeff Jarrett | def | Open Challenge | AEW International Championship | RETAIN
+M | Nick Jackson | Claudio Castagnoli ; Brian Cage | def | #1 Contender (AEW International Championship) 3-Way Blind Eliminator Match | - | -
+M | Orange Cassidy | Matt Jackson ; Penta El Zero Miedo ; Austin Gunn | def | "WrestleDream Preview" 4-Way Match | - | -
+M | Julia Hart | Willow Nightingale | def | - | - | -
+
+== 2023-10-04 | Dynamite #209: 4th Anniversary Show
+M | Rey Fénix | Nick Jackson | def | - | AEW International Championship | RETAIN
+M | Wardlow | Griff Garrison | REF | - | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn | Kip Sabian & The Butcher & The Blade | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Chris Jericho & Kenny Omega | Konosuke Takeshita & Kyle Fletcher | def | - | - | -
+M | Toni Storm | Skye Blue | def | - | - | -
+
+== 2023-10-10 | Dynamite #210: Title Tuesday
+M | Eddie Kingston | Minoru Suzuki | def | [The Buy-In] & NJPW Strong Openweight Championship | ROH World Championship | RETAIN
+M | Bryan Danielson | Swerve Strickland | def | #1 Contender (AEW TNT Championship) | - | -
+M | Powerhouse Hobbs | Chris Jericho | def | - | - | -
+M | Orange Cassidy | Rey Fénix | def | - | AEW International Championship | CHANGE
+M | Wardlow | Matt Sydal | REF | - | - | -
+M | Jay White | Adam Page | def | - | - | -
+M | Hikaru Shida | Saraya | def | - | AEW Women's World Championship | CHANGE
+M | Adam Copeland | Luchasaurus | def | - | - | -
+
+== 2023-10-18 | Dynamite #211
+M | Jay White | Penta El Zero Miedo | def | - | - | -
+M | Hikaru Shida | Emi Sakura | def | "If Sakura wins she gets a shot at AEW Women's World Championship" "Student vs. Teacher" Eliminator Match | - | -
+M | Wardlow | Ryan Nemeth | REF | - | - | -
+M | Kenny Omega | Kyle Fletcher | def | - | - | -
+M | Lance Archer | Barrett Brown | def | - | - | -
+M | Juice Robinson | Max Caster ; Dustin Rhodes ; Matt Hardy ; Jeff Hardy ; Daniel Garcia ; Jake Hager ; Matt Menard ; Johnny TV ; Trent Beretta ; Komander ; Matt Sydal | ELIM | "Winner will face MJF next week for the Dynamite Diamond Ring" 12-Man "Dynamite Dozen" Battle Royale | - | -
+
+== 2023-10-25 | Dynamite #212
+M | MJF | Juice Robinson | def | "Winner gets the AEW Dynamite Diamond Ring" | - | -
+M | Rob Van Dam & HOOK | Alex Reynolds & John Silver | def | - | - | -
+M | Adam Page & Matt Jackson & Nick Jackson | Matt Hardy & Jeff Hardy & Isiah Kassidy | def | Trios Match | ROH World Six-Man Tag Team Championship | RETAIN
+M | Hikaru Shida | Ruby Soho | def | - | AEW Women's World Championship | RETAIN
+M | Bryan Danielson & Claudio Castagnoli | Kazuchika Okada & Orange Cassidy | def | - | - | -
+
+== 2023-11-01 | Dynamite #213
+M | Orange Cassidy | Claudio Castagnoli | def | - | AEW International Championship | RETAIN
+M | Brian Cage & Bishop Kaun & Toa Liona | Adam Page & Matt Jackson & Nick Jackson | def | Trios Match | ROH World Six-Man Tag Team Championship | CHANGE
+M | Chris Jericho & Kenny Omega | Matt Menard & Angelo Parker | def | - | - | -
+M | Hikaru Shida | Willow Nightingale | def | - | AEW Women's World Championship | RETAIN
+M | Jay White & Juice Robinson & Austin Gunn & Colten Gunn | MJF & Max Caster & Anthony Bowens & Billy Gunn | def | - | - | -
+
+== 2023-11-08 | Dynamite #214
+M | MJF | Daniel Garcia | def | - | AEW World Championship | RETAIN
+M | Sting & Darby Allin | Truth Magnum & Turbo Floyd | def | - | - | -
+M | Swerve Strickland | Penta El Zero Miedo | def | "Adam Page is banned from ringside" | - | -
+M | Samoa Joe | Keith Lee | REF | - | ROH World Television Championship | RETAIN
+M | Austin Gunn & Colten Gunn | Gurv Sihra & Harv Sihra | def | - | - | -
+M | Julia Hart | Red Velvet | def | - | - | -
+M | Jay White | Mark Briscoe | def | "If Briscoe wins he gets White's spot for AEW World Championship match at Full Gear" | - | -
+
+== 2023-11-15 | Dynamite #215
+M | Jon Moxley & Wheeler Yuta | Orange Cassidy & HOOK | def | - | - | -
+M | Skye Blue | Red Velvet | def | "Winner qualifies for AEW TBS Championship 3-Way Match at Full Gear" Eliminator Match | - | -
+M | Samoa Joe | Jon Cruz | def | - | - | -
+M | Matt Jackson & Nick Jackson | Penta El Zero Miedo & Komander | def | - | - | -
+M | Austin Gunn & Colten Gunn | Peter Avalon & Jacoby Watts | def | - | - | -
+M | Chris Jericho & Kenny Omega & Kota Ibushi & Paul Wight | Konosuke Takeshita & Powerhouse Hobbs & Kyle Fletcher & Brian Cage | def | "Like a Dragon Gaiden: The Man Who Erased His Name" Street Fight | - | -
+
+== 2023-11-22 | Dynamite #216: Thanksgiving Eve
+M | Swerve Strickland | Jay Lethal | def | Continental Classic - Gold League | - | -
+M | Orange Cassidy & HOOK & Katsuyori Shibata | Jake Hager & Angelo Parker & Matt Menard | def | Trios Match | - | -
+M | Jay White | Rush | def | Continental Classic - Gold League | - | -
+M | Skye Blue | Ruby Soho ; Anna Jay | def | 3-Way Match | - | -
+M | Austin Gunn & Colten Gunn | Peter Avalon & Jacoby Watts | def | - | - | -
+M | Jon Moxley | Mark Briscoe | def | Continental Classic - Gold League | - | -
+
+== 2023-11-29 | Dynamite #217
+M | Jon Moxley | Jay Lethal | def | Continental Classic - Gold League | - | -
+M | Rush | Mark Briscoe | def | Continental Classic - Gold League | - | -
+M | Wardlow | AR Fox | REF | - | - | -
+M | Dante Martin & Darius Martin & Action Andretti | Matt Hardy & Jeff Hardy & Isiah Kassidy | def | Trios Match | - | -
+M | Julia Hart | Emi Sakura | def | House Rules No Submission Match | AEW TBS Championship | RETAIN
+M | Swerve Strickland | Jay White | def | Continental Classic - Gold League | - | -
+
+== 2023-12-06 | Dynamite #218
+M | Jon Moxley | Rush | REF | Continental Classic - Gold League | - | -
+M | Swerve Strickland | Mark Briscoe | def | Continental Classic - Gold League | - | -
+M | Toni Storm | Skye Blue | def | - | AEW Women's World Championship | RETAIN
+M | Jay White | Jay Lethal | def | Continental Classic - Gold League | - | -
+M | Christian Cage | Adam Copeland | def | - | AEW TNT Championship | RETAIN
+
+== 2023-12-13 | Dynamite #219: Winter is Coming
+M | Adam Page | Roderick Strong | def | - | - | -
+M | Andrade El Idolo | Brody King | def | Continental Classic - Blue League | - | -
+M | Riho | Ruby Soho | def | - | - | -
+M | Rush | Jay Lethal | def | Continental Classic - Gold League | - | -
+M | Jay White | Mark Briscoe | def | Continental Classic - Gold League | - | -
+M | Jon Moxley | Swerve Strickland | def | Continental Classic - Gold League | - | -
+
+== 2023-12-20 | Dynamite #220: Holiday Bash
+M | Swerve Strickland | Rush | def | Continental Classic - Gold League | - | -
+M | Mark Briscoe | Jay Lethal | def | Continental Classic - Gold League | - | -
+M | Riho | Saraya | def | #1 Contender (AEW Women's World Championship) | - | -
+M | Roderick Strong | Komander | def | - | - | -
+M | Jay White | Jon Moxley | def | Continental Classic - Gold League | - | -
+
+== 2023-12-27 | Dynamite #221: New Year's Smash
+M | Jon Moxley | Swerve Strickland ; Jay White | def | Continental Classic - Gold League Final 3-Way Match | - | -
+M | Eddie Kingston | Bryan Danielson | def | Continental Classic - Blue League Final | - | -
+M | Skye Blue | Kris Statlander | def | - | - | -
+M | The Devil's masked men | MJF | def | 2-on-1 Handicap Match | ROH World Tag Team Championship | CHANGE

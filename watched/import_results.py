@@ -56,7 +56,7 @@ def parse_match(line, where):
             teams[len(win)]["c"] = True
     names = lambda ts: ", ".join(" & ".join(t["n"]) for t in ts)
     if nc:
-        desc = f"{names(teams).replace(', ', ' vs. ')} ends in a No Contest"
+        desc = f"{names(teams).replace(', ', ' vs. ')} ends in a {'draw' if res == 'DRAW' else 'No Contest'}"
     else:
         desc = f"{names(teams[:len(win)])} defeats {names(teams[len(win):])}" + {"DQ": " by disqualification", "CO": " by count-out"}.get(res, "")
     m = {"type": "" if mtype == "-" else mtype, "title": title, "nc": nc, "dur": dur, "desc": desc, "teams": teams}
@@ -87,6 +87,19 @@ def parse(path):
     return ev
 
 
+def parse_aew(path):
+    """A year of one AEW show from watched/aew/, laid out as "== date | show title" and then its M lines."""
+    key, out = re.match(r"([a-z]+)-\d{4}\.txt$", os.path.basename(path)).group(1), []
+    for line in open(path, encoding="utf-8"):
+        line = line.strip()
+        if line.startswith("=="):
+            date, title = [x.strip() for x in line[2:].split("|", 1)]
+            out.append({"id": f"aew-{key}-{date}", "date": date, "show": SHOW[key], "title": title, "city": "", "venue": "", "matches": []})
+        elif line.startswith("M |"):
+            out[-1]["matches"].append(parse_match(line, f"{key} {out[-1]['date']}"))
+    return out
+
+
 def main():
     folder = sys.argv[1]
     new = [parse(os.path.join(folder, f)) for f in sorted(os.listdir(folder)) if f.endswith(".txt")]
@@ -96,10 +109,10 @@ def main():
     extra = [e for e in extra if (e["date"], e["show"]) not in keys] + new
     # number weekly shows on from the last numbered episode in data.json
     data = json.load(open(os.path.join(HERE, "data.json"), encoding="utf-8"))["events"] if os.path.exists(os.path.join(HERE, "data.json")) else []
-    for show in ("Raw", "SmackDown"):
-        base = [e for e in data if e["show"] == show and re.search(r"#(\d+)$", e["title"]) and not e["id"].startswith("x-")]
+    for show in ("Raw", "SmackDown", "Dynamite", "Collision", "Rampage"):
+        base = [e for e in data if e["show"] == show and re.search(r"#(\d+)", e["title"]) and not e["id"].startswith("x-")]
         last = base[-1] if base else None
-        n = int(re.search(r"#(\d+)$", last["title"]).group(1)) if last else 0
+        n = int(re.search(r"#(\d+)", last["title"]).group(1)) if last else 0
         for e in sorted((e for e in extra if e["show"] == show), key=lambda e: e["date"]):
             if last and e["date"] <= last["date"]:
                 continue

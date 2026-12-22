@@ -1,0 +1,92 @@
+# AEW Dynamite 2019, from thesmackdownhotel.com. Same line format as import_results.py.
+
+== 2019-10-02 | Dynamite #1
+M | Cody | Sammy Guevara | def | - | - | -
+M | MJF | Brandon Cutler | def | - | - | -
+M | PAC | Adam Page | REF | - | - | -
+M | Riho | Nyla Rose | def | - | AEW Women's World Championship | NEWCJ
+M | Chris Jericho & Santana & Ortiz | Kenny Omega & Matt Jackson & Nick Jackson | def | - | - | -
+
+== 2019-10-09 | Dynamite #2
+M | Marq Quen & Isiah Kassidy | Matt Jackson & Nick Jackson | def | AEW World Tag Team Championship Tournament - Round 1 | - | -
+M | Darby Allin | Jimmy Havoc | def | #1 Contender (AEW World Championship) | - | -
+M | Riho & Dr. Britt Baker D.M.D. | Emi Sakura & Bea Priestley | def | - | - | -
+M | Chris Jericho & Sammy Guevara | Dustin Rhodes & Adam Page | def | - | - | -
+
+== 2019-10-16 | Dynamite #3
+M | Frankie Kazarian & Scorpio Sky | Chuck Taylor & Trent | def | AEW World Tag Team Championship Tournament - Round 1 | - | -
+M | Santana & Ortiz | John Silver & Alex Reynolds | def | - | - | -
+M | Riho | Dr. Britt Baker D.M.D. | def | - | AEW Women's World Championship | RETAIN
+M | Pentagón Jr. & Rey Fénix | Jungle Boy & Marko Stunt | def | AEW World Tag Team Championship Tournament - Round 1 | - | -
+M | Kenny Omega & Adam Page | Jon Moxley & PAC | def | - | - | -
+M | Chris Jericho | Darby Allin | def | Philadelphia Street Fight | AEW World Championship | RETAIN
+
+== 2019-10-23 | Dynamite #4
+M | Pentagón Jr. & Rey Fénix | Marq Quen & Isiah Kassidy | def | AEW World Tag Team Championship Tournament - Semifinal | - | -
+M | Frankie Kazarian & Scorpio Sky | Evil Uno & Stu Grayson | def | AEW World Tag Team Championship Tournament - Semifinal | - | -
+M | Kenny Omega | Joey Janela | def | - | - | -
+M | Matt Jackson & Nick Jackson | Chuck Taylor & Trent | def | - | - | -
+M | Dr. Britt Baker D.M.D. | Jamie Hayter | def | - | - | -
+M | - | Jon Moxley ; PAC | DRAW | - | - | -
+
+== 2019-10-30 | Dynamite #5
+M | Adam Page | Sammy Guevara | def | - | - | -
+M | Hikaru Shida | Shanna | def | - | - | -
+M | Chuck Taylor & Trent & Orange Cassidy | Alex Reynolds & John Silver & QT Marshall | def | - | - | -
+M | Kenny Omega & Matt Jackson & Nick Jackson | Jack Evans & Angélico & Kip Sabian | def | - | - | -
+M | Frankie Kazarian & Scorpio Sky | Pentagón Jr. & Rey Fénix | def | Tournament - Final | AEW World Tag Team Championship | NEWCJ
+
+== 2019-11-06 | Dynamite #6
+M | PAC | Trent | def | - | - | -
+M | Isiah Kassidy & Marq Quen | Evil Uno & Stu Grayson | def | - | - | -
+M | Emi Sakura & Jamie Hayter | Riho & Shanna | def | - | - | -
+M | Shawn Spears | Brandon Cutler | def | - | - | -
+M | Chris Jericho & Sammy Guevara | Kenny Omega & Adam Page | def | - | - | -
+
+== 2019-11-13 | Dynamite #7
+M | Jon Moxley | Michael Nakazawa | def | - | - | -
+M | Evil Uno & Stu Grayson | Jungle Boy & Marko Stunt | def | - | - | -
+M | Darby Allin | Shawn Spears ; Peter Avalon | def | Triple Threat Match | - | -
+M | Nyla Rose | Danny Jordan | def | - | - | -
+M | PAC | Adam Page | def | - | - | -
+M | Frankie Kazarian & Scorpio Sky | Chris Jericho & Sammy Guevara | def | - | AEW World Tag Team Championship | RETAIN
+
+== 2019-11-20 | Dynamite #8
+M | Rey Fénix | Nick Jackson | def | - | - | -
+M | Hikaru Shida | Dr. Britt Baker D.M.D. | def | - | - | -
+M | Adam Page ; MJF | Billy Gunn ; Kip Sabian ; Jimmy Havoc ; Joey Janela ; Jungle Boy ; Chuck Taylor ; Trent ; Orange Cassidy | ELIM | Dynamite Dozen Battle Royal | - | -
+M | Luchasaurus | Peter Avalon | def | - | - | -
+M | Isiah Kassidy & Marq Quen | Santana & Ortiz | def | - | - | -
+M | Jon Moxley | Darby Allin | def | - | - | -
+
+== 2019-11-27 | Dynamite #9
+M | Chuck Taylor & Trent | Pentagón Jr. & Rey Fénix | def | - | - | -
+M | Bea Priestley & Emi Sakura | Hikaru Shida & Kris Statlander | def | - | - | -
+M | Cody | Matt Knicks | def | - | - | -
+M | Kenny Omega | PAC | def | - | - | -
+M | MJF | Adam Page | def | "Winner gets $45.000" Dynamite Diamond Ring | - | -
+M | Chris Jericho | Scorpio Sky | def | - | AEW World Championship | RETAIN
+
+== 2019-12-04 | Dynamite #10
+M | Matt Jackson & Nick Jackson & Dustin Rhodes | Sammy Guevara & Santana & Ortiz | def | - | - | -
+M | Rey Fénix | Trent | def | - | - | -
+M | Nyla Rose | Leva Bates | def | - | - | -
+M | Kris Statlander | Hikaru Shida | def | - | - | -
+M | Pentagón Jr. | Christopher Daniels | def | - | - | -
+M | Jon Moxley | Joey Janela | def | - | - | -
+
+== 2019-12-11 | Dynamite #11
+M | Jon Moxley | Alex Reynolds | def | - | - | -
+M | The Butcher & The Blade | Cody & QT Marshall | def | - | - | -
+M | Big Swole | Emi Sakura | def | - | - | -
+M | Kenny Omega & Adam Page | Shawn Spears & Kip Sabian | def | - | - | -
+M | Luchasaurus | Sammy Guevara | def | - | - | -
+M | Matt Jackson & Nick Jackson | Santana & Ortiz | def | #1 Contenders (AEW World Tag Team Championship) Texas Street Fight | - | -
+
+== 2019-12-18 | Dynamite #12
+M | Pentagón Jr. & Rey Fénix | Kenny Omega & Adam Page | def | - | - | -
+M | Cody & Darby Allin | The Butcher & The Blade | def | - | - | -
+M | Awesome Kong | an unnamed wrestler | def | - | - | -
+M | - | Chris Jericho ; Jungle Boy | DRAW | 10-Minute Time Limit Match | - | -
+M | Kris Statlander | Dr. Britt Baker D.M.D. | def | #1 Contender (AEW Women's World Championship) | - | -
+M | Frankie Kazarian & Scorpio Sky | Matt Jackson & Nick Jackson | def | - | AEW World Tag Team Championship | RETAIN

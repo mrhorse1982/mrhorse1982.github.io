@@ -1,0 +1,396 @@
+# AEW Dynamite 2022, from thesmackdownhotel.com. Same line format as import_results.py.
+
+== 2022-01-05 | Dynamite #118: Dynamite's TBS Premiere
+M | Adam Page | Bryan Danielson | def | "If match exceeds 60 minutes Time limit three judges will determine the winner" | AEW World Championship | RETAIN
+M | Shawn Dean | MJF | DQ | - | - | -
+M | Wardlow | Antonio Zambrano | def | - | - | -
+M | Jade Cargill | Ruby Soho | def | Tournament - Final | AEW TBS Championship | NEWCJ
+M | Malakai Black | Brian Pillman Jr. | def | - | - | -
+M | Jungle Boy & Luchasaurus | Penta El Zero Miedo & Rey Fénix | def | - | AEW World Tag Team Championship | CHANGE
+
+== 2022-01-12 | Dynamite #119
+M | CM Punk | Wardlow | def | - | - | -
+M | Dante Martin | Powerhouse Hobbs | def | - | - | -
+M | Serena Deeb | Hikaru Shida | REF | - | - | -
+M | Penta El Zero Miedo | Matt Hardy | def | - | - | -
+M | Max Caster & Anthony Bowens | Bear Bronson & Bear Boulder | def | - | - | -
+M | Sammy Guevara | Daniel Garcia | def | - | Interim AEW TNT Championship | RETAIN
+
+== 2022-01-19 | Dynamite #120
+M | Adam Cole & Dr. Britt Baker D.M.D. | Orange Cassidy & Kris Statlander | def | - | - | -
+M | CM Punk | Shawn Spears | def | - | - | -
+M | Malakai Black & Brody King | Brian Pillman Jr. & Griff Garrison | def | - | - | -
+M | Lance Archer | Frankie Kazarian | def | - | - | -
+M | Serena Deeb | Skye Blue | def | - | - | -
+M | Sting & Darby Allin | Max Caster & Anthony Bowens | def | - | - | -
+
+== 2022-01-26 | Dynamite #121: Beach Break
+M | Sammy Guevara | Cody Rhodes | def | vs. Interim AEW TNT Championship Unification Ladder Match | AEW TNT Championship | CHANGE
+M | Wardlow | Elijah Dean & James Alexander | def | 2-on-1 Handicap Match | - | -
+M | Chris Jericho & Santana & Ortiz | Daniel Garcia & Matt Lee & Jeff Parker | def | Trios Match | - | -
+M | Leyla Hirsch | Red Velvet | PIN | - | - | -
+M | Orange Cassidy | Adam Cole | def | Unsanctioned Lights Out Match | - | -
+
+== 2022-02-02 | Dynamite #122
+M | Jon Moxley | Wheeler Yuta | def | - | - | -
+M | Malakai Black & Brody King | PAC & Penta El Zero Miedo | def | - | - | -
+M | Nyla Rose | Ruby Soho | def | - | - | -
+M | MJF | CM Punk | def | - | - | -
+
+== 2022-02-09 | Dynamite #123
+M | Wardlow | The Blade | def | - | - | -
+M | Keith Lee | Isiah Kassidy | def | Face of the Revolution - Qualifying Match | - | -
+M | CM Punk & Jon Moxley | Cash Wheeler & Dax Harwood | def | "If Punk wins he gets a rematch vs. MJF" | - | -
+M | Jade Cargill | A.Q.A. | def | Open Challenge | AEW TBS Championship | RETAIN
+M | Serena Deeb | Katie Arquette | def | "The Professor's 5-Minute Rookie Challenge" | - | -
+M | Adam Page | Lance Archer | def | Texas Deathmatch | AEW World Championship | RETAIN
+
+== 2022-02-16 | Dynamite #124
+M | Bryan Danielson | Lee Moriarty | REF | - | - | -
+M | Wardlow | Max Caster | def | Face of the Revolution - Qualifying Match | - | -
+M | Santana & Ortiz | Chris Jericho & Jake Hager | def | - | - | -
+M | Thunder Rosa | Mercedes Martinez | def | No DQ Match | - | -
+M | Sammy Guevara | Darby Allin | def | - | AEW TNT Championship | RETAIN
+
+== 2022-02-23 | Dynamite #125
+M | Bobby Fish & Kyle O'Reilly | Matt Jackson & Nick Jackson ; Cash Wheeler & Dax Harwood ; Santana & Ortiz ; Chuck Taylor & Trent Beretta ; Isiah Kassidy & Marq Quen ; Matt Lee & Jeff Parker ; Alex Reynolds & John Silver ; The Butcher & The Blade ; Austin Gunn & Colten Gunn | ELIM | "Winners qualify for AEW World Tag Team Titles match at Revolution" 10-Tag Team Battle Royale | - | -
+M | PAC & Penta Oscuro | Malakai Black & Brody King | def | - | - | -
+M | Ricky Starks | Preston Vance | def | Face of the Revolution - Qualifying Match | - | -
+M | Jade Cargill | The Bunny | def | - | AEW TBS Championship | RETAIN
+M | Bryan Danielson | Daniel Garcia | REF | - | - | -
+
+== 2022-03-02 | Dynamite #126
+M | Bryan Danielson | Christopher Daniels | REF | - | - | -
+M | Nick Jackson & Matt Jackson | Cash Wheeler & Dax Harwood ; Santana & Ortiz ; Chuck Taylor & Trent Beretta ; Max Caster & Anthony Bowens ; Darius Martin & Dante Martin ; Matt Lee & Jeff Parker ; Evil Uno & Stu Grayson ; Preston Vance & Alan Angels ; Brian Pillman Jr. & Griff Garrison ; The Butcher & The Blade ; Austin Gunn & Colten Gunn ; Brock Anderson & Lee Johnson ; Bear Bronson & Bear Boulder ; Peter Avalon & Ryan Nemeth | ELIM | "Winners qualify for AEW World Tag Team Titles match at Revolution" 15-Tag Team Casino Royale | - | -
+M | Thunder Rosa & Mercedes Martinez | Dr. Britt Baker D.M.D. & Jamie Hayter | def | - | - | -
+M | Wardlow | Cezar Bononi | def | - | - | -
+M | Adam Cole & Bobby Fish & Kyle O'Reilly | Adam Page & John Silver & Alex Reynolds | def | Trios Match | - | -
+
+== 2022-03-09 | Dynamite #127
+M | Adam Page | Dante Martin | def | - | AEW World Championship | RETAIN
+M | Bryan Danielson & Jon Moxley | JD Drake & Anthony Henry | def | - | - | -
+M | PAC | Wheeler Yuta | def | - | - | -
+M | Jungle Boy & Luchasaurus | Max Caster & Anthony Bowens | def | - | AEW World Tag Team Championship | RETAIN
+M | Thunder Rosa | Leyla Hirsch | def | "If Leyla wins she gets a future AEW Women's World Championship match" Eliminator Match | - | -
+M | Scorpio Sky | Sammy Guevara | def | - | AEW TNT Championship | CHANGE
+
+== 2022-03-16 | Dynamite #128: St. Patrick's Day Slam
+M | Adam Cole & Bobby Fish & Kyle O'Reilly | Adam Page & Jungle Boy & Luchasaurus | def | Trios Match | - | -
+M | Bryan Danielson & Jon Moxley | Chuck Taylor & Wheeler Yuta | def | - | - | -
+M | Scorpio Sky | Wardlow | def | - | AEW TNT Championship | RETAIN
+M | Matt Hardy & Jeff Hardy | Isiah Kassidy & Marq Quen | def | - | - | -
+M | Thunder Rosa | Dr. Britt Baker D.M.D. | def | Steel Cage Match | AEW Women's World Championship | CHANGE
+
+== 2022-03-23 | Dynamite #129
+M | CM Punk | Dax Harwood | def | - | - | -
+M | Sting & Darby Allin & Matt Hardy & Jeff Hardy | Isiah Kassidy & Marq Quen & The Butcher & The Blade | def | Tornado Tag Team Match | - | -
+M | Bryan Danielson & Jon Moxley | Brian Pillman Jr. & Griff Garrison | def | - | - | -
+M | Adam Cole | Jay Lethal | def | - | - | -
+M | Leyla Hirsch | Red Velvet | def | "Kris Statlander is barred from ringside" | - | -
+M | Chris Jericho & Daniel Garcia | Alex Reynolds & John Silver | def | - | - | -
+
+== 2022-03-30 | Dynamite #130
+M | CM Punk | Max Caster | def | - | - | -
+M | Jon Moxley | Jay Lethal | PIN | - | - | -
+M | Dax Harwood & Cash Wheeler | Austin Gunn & Colten Gunn | def | - | - | -
+M | Bryan Danielson | Wheeler Yuta | REF | - | - | -
+M | Toni Storm | The Bunny | def | Owen Hart Foundation Women's Tournament - Qualifier Match | - | -
+M | Andrade El Idolo | Darby Allin | def | - | - | -
+
+== 2022-04-06 | Dynamite #131
+M | Adam Cole | Christian Cage | def | - | - | -
+M | Samoa Joe | Max Caster | def | Owen Hart Foundation Men's Tournament - Qualifier Match | - | -
+M | Shawn Dean | Shawn Spears | def | - | - | -
+M | Matt Hardy & Jeff Hardy | The Butcher & The Blade | def | Tables Match | - | -
+M | Hikaru Shida | Julia Hart | def | Owen Hart Foundation Women's Tournament - Qualifier Match | - | -
+M | Dax Harwood & Cash Wheeler | Matt Jackson & Nick Jackson | def | & AAA World Tag Team Championship | ROH World Tag Team Championship | RETAIN
+
+== 2022-04-13 | Dynamite #132
+M | CM Punk | Penta Oscuro | def | - | - | -
+M | Jungle Boy & Luchasaurus | Bobby Fish & Kyle O'Reilly | def | - | AEW World Tag Team Championship | RETAIN
+M | Shawn Dean | MJF | CO | - | - | -
+M | Chris Jericho & Jake Hager & Daniel Garcia | Eddie Kingston & Santana & Ortiz | def | Trios Match | - | -
+M | Marina Shafir | Skye Blue | def | - | - | -
+M | Ricky Starks & Powerhouse Hobbs | Keith Lee & Swerve Strickland | def | - | - | -
+M | Samoa Joe | Minoru Suzuki | def | - | ROH World Television Championship | CHANGE
+
+== 2022-04-20 | Dynamite #133
+M | CM Punk | Dustin Rhodes | def | - | - | -
+M | Bryan Danielson & Jon Moxley & Wheeler Yuta | Dante Martin & Lee Moriarty & Brock Anderson | def | Trios Match | - | -
+M | Wardlow | The Butcher | def | - | - | -
+M | Kyle O'Reilly | Jungle Boy | def | Owen Hart Foundation Men's Tournament - Qualifier Match | - | -
+M | HOOK | Anthony Henry | def | - | - | -
+M | Dr. Britt Baker D.M.D. | Danielle Kamela | def | Owen Hart Foundation Women's Tournament - Qualifier Match | - | -
+M | Darby Allin | Andrade El Idolo | def | Coffin Match | - | -
+
+== 2022-04-27 | Dynamite #134
+M | Dax Harwood | Cash Wheeler | def | Owen Hart Foundation Men's Tournament - Qualifier Match | - | -
+M | Bryan Danielson & Jon Moxley & Wheeler Yuta | QT Marshall & Aaron Solo & Nick Comoroto | def | Trios Match | - | -
+M | Wardlow | Lance Archer | def | - | - | -
+M | Serena Deeb | Hikaru Shida | def | Philly Street Fight | - | -
+M | Adam Cole & Matt Jackson & Nick Jackson & Bobby Fish & Kyle O'Reilly | Brian Pillman Jr. & Griff Garrison & Dante Martin & Lee Johnson & Brock Anderson | def | - | - | -
+M | Scorpio Sky | Sammy Guevara | def | Ladder Match | AEW TNT Championship | CHANGE
+
+== 2022-05-04 | Dynamite #135
+M | Jeff Hardy | Bobby Fish | def | Owen Hart Foundation Men's Tournament - Qualifier Match | - | -
+M | Bryan Danielson & Jon Moxley & Wheeler Yuta | The Butcher & The Blade & Angélico | def | Trios Match | - | -
+M | Wardlow | W. Morrissey | def | - | - | -
+M | Chris Jericho | Santana | def | "Grudge Match" | - | -
+M | Rey Fénix | Dante Martin | def | Owen Hart Foundation Men's Tournament - Qualifier Match | - | -
+M | Mercedes Martinez | Deonna Purrazzo | def | vs. Interim ROH Women's World Championship Unification Match | ROH Women's World Championship | CHANGE
+
+== 2022-05-11 | Dynamite #136
+M | Adam Cole | Dax Harwood | def | Owen Hart Foundation Men's Tournament - Quarterfinal | - | -
+M | CM Punk | John Silver | def | - | - | -
+M | Tony Nese | Danhausen | def | - | - | -
+M | Ricky Starks | Jungle Boy | def | - | FTW Championship | RETAIN
+M | Toni Storm | Jamie Hayter | def | Owen Hart Foundation Women's Tournament - Quarterfinal | - | -
+M | Jeff Hardy | Darby Allin | def | Owen Hart Foundation Men's Tournament - Quarterfinal Anything Goes Match | - | -
+
+== 2022-05-18 | Dynamite #137: Wild Card Wednesday
+M | Samoa Joe | Johnny Elite | def | Owen Hart Foundation Men's Tournament - Quarterfinal | - | -
+M | Adam Page | Konosuke Takeshita | def | - | - | -
+M | Keith Lee & Swerve Strickland | JD Drake & Anthony Henry | PIN | - | - | -
+M | Kyle O'Reilly | Rey Fénix | SUB | Owen Hart Foundation Men's Tournament - Quarterfinal | - | -
+M | Dr. Britt Baker D.M.D. | Maki Itoh | def | Owen Hart Foundation Women's Tournament - Quarterfinal | - | -
+M | Adam Cole | Jeff Hardy | def | Owen Hart Foundation Men's Tournament - Semifinal | - | -
+
+== 2022-05-25 | Dynamite #138: 3-Year Anniversary
+M | Wardlow | Shawn Spears | def | "If Wardlow wins he earns his match vs. MJF at Double or Nothing" Steel Cage Match | - | -
+M | Jon Moxley & Eddie Kingston | Isiah Kassidy & Marq Quen | def | - | - | -
+M | - | Dax Harwood & Cash Wheeler ; Trent Beretta & Rocky Romero | NC | - | ROH World Tag Team Championship | DQRETAIN
+M | Swerve Strickland | Jungle Boy ; Ricky Starks | def | 3-Way Match | - | -
+M | Dr. Britt Baker D.M.D. | Toni Storm | def | "Double Main Event - Match 1" Owen Hart Foundation Women's Tournament - Semifinal | - | -
+M | Samoa Joe | Kyle O'Reilly | def | "Double Main Event - Match 2" Owen Hart Foundation Men's Tournament - Semifinal | - | -
+
+== 2022-06-01 | Dynamite #139
+M | CM Punk & Dax Harwood & Cash Wheeler | Max Caster & Austin Gunn & Colten Gunn | def | Trios Match | - | -
+M | Miro | Johnny Elite | def | "Johnny Elite's Open Contract Challenge Match" | - | -
+M | Bobby Fish & Kyle O'Reilly & Matt Jackson & Nick Jackson & Hikuleo | Jungle Boy & Luchasaurus & Christian Cage & Matt Hardy & Darby Allin | def | - | - | -
+M | Wardlow | JD Drake | def | - | - | -
+M | Ruby Soho & Toni Storm | Dr. Britt Baker D.M.D. & Jamie Hayter | def | - | - | -
+M | Jon Moxley | Daniel Garcia | def | - | - | -
+
+== 2022-06-08 | Dynamite #140
+M | Kyle O'Reilly | Darby Allin ; Tony Nese ; Daniel Garcia ; Lance Archer ; Eddie Kingston ; Ricky Starks ; Jake Hager ; Rey Fénix ; Swerve Strickland ; Keith Lee ; John Silver ; Konosuke Takeshita ; Max Caster ; Austin Gunn ; Colten Gunn ; Powerhouse Hobbs ; Bobby Fish ; Dante Martin ; Wheeler Yuta ; Andrade El Idolo | ELIM | "Winner faces Jon Moxley in the main event for a shot at the Interim AEW World Championship at Forbidden Door" 21-Man Casino Battle Royale | - | -
+M | PAC | Buddy Matthews | def | AEW All-Atlantic Championship - Qualifying Match | - | -
+M | Adam Page | David Finlay | def | - | - | -
+M | Thunder Rosa | Marina Shafir | def | Open Challenge | AEW Women's World Championship | RETAIN
+M | Jon Moxley | Kyle O'Reilly | def | "Winner will face Hiroshi Tanahashi or Hirooki Goto for the Interim AEW World Championship at Forbidden Door" Eliminator Match | - | -
+
+== 2022-06-15 | Dynamite #141: Road Rager
+M | Chris Jericho | Ortiz | def | Hair vs. Hair Match | - | -
+M | Wardlow | 20 Plaintiffs | def | "If Wardlow wins he will avoid Mark Sterling's American Arena Security Professionals Class Action lawsuit" 20-on-1 Handicap Elimination Match | - | -
+M | Will Ospreay | Dax Harwood | def | - | - | -
+M | Miro | Ethan Page | def | AEW All-Atlantic Championship - Qualifying Match | - | -
+M | Toni Storm | Dr. Britt Baker D.M.D. | def | - | - | -
+M | Matt Jackson & Nick Jackson | Jungle Boy & Luchasaurus | def | - | AEW World Tag Team Championship | CHANGE
+
+== 2022-06-22 | Dynamite #142
+M | Orange Cassidy & Trent Beretta & Rocky Romero | Will Ospreay & Kyle Fletcher & Mark Davis | def | Trios Match | - | -
+M | Malakai Black | Penta Oscuro | def | AEW All-Atlantic Championship - Qualifying Match | - | -
+M | Adam Page | Silas Young | def | - | - | -
+M | Toni Storm | Marina Shafir | def | - | - | -
+M | Hiroshi Tanahashi & Jon Moxley | Chris Jericho & Lance Archer | def | - | - | -
+
+== 2022-06-29 | Dynamite #143: Blood & Guts
+M | Orange Cassidy | Ethan Page | def | - | - | -
+M | Luchasaurus | Serpentico | def | - | - | -
+M | Danhausen & Cash Wheeler & Dax Harwood | Max Caster & Austin Gunn & Colten Gunn | def | Trios Match | - | -
+M | Jade Cargill | Leila Grey | def | - | AEW TBS Championship | RETAIN
+M | Jon Moxley & Claudio Castagnoli & Wheeler Yuta & Eddie Kingston & Santana & Ortiz | Chris Jericho & Sammy Guevara & Jake Hager & Daniel Garcia & Angelo Parker & Matt Menard | def | Blood & Guts Match | - | -
+
+== 2022-07-06 | Dynamite #144
+M | Wardlow | Scorpio Sky | def | Street Fight | AEW TNT Championship | CHANGE
+M | Keith Lee & Swerve Strickland | The Butcher & The Blade | def | - | - | -
+M | Rush | Penta Oscuro | def | - | - | -
+M | Max Caster & Anthony Bowens & Austin Gunn & Colten Gunn | Fuego Del Sol & Leon Ruffin & Bear Bronson & Bear Boulder | def | - | - | -
+M | Thunder Rosa & Toni Storm | Nyla Rose & Marina Shafir | def | - | - | -
+M | Jon Moxley | Brody King | REF | - | Interim AEW World Championship | RETAIN
+
+== 2022-07-13 | Dynamite #145: Fyter Fest (Week 1)
+M | Wardlow | Orange Cassidy | def | - | AEW TNT Championship | RETAIN
+M | Jon Moxley | Konosuke Takeshita | def | "If Takeshita wins he gets a future Interim AEW World Championship match" Eliminator Match | - | -
+M | Luchasaurus | Griff Garrison | def | - | - | -
+M | Claudio Castagnoli | Jake Hager | def | - | - | -
+M | Serena Deeb | Anna Jay | def | - | - | -
+M | Keith Lee & Swerve Strickland | Matt Jackson & Nick Jackson ; Ricky Starks & Powerhouse Hobbs | def | 3-Way Match | AEW World Tag Team Championship | CHANGE
+
+== 2022-07-20 | Dynamite #146: Fyter Fest (Week 2)
+M | Brody King | Darby Allin | def | "Grudge Match" | - | -
+M | Jon Moxley & Wheeler Yuta | Chuck Taylor & Trent Beretta | def | - | - | -
+M | Christian Cage & Luchasaurus | Brian Pillman Jr. & Griff Garrison | def | - | - | -
+M | Ricky Starks | Cole Karter | def | Open Challenge | FTW Championship | RETAIN
+M | Jade Cargill & Kiera Hogan | Athena & Willow Nightingale | def | - | - | -
+M | Chris Jericho | Eddie Kingston | def | "The Jericho Appreciation Society are suspended in a shark cage" Barbed Wire Everywhere Death Match | - | -
+
+== 2022-07-27 | Dynamite #147: Fight for the Fallen
+M | Jon Moxley | Rush | def | - | Interim AEW World Championship | RETAIN
+M | Ricky Starks | Danhausen | def | Open Challenge | FTW Championship | RETAIN
+M | HOOK | Ricky Starks | def | Open Challenge | FTW Championship | CHANGE
+M | Sammy Guevara | Dante Martin | def | - | - | -
+M | Swerve Strickland | Tony Nese & Mark Sterling | def | "Keith Lee is barred from ringside" 2-on-1 Handicap Match | - | -
+M | Thunder Rosa | Miyu Yamashita | def | - | AEW Women's World Championship | RETAIN
+M | Daniel Garcia | Bryan Danielson | KO | "Danielson's Return Match" | - | -
+
+== 2022-08-03 | Dynamite #148
+M | Jay Lethal | Orange Cassidy | def | - | - | -
+M | Dr. Britt Baker D.M.D. & Jamie Hayter | Thunder Rosa & Toni Storm | def | - | - | -
+M | Powerhouse Hobbs | Ren Jones | def | - | - | -
+M | Christian Cage | Matt Hardy | def | - | - | -
+M | Max Caster & Anthony Bowens | Austin Gunn & Colten Gunn | def | Dumpster Match | - | -
+M | Chris Jericho | Wheeler Yuta | def | "If Yuta wins he gets Jericho's Interim AEW World Championship shot next week" | - | -
+
+== 2022-08-10 | Dynamite #149: Quake by the Lake
+M | Darby Allin | Brody King | def | Coffin Match | - | -
+M | Andrade El Idolo & Rush | Penta Oscuro & Rey Fénix | def | Tornado Tag Team Match | - | -
+M | Luchasaurus | Anthony Henry | def | - | - | -
+M | Ricky Starks | Aaron Solo | def | - | - | -
+M | Jade Cargill | Madison Rayne | def | - | AEW TBS Championship | RETAIN
+M | Jon Moxley | Chris Jericho | def | - | Interim AEW World Championship | RETAIN
+
+== 2022-08-17 | Dynamite #150: House of the Dragon
+M | Bryan Danielson | Daniel Garcia | def | 2 out of 3 Falls Match | - | -
+M | Austin Gunn & Colten Gunn | Brian Pillman Jr. & Griff Garrison | def | - | - | -
+M | Toni Storm | KiLynn King | def | - | - | -
+M | Kenny Omega & Matt Jackson & Nick Jackson | Andrade El Idolo & Rush & Dragon Lee | def | AEW World Trios Championship Tournament - Dynamite Bracket Quarterfinal Trios Match | - | -
+
+== 2022-08-24 | Dynamite #151
+M | Jay Lethal | Dax Harwood | def | - | - | -
+M | Colten Gunn | Billy Gunn | def | "Father vs. Son" | - | -
+M | Dr. Britt Baker D.M.D. | KiLynn King | def | - | - | -
+M | Jon Moxley | CM Punk | def | vs. Interim AEW World Championship Unification Match | AEW World Championship | CHANGE
+M | Will Ospreay & Kyle Fletcher & Mark Davis | PAC & Penta El Zero Miedo & Rey Fénix | def | AEW World Trios Championship Tournament - Dynamite Bracket Quarterfinal Trios Match | - | -
+
+== 2022-08-31 | Dynamite #152
+M | Bryan Danielson | Jake Hager | def | - | - | -
+M | Toni Storm & Hikaru Shida | Dr. Britt Baker D.M.D. & Jamie Hayter | def | - | - | -
+M | Wardlow & Dax Harwood & Cash Wheeler | Silas Young & Red Jones & Icepick Vic Capri | def | Trios Match | - | -
+M | Wheeler Yuta | Rey Fénix ; Rush ; Dante Martin | def | 4-Way Match | - | -
+M | Kenny Omega & Matt Jackson & Nick Jackson | Will Ospreay & Kyle Fletcher & Mark Davis | def | AEW World Trios Championship Tournament - Dynamite Bracket Semifinal Trios Match | - | -
+
+== 2022-09-07 | Dynamite #153
+M | PAC & Penta El Zero Miedo & Rey Fénix | Chuck Taylor & Trent Beretta & Orange Cassidy | def | Trios Match | AEW World Trios Championship | NEWCJ
+M | Toni Storm | Penelope Ford | def | "If Penelope wins she gets a future Interim AEW Women's World Championship match" Eliminator Match | - | -
+M | Wardlow | Tony Nese | def | - | AEW TNT Championship | RETAIN
+M | Bryan Danielson | Adam Page | def | AEW World Championship "Grand Slam Tournament of Champions" - Quarterfinal | - | -
+M | Daniel Garcia | Wheeler Yuta | def | Pure Rules Match | ROH Pure Championship | CHANGE
+
+== 2022-09-14 | Dynamite #154
+M | Jon Moxley | Sammy Guevara | def | AEW World Championship "Grand Slam Tournament of Champions" - Semifinal | - | -
+M | Jack Perry | Jay Lethal | def | "Jungle Boy Jack Perry Open Contract Match" | - | -
+M | Powerhouse Hobbs | Matt DiMartino | def | - | - | -
+M | Keith Lee & Swerve Strickland | Penta El Zero Miedo & Rey Fénix | def | - | AEW World Tag Team Championship | RETAIN
+M | Serena Deeb & Dr. Britt Baker D.M.D. | Toni Storm & Athena | PIN | - | - | -
+M | Bryan Danielson | Chris Jericho | def | AEW World Championship "Grand Slam Tournament of Champions" - Semifinal | - | -
+
+== 2022-09-21 | Dynamite #155: Grand Slam
+M | Chris Jericho | Claudio Castagnoli | def | - | ROH World Championship | CHANGE
+M | Max Caster & Anthony Bowens | Keith Lee & Swerve Strickland | def | - | AEW World Tag Team Championship | CHANGE
+M | PAC | Orange Cassidy | def | - | AEW All-Atlantic Championship | RETAIN
+M | Toni Storm | Serena Deeb ; Dr. Britt Baker D.M.D. ; Athena | def | 4-Way Match | AEW Interim Women's World Championship | RETAIN
+M | Jon Moxley | Bryan Danielson | def | "Grand Slam Tournament of Champions" - Final | AEW World Championship | NEWCJ
+
+== 2022-09-28 | Dynamite #156
+M | Bryan Danielson | Matt Menard | def | - | - | -
+M | Jon Moxley | Juice Robinson | def | "If Robinson wins he gets a future AEW World Championship match" Eliminator Match | - | -
+M | Toni Storm | Serena Deeb | def | - | AEW Interim Women's World Championship | RETAIN
+M | Ricky Starks | Eli Isom | def | - | - | -
+M | Chris Jericho | Bandido | def | - | ROH World Championship | RETAIN
+
+== 2022-10-05 | Dynamite #157: 3rd Anniversary Show
+M | MJF | Wheeler Yuta | def | - | - | -
+M | Darby Allin | Jay Lethal | def | - | - | -
+M | Wardlow | Brian Cage | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Toni Storm & Athena & Willow Nightingale | Serena Deeb & Jamie Hayter & Penelope Ford | def | Trios Match | - | -
+M | Adam Page | Rush | def | - | - | -
+M | Luchasaurus | Fuego Del Sol | def | - | - | -
+M | Chris Jericho & Sammy Guevara | Bryan Danielson & Daniel Garcia | def | - | - | -
+
+== 2022-10-12 | Dynamite #158
+M | Luchasaurus | Jack Perry | def | - | - | -
+M | Wardlow & Samoa Joe | QT Marshall & Nick Comoroto | def | - | - | -
+M | Swerve Strickland | Billy Gunn | def | - | - | -
+M | Chris Jericho | Bryan Danielson | def | - | ROH World Championship | RETAIN
+M | Toni Storm & Hikaru Shida | Dr. Britt Baker D.M.D. & Jamie Hayter | def | - | - | -
+M | Orange Cassidy | PAC | def | - | AEW All-Atlantic Championship | CHANGE
+
+== 2022-10-18 | Dynamite #159: Title Tuesday
+M | PAC & Penta El Zero Miedo & Rey Fénix | Orange Cassidy & Chuck Taylor & Trent Beretta | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Toni Storm | Hikaru Shida | def | - | Interim AEW Women's World Championship | RETAIN
+M | Chris Jericho | Dalton Castle | def | - | ROH World Championship | RETAIN
+M | Jon Moxley | Adam Page | REF | - | AEW World Championship | RETAIN
+
+== 2022-10-26 | Dynamite #160
+M | Claudio Castagnoli & Wheeler Yuta | Chris Jericho & Daniel Garcia | def | - | - | -
+M | Keith Lee & Swerve Strickland | Dax Harwood & Cash Wheeler | def | #1 Contenders (AEW World Tag Team Championship) | - | -
+M | Bryan Danielson | Sammy Guevara | REF | - | - | -
+M | Jamie Hayter | Riho | def | - | - | -
+M | Jon Moxley | Penta El Zero Miedo | def | - | AEW World Championship | RETAIN
+
+== 2022-11-02 | Dynamite #161
+M | Jay Lethal | Darby Allin | def | - | - | -
+M | Jon Moxley | Lee Moriarty | def | "If Moriarty wins he gets a future AEW World Championship match" Eliminator Match | - | -
+M | Chris Jericho | Colt Cabana | def | "Open Challenge to any former ROH champion" | ROH World Championship | RETAIN
+M | Orange Cassidy | Rey Fénix ; Luchasaurus | def | 3-Way Match | AEW All-Atlantic Championship | RETAIN
+M | Jade Cargill | Marina Shafir | def | - | AEW TBS Championship | RETAIN
+M | Samoa Joe | Brian Cage | def | - | ROH World Television Championship | RETAIN
+
+== 2022-11-09 | Dynamite #162
+M | Max Caster & Anthony Bowens & Dax Harwood & Cash Wheeler | Keith Lee & Swerve Strickland & Austin Gunn & Colten Gunn | def | - | - | -
+M | Ethan Page | Eddie Kingston | def | AEW World Championship Eliminator Tournament - Quarterfinal | - | -
+M | Wardlow | Ariya Daivari | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Jay Lethal | Trent Beretta | def | - | - | -
+M | Jamie Hayter | Skye Blue | def | - | - | -
+M | Bryan Danielson | Sammy Guevara | def | 2 out of 3 Falls Match | - | -
+
+== 2022-11-16 | Dynamite #163
+M | Bryan Danielson & Claudio Castagnoli | Chris Jericho & Sammy Guevara | def | - | - | -
+M | Swerve Strickland | Anthony Bowens | def | - | - | -
+M | PAC & Penta El Zero Miedo & Rey Fénix | Dante Martin & Darius Martin & AR Fox | def | - | AEW World Trios Championship | RETAIN
+M | Ethan Page | Bandido | def | AEW World Championship Eliminator Tournament - Semifinal | - | -
+M | Toni Storm | Anna Jay A.S. | def | - | Interim AEW Women's World Championship | RETAIN
+
+== 2022-11-23 | Dynamite #164: Thanksgiving Eve
+M | Orange Cassidy | Jake Hager | def | - | AEW All-Atlantic Championship | RETAIN
+M | Ricky Starks | Ethan Page | def | "Winner receives a World Title match at Winter Is Coming" AEW World Championship Eliminator Tournament - Final | - | -
+M | PAC & Penta El Zero Miedo & Rey Fénix | Kenny Omega & Matt Jackson & Nick Jackson | def | AEW World Trios Championship Best of 7 Series - Trios Match #2 | - | -
+M | Dr. Britt Baker D.M.D. & Jamie Hayter | Tay Melo & Anna Jay A.S. ; Willow Nightingale & Skye Blue | def | 3-Way Match | - | -
+M | Chris Jericho | Tomohiro Ishii | def | - | ROH World Championship | RETAIN
+
+== 2022-11-30 | Dynamite #165
+M | Bryan Danielson | Dax Harwood | def | - | - | -
+M | Samoa Joe | AR Fox | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Ricky Starks | Ariya Daivari | def | - | - | -
+M | Willow Nightingale | Anna Jay A.S. | def | - | - | -
+M | Kenny Omega & Matt Jackson & Nick Jackson | PAC & Penta El Zero Miedo & Rey Fénix | def | AEW World Trios Championship Best of 7 Series - Trios Match #3 | - | -
+
+== 2022-12-07 | Dynamite #166
+M | Ricky Starks | Ethan Page ; Jack Perry ; Matt Hardy ; Orange Cassidy ; Dustin Rhodes ; Brian Cage ; Dalton Castle ; The Butcher ; Kip Sabian ; Shawn Dean ; Lee Moriarty | ELIM | "Winner will face MJF next week for the Dynamite Diamond Ring" AEW Dynamite Diamond 12-man Battle Royale | - | -
+M | Samoa Joe | Darby Allin | def | "Sting and Wardlow are banned from ringside" | AEW TNT Championship | RETAIN
+M | Claudio Castagnoli & Wheeler Yuta | Jake Hager & Daniel Garcia | def | - | - | -
+M | Jade Cargill & Red Velvet & Leila Grey | Kiera Hogan & Madison Rayne & Skye Blue | def | Trios Match | - | -
+M | Max Caster & Anthony Bowens | Cash Wheeler & Dax Harwood | def | - | AEW World Tag Team Championship | RETAIN
+
+== 2022-12-14 | Dynamite #167: Winter is Coming
+M | PAC & Penta El Zero Miedo & Rey Fénix | Kenny Omega & Matt Jackson & Nick Jackson | def | AEW World Trios Championship Best of 7 Series - Trios Match #4 | - | -
+M | Jack Perry | Brian Cage | def | - | - | -
+M | Malakai Black & Brody King & Buddy Matthews | QT Marshall & Aaron Solo & Cole Karter | def | Trios Match | - | -
+M | Action Andretti | Chris Jericho | def | - | - | -
+M | Ruby Soho | Tay Melo | def | - | - | -
+M | MJF | Ricky Starks | def | & Dynamite Diamond Ring "Winner Takes All" | AEW World Championship | RETAIN
+
+== 2022-12-21 | Dynamite #168: Holiday Bash
+M | Kenny Omega & Matt Jackson & Nick Jackson | PAC & Penta El Zero Miedo & Rey Fénix | def | AEW World Trios Championship Best of 7 Series - No DQ Trios Match #5 | - | -
+M | HOOK | Exodus Prime | def | - | - | -
+M | Jon Moxley | Darius Martin | def | - | - | -
+M | Austin Gunn & Colten Gunn | Cash Wheeler & Dax Harwood | def | - | - | -
+M | Jamie Hayter | Hikaru Shida | def | - | AEW Women's World Championship | RETAIN
+
+== 2022-12-28 | Dynamite #169: New Year's Smash
+M | Bryan Danielson | Ethan Page | def | - | - | -
+M | Jon Moxley & Claudio Castagnoli | Dante Martin & Darius Martin | def | - | - | -
+M | HOOK | Baylum Lynx | def | - | - | -
+M | Kenny Omega & Matt Jackson & Nick Jackson | PAC & Penta El Zero Miedo & Rey Fénix | def | AEW World Trios Championship Best of 7 Series - Falls Count Anywhere Trios Match #6 | - | -
+M | Tay Melo & Anna Jay A.S. | Ruby Soho & Willow Nightingale | def | - | - | -
+M | Samoa Joe | Wardlow | def | - | AEW TNT Championship | RETAIN

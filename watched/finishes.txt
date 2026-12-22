@@ -1,5 +1,5 @@
 # How matches were won, for results whose own source doesn't say. Read by build_watched.py.
-# From the results pages of Smark Out Moment and WrestleView, which agree on 99% of the matches both cover.
+# From the results pages of Smark Out Moment and WrestleView, which agree on 99% of the WWE matches both cover and 96% of the AEW ones. AEW matches they disagree on are left out.
 # date | show | first winner > first loser | how it was won
 # A row for a match recorded as a no contest makes it a win for the first name.
 2023-01-02 | Raw | Austin Theory > Seth Rollins | Pinfall
@@ -1836,3 +1836,2812 @@
 2026-12-21 | Raw | Carmelo Hayes > Penta | Pinfall
 2026-12-21 | Raw | Lola Vice > Lyra Valkyria | Pinfall
 2026-12-21 | Raw | Royce Keys > Solo Sikoa | Pinfall
+2019-10-02 | Dynamite | Chris Jericho > Kenny Omega | Pinfall
+2019-10-02 | Dynamite | Cody > Sammy Guevara | Pinfall
+2019-10-02 | Dynamite | MJF > Brandon Cutler | Submission
+2019-10-02 | Dynamite | Riho > Nyla Rose | Pinfall
+2019-10-09 | Dynamite | Chris Jericho > Dustin Rhodes | Pinfall
+2019-10-09 | Dynamite | Darby Allin > Jimmy Havoc | Pinfall
+2019-10-09 | Dynamite | Riho > Emi Sakura | Submission
+2019-10-16 | Dynamite | Chris Jericho > Darby Allin | Submission
+2019-10-16 | Dynamite | Kenny Omega > Jon Moxley | Pinfall
+2019-10-16 | Dynamite | Santana > John Silver | Pinfall
+2019-10-23 | Dynamite | Dr. Britt Baker D.M.D. > Jamie Hayter | Submission
+2019-10-23 | Dynamite | Kenny Omega > Joey Janela | Pinfall
+2019-10-30 | Dynamite | Adam Page > Sammy Guevara | Pinfall
+2019-10-30 | Dynamite | Chuck Taylor > Alex Reynolds | Pinfall
+2019-10-30 | Dynamite | Hikaru Shida > Shanna | Pinfall
+2019-10-30 | Dynamite | Kenny Omega > Jack Evans | Pinfall
+2019-11-06 | Dynamite | Chris Jericho > Kenny Omega | Pinfall
+2019-11-06 | Dynamite | Emi Sakura > Riho | Pinfall
+2019-11-06 | Dynamite | PAC > Trent | Pinfall
+2019-11-06 | Dynamite | Shawn Spears > Brandon Cutler | Pinfall
+2019-11-13 | Dynamite | Darby Allin > Shawn Spears | Pinfall
+2019-11-13 | Dynamite | Frankie Kazarian > Chris Jericho | Pinfall
+2019-11-13 | Dynamite | Jon Moxley > Michael Nakazawa | Pinfall
+2019-11-13 | Dynamite | Nyla Rose > Danny Jordan | Pinfall
+2019-11-13 | Dynamite | PAC > Adam Page | Submission
+2019-11-20 | Dynamite | Hikaru Shida > Dr. Britt Baker D.M.D. | Pinfall
+2019-11-20 | Dynamite | Jon Moxley > Darby Allin | Pinfall
+2019-11-20 | Dynamite | Luchasaurus > Peter Avalon | Pinfall
+2019-11-20 | Dynamite | Rey Fénix > Nick Jackson | Pinfall
+2019-11-27 | Dynamite | Bea Priestley > Hikaru Shida | Pinfall
+2019-11-27 | Dynamite | Cody > Matt Knicks | Pinfall
+2019-11-27 | Dynamite | Kenny Omega > PAC | Pinfall
+2019-11-27 | Dynamite | MJF > Adam Page | Pinfall
+2019-12-04 | Dynamite | Jon Moxley > Joey Janela | Pinfall
+2019-12-04 | Dynamite | Kris Statlander > Hikaru Shida | Pinfall
+2019-12-04 | Dynamite | Matt Jackson > Sammy Guevara | Pinfall
+2019-12-04 | Dynamite | Nyla Rose > Leva Bates | Pinfall
+2019-12-04 | Dynamite | Pentagón Jr. > Christopher Daniels | Pinfall
+2019-12-04 | Dynamite | Rey Fénix > Trent | Pinfall
+2019-12-11 | Dynamite | Big Swole > Emi Sakura | Pinfall
+2019-12-11 | Dynamite | Jon Moxley > Alex Reynolds | Pinfall
+2019-12-11 | Dynamite | Kenny Omega > Shawn Spears | Pinfall
+2019-12-11 | Dynamite | Luchasaurus > Sammy Guevara | Pinfall
+2019-12-11 | Dynamite | The Butcher > Cody | Pinfall
+2019-12-18 | Dynamite | Cody > The Butcher | Pinfall
+2019-12-18 | Dynamite | Kris Statlander > Dr. Britt Baker D.M.D. | Pinfall
+2019-12-18 | Dynamite | Pentagón Jr. > Kenny Omega | Pinfall
+2020-01-01 | Dynamite | Cody > Darby Allin | Pinfall
+2020-01-01 | Dynamite | Jon Moxley > Trent | Pinfall
+2020-01-01 | Dynamite | Kenny Omega > PAC | Pinfall
+2020-01-01 | Dynamite | Sammy Guevara > Dustin Rhodes | Pinfall
+2020-01-08 | Dynamite | Cody > Pentagón Jr. | Pinfall
+2020-01-08 | Dynamite | Kenny Omega > Isiah Kassidy | Pinfall
+2020-01-08 | Dynamite | Riho > Kris Statlander | Pinfall
+2020-01-08 | Dynamite | Sammy Guevara > Christopher Daniels | Pinfall
+2020-01-15 | Dynamite | Jon Moxley > Sammy Guevara | Submission
+2020-01-15 | Dynamite | Kris Statlander > Brandi Rhodes | Pinfall
+2020-01-15 | Dynamite | MJF > Diamond Dallas Page | Pinfall
+2020-01-15 | Dynamite | PAC > Darby Allin | Pinfall
+2020-01-22 | Dynamite | Dr. Britt Baker D.M.D. > Priscilla Kelly | Submission
+2020-01-29 | Dynamite | Chris Jericho > Darby Allin | Pinfall
+2020-01-29 | Dynamite | Cody > Kip Sabian | Pinfall
+2020-01-29 | Dynamite | Matt Jackson > The Butcher | Pinfall
+2020-01-29 | Dynamite | Nyla Rose > Big Swole | Pinfall
+2020-02-05 | Dynamite | Jon Moxley > Ortiz | Pinfall
+2020-02-05 | Dynamite | Kip Sabian > Joey Janela | Pinfall
+2020-02-05 | Dynamite | Pentagón Jr. > Kenny Omega | Pinfall
+2020-02-05 | Dynamite | Yuka Sakazaki > Dr. Britt Baker D.M.D. | Pinfall
+2020-02-12 | Dynamite | Dustin Rhodes > Sammy Guevara | Pinfall
+2020-02-12 | Dynamite | Jon Moxley > Santana | Pinfall
+2020-02-12 | Dynamite | Kenny Omega > Frankie Kazarian | Pinfall
+2020-02-12 | Dynamite | MJF > Jungle Boy | Pinfall
+2020-02-19 | Dynamite | Cody > Wardlow | Pinfall
+2020-02-19 | Dynamite | Jon Moxley > Jeff Cobb | Pinfall
+2020-02-19 | Dynamite | Kenny Omega > Pentagón Jr. | Pinfall
+2020-02-19 | Dynamite | Kris Statlander > Shanna | Pinfall
+2020-02-26 | Dynamite | Chuck Taylor > The Butcher | Pinfall
+2020-02-26 | Dynamite | Hikaru Shida > Big Swole | Pinfall
+2020-02-26 | Dynamite | Luchasaurus > Sammy Guevara | Pinfall
+2020-03-04 | Dynamite | Big Swole > Leva Bates | Pinfall
+2020-03-04 | Dynamite | Chris Jericho > Darby Allin | Pinfall
+2020-03-04 | Dynamite | Christopher Daniels > Evil Uno | Pinfall
+2020-03-04 | Dynamite | Jake Hager > QT Marshall | Submission
+2020-03-04 | Dynamite | PAC > Chuck Taylor | Submission
+2020-03-11 | Dynamite | Adam Page > Chris Jericho | Pinfall
+2020-03-11 | Dynamite | Cody > Ortiz | Submission
+2020-03-11 | Dynamite | MJF > Luchasaurus | Submission
+2020-03-11 | Dynamite | Nyla Rose > Kris Statlander | Pinfall
+2020-03-11 | Dynamite | PAC > Joey Janela | Pinfall
+2020-03-18 | Dynamite | Hikaru Shida > Riho | Pinfall
+2020-03-18 | Dynamite | Luchasaurus > The Butcher | Pinfall
+2020-03-25 | Dynamite | Cody > Jimmy Havoc | Pinfall
+2020-03-25 | Dynamite | Darby Allin > Kip Sabian | Pinfall
+2020-03-25 | Dynamite | Jake Hager > Chico Adams | Submission
+2020-03-25 | Dynamite | Kenny Omega > Sammy Guevara | Pinfall
+2020-03-25 | Dynamite | Mr. Brodie Lee > QT Marshall | Pinfall
+2020-04-01 | Dynamite | Dustin Rhodes > Number 8 | Pinfall
+2020-04-01 | Dynamite | Hikaru Shida > Anna Jay | Pinfall
+2020-04-01 | Dynamite | Kenny Omega > Trent | Pinfall
+2020-04-01 | Dynamite | Lance Archer > Marko Stunt | Pinfall
+2020-04-01 | Dynamite | Sammy Guevara > Cody | Pinfall
+2020-04-08 | Dynamite | Chuck Taylor > Kenny Omega | Pinfall
+2020-04-08 | Dynamite | Cody > Shawn Spears | Pinfall
+2020-04-08 | Dynamite | Hikaru Shida > Dr. Britt Baker D.M.D. | Pinfall
+2020-04-08 | Dynamite | Lance Archer > Alan Angels | Pinfall
+2020-04-08 | Dynamite | Mr. Brodie Lee > Lee Johnson | Pinfall
+2020-04-15 | Dynamite | Dr. Britt Baker D.M.D. > Cassandra Golden | Pinfall
+2020-04-15 | Dynamite | Jon Moxley > Jake Hager | Pinfall
+2020-04-15 | Dynamite | Kip Sabian > Chuck Taylor | Pinfall
+2020-04-15 | Dynamite | Lance Archer > Colt Cabana | Pinfall
+2020-04-15 | Dynamite | Sammy Guevara > Suge D | Pinfall
+2020-04-15 | Dynamite | Shawn Spears > Justin Law | Pinfall
+2020-04-22 | Dynamite | Darby Allin > Sammy Guevara | Pinfall
+2020-04-22 | Dynamite | Dustin Rhodes > Kip Sabian | Pinfall
+2020-04-22 | Dynamite | Kenny Omega > Alan Angels | Pinfall
+2020-04-22 | Dynamite | Mr. Brodie Lee > Justin Law | Pinfall
+2020-04-22 | Dynamite | Orange Cassidy > Jimmy Havoc | Pinfall
+2020-04-22 | Dynamite | Wardlow > Lee Johnson | Pinfall
+2020-04-29 | Dynamite | Chuck Taylor > Jimmy Havoc | Pinfall
+2020-04-29 | Dynamite | Cody > Darby Allin | Pinfall
+2020-04-29 | Dynamite | Lance Archer > Dustin Rhodes | Pinfall
+2020-04-29 | Dynamite | Mr. Brodie Lee > Marko Stunt | Pinfall
+2020-04-29 | Dynamite | Shawn Spears > Baron Black | Submission
+2020-04-29 | Dynamite | Wardlow > Musa | Pinfall
+2020-05-06 | Dynamite | Chris Jericho > Kenny Omega | Pinfall
+2020-05-06 | Dynamite | Cody > Joey Janela | Pinfall
+2020-05-06 | Dynamite | Jon Moxley > Frankie Kazarian | Pinfall
+2020-05-06 | Dynamite | Lance Archer > QT Marshall | Pinfall
+2020-05-06 | Dynamite | Nyla Rose > Kenzie Paige | Pinfall
+2020-05-13 | Dynamite | Chris Jericho > Pineapple Pete | Pinfall
+2020-05-13 | Dynamite | Hikaru Shida > Penelope Ford | Pinfall
+2020-05-13 | Dynamite | Kenny Omega > Santana | Pinfall
+2020-05-13 | Dynamite | MJF > Lee Johnson | Submission
+2020-05-13 | Dynamite | Mr. Brodie Lee > Christopher Daniels | Pinfall
+2020-05-20 | Dynamite | Jon Moxley > Preston Vance | Pinfall
+2020-05-20 | Dynamite | MJF > Marko Stunt | Submission
+2020-05-20 | Dynamite | Matt Hardy > Sammy Guevara | Pinfall
+2020-05-20 | Dynamite | Nyla Rose > Hikaru Shida | Pinfall
+2020-05-20 | Dynamite | Rey Fénix > Orange Cassidy | Pinfall
+2020-05-27 | Dynamite | Brian Cage > Lee Johnson | Pinfall
+2020-05-27 | Dynamite | Hikaru Shida > Christi Jaynes | Pinfall
+2020-05-27 | Dynamite | Jimmy Havoc > Frankie Kazarian | Pinfall
+2020-05-27 | Dynamite | Matt Hardy > Joey Janela | Pinfall
+2020-06-03 | Dynamite | Brian Cage > Shawn Dean | Pinfall
+2020-06-03 | Dynamite | Chris Jericho > Colt Cabana | Pinfall
+2020-06-03 | Dynamite | Cody > Jungle Boy | Pinfall
+2020-06-03 | Dynamite | Kenny Omega > Jimmy Havoc | Pinfall
+2020-06-03 | Dynamite | Nyla Rose > Big Swole | Pinfall
+2020-06-10 | Dynamite | Cash Wheeler > The Butcher | Pinfall
+2020-06-10 | Dynamite | Chuck Taylor > Jake Hager | Pinfall
+2020-06-10 | Dynamite | Cody > Marq Quen | Submission
+2020-06-10 | Dynamite | Nyla Rose > Hikaru Shida | Pinfall
+2020-06-10 | Dynamite | Sammy Guevara > Colt Cabana | Pinfall
+2020-06-17 | Dynamite | Abadon > Anna Jay | Pinfall
+2020-06-17 | Dynamite | Cody > Ricky Starks | Pinfall
+2020-06-17 | Dynamite | Kenny Omega > Dustin Rhodes | Pinfall
+2020-06-17 | Dynamite | MJF > Billy | Pinfall
+2020-06-24 | Dynamite | Brian Cage > Jon Cruz | Pinfall
+2020-06-24 | Dynamite | Hikaru Shida > Red Velvet | Pinfall
+2020-06-24 | Dynamite | Matt Hardy > Santana | Pinfall
+2020-06-24 | Dynamite | Mr. Brodie Lee > Joey Janela | Pinfall
+2020-06-24 | Dynamite | Wardlow > Luchasaurus | Pinfall
+2020-07-01 | Dynamite | Cody > Jake Hager | Pinfall
+2020-07-01 | Dynamite | Hikaru Shida > Penelope Ford | Pinfall
+2020-07-01 | Dynamite | Isiah Kassidy > Santana | Pinfall
+2020-07-01 | Dynamite | Luchasaurus > MJF | Pinfall
+2020-07-08 | Dynamite | Chris Jericho > Orange Cassidy | Pinfall
+2020-07-08 | Dynamite | Kenny Omega > Isiah Kassidy | Pinfall
+2020-07-08 | Dynamite | Lance Archer > Joey Janela | Pinfall
+2020-07-08 | Dynamite | Nyla Rose > Kenzie Paige | Pinfall
+2020-07-08 | Dynamite | Pentagón Jr. > Matt Jackson | Pinfall
+2020-07-15 | Dynamite | Brandi Rhodes > Kenzie Paige | Pinfall
+2020-07-15 | Dynamite | Cody > Sonny Kiss | Pinfall
+2020-07-22 | Dynamite | Adam Page > Alan Angels | Pinfall
+2020-07-22 | Dynamite | Chris Jericho > Luchasaurus | Pinfall
+2020-07-22 | Dynamite | Cody > Eddie Kingston | Submission
+2020-07-22 | Dynamite | Diamanté > Ivelisse | Pinfall
+2020-07-22 | Dynamite | MJF > Griff Garrison | Pinfall
+2020-07-22 | Dynamite | Matt Jackson > The Butcher | Pinfall
+2020-07-29 | Dynamite | Cody > Warhorse | Submission
+2020-07-29 | Dynamite | Hikaru Shida > Diamanté | Pinfall
+2020-07-29 | Dynamite | Jon Moxley > Brian Cage | Pinfall
+2020-07-29 | Dynamite | Kenny Omega > Evil Uno | Pinfall
+2020-08-05 | Dynamite | Chuck Taylor > Santana | Pinfall
+2020-08-05 | Dynamite | Cody > John Silver | Pinfall
+2020-08-05 | Dynamite | Jon Moxley > Darby Allin | Pinfall
+2020-08-05 | Dynamite | Mr. Brodie Lee > Kenny Omega | Pinfall
+2020-08-12 | Dynamite | Cody > Scorpio Sky | Pinfall
+2020-08-12 | Dynamite | Hikaru Shida > Heather Monroe | Submission
+2020-08-12 | Dynamite | Kenny Omega > Luchasaurus | Pinfall
+2020-08-12 | Dynamite | Matt Jackson > Evil Uno | Pinfall
+2020-08-12 | Dynamite | Orange Cassidy > Chris Jericho | Pinfall
+2020-08-22 | Dynamite | Darby Allin > Will Hobbs | Pinfall
+2020-08-22 | Dynamite | Ivelisse > Brandi Rhodes | Pinfall
+2020-08-22 | Dynamite | Luchasaurus > Penta El Zero Miedo | Pinfall
+2020-08-22 | Dynamite | Mr. Brodie Lee > Cody | Pinfall
+2020-08-27 | Dynamite | Big Swole > Dr. Britt Baker D.M.D. | Pinfall
+2020-08-27 | Dynamite | Lance Archer > Sean Maluta | Pinfall
+2020-08-27 | Dynamite | Penta El Zero Miedo > Joey Janela | Pinfall
+2020-09-02 | Dynamite | Chris Jericho > Joey Janela | Submission
+2020-09-02 | Dynamite | Jon Moxley > Mark Sterling | Pinfall
+2020-09-02 | Dynamite | Santana > Chuck Taylor | Pinfall
+2020-09-02 | Dynamite | Thunder Rosa > Serena Deeb | Pinfall
+2020-09-09 | Dynamite | Chris Jericho > Joey Janela | Pinfall
+2020-09-09 | Dynamite | Mr. Brodie Lee > Dustin Rhodes | Pinfall
+2020-09-09 | Dynamite | Nyla Rose > Tay Conti | Pinfall
+2020-09-09 | Dynamite | Orange Cassidy > Angélico | Pinfall
+2020-09-16 | Dynamite | Adam Page > Frankie Kazarian | Pinfall
+2020-09-16 | Dynamite | Chris Jericho > Marq Quen | Pinfall
+2020-09-16 | Dynamite | Chuck Taylor > Santana | Pinfall
+2020-09-16 | Dynamite | MJF > Shawn Dean | Submission
+2020-09-16 | Dynamite | Thunder Rosa > Ivelisse | Pinfall
+2020-09-22 | Dynamite | Scorpio Sky > Ben Carter | Pinfall
+2020-09-22 | Dynamite | Shawn Spears > Matt Sydal | Pinfall
+2020-09-23 | Dynamite | Adam Page > Evil Uno | Pinfall
+2020-09-23 | Dynamite | Hikaru Shida > Ivelisse | Pinfall
+2020-09-23 | Dynamite | Miro > Joey Janela | Submission
+2020-09-23 | Dynamite | Mr. Brodie Lee > Orange Cassidy | Pinfall
+2020-09-30 | Dynamite | Chris Jericho > Isiah Kassidy | Pinfall
+2020-09-30 | Dynamite | Darby Allin > Ricky Starks | Pinfall
+2020-09-30 | Dynamite | Dr. Britt Baker D.M.D. > Red Velvet | Pinfall
+2020-09-30 | Dynamite | Jon Moxley > The Butcher | Submission
+2020-09-30 | Dynamite | Orange Cassidy > Preston Vance | Pinfall
+2020-10-07 | Dynamite | Big Swole > Serena Deeb | Pinfall
+2020-10-07 | Dynamite | Brian Cage > Will Hobbs | Pinfall
+2020-10-07 | Dynamite | Chris Jericho > Luther | Pinfall
+2020-10-07 | Dynamite | Cody > Mr. Brodie Lee | Pinfall
+2020-10-14 | Dynamite | Hikaru Shida > Big Swole | Pinfall
+2020-10-14 | Dynamite | Jon Moxley > Lance Archer | Pinfall
+2020-10-14 | Dynamite | Miro > Sean Maluta | Submission
+2020-10-21 | Dynamite | Adam Page > Colt Cabana | Pinfall
+2020-10-21 | Dynamite | Dr. Britt Baker D.M.D. > KiLynn King | Submission
+2020-10-21 | Dynamite | Kenny Omega > Sonny Kiss | Pinfall
+2020-10-21 | Dynamite | Matt Jackson > The Butcher | Pinfall
+2020-10-21 | Dynamite | Wardlow > Jungle Boy | Pinfall
+2020-10-28 | Dynamite | Adam Page > Wardlow | Pinfall
+2020-10-28 | Dynamite | Cody > Orange Cassidy | Pinfall
+2020-10-28 | Dynamite | Eddie Kingston > Matt Sydal | Submission
+2020-10-28 | Dynamite | Kenny Omega > Penta El Zero Miedo | Pinfall
+2020-10-28 | Dynamite | Serena Deeb > Leyla Hirsch | Submission
+2020-10-28 | Dynamite | Shawn Spears > VSK | Pinfall
+2020-11-04 | Dynamite | Cody > Colt Cabana | Pinfall
+2020-11-04 | Dynamite | MJF > Sammy Guevara | Submission
+2020-11-04 | Dynamite | Miro > Trent | Submission
+2020-11-04 | Dynamite | Nyla Rose > Red Velvet | Pinfall
+2020-11-11 | Dynamite | Brian Cage > Matt Sydal | Pinfall
+2020-11-11 | Dynamite | Dustin Rhodes > The Butcher | Pinfall
+2020-11-11 | Dynamite | Penta El Zero Miedo > Rey Fénix | Pinfall
+2020-11-11 | Dynamite | Shawn Spears > Scorpio Sky | Pinfall
+2020-11-11 | Dynamite | Tay Conti > Red Velvet | Pinfall
+2020-11-18 | Dynamite | Brian Cage > Cody Rhodes | Pinfall
+2020-11-18 | Dynamite | Orange Cassidy > Kip Sabian | Pinfall
+2020-11-18 | Dynamite | PAC > The Blade | Submission
+2020-11-18 | Dynamite | Serena Deeb > Thunder Rosa | Pinfall
+2020-11-25 | Dynamite | Adam Page > John Silver | Pinfall
+2020-11-25 | Dynamite | Chris Jericho > Christopher Daniels | Pinfall
+2020-11-25 | Dynamite | Hikaru Shida > Anna Jay | Pinfall
+2020-11-25 | Dynamite | Powerhouse Hobbs > Lee Johnson | Pinfall
+2020-11-25 | Dynamite | The Butcher > PAC | Pinfall
+2020-12-02 | Dynamite | Chris Jericho > Frankie Kazarian | Pinfall
+2020-12-02 | Dynamite | Darby Allin > Ricky Starks | Pinfall
+2020-12-02 | Dynamite | Dr. Britt Baker D.M.D. > Leyla Hirsch | Submission
+2020-12-02 | Dynamite | Kenny Omega > Jon Moxley | Pinfall
+2020-12-09 | Dynamite | Abadon > Tesha Price | Pinfall
+2020-12-09 | Dynamite | Dustin Rhodes > Preston Vance | Pinfall
+2020-12-09 | Dynamite | Eddie Kingston > Lance Archer | Pinfall
+2020-12-09 | Dynamite | MJF > Orange Cassidy | Pinfall
+2020-12-16 | Dynamite | Cody Rhodes > Angélico | Pinfall
+2020-12-16 | Dynamite | Kenny Omega > Joey Janela | Pinfall
+2020-12-16 | Dynamite | Matt Hardy > Adam Page | Pinfall
+2020-12-16 | Dynamite | Serena Deeb > Ivelisse | Submission
+2020-12-30 | Dynamite | Adam Page > MJF | Pinfall
+2020-12-30 | Dynamite | Anna Jay > Dr. Britt Baker D.M.D. | Submission
+2020-12-30 | Dynamite | Cody Rhodes > Brian Cage | Pinfall
+2020-12-30 | Dynamite | Colt Cabana > Matt Hardy | Pinfall
+2020-12-30 | Dynamite | Lance Archer > Eddie Kingston | Pinfall
+2021-01-06 | Dynamite | Cody Rhodes > Matt Sydal | Pinfall
+2021-01-06 | Dynamite | Hikaru Shida > Abadon | Pinfall
+2021-01-06 | Dynamite | Kenny Omega > Rey Fénix | Pinfall
+2021-01-06 | Dynamite | Wardlow > Jake Hager | Pinfall
+2021-01-13 | Dynamite | Darby Allin > Brian Cage | Pinfall
+2021-01-13 | Dynamite | Kenny Omega > Brian Pillman Jr. | Pinfall
+2021-01-13 | Dynamite | Miro > Chuck Taylor | Submission
+2021-01-13 | Dynamite | PAC > Eddie Kingston | Pinfall
+2021-01-13 | Dynamite | Serena Deeb > Tay Conti | Pinfall
+2021-01-20 | Dynamite | Adam Page > Jack Evans | Pinfall
+2021-01-20 | Dynamite | Chris Jericho > Santana | Pinfall
+2021-01-20 | Dynamite | Cody Rhodes > Peter Avalon | Submission
+2021-01-20 | Dynamite | Jon Moxley > Nick Comoroto | Submission
+2021-01-20 | Dynamite | Matt Hardy > Matt Sydal | Pinfall
+2021-01-20 | Dynamite | Penelope Ford > Leyla Hirsch | Pinfall
+2021-01-27 | Dynamite | Adam Page > Ryan Nemeth | Pinfall
+2021-01-27 | Dynamite | Chris Jericho > Brian Pillman Jr. | Pinfall
+2021-01-27 | Dynamite | Dr. Britt Baker D.M.D. > Shanna | Submission
+2021-01-27 | Dynamite | Eddie Kingston > Lance Archer | Pinfall
+2021-01-27 | Dynamite | Jungle Boy > Dax Harwood | Submission
+2021-01-27 | Dynamite | Matt Jackson > Evil Uno | Pinfall
+2021-02-03 | Dynamite | Adam Page > Luther | Pinfall
+2021-02-03 | Dynamite | Kenny Omega > Jon Moxley | Pinfall
+2021-02-03 | Dynamite | Lance Archer > Eddie Kingston | Pinfall
+2021-02-10 | Dynamite | Chris Jericho > Anthony Bowens | Pinfall
+2021-02-10 | Dynamite | Cody Rhodes > Peter Avalon | Pinfall
+2021-02-10 | Dynamite | Darby Allin > Joey Janela | Pinfall
+2021-02-10 | Dynamite | Kenny Omega > Jon Moxley | Pinfall
+2021-02-10 | Dynamite | PAC > Ryan Nemeth | Submission
+2021-02-10 | Dynamite | Thunder Rosa > Leyla Hirsch | Pinfall
+2021-02-17 | Dynamite | Cash Wheeler > Matt Sydal | Pinfall
+2021-02-17 | Dynamite | Jon Moxley > Eddie Kingston | Pinfall
+2021-02-17 | Dynamite | Matt Hardy > Jack Evans | Pinfall
+2021-02-17 | Dynamite | Matt Jackson > Santana | Pinfall
+2021-02-17 | Dynamite | Orange Cassidy > Luther | Pinfall
+2021-02-17 | Dynamite | Riho > Serena Deeb | Pinfall
+2021-02-24 | Dynamite | Adam Page > Isiah Kassidy | Pinfall
+2021-02-24 | Dynamite | Brian Cage > Brian Pillman Jr. | Pinfall
+2021-02-24 | Dynamite | Jake Hager > Brandon Cutler | Pinfall
+2021-02-24 | Dynamite | Jon Moxley > Ryan Nemeth | Pinfall
+2021-02-24 | Dynamite | Lance Archer > Rey Fénix | Pinfall
+2021-02-24 | Dynamite | Nyla Rose > Dr. Britt Baker D.M.D. | Pinfall
+2021-03-03 | Dynamite | Adam Page > Matt Hardy | Pinfall
+2021-03-03 | Dynamite | Cash Wheeler > Luchasaurus | Pinfall
+2021-03-03 | Dynamite | Max Caster > Preston Vance | Pinfall
+2021-03-03 | Dynamite | PAC > John Skyler | Pinfall
+2021-03-03 | Dynamite | Ryo Mizunami > Nyla Rose | Pinfall
+2021-03-03 | Dynamite | Shaquille O'Neal > Cody Rhodes | Pinfall
+2021-03-10 | Dynamite | Cody Rhodes > Seth Garcis | Submission
+2021-03-10 | Dynamite | Darby Allin > Scorpio Sky | Pinfall
+2021-03-10 | Dynamite | Ethan Page > Lee Johnson | Pinfall
+2021-03-10 | Dynamite | Hikaru Shida > Dr. Britt Baker D.M.D. | Pinfall
+2021-03-10 | Dynamite | Rey Fénix > Matt Jackson | Pinfall
+2021-03-17 | Dynamite | Cody Rhodes > Penta El Zero Miedo | Pinfall
+2021-03-17 | Dynamite | Jade Cargill > Dani Jordyn | Pinfall
+2021-03-17 | Dynamite | Jon Moxley > Doc Gallows | Pinfall
+2021-03-17 | Dynamite | Matt Hardy > Luchasaurus | Pinfall
+2021-03-17 | Dynamite | Rey Fénix > Angélico | Pinfall
+2021-03-24 | Dynamite | Adam Page > Cezar Bononi | Pinfall
+2021-03-24 | Dynamite | Darby Allin > John Silver | Pinfall
+2021-03-24 | Dynamite | Kenny Omega > Matt Sydal | Pinfall
+2021-03-24 | Dynamite | Penta El Zero Miedo > Matt Jackson | Pinfall
+2021-03-24 | Dynamite | Shawn Spears > Brian Pillman Jr. | Pinfall
+2021-03-24 | Dynamite | Tay Conti > Nyla Rose | Pinfall
+2021-03-31 | Dynamite | Christian Cage > Frankie Kazarian | Pinfall
+2021-03-31 | Dynamite | Chuck Taylor > Miro | Pinfall
+2021-03-31 | Dynamite | Jon Moxley > Cezar Bononi | Submission
+2021-03-31 | Dynamite | Kenny Omega > Penta El Zero Miedo | Pinfall
+2021-03-31 | Dynamite | Nyla Rose > Hikaru Shida | Pinfall
+2021-04-07 | Dynamite | Adam Page > Max Caster | Pinfall
+2021-04-07 | Dynamite | Darby Allin > JD Drake | Pinfall
+2021-04-07 | Dynamite | Kenny Omega > Jon Moxley | Pinfall
+2021-04-07 | Dynamite | Luchasaurus > Bear Boulder | Pinfall
+2021-04-07 | Dynamite | Tay Conti > The Bunny | Pinfall
+2021-04-14 | Dynamite | Chris Jericho > Dax Harwood | Pinfall
+2021-04-14 | Dynamite | Darby Allin > Matt Hardy | Pinfall
+2021-04-14 | Dynamite | Jade Cargill > Red Velvet | Pinfall
+2021-04-14 | Dynamite | Kris Statlander > Amber Nova | Pinfall
+2021-04-21 | Dynamite | Adam Page > Ricky Starks | Submission
+2021-04-21 | Dynamite | Christian Cage > Powerhouse Hobbs | Pinfall
+2021-04-21 | Dynamite | Darby Allin > Jungle Boy | Pinfall
+2021-04-21 | Dynamite | Hikaru Shida > Tay Conti | Pinfall
+2021-04-21 | Dynamite | Penta El Zero Miedo > Trent | Pinfall
+2021-04-21 | Dynamite | QT Marshall > Billy Gunn | Pinfall
+2021-04-28 | Dynamite | Brian Cage > Adam Page | Pinfall
+2021-04-28 | Dynamite | Darby Allin > Preston Vance | Pinfall
+2021-04-28 | Dynamite | Kris Statlander > Penelope Ford | Pinfall
+2021-04-28 | Dynamite | Matt Jackson > Matt Sydal | Pinfall
+2021-04-28 | Dynamite | Orange Cassidy > Penta El Zero Miedo | Pinfall
+2021-04-28 | Dynamite | QT Marshall > Dustin Rhodes | Pinfall
+2021-05-05 | Dynamite | Cody Rhodes > QT Marshall | Submission
+2021-05-05 | Dynamite | Dr. Britt Baker D.M.D. > Julia Hart | Submission
+2021-05-05 | Dynamite | Jon Moxley > Kenny Omega | Pinfall
+2021-05-12 | Dynamite | Jon Moxley > Yuji Nagata | Pinfall
+2021-05-12 | Dynamite | Miro > Darby Allin | Submission
+2021-05-12 | Dynamite | Thunder Rosa > Jazmin Allura | Pinfall
+2021-05-19 | Dynamite | Christian Cage > Matt Sydal | Pinfall
+2021-05-19 | Dynamite | Hikaru Shida > Rebel | Submission
+2021-05-19 | Dynamite | Jon Moxley > Max Caster | Pinfall
+2021-05-19 | Dynamite | Serena Deeb > Red Velvet | Submission
+2021-05-28 | Dynamite | Adam Page > Joey Janela | Pinfall
+2021-05-28 | Dynamite | Darby Allin > Cezar Bononi | Pinfall
+2021-05-28 | Dynamite | Jade Cargill > KiLynn King | Pinfall
+2021-05-28 | Dynamite | Miro > Dante Martin | Submission
+2021-05-28 | Dynamite | Scorpio Sky > Evil Uno | Pinfall
+2021-06-04 | Dynamite | Christian Cage > Isiah Kassidy | Submission
+2021-06-04 | Dynamite | Dustin Rhodes > Nick Comoroto | Pinfall
+2021-06-04 | Dynamite | Matt Jackson > PAC | Pinfall
+2021-06-04 | Dynamite | QT Marshall > Cody Rhodes | Pinfall
+2021-06-04 | Dynamite | Red Velvet > The Bunny | Pinfall
+2021-06-11 | Dynamite | Adam Page > Brian Cage | Pinfall
+2021-06-11 | Dynamite | Christian Cage > Angélico | Pinfall
+2021-06-11 | Dynamite | Eddie Kingston > Matt Jackson | Pinfall
+2021-06-11 | Dynamite | Lance Archer > Chandler Hopkins | Pinfall
+2021-06-11 | Dynamite | Miro > Evil Uno | Submission
+2021-06-11 | Dynamite | Nyla Rose > Leyla Hirsch | Pinfall
+2021-06-18 | Dynamite | Cody Rhodes > QT Marshall | Pinfall
+2021-06-18 | Dynamite | Matt Jackson > Eddie Kingston | Pinfall
+2021-06-18 | Dynamite | Orange Cassidy > Cezar Bononi | Pinfall
+2021-06-18 | Dynamite | Penelope Ford > Julia Hart | Submission
+2021-06-18 | Dynamite | Scorpio Sky > Darby Allin | Pinfall
+2021-06-26 | Dynamite | Adam Page > Powerhouse Hobbs | Pinfall
+2021-06-26 | Dynamite | Ethan Page > Bear Bronson | Pinfall
+2021-06-26 | Dynamite | Kenny Omega > Jungle Boy | Pinfall
+2021-06-26 | Dynamite | Kris Statlander > The Bunny | Pinfall
+2021-06-26 | Dynamite | Matt Sydal > Dante Martin | Pinfall
+2021-06-30 | Dynamite | Dr. Britt Baker D.M.D. > Nyla Rose | Submission
+2021-06-30 | Dynamite | Eddie Kingston > Matt Jackson | Pinfall
+2021-06-30 | Dynamite | Jungle Boy > Jack Evans | Submission
+2021-06-30 | Dynamite | MJF > Sammy Guevara | Pinfall
+2021-07-07 | Dynamite | Andrade El Idolo > Matt Sydal | Pinfall
+2021-07-07 | Dynamite | Matt Jackson > Eddie Kingston | Pinfall
+2021-07-07 | Dynamite | Orange Cassidy > The Blade | Pinfall
+2021-07-14 | Dynamite | Christian Cage > Matt Hardy | Pinfall
+2021-07-14 | Dynamite | Jon Moxley > Karl Anderson | Pinfall
+2021-07-14 | Dynamite | Ricky Starks > Brian Cage | Pinfall
+2021-07-14 | Dynamite | Sammy Guevara > Wheeler Yuta | Pinfall
+2021-07-14 | Dynamite | Yuka Sakazaki > Penelope Ford | Pinfall
+2021-07-21 | Dynamite | Chris Jericho > Shawn Spears | Pinfall
+2021-07-21 | Dynamite | Darby Allin > Wheeler Yuta | Pinfall
+2021-07-21 | Dynamite | Doc Gallows > Frankie Kazarian | Pinfall
+2021-07-21 | Dynamite | Dr. Britt Baker D.M.D. > Nyla Rose | Submission
+2021-07-21 | Dynamite | Orange Cassidy > The Blade | Pinfall
+2021-07-28 | Dynamite | Cash Wheeler > Santana | Pinfall
+2021-07-28 | Dynamite | Chris Jericho > Nick Gage | Pinfall
+2021-07-28 | Dynamite | Christian Cage > Isiah Kassidy | Pinfall
+2021-07-28 | Dynamite | Kenny Omega > Adam Page | Pinfall
+2021-07-28 | Dynamite | Lance Archer > Hikuleo | Pinfall
+2021-07-28 | Dynamite | Thunder Rosa > Julia Hart | Pinfall
+2021-08-04 | Dynamite | Chris Jericho > Juventud Guerrera | Pinfall
+2021-08-04 | Dynamite | Christian Cage > The Blade | Pinfall
+2021-08-04 | Dynamite | Jon Moxley > Matt Lee | Pinfall
+2021-08-04 | Dynamite | Leyla Hirsch > The Bunny | Submission
+2021-08-04 | Dynamite | Malakai Black > Cody Rhodes | Pinfall
+2021-08-04 | Dynamite | Miro > Lee Johnson | Submission
+2021-08-11 | Dynamite | Chris Jericho > Wardlow | Pinfall
+2021-08-11 | Dynamite | Darby Allin > Daniel Garcia | Pinfall
+2021-08-11 | Dynamite | Doc Gallows > Evil Uno | Pinfall
+2021-08-11 | Dynamite | Kenny Omega > Matt Sydal | Pinfall
+2021-08-11 | Dynamite | Kris Statlander > Nyla Rose | Pinfall
+2021-08-11 | Dynamite | Matt Hardy > Chuck Taylor | Pinfall
+2021-08-13 | Rampage | Dr. Britt Baker D.M.D. > Red Velvet | Submission
+2021-08-13 | Rampage | Miro > Fuego Del Sol | Submission
+2021-08-18 | Dynamite | MJF > Chris Jericho | Submission
+2021-08-18 | Dynamite | Sammy Guevara > Shawn Spears | Pinfall
+2021-08-18 | Dynamite | Sting > Matt Lee | Submission
+2021-08-18 | Dynamite | Thunder Rosa > Penelope Ford | Submission
+2021-08-20 | Rampage | Jade Cargill > Kiera Hogan | Pinfall
+2021-08-20 | Rampage | Jon Moxley > Daniel Garcia | Submission
+2021-08-20 | Rampage | Luchasaurus > Isiah Kassidy | Pinfall
+2021-08-25 | Dynamite | Billy Gunn > QT Marshall | Pinfall
+2021-08-25 | Dynamite | Jamie Hayter > Red Velvet | Pinfall
+2021-08-25 | Dynamite | Jon Moxley > Cezar Bononi | Pinfall
+2021-08-25 | Dynamite | Malakai Black > Brock Anderson | Pinfall
+2021-08-25 | Dynamite | Orange Cassidy > Matt Hardy | Pinfall
+2021-08-27 | Rampage | Christian Cage > Kenny Omega | Pinfall
+2021-08-27 | Rampage | The Bunny > Tay Conti | Pinfall
+2021-09-01 | Dynamite | Orange Cassidy > Jack Evans | Pinfall
+2021-09-01 | Dynamite | Powerhouse Hobbs > Brian Cage | Pinfall
+2021-09-01 | Dynamite | Santana > Cash Wheeler | Pinfall
+2021-09-01 | Dynamite | Tay Conti > Penelope Ford | Pinfall
+2021-09-03 | Rampage | Darby Allin > Daniel Garcia | Pinfall
+2021-09-03 | Rampage | Kris Statlander > Jamie Hayter | Submission
+2021-09-03 | Rampage | Malakai Black > Lee Johnson | Pinfall
+2021-09-08 | Dynamite | Jon Moxley > Minoru Suzuki | Pinfall
+2021-09-08 | Dynamite | Malakai Black > Dustin Rhodes | Pinfall
+2021-09-08 | Dynamite | Powerhouse Hobbs > Dante Martin | Pinfall
+2021-09-08 | Dynamite | Ruby Soho > Jamie Hayter | Pinfall
+2021-09-08 | Dynamite | Shawn Spears > Evil Uno | Pinfall
+2021-09-10 | Rampage | Andrade El Idolo > PAC | Pinfall
+2021-09-10 | Rampage | Brian Pillman Jr. > Max Caster | Pinfall
+2021-09-10 | Rampage | Ruby Soho > Dr. Britt Baker D.M.D. | Pinfall
+2021-09-15 | Dynamite | Adam Cole > Frankie Kazarian | Pinfall
+2021-09-15 | Dynamite | Cash Wheeler > Matt Sydal | Pinfall
+2021-09-15 | Dynamite | Darby Allin > Shawn Spears | Pinfall
+2021-09-15 | Dynamite | Jade Cargill > Leyla Hirsch | Pinfall
+2021-09-15 | Dynamite | Jon Moxley > Matt Lee | Pinfall
+2021-09-17 | Rampage | Anna Jay > The Bunny | Pinfall
+2021-09-17 | Rampage | Miro > Fuego Del Sol | Pinfall
+2021-09-17 | Rampage | Penta El Zero Miedo > The Butcher | Pinfall
+2021-09-22 | Dynamite | Dr. Britt Baker D.M.D. > Ruby Soho | Submission
+2021-09-22 | Dynamite | MJF > Brian Pillman Jr. | Submission
+2021-09-22 | Dynamite | Malakai Black > Cody Rhodes | Pinfall
+2021-09-22 | Dynamite | Sting > Cash Wheeler | Submission
+2021-09-24 | Rampage | Adam Cole > Christian Cage | Pinfall
+2021-09-24 | Rampage | CM Punk > Powerhouse Hobbs | Pinfall
+2021-09-24 | Rampage | Ethan Page > Chris Jericho | Pinfall
+2021-09-24 | Rampage | Jon Moxley > Minoru Suzuki | Pinfall
+2021-09-24 | Rampage | Penelope Ford > Anna Jay | Pinfall
+2021-09-24 | Rampage | Penta El Zero Miedo > Isiah Kassidy | Pinfall
+2021-09-29 | Dynamite | Adam Cole > Jungle Boy | Pinfall
+2021-09-29 | Dynamite | Cody Rhodes > Matt Sydal | Pinfall
+2021-09-29 | Dynamite | Evil Uno > Matt Hardy | Pinfall
+2021-09-29 | Dynamite | Jon Moxley > Bear Boulder | Pinfall
+2021-09-29 | Dynamite | Sammy Guevara > Miro | Pinfall
+2021-09-29 | Dynamite | Tay Conti > Penelope Ford | Submission
+2021-10-01 | Rampage | Bryan Danielson > Nick Jackson | Submission
+2021-10-01 | Rampage | Jade Cargill > Nyla Rose | Pinfall
+2021-10-01 | Rampage | Orange Cassidy > Jack Evans | Pinfall
+2021-10-06 | Dynamite | Darby Allin > Nick Comoroto | Pinfall
+2021-10-06 | Dynamite | Kenny Omega > Bryan Danielson | Pinfall
+2021-10-06 | Dynamite | Sammy Guevara > Bobby Fish | Pinfall
+2021-10-06 | Dynamite | Serena Deeb > Hikaru Shida | Submission
+2021-10-08 | Rampage | CM Punk > Daniel Garcia | Submission
+2021-10-08 | Rampage | Jade Cargill > Skye Blue | Pinfall
+2021-10-08 | Rampage | Ricky Starks > Brian Cage | Pinfall
+2021-10-15 | Rampage | Bobby Fish > Lee Moriarty | Pinfall
+2021-10-15 | Rampage | Bryan Danielson > Minoru Suzuki | Pinfall
+2021-10-15 | Rampage | CM Punk > Matt Sydal | Pinfall
+2021-10-15 | Rampage | Ethan Page > Chris Jericho | Pinfall
+2021-10-15 | Rampage | Ruby Soho > The Bunny | Pinfall
+2021-10-15 | Rampage | Tay Conti > Santana Garrett | Pinfall
+2021-10-16 | Dynamite | Bryan Danielson > Bobby Fish | Submission
+2021-10-16 | Dynamite | Jon Moxley > Wheeler Yuta | Pinfall
+2021-10-16 | Dynamite | Malakai Black > Dante Martin | Pinfall
+2021-10-16 | Dynamite | Penelope Ford > Kiera Hogan | Submission
+2021-10-22 | Rampage | Dr. Britt Baker D.M.D. > Anna Jay | Submission
+2021-10-22 | Rampage | Orange Cassidy > Will Hobbs | Pinfall
+2021-10-22 | Rampage | PAC > Andrade El Idolo | Pinfall
+2021-10-23 | Dynamite | Bobby Fish > Anthony Greene | Pinfall
+2021-10-23 | Dynamite | Bryan Danielson > Dustin Rhodes | Submission
+2021-10-23 | Dynamite | Cody Rhodes > Malakai Black | Pinfall
+2021-10-23 | Dynamite | Eddie Kingston > Lance Archer | Pinfall
+2021-10-23 | Dynamite | Jungle Boy > Brandon Cutler | Pinfall
+2021-10-23 | Dynamite | Ruby Soho > Penelope Ford | Pinfall
+2021-10-27 | Dynamite | CM Punk > Bobby Fish | Pinfall
+2021-10-27 | Dynamite | Hikaru Shida > Serena Deeb | Pinfall
+2021-10-27 | Dynamite | Jon Moxley > Preston Vance | Pinfall
+2021-10-27 | Dynamite | MJF > Bryce Donovan | Pinfall
+2021-10-27 | Dynamite | Sammy Guevara > Ethan Page | Pinfall
+2021-10-29 | Rampage | Bryan Danielson > Eddie Kingston | Submission
+2021-10-29 | Rampage | Dante Martin > Matt Sydal | Pinfall
+2021-10-29 | Rampage | Dr. Britt Baker D.M.D. > Abadon | Pinfall
+2021-11-03 | Dynamite | Andrade El Idolo > Cody Rhodes | Pinfall
+2021-11-03 | Dynamite | Dax Harwood > Samuray Del Sol | Pinfall
+2021-11-03 | Dynamite | Jamie Hayter > Anna Jay | Pinfall
+2021-11-03 | Dynamite | Kenny Omega > Alan Angels | Pinfall
+2021-11-03 | Dynamite | Miro > Orange Cassidy | Submission
+2021-11-05 | Rampage | Adam Cole > John Silver | Pinfall
+2021-11-05 | Rampage | Bryan Danielson > Anthony Bowens | Submission
+2021-11-05 | Rampage | Red Velvet > The Bunny | Pinfall
+2021-11-10 | Dynamite | Bryan Danielson > Rocky Romero | Submission
+2021-11-10 | Dynamite | Jungle Boy > Anthony Bowens | Submission
+2021-11-10 | Dynamite | Lio Rush > Matt Sydal | Pinfall
+2021-11-10 | Dynamite | PAC > Dax Harwood | Submission
+2021-11-10 | Dynamite | Tay Conti > Dr. Britt Baker D.M.D. | Pinfall
+2021-11-10 | Dynamite | Wardlow > Wheeler Yuta | Pinfall
+2021-11-12 | Rampage | Dante Martin > Ariya Daivari | Pinfall
+2021-11-12 | Rampage | Jade Cargill > Santana Garrett | Pinfall
+2021-11-12 | Rampage | Jungle Boy > Bobby Fish | Submission
+2021-11-12 | Rampage | Matt Hardy > Orange Cassidy | Pinfall
+2021-11-17 | Dynamite | Bryan Danielson > Evil Uno | Submission
+2021-11-17 | Dynamite | Lio Rush > Max Caster | Pinfall
+2021-11-17 | Dynamite | Nyla Rose > Hikaru Shida | Submission
+2021-11-17 | Dynamite | Sammy Guevara > Jay Lethal | Pinfall
+2021-11-17 | Dynamite | Tomohiro Ishii > The Butcher | Pinfall
+2021-11-19 | Rampage | Darby Allin > Billy Gunn | Pinfall
+2021-11-19 | Rampage | Jade Cargill > Red Velvet | Pinfall
+2021-11-19 | Rampage | Jungle Boy > Adam Cole | Submission
+2021-11-24 | Dynamite | Billy Gunn > Bear Boulder | Pinfall
+2021-11-24 | Dynamite | Bryan Danielson > Colt Cabana | Submission
+2021-11-24 | Dynamite | CM Punk > QT Marshall | Pinfall
+2021-11-24 | Dynamite | Malakai Black > Cody Rhodes | Pinfall
+2021-11-24 | Dynamite | Thunder Rosa > Jamie Hayter | Pinfall
+2021-11-26 | Rampage | Adam Cole > Orange Cassidy | Pinfall
+2021-11-26 | Rampage | Eddie Kingston > Daniel Garcia | Pinfall
+2021-11-26 | Rampage | Riho > Dr. Britt Baker D.M.D. | Pinfall
+2021-12-01 | Dynamite | Bryan Danielson > Alan Angels | Submission
+2021-12-01 | Dynamite | CM Punk > Lee Moriarty | Pinfall
+2021-12-01 | Dynamite | Cody Rhodes > Andrade El Idolo | Pinfall
+2021-12-01 | Dynamite | Ruby Soho > Kris Statlander | Pinfall
+2021-12-01 | Dynamite | Sting > Billy Gunn | Pinfall
+2021-12-01 | Dynamite | Wardlow > AC Adams | Pinfall
+2021-12-03 | Rampage | Cash Wheeler > PAC | Pinfall
+2021-12-03 | Rampage | Jade Cargill > Janai Kai | Pinfall
+2021-12-03 | Rampage | Sammy Guevara > Tony Nese | Pinfall
+2021-12-08 | Dynamite | Matt Jackson > Rocky Romero | Pinfall
+2021-12-08 | Dynamite | Riho > Jamie Hayter | Pinfall
+2021-12-10 | Rampage | Adam Cole > Wheeler Yuta | Pinfall
+2021-12-10 | Rampage | HOOK > Fuego Del Sol | Submission
+2021-12-10 | Rampage | Nyla Rose > Ruby Soho | Pinfall
+2021-12-15 | Dynamite | Hikaru Shida > Serena Deeb | Pinfall
+2021-12-15 | Dynamite | MJF > Dante Martin | Submission
+2021-12-15 | Dynamite | Wardlow > Matt Sydal | Pinfall
+2021-12-17 | Rampage | Chuck Taylor > Adam Cole | Pinfall
+2021-12-17 | Rampage | Daniel Garcia > Eddie Kingston | Pinfall
+2021-12-17 | Rampage | Tay Conti > Penelope Ford | Submission
+2021-12-22 | Dynamite | Adam Cole > Orange Cassidy | Pinfall
+2021-12-22 | Dynamite | CM Punk > MJF | Pinfall
+2021-12-22 | Dynamite | Malakai Black > Griff Garrison | Submission
+2021-12-22 | Dynamite | Ruby Soho > Nyla Rose | Pinfall
+2021-12-22 | Dynamite | Wardlow > Shawn Dean | Pinfall
+2021-12-25 | Rampage | HOOK > Bear Bronson | Submission
+2021-12-25 | Rampage | Jungle Boy > Isiah Kassidy | Submission
+2021-12-25 | Rampage | Kris Statlander > Leyla Hirsch | Submission
+2021-12-29 | Dynamite | Adam Cole > Chuck Taylor | Pinfall
+2021-12-29 | Dynamite | Jade Cargill > Thunder Rosa | Pinfall
+2021-12-29 | Dynamite | Matt Hardy > Christian Cage | Pinfall
+2021-12-29 | Dynamite | Matt Lee > Eddie Kingston | Pinfall
+2021-12-29 | Dynamite | Wardlow > Colin Delaney | Pinfall
+2021-12-31 | Rampage | Cody Rhodes > Ethan Page | Pinfall
+2021-12-31 | Rampage | Darby Allin > Anthony Bowens | Pinfall
+2021-12-31 | Rampage | Tay Conti > The Bunny | Submission
+2022-01-05 | Dynamite | Adam Page > Bryan Danielson | Pinfall
+2022-01-05 | Dynamite | Jade Cargill > Ruby Soho | Pinfall
+2022-01-05 | Dynamite | Malakai Black > Brian Pillman Jr. | Pinfall
+2022-01-05 | Dynamite | Wardlow > Antonio Zambrano | Pinfall
+2022-01-07 | Rampage | Adam Cole > Jake Atlas | Submission
+2022-01-07 | Rampage | Eddie Kingston > Daniel Garcia | Pinfall
+2022-01-07 | Rampage | HOOK > Aaron Solo | Submission
+2022-01-07 | Rampage | Riho > Dr. Britt Baker D.M.D. | Pinfall
+2022-01-12 | Dynamite | CM Punk > Wardlow | Pinfall
+2022-01-12 | Dynamite | Dante Martin > Powerhouse Hobbs | Pinfall
+2022-01-12 | Dynamite | Max Caster > Bear Bronson | Pinfall
+2022-01-12 | Dynamite | Penta El Zero Miedo > Matt Hardy | Pinfall
+2022-01-12 | Dynamite | Sammy Guevara > Daniel Garcia | Pinfall
+2022-01-14 | Rampage | Adam Cole > Trent Beretta | Pinfall
+2022-01-14 | Rampage | Nyla Rose > Kris Statlander | Pinfall
+2022-01-14 | Rampage | Shawn Spears > Andrew Everett | Pinfall
+2022-01-19 | Dynamite | Adam Cole > Orange Cassidy | Pinfall
+2022-01-19 | Dynamite | CM Punk > Shawn Spears | Pinfall
+2022-01-19 | Dynamite | Lance Archer > Frankie Kazarian | Pinfall
+2022-01-19 | Dynamite | Malakai Black > Brian Pillman Jr. | Pinfall
+2022-01-19 | Dynamite | Serena Deeb > Skye Blue | Submission
+2022-01-19 | Dynamite | Sting > Max Caster | Pinfall
+2022-01-21 | Rampage | HOOK > Serpentico | Submission
+2022-01-21 | Rampage | Jade Cargill > Anna Jay | Pinfall
+2022-01-21 | Rampage | Jon Moxley > Ethan Page | Submission
+2022-01-21 | Rampage | Trent Beretta > Nick Jackson | Pinfall
+2022-01-26 | Dynamite | Orange Cassidy > Adam Cole | Pinfall
+2022-01-26 | Dynamite | Wardlow > Elijah Dean | Pinfall
+2022-02-02 | Dynamite | Jon Moxley > Wheeler Yuta | Pinfall
+2022-02-02 | Dynamite | MJF > CM Punk | Pinfall
+2022-02-02 | Dynamite | Malakai Black > PAC | Pinfall
+2022-02-02 | Dynamite | Nyla Rose > Ruby Soho | Pinfall
+2022-02-04 | Rampage | Adam Cole > Evil Uno | Pinfall
+2022-02-04 | Rampage | Ricky Starks > Jay Lethal | Pinfall
+2022-02-04 | Rampage | Sammy Guevara > Isiah Kassidy | Pinfall
+2022-02-09 | Dynamite | CM Punk > Cash Wheeler | Pinfall
+2022-02-09 | Dynamite | Jade Cargill > A.Q.A. | Pinfall
+2022-02-09 | Dynamite | Keith Lee > Isiah Kassidy | Pinfall
+2022-02-09 | Dynamite | Serena Deeb > Katie Arquette | Submission
+2022-02-09 | Dynamite | Wardlow > The Blade | Pinfall
+2022-02-16 | Dynamite | Sammy Guevara > Darby Allin | Pinfall
+2022-02-16 | Dynamite | Santana > Chris Jericho | Pinfall
+2022-02-16 | Dynamite | Thunder Rosa > Mercedes Martinez | Pinfall
+2022-02-16 | Dynamite | Wardlow > Max Caster | Pinfall
+2022-02-23 | Dynamite | Jade Cargill > The Bunny | Pinfall
+2022-02-23 | Dynamite | PAC > Malakai Black | Pinfall
+2022-02-23 | Dynamite | Ricky Starks > Preston Vance | Pinfall
+2022-03-02 | Dynamite | Adam Cole > Adam Page | Pinfall
+2022-03-02 | Dynamite | Thunder Rosa > Dr. Britt Baker D.M.D. | Pinfall
+2022-03-04 | Rampage | Christian Cage > Ethan Page | Pinfall
+2022-03-04 | Rampage | Keith Lee > JD Drake | Pinfall
+2022-03-04 | Rampage | Sammy Guevara > Andrade El Idolo | Pinfall
+2022-03-04 | Rampage | Serena Deeb > Leila Grey | Submission
+2022-03-09 | Dynamite | Adam Page > Dante Martin | Pinfall
+2022-03-09 | Dynamite | Bryan Danielson > JD Drake | Submission
+2022-03-09 | Dynamite | PAC > Wheeler Yuta | Submission
+2022-03-09 | Dynamite | Scorpio Sky > Sammy Guevara | Pinfall
+2022-03-09 | Dynamite | Thunder Rosa > Leyla Hirsch | Pinfall
+2022-03-16 | Dynamite | Adam Cole > Adam Page | Pinfall
+2022-03-16 | Dynamite | Bryan Danielson > Chuck Taylor | Submission
+2022-03-16 | Dynamite | Matt Hardy > Isiah Kassidy | Pinfall
+2022-03-16 | Dynamite | Scorpio Sky > Wardlow | Pinfall
+2022-03-16 | Dynamite | Thunder Rosa > Dr. Britt Baker D.M.D. | Pinfall
+2022-03-18 | Rampage | Keith Lee > Max Caster | Pinfall
+2022-03-18 | Rampage | Malakai Black > Bear Bronson | Pinfall
+2022-03-23 | Dynamite | Adam Cole > Jay Lethal | Pinfall
+2022-03-23 | Dynamite | Bryan Danielson > Brian Pillman Jr. | Submission
+2022-03-23 | Dynamite | CM Punk > Dax Harwood | Submission
+2022-03-23 | Dynamite | Leyla Hirsch > Red Velvet | Pinfall
+2022-03-23 | Dynamite | Sting > Isiah Kassidy | Pinfall
+2022-03-30 | Dynamite | Andrade El Idolo > Darby Allin | Pinfall
+2022-03-30 | Dynamite | CM Punk > Max Caster | Submission
+2022-03-30 | Dynamite | Dax Harwood > Austin Gunn | Pinfall
+2022-03-30 | Dynamite | Toni Storm > The Bunny | Pinfall
+2022-04-06 | Dynamite | Adam Cole > Christian Cage | Pinfall
+2022-04-06 | Dynamite | Hikaru Shida > Julia Hart | Pinfall
+2022-04-06 | Dynamite | Samoa Joe > Max Caster | Pinfall
+2022-04-06 | Dynamite | Shawn Dean > Shawn Spears | Pinfall
+2022-04-13 | Dynamite | CM Punk > Penta Oscuro | Pinfall
+2022-04-13 | Dynamite | Chris Jericho > Eddie Kingston | Pinfall
+2022-04-13 | Dynamite | Marina Shafir > Skye Blue | Submission
+2022-04-13 | Dynamite | Ricky Starks > Keith Lee | Pinfall
+2022-04-13 | Dynamite | Samoa Joe > Minoru Suzuki | Pinfall
+2022-04-15 | Rampage | Jon Moxley > Billy Gunn | Pinfall
+2022-04-15 | Rampage | Ruby Soho > Robyn Renegade | Pinfall
+2022-04-15 | Rampage | The Butcher > Barrett Brown | Pinfall
+2022-04-20 | Dynamite | Bryan Danielson > Dante Martin | Pinfall
+2022-04-20 | Dynamite | CM Punk > Dustin Rhodes | Pinfall
+2022-04-20 | Dynamite | Dr. Britt Baker D.M.D. > Danielle Kamela | Submission
+2022-04-20 | Dynamite | HOOK > Anthony Henry | Submission
+2022-04-20 | Dynamite | Kyle O'Reilly > Jungle Boy | Pinfall
+2022-04-20 | Dynamite | Wardlow > The Butcher | Pinfall
+2022-04-27 | Dynamite | Adam Cole > Brian Pillman Jr. | Pinfall
+2022-04-27 | Dynamite | Bryan Danielson > QT Marshall | Pinfall
+2022-04-27 | Dynamite | Dax Harwood > Cash Wheeler | Pinfall
+2022-04-27 | Dynamite | Serena Deeb > Hikaru Shida | Submission
+2022-04-27 | Dynamite | Wardlow > Lance Archer | Pinfall
+2022-05-04 | Dynamite | Bryan Danielson > The Butcher | Submission
+2022-05-04 | Dynamite | Chris Jericho > Santana | Pinfall
+2022-05-04 | Dynamite | Jeff Hardy > Bobby Fish | Pinfall
+2022-05-04 | Dynamite | Mercedes Martinez > Deonna Purrazzo | Submission
+2022-05-04 | Dynamite | Rey Fénix > Dante Martin | Pinfall
+2022-05-04 | Dynamite | Wardlow > W. Morrissey | Pinfall
+2022-05-11 | Dynamite | Adam Cole > Dax Harwood | Submission
+2022-05-11 | Dynamite | CM Punk > John Silver | Pinfall
+2022-05-11 | Dynamite | Jeff Hardy > Darby Allin | Pinfall
+2022-05-11 | Dynamite | Ricky Starks > Jungle Boy | Pinfall
+2022-05-11 | Dynamite | Toni Storm > Jamie Hayter | Pinfall
+2022-05-11 | Dynamite | Tony Nese > Danhausen | Pinfall
+2022-05-18 | Dynamite | Adam Cole > Jeff Hardy | Pinfall
+2022-05-18 | Dynamite | Adam Page > Konosuke Takeshita | Pinfall
+2022-05-18 | Dynamite | Dr. Britt Baker D.M.D. > Maki Itoh | Submission
+2022-05-18 | Dynamite | Samoa Joe > Johnny Elite | Pinfall
+2022-05-25 | Dynamite | Dr. Britt Baker D.M.D. > Toni Storm | Pinfall
+2022-05-25 | Dynamite | Jon Moxley > Isiah Kassidy | Pinfall
+2022-05-25 | Dynamite | Samoa Joe > Kyle O'Reilly | Submission
+2022-05-25 | Dynamite | Swerve Strickland > Jungle Boy | Pinfall
+2022-05-25 | Dynamite | Wardlow > Shawn Spears | Pinfall
+2022-05-27 | Rampage | Bryan Danielson > Matt Sydal | Submission
+2022-05-27 | Rampage | Dante Martin > Max Caster | Pinfall
+2022-05-27 | Rampage | Matt Jackson > Taylor Rust | Pinfall
+2022-05-27 | Rampage | Ruby Soho > Kris Statlander | Pinfall
+2022-06-01 | Dynamite | Bobby Fish > Jungle Boy | Pinfall
+2022-06-01 | Dynamite | CM Punk > Max Caster | Pinfall
+2022-06-01 | Dynamite | Jon Moxley > Daniel Garcia | Submission
+2022-06-01 | Dynamite | Miro > Johnny Elite | Submission
+2022-06-01 | Dynamite | Ruby Soho > Dr. Britt Baker D.M.D. | Pinfall
+2022-06-01 | Dynamite | Wardlow > JD Drake | Pinfall
+2022-06-03 | Rampage | Athena > Kiera Hogan | Pinfall
+2022-06-03 | Rampage | Scorpio Sky > Dante Martin | Pinfall
+2022-06-08 | Dynamite | Adam Page > David Finlay | Pinfall
+2022-06-08 | Dynamite | PAC > Buddy Matthews | Pinfall
+2022-06-08 | Dynamite | Thunder Rosa > Marina Shafir | Pinfall
+2022-06-15 | Dynamite | Chris Jericho > Ortiz | Pinfall
+2022-06-15 | Dynamite | Miro > Ethan Page | Submission
+2022-06-15 | Dynamite | Toni Storm > Dr. Britt Baker D.M.D. | Pinfall
+2022-06-15 | Dynamite | Wardlow > 20 Plaintiffs | Pinfall
+2022-06-15 | Dynamite | Will Ospreay > Dax Harwood | Pinfall
+2022-06-22 | Dynamite | Adam Page > Silas Young | Pinfall
+2022-06-22 | Dynamite | Hiroshi Tanahashi > Chris Jericho | Pinfall
+2022-06-22 | Dynamite | Malakai Black > Penta Oscuro | Pinfall
+2022-06-22 | Dynamite | Orange Cassidy > Will Ospreay | Pinfall
+2022-06-22 | Dynamite | Toni Storm > Marina Shafir | Pinfall
+2022-06-29 | Dynamite | Danhausen > Max Caster | Pinfall
+2022-06-29 | Dynamite | Jade Cargill > Leila Grey | Pinfall
+2022-06-29 | Dynamite | Jon Moxley > Chris Jericho | Submission
+2022-06-29 | Dynamite | Luchasaurus > Serpentico | Pinfall
+2022-06-29 | Dynamite | Orange Cassidy > Ethan Page | Pinfall
+2022-07-06 | Dynamite | Keith Lee > The Butcher | Pinfall
+2022-07-06 | Dynamite | Max Caster > Fuego Del Sol | Pinfall
+2022-07-06 | Dynamite | Rush > Penta Oscuro | Pinfall
+2022-07-06 | Dynamite | Thunder Rosa > Nyla Rose | Pinfall
+2022-07-06 | Dynamite | Wardlow > Scorpio Sky | Pinfall
+2022-07-13 | Dynamite | Claudio Castagnoli > Jake Hager | Pinfall
+2022-07-13 | Dynamite | Jon Moxley > Konosuke Takeshita | Submission
+2022-07-13 | Dynamite | Luchasaurus > Griff Garrison | Submission
+2022-07-13 | Dynamite | Serena Deeb > Anna Jay | Submission
+2022-07-13 | Dynamite | Wardlow > Orange Cassidy | Pinfall
+2022-07-20 | Dynamite | Brody King > Darby Allin | Pinfall
+2022-07-20 | Dynamite | Chris Jericho > Eddie Kingston | Pinfall
+2022-07-20 | Dynamite | Christian Cage > Brian Pillman Jr. | Pinfall
+2022-07-20 | Dynamite | Jade Cargill > Athena | Pinfall
+2022-07-20 | Dynamite | Jon Moxley > Chuck Taylor | Pinfall
+2022-07-20 | Dynamite | Ricky Starks > Cole Karter | Pinfall
+2022-07-27 | Dynamite | Jon Moxley > Rush | Submission
+2022-07-27 | Dynamite | Ricky Starks > Danhausen | Pinfall
+2022-07-27 | Dynamite | Sammy Guevara > Dante Martin | Pinfall
+2022-07-27 | Dynamite | Swerve Strickland > Tony Nese | Pinfall
+2022-07-27 | Dynamite | Thunder Rosa > Miyu Yamashita | Pinfall
+2022-08-03 | Dynamite | Chris Jericho > Wheeler Yuta | Submission
+2022-08-03 | Dynamite | Christian Cage > Matt Hardy | Pinfall
+2022-08-03 | Dynamite | Dr. Britt Baker D.M.D. > Thunder Rosa | Pinfall
+2022-08-03 | Dynamite | Jay Lethal > Orange Cassidy | Pinfall
+2022-08-03 | Dynamite | Powerhouse Hobbs > Ren Jones | Pinfall
+2022-08-05 | Rampage | Jon Moxley > Mance Warner | Submission
+2022-08-05 | Rampage | Keith Lee > Tony Nese | Pinfall
+2022-08-05 | Rampage | Konosuke Takeshita > Ryan Nemeth | Pinfall
+2022-08-05 | Rampage | Madison Rayne > Leila Grey | Pinfall
+2022-08-10 | Dynamite | Andrade El Idolo > Penta Oscuro | Pinfall
+2022-08-10 | Dynamite | Ricky Starks > Aaron Solo | Pinfall
+2022-08-12 | Rampage | Austin Gunn > Erick Redbeard | Pinfall
+2022-08-12 | Rampage | Parker Boudreaux > Sonny Kiss | Pinfall
+2022-08-17 | Dynamite | Austin Gunn > Brian Pillman Jr. | Pinfall
+2022-08-17 | Dynamite | Kenny Omega > Andrade El Idolo | Pinfall
+2022-08-17 | Dynamite | Toni Storm > KiLynn King | Pinfall
+2022-08-24 | Dynamite | Colten Gunn > Billy Gunn | Pinfall
+2022-08-24 | Dynamite | Dr. Britt Baker D.M.D. > KiLynn King | Submission
+2022-08-24 | Dynamite | Jay Lethal > Dax Harwood | Pinfall
+2022-08-24 | Dynamite | Jon Moxley > CM Punk | Pinfall
+2022-08-31 | Dynamite | Bryan Danielson > Jake Hager | Pinfall
+2022-08-31 | Dynamite | Toni Storm > Dr. Britt Baker D.M.D. | Pinfall
+2022-08-31 | Dynamite | Wardlow > Silas Young | Pinfall
+2022-08-31 | Dynamite | Wheeler Yuta > Rey Fénix | Pinfall
+2022-09-02 | Rampage | Adam Page > Chuck Taylor | Pinfall
+2022-09-02 | Rampage | Ortiz > Sammy Guevara | Pinfall
+2022-09-02 | Rampage | Rey Fénix > Blake Christian | Pinfall
+2022-09-02 | Rampage | Ricky Starks > QT Marshall | Pinfall
+2022-09-07 | Dynamite | Bryan Danielson > Adam Page | Pinfall
+2022-09-07 | Dynamite | Daniel Garcia > Wheeler Yuta | Submission
+2022-09-07 | Dynamite | PAC > Chuck Taylor | Pinfall
+2022-09-07 | Dynamite | Toni Storm > Penelope Ford | Pinfall
+2022-09-07 | Dynamite | Wardlow > Tony Nese | Pinfall
+2022-09-14 | Dynamite | Bryan Danielson > Chris Jericho | Submission
+2022-09-14 | Dynamite | Jack Perry > Jay Lethal | Submission
+2022-09-14 | Dynamite | Jon Moxley > Sammy Guevara | Pinfall
+2022-09-14 | Dynamite | Keith Lee > Penta El Zero Miedo | Pinfall
+2022-09-14 | Dynamite | Powerhouse Hobbs > Matt DiMartino | Pinfall
+2022-09-16 | Rampage | Darby Allin > Matt Hardy | Pinfall
+2022-09-16 | Rampage | Ethan Page > Danhausen | Pinfall
+2022-09-16 | Rampage | Penelope Ford > Willow Nightingale | Submission
+2022-09-21 | Dynamite | Chris Jericho > Claudio Castagnoli | Pinfall
+2022-09-21 | Dynamite | Max Caster > Keith Lee | Pinfall
+2022-09-21 | Dynamite | PAC > Orange Cassidy | Pinfall
+2022-09-23 | Rampage | HOOK > Matt Menard | Submission
+2022-09-23 | Rampage | Ricky Starks > Powerhouse Hobbs | Pinfall
+2022-09-23 | Rampage | Sting > Brody King | Pinfall
+2022-09-23 | Rampage | Wardlow > Tony Nese | Pinfall
+2022-09-28 | Dynamite | Bryan Danielson > Matt Menard | Submission
+2022-09-28 | Dynamite | Jon Moxley > Juice Robinson | Submission
+2022-09-28 | Dynamite | Ricky Starks > Eli Isom | Pinfall
+2022-09-28 | Dynamite | Toni Storm > Serena Deeb | Pinfall
+2022-09-30 | Rampage | Jamie Hayter > Willow Nightingale | Pinfall
+2022-09-30 | Rampage | Lee Moriarty > Fuego Del Sol | Submission
+2022-10-05 | Dynamite | Adam Page > Rush | Pinfall
+2022-10-05 | Dynamite | Chris Jericho > Bryan Danielson | Pinfall
+2022-10-05 | Dynamite | Darby Allin > Jay Lethal | Pinfall
+2022-10-05 | Dynamite | Luchasaurus > Fuego Del Sol | Pinfall
+2022-10-05 | Dynamite | MJF > Wheeler Yuta | Submission
+2022-10-05 | Dynamite | Toni Storm > Serena Deeb | Pinfall
+2022-10-05 | Dynamite | Wardlow > Brian Cage | Pinfall
+2022-10-07 | Rampage | Jon Moxley > Rush | Pinfall
+2022-10-07 | Rampage | Tay Melo > Madison Rayne | Pinfall
+2022-10-07 | Rampage | Tony Nese > Brian Pillman Jr. | Pinfall
+2022-10-12 | Dynamite | Chris Jericho > Bryan Danielson | Pinfall
+2022-10-12 | Dynamite | Luchasaurus > Jack Perry | Pinfall
+2022-10-12 | Dynamite | Orange Cassidy > PAC | Pinfall
+2022-10-12 | Dynamite | Swerve Strickland > Billy Gunn | Pinfall
+2022-10-12 | Dynamite | Toni Storm > Dr. Britt Baker D.M.D. | Pinfall
+2022-10-12 | Dynamite | Wardlow > QT Marshall | Submission
+2022-10-14 | Rampage | Cash Wheeler > Brian Cage | Pinfall
+2022-10-14 | Rampage | Jon Moxley > The Butcher | Pinfall
+2022-10-14 | Rampage | Nyla Rose > Anna Jay A.S. | Pinfall
+2022-10-18 | Dynamite | Chris Jericho > Dalton Castle | Pinfall
+2022-10-18 | Dynamite | PAC > Orange Cassidy | Pinfall
+2022-10-18 | Dynamite | Toni Storm > Hikaru Shida | Pinfall
+2022-10-21 | Rampage | HOOK > Ariya Daivari | Submission
+2022-10-21 | Rampage | Orange Cassidy > Rush | Pinfall
+2022-10-21 | Rampage | Willow Nightingale > Leila Grey | Pinfall
+2022-10-26 | Dynamite | Claudio Castagnoli > Chris Jericho | Pinfall
+2022-10-26 | Dynamite | Jamie Hayter > Riho | Pinfall
+2022-10-26 | Dynamite | Jon Moxley > Penta El Zero Miedo | Pinfall
+2022-10-26 | Dynamite | Keith Lee > Dax Harwood | Pinfall
+2022-10-28 | Rampage | Jon Moxley > Matt Menard | Submission
+2022-10-28 | Rampage | Keith Lee > Serpentico | Pinfall
+2022-10-28 | Rampage | Tay Melo > Madison Rayne | Pinfall
+2022-10-28 | Rampage | Wardlow > Matt Taven | Pinfall
+2022-11-02 | Dynamite | Chris Jericho > Colt Cabana | Pinfall
+2022-11-02 | Dynamite | Jade Cargill > Marina Shafir | Pinfall
+2022-11-02 | Dynamite | Jay Lethal > Darby Allin | Pinfall
+2022-11-02 | Dynamite | Jon Moxley > Lee Moriarty | Submission
+2022-11-02 | Dynamite | Orange Cassidy > Rey Fénix | Pinfall
+2022-11-02 | Dynamite | Samoa Joe > Brian Cage | Submission
+2022-11-04 | Rampage | Dr. Britt Baker D.M.D. > Madison Rayne | Pinfall
+2022-11-04 | Rampage | Orange Cassidy > Katsuyori Shibata | Pinfall
+2022-11-04 | Rampage | Wardlow > Bishop Kaun | Pinfall
+2022-11-09 | Dynamite | Ethan Page > Eddie Kingston | Pinfall
+2022-11-09 | Dynamite | Jamie Hayter > Skye Blue | Pinfall
+2022-11-09 | Dynamite | Jay Lethal > Trent Beretta | Pinfall
+2022-11-09 | Dynamite | Max Caster > Keith Lee | Pinfall
+2022-11-09 | Dynamite | Wardlow > Ariya Daivari | Pinfall
+2022-11-11 | Rampage | Bandido > Rush | Pinfall
+2022-11-11 | Rampage | Brian Cage > Dante Martin | Pinfall
+2022-11-11 | Rampage | Nyla Rose > Kayla Sparks | Pinfall
+2022-11-16 | Dynamite | Bryan Danielson > Chris Jericho | Submission
+2022-11-16 | Dynamite | Ethan Page > Bandido | Pinfall
+2022-11-16 | Dynamite | PAC > Dante Martin | Pinfall
+2022-11-16 | Dynamite | Swerve Strickland > Anthony Bowens | Pinfall
+2022-11-16 | Dynamite | Toni Storm > Anna Jay A.S. | Pinfall
+2022-11-18 | Rampage | Athena > Madison Rayne | Pinfall
+2022-11-18 | Rampage | HOOK > Lee Moriarty | Submission
+2022-11-18 | Rampage | Jun Akiyama > Eddie Kingston | Pinfall
+2022-11-18 | Rampage | Ricky Starks > Lance Archer | Pinfall
+2022-11-23 | Dynamite | Chris Jericho > Tomohiro Ishii | Submission
+2022-11-23 | Dynamite | Dr. Britt Baker D.M.D. > Tay Melo | Pinfall
+2022-11-23 | Dynamite | Orange Cassidy > Jake Hager | Pinfall
+2022-11-23 | Dynamite | Ricky Starks > Ethan Page | Pinfall
+2022-11-30 | Dynamite | Bryan Danielson > Dax Harwood | Submission
+2022-11-30 | Dynamite | Ricky Starks > Ariya Daivari | Pinfall
+2022-11-30 | Dynamite | Samoa Joe > AR Fox | Pinfall
+2022-11-30 | Dynamite | Willow Nightingale > Anna Jay A.S. | Pinfall
+2022-12-07 | Dynamite | Claudio Castagnoli > Jake Hager | Pinfall
+2022-12-07 | Dynamite | Jade Cargill > Kiera Hogan | Pinfall
+2022-12-09 | Rampage | Lee Moriarty > Izzy James | Pinfall
+2022-12-14 | Dynamite | Action Andretti > Chris Jericho | Pinfall
+2022-12-14 | Dynamite | Jack Perry > Brian Cage | Pinfall
+2022-12-14 | Dynamite | MJF > Ricky Starks | Pinfall
+2022-12-14 | Dynamite | Malakai Black > QT Marshall | Pinfall
+2022-12-14 | Dynamite | Ruby Soho > Tay Melo | Pinfall
+2022-12-16 | Rampage | Dr. Britt Baker D.M.D. > Skye Blue | Pinfall
+2022-12-16 | Rampage | Wardlow > Exodus Prime | Pinfall
+2022-12-21 | Dynamite | HOOK > Exodus Prime | Submission
+2022-12-21 | Dynamite | Jamie Hayter > Hikaru Shida | Pinfall
+2022-12-21 | Dynamite | Jon Moxley > Darius Martin | Pinfall
+2022-12-28 | Dynamite | Bryan Danielson > Ethan Page | Submission
+2022-12-28 | Dynamite | Jon Moxley > Dante Martin | Pinfall
+2022-12-28 | Dynamite | Samoa Joe > Wardlow | Submission
+2022-12-28 | Dynamite | Tay Melo > Ruby Soho | Pinfall
+2022-12-30 | Rampage | Jade Cargill > Kiera Hogan | Pinfall
+2022-12-30 | Rampage | Kip Sabian > Atiba | Pinfall
+2022-12-30 | Rampage | Orange Cassidy > Trent Beretta | Pinfall
+2022-12-30 | Rampage | Swerve Strickland > Wheeler Yuta | Pinfall
+2023-01-04 | Dynamite | Darby Allin > Samoa Joe | Pinfall
+2023-01-04 | Dynamite | Jade Cargill > Kiera Hogan | Pinfall
+2023-01-04 | Dynamite | Max Caster > Jay Lethal | Pinfall
+2023-01-04 | Dynamite | Ricky Starks > Chris Jericho | Pinfall
+2023-01-04 | Dynamite | Swerve Strickland > AR Fox | Pinfall
+2023-01-06 | Rampage | Darby Allin > Mike Bennett | Pinfall
+2023-01-06 | Rampage | Jamie Hayter > Charlette Renegade | Pinfall
+2023-01-06 | Rampage | Jon Moxley > Dante Martin | Submission
+2023-01-06 | Rampage | Preston Vance > Sonico | Pinfall
+2023-01-11 | Dynamite | Adam Page > Jon Moxley | Pinfall
+2023-01-11 | Dynamite | Jack Perry > Big Bill | Submission
+2023-01-11 | Dynamite | Jamie Hayter > Saraya | Pinfall
+2023-01-18 | Dynamite | Bryan Danielson > Bandido | Pinfall
+2023-01-18 | Dynamite | Darby Allin > Kushida | Pinfall
+2023-01-18 | Dynamite | Orange Cassidy > Jay Lethal | Pinfall
+2023-01-18 | Dynamite | Ricky Starks > Jake Hager | Pinfall
+2023-01-18 | Dynamite | Toni Storm > Willow Nightingale | Pinfall
+2023-01-25 | Dynamite | Bryan Danielson > Brian Cage | Pinfall
+2023-01-25 | Dynamite | Chris Jericho > Ricky Starks | Pinfall
+2023-01-25 | Dynamite | Jack Perry > Ethan Page | Submission
+2023-01-25 | Dynamite | Mark Briscoe > Jay Lethal | Pinfall
+2023-01-25 | Dynamite | Ruby Soho > Toni Storm | Pinfall
+2023-02-01 | Dynamite | Bryan Danielson > Timothy Thatcher | Pinfall
+2023-02-01 | Dynamite | Jade Cargill > Red Velvet | Pinfall
+2023-02-01 | Dynamite | Jon Moxley > Adam Page | Pinfall
+2023-02-01 | Dynamite | Konosuke Takeshita > Brian Cage | Pinfall
+2023-02-01 | Dynamite | Samoa Joe > Darby Allin | Pinfall
+2023-02-08 | Dynamite | Austin Gunn > Max Caster | Pinfall
+2023-02-08 | Dynamite | Bryan Danielson > Rush | Pinfall
+2023-02-08 | Dynamite | Jamie Hayter > The Bunny | Pinfall
+2023-02-08 | Dynamite | Kenny Omega > Dante Martin | Pinfall
+2023-02-08 | Dynamite | MJF > Konosuke Takeshita | Submission
+2023-02-15 | Dynamite | Adam Page > Kip Sabian | Pinfall
+2023-02-15 | Dynamite | Jack Perry > Brian Cage | Pinfall
+2023-02-15 | Dynamite | Jon Moxley > Rush | Submission
+2023-02-15 | Dynamite | Mark Briscoe > Josh Woods | Pinfall
+2023-02-15 | Dynamite | Orange Cassidy > Jay Lethal | Pinfall
+2023-02-15 | Dynamite | Ruby Soho > Toni Storm | Pinfall
+2023-02-22 | Dynamite | Max Caster > Big Bill | Pinfall
+2023-02-22 | Dynamite | Orange Cassidy > Wheeler Yuta | Pinfall
+2023-02-22 | Dynamite | Saraya > Skye Blue | Submission
+2023-03-01 | Dynamite | Chris Jericho > Peter Avalon | Pinfall
+2023-03-01 | Dynamite | HOOK > Matt Hardy | Submission
+2023-03-01 | Dynamite | Orange Cassidy > Big Bill | Pinfall
+2023-03-01 | Dynamite | Riho > Toni Storm | Pinfall
+2023-03-03 | Rampage | Claudio Castagnoli > Dante Martin | Pinfall
+2023-03-03 | Rampage | Dustin Rhodes > Swerve Strickland | Pinfall
+2023-03-03 | Rampage | Powerhouse Hobbs > Serpentico | Pinfall
+2023-03-03 | Rampage | Riho > Emi Sakura | Pinfall
+2023-03-08 | Dynamite | Chris Jericho > AR Fox | Pinfall
+2023-03-08 | Dynamite | Jon Moxley > Alex Reynolds | Submission
+2023-03-08 | Dynamite | Orange Cassidy > Jay Lethal | Pinfall
+2023-03-08 | Dynamite | Ruby Soho > Skye Blue | Pinfall
+2023-03-10 | Rampage | Konosuke Takeshita > Preston Vance | Pinfall
+2023-03-10 | Rampage | Sammy Guevara > Action Andretti | Pinfall
+2023-03-15 | Dynamite | Jade Cargill > Nicole Matthews | Pinfall
+2023-03-15 | Dynamite | Jon Moxley > Adam Page | Submission
+2023-03-15 | Dynamite | Malakai Black > Kenny Omega | Pinfall
+2023-03-15 | Dynamite | Orange Cassidy > Jeff Jarrett | Pinfall
+2023-03-22 | Dynamite | HOOK > Stokely Hathaway | Submission
+2023-03-22 | Dynamite | Jon Moxley > Stu Grayson | Pinfall
+2023-03-22 | Dynamite | Kenny Omega > El Hijo del Vikingo | Pinfall
+2023-03-22 | Dynamite | Orange Cassidy > Kip Sabian | Pinfall
+2023-03-22 | Dynamite | Toni Storm > Skye Blue | Pinfall
+2023-03-29 | Dynamite | Adam Cole > Daniel Garcia | Pinfall
+2023-03-29 | Dynamite | Jack Perry > Matt Hardy | Pinfall
+2023-03-29 | Dynamite | Jon Moxley > Dalton Castle | Pinfall
+2023-03-29 | Dynamite | Kenny Omega > Jeff Cobb | Pinfall
+2023-03-29 | Dynamite | Orange Cassidy > The Butcher | Pinfall
+2023-03-31 | Rampage | Juice Robinson > Action Andretti | Pinfall
+2023-03-31 | Rampage | Sammy Guevara > Konosuke Takeshita | Pinfall
+2023-03-31 | Rampage | Taya Valkyrie > Marina Shafir | Pinfall
+2023-04-05 | Dynamite | Cash Wheeler > Austin Gunn | Pinfall
+2023-04-05 | Dynamite | HOOK > Ethan Page | Submission
+2023-04-05 | Dynamite | Jamie Hayter > Riho | Pinfall
+2023-04-05 | Dynamite | Malakai Black > Orange Cassidy | Pinfall
+2023-04-05 | Dynamite | Sammy Guevara > Komander | Pinfall
+2023-04-07 | Rampage | Angelo Parker > Shawn Dean | Pinfall
+2023-04-07 | Rampage | Darby Allin > Lee Moriarty | Pinfall
+2023-04-07 | Rampage | HOOK > Ethan Page | Submission
+2023-04-07 | Rampage | Julia Hart > Anna Jay A.S. | Pinfall
+2023-04-12 | Dynamite | Chris Jericho > Keith Lee | Pinfall
+2023-04-12 | Dynamite | Darby Allin > Swerve Strickland | Pinfall
+2023-04-12 | Dynamite | Powerhouse Hobbs > Silas Young | Pinfall
+2023-04-12 | Dynamite | Toni Storm > Riho | Pinfall
+2023-04-14 | Rampage | Jack Perry > Shawn Spears | Pinfall
+2023-04-14 | Rampage | Mark Briscoe > Angélico | Pinfall
+2023-04-14 | Rampage | Taya Valkyrie > Emi Sakura | Pinfall
+2023-04-19 | Dynamite | Anthony Bowens > Jake Hager | Pinfall
+2023-04-19 | Dynamite | Jamie Hayter > Toni Storm | Submission
+2023-04-19 | Dynamite | Jay White > Komander | Pinfall
+2023-04-19 | Dynamite | Wardlow > Powerhouse Hobbs | Pinfall
+2023-04-22 | Rampage | Jon Moxley > Christopher Daniels | Submission
+2023-04-22 | Rampage | Julia Hart > Kiera Hogan | Submission
+2023-04-26 | Dynamite | Jade Cargill > Taya Valkyrie | Pinfall
+2023-04-26 | Dynamite | Jeff Jarrett > Dax Harwood | Pinfall
+2023-04-26 | Dynamite | Kenny Omega > The Butcher | Pinfall
+2023-04-26 | Dynamite | Orange Cassidy > Bandido | Pinfall
+2023-04-26 | Dynamite | Wardlow > Ariel Levy | Pinfall
+2023-05-03 | Dynamite | Adam Cole > Daniel Garcia | Pinfall
+2023-05-03 | Dynamite | Darby Allin > MJF | Pinfall
+2023-05-03 | Dynamite | Ricky Starks > Juice Robinson | Pinfall
+2023-05-03 | Dynamite | Saraya > Willow Nightingale | Pinfall
+2023-05-03 | Dynamite | Wardlow > Logan | Pinfall
+2023-05-10 | Dynamite | Claudio Castagnoli > Rey Fénix | Pinfall
+2023-05-10 | Dynamite | Jon Moxley > Kenny Omega | Pinfall
+2023-05-10 | Dynamite | Julia Hart > Anna Jay A.S. | Submission
+2023-05-10 | Dynamite | Malakai Black > Chuck Taylor | Pinfall
+2023-05-10 | Dynamite | Orange Cassidy > Daniel Garcia | Pinfall
+2023-05-13 | Rampage | Brian Cage > Alex Reynolds | Pinfall
+2023-05-13 | Rampage | Kyle Fletcher > Action Andretti | Pinfall
+2023-05-13 | Rampage | Max Caster > Kip Sabian | Pinfall
+2023-05-17 | Dynamite | Jack Perry > Rush | Pinfall
+2023-05-17 | Dynamite | Orange Cassidy > Big Bill | Pinfall
+2023-05-17 | Dynamite | Roderick Strong > Chris Jericho | Pinfall
+2023-05-17 | Dynamite | Sammy Guevara > Exodus Prime | Pinfall
+2023-05-17 | Dynamite | Toni Storm > Dr. Britt Baker D.M.D. | Pinfall
+2023-05-24 | Dynamite | Malakai Black > AR Fox | Submission
+2023-05-24 | Dynamite | Orange Cassidy > Kyle Fletcher | Pinfall
+2023-05-24 | Dynamite | Penta El Zero Miedo > Claudio Castagnoli | Pinfall
+2023-05-24 | Dynamite | Roderick Strong > Daniel Garcia | Pinfall
+2023-05-24 | Dynamite | Taya Valkyrie > Lady Frost | Pinfall
+2023-05-26 | Rampage | Big Bill > Chuck Taylor | Pinfall
+2023-05-26 | Rampage | Dr. Britt Baker D.M.D. > Nyla Rose | Submission
+2023-05-26 | Rampage | Ethan Page > Frescomatic | Pinfall
+2023-05-26 | Rampage | Max Caster > Rush | Pinfall
+2023-05-31 | Dynamite | Adam Cole > Chris Jericho | Pinfall
+2023-05-31 | Dynamite | Jon Moxley > Penta El Zero Miedo | Pinfall
+2023-05-31 | Dynamite | Kris Statlander > Nyla Rose | Pinfall
+2023-05-31 | Dynamite | Orange Cassidy > Bishop Kaun | Pinfall
+2023-05-31 | Dynamite | Swerve Strickland > Big Bill | Pinfall
+2023-06-07 | Dynamite | Jack Perry > Dralístico | Submission
+2023-06-07 | Dynamite | Jay White > Ricky Starks | Pinfall
+2023-06-07 | Dynamite | Konosuke Takeshita > Damon Ace | Pinfall
+2023-06-07 | Dynamite | Kris Statlander > Anna Jay A.S. | Pinfall
+2023-06-07 | Dynamite | Orange Cassidy > Swerve Strickland | Pinfall
+2023-06-14 | Dynamite | Adam Page > Jon Moxley | Pinfall
+2023-06-14 | Dynamite | Sting > Swerve Strickland | Pinfall
+2023-06-14 | Dynamite | Toni Storm > Skye Blue | Submission
+2023-06-14 | Dynamite | Wardlow > Jake Hager | Pinfall
+2023-06-16 | Rampage | Konosuke Takeshita > Bandido | Pinfall
+2023-06-16 | Rampage | Taya Valkyrie > Trish Adora | Pinfall
+2023-06-17 | Collision | Andrade El Idolo > Buddy Matthews | Submission
+2023-06-17 | Collision | CM Punk > Samoa Joe | Pinfall
+2023-06-17 | Collision | Luchasaurus > Wardlow | Pinfall
+2023-06-17 | Collision | Miro > Tony Nese | Submission
+2023-06-17 | Collision | Willow Nightingale > Toni Storm | Pinfall
+2023-06-21 | Dynamite | Austin Gunn > Matt Hardy | Pinfall
+2023-06-21 | Dynamite | Daniel Garcia > Orange Cassidy | Pinfall
+2023-06-21 | Dynamite | Kris Statlander > Taya Valkyrie | Pinfall
+2023-06-21 | Dynamite | Mark Briscoe > Jeff Jarrett | Pinfall
+2023-06-24 | Collision | Hiroshi Tanahashi > Swerve Strickland | Pinfall
+2023-06-24 | Collision | Jay White > CM Punk | Pinfall
+2023-06-24 | Collision | Powerhouse Hobbs > Jeremy Prophet | Pinfall
+2023-06-24 | Collision | Willow Nightingale > Nyla Rose | Pinfall
+2023-06-28 | Dynamite | Adam Page > Evil Uno | Pinfall
+2023-06-28 | Dynamite | Jon Moxley > Tomohiro Ishii | Pinfall
+2023-06-28 | Dynamite | Orange Cassidy > Daniel Garcia | Pinfall
+2023-06-28 | Dynamite | Ruby Soho > Alexia Nicole | Submission
+2023-06-28 | Dynamite | Sting > Chris Jericho | Submission
+2023-07-01 | Collision | Kris Statlander > Lady Frost | Pinfall
+2023-07-01 | Collision | MJF > Ethan Page | Pinfall
+2023-07-01 | Collision | MJF > Kip Morst | Submission
+2023-07-01 | Collision | Miro > Anthony Henry | Submission
+2023-07-01 | Collision | Powerhouse Hobbs > Dustin Rhodes | Pinfall
+2023-07-01 | Collision | Samoa Joe > Roderick Strong | Referee's stoppage
+2023-07-05 | Dynamite | Kenny Omega > Wheeler Yuta | Pinfall
+2023-07-05 | Dynamite | MJF > Matt Menard | Pinfall
+2023-07-05 | Dynamite | Max Caster > The Blade | Pinfall
+2023-07-05 | Dynamite | Orange Cassidy > Keith Lee | Pinfall
+2023-07-05 | Dynamite | Ruby Soho > Dr. Britt Baker D.M.D. | Pinfall
+2023-07-08 | Collision | CM Punk > Samoa Joe | Pinfall
+2023-07-08 | Collision | Julia Hart > Bambi Hall | Submission
+2023-07-08 | Collision | Ricky Starks > Powerhouse Hobbs | Pinfall
+2023-07-08 | Collision | Scorpio Sky > Action Andretti | Pinfall
+2023-07-12 | Dynamite | Chris Jericho > Komander | Submission
+2023-07-12 | Dynamite | MJF > Brian Cage | Pinfall
+2023-07-12 | Dynamite | Ruby Soho > Skye Blue | Pinfall
+2023-07-12 | Dynamite | Sammy Guevara > Orange Cassidy | Pinfall
+2023-07-12 | Dynamite | Swerve Strickland > Nick Wayne | Pinfall
+2023-07-15 | Collision | Malakai Black > Randy Myers | Pinfall
+2023-07-15 | Collision | Ricky Starks > CM Punk | Pinfall
+2023-07-15 | Collision | Willow Nightingale > Ruby Soho | Pinfall
+2023-07-19 | Dynamite | Dr. Britt Baker D.M.D. > Kayla Sparks | Submission
+2023-07-19 | Dynamite | Jack Perry > HOOK | Pinfall
+2023-07-19 | Dynamite | MJF > Sammy Guevara | Pinfall
+2023-07-22 | Collision | Jay White > Darius Martin | Pinfall
+2023-07-22 | Collision | Malakai Black > Max Caster | Pinfall
+2023-07-22 | Collision | Miro > Nick Comoroto | Submission
+2023-07-22 | Collision | Ricky Starks > CM Punk | Pinfall
+2023-07-22 | Collision | Taya Valkyrie > Skye Blue | Pinfall
+2023-07-26 | Dynamite | Dr. Britt Baker D.M.D. > Taya Valkyrie | Submission
+2023-07-26 | Dynamite | PAC > Gravity | Submission
+2023-07-26 | Dynamite | Penta El Zero Miedo > Jon Moxley | Pinfall
+2023-07-26 | Dynamite | Swerve Strickland > Darby Allin | Pinfall
+2023-07-29 | Collision | Darby Allin > Minoru Suzuki | Pinfall
+2023-07-29 | Collision | Dax Harwood > MJF | Pinfall
+2023-07-29 | Collision | Juice Robinson > El Hijo del Vikingo | Pinfall
+2023-07-29 | Collision | Mercedes Martinez > Kiera Hogan | Submission
+2023-07-29 | Collision | Samoa Joe > Gravity | Pinfall
+2023-08-02 | Dynamite | Chris Jericho > Sammy Guevara | Pinfall
+2023-08-02 | Dynamite | Hikaru Shida > Toni Storm | Pinfall
+2023-08-02 | Dynamite | Kenny Omega > Jay Lethal | Pinfall
+2023-08-02 | Dynamite | Mark Davis > El Hijo del Vikingo | Pinfall
+2023-08-02 | Dynamite | Trent Beretta > Jon Moxley | Pinfall
+2023-08-05 | Collision | CM Punk > Ricky Starks | Pinfall
+2023-08-05 | Collision | Dax Harwood > Brian Cage | Pinfall
+2023-08-05 | Collision | Jay White > Metalik | Pinfall
+2023-08-05 | Collision | Kris Statlander > Mercedes Martinez | Pinfall
+2023-08-05 | Collision | Malakai Black > Darius Martin | Pinfall
+2023-08-05 | Collision | Samoa Joe > Serpentico | Submission
+2023-08-09 | Dynamite | Hikaru Shida > Anna Jay | Pinfall
+2023-08-09 | Dynamite | Jack Perry > Rob Van Dam | Pinfall
+2023-08-12 | Collision | Malakai Black > CM Punk | Pinfall
+2023-08-12 | Collision | Samoa Joe > Andrew Everett | Submission
+2023-08-16 | Dynamite | Darby Allin > Bishop Kaun | Pinfall
+2023-08-16 | Dynamite | Dr. Britt Baker D.M.D. > The Bunny | Pinfall
+2023-08-16 | Dynamite | Jeff Jarrett > Jeff Hardy | Pinfall
+2023-08-16 | Dynamite | Orange Cassidy > Wheeler Yuta | Pinfall
+2023-08-19 | Collision | Big Bill > Derek Neal | Pinfall
+2023-08-19 | Collision | Darby Allin > Christian Cage | Pinfall
+2023-08-19 | Collision | Jay White > Dalton Castle | Pinfall
+2023-08-19 | Collision | Juice Robinson > Bear Bronson | Pinfall
+2023-08-19 | Collision | Powerhouse Hobbs > Kevin Ku | Pinfall
+2023-08-19 | Collision | Willow Nightingale > Diamanté | Pinfall
+2023-08-23 | Dynamite | Darby Allin > Swerve Strickland | Pinfall
+2023-08-23 | Dynamite | Jon Moxley > Rey Fénix | Submission
+2023-08-23 | Dynamite | Ruby Soho > Skye Blue | Pinfall
+2023-08-26 | Collision | Alex Reynolds > Darius Martin | Pinfall
+2023-08-26 | Collision | Big Bill > Vary Morales | Pinfall
+2023-08-26 | Collision | CM Punk > Jay White | Pinfall
+2023-08-26 | Collision | Keith Lee > Zicky Dice | Pinfall
+2023-08-26 | Collision | Orange Cassidy > Kip Sabian | Pinfall
+2023-08-26 | Collision | Willow Nightingale > Robyn Renegade | Pinfall
+2023-08-30 | Dynamite | Eddie Kingston > Wheeler Yuta | Pinfall
+2023-08-30 | Dynamite | Jon Moxley > Komander | Submission
+2023-08-30 | Dynamite | Kris Statlander > Nyla Rose | Pinfall
+2023-08-30 | Dynamite | Orange Cassidy > Penta El Zero Miedo | Pinfall
+2023-09-02 | Collision | Jay White > Dax Harwood | Pinfall
+2023-09-02 | Collision | Mark Davis > Nick Wayne | Pinfall
+2023-09-02 | Collision | Max Caster > Daniel Garcia | Pinfall
+2023-09-02 | Collision | Powerhouse Hobbs > GPA | Pinfall
+2023-09-02 | Collision | Saraya > Dr. Britt Baker D.M.D. | Pinfall
+2023-09-06 | Dynamite | Darby Allin > Nick Wayne | Submission
+2023-09-06 | Dynamite | Jon Moxley > AR Fox | Pinfall
+2023-09-06 | Dynamite | Kris Statlander > Emi Sakura | Pinfall
+2023-09-06 | Dynamite | Roderick Strong > Trent Beretta | Pinfall
+2023-09-09 | Collision | Jon Moxley > Action Andretti | Submission
+2023-09-09 | Collision | Juice Robinson > Aerostar | Pinfall
+2023-09-09 | Collision | Kris Statlander > Robyn Renegade | Pinfall
+2023-09-09 | Collision | Rey Fénix > Angélico | Pinfall
+2023-09-09 | Collision | Roderick Strong > Darby Allin | Pinfall
+2023-09-09 | Collision | Samoa Joe > Penta El Zero Miedo | Submission
+2023-09-13 | Dynamite | Adam Page > Brian Cage | Pinfall
+2023-09-13 | Dynamite | Darby Allin > Matt Menard | Pinfall
+2023-09-13 | Dynamite | Jon Moxley > Big Bill | Submission
+2023-09-13 | Dynamite | Samoa Joe > Roderick Strong | Pinfall
+2023-09-13 | Dynamite | Toni Storm > Dr. Britt Baker D.M.D. | Pinfall
+2023-09-16 | Collision | Andrade El Idolo > Scorpio Sky | Submission
+2023-09-16 | Collision | Cash Wheeler > Bear Bronson | Pinfall
+2023-09-16 | Collision | John Silver > Anthony Bowens | Pinfall
+2023-09-16 | Collision | Kris Statlander > Dr. Britt Baker D.M.D. | Pinfall
+2023-09-16 | Collision | Ricky Starks > Bryan Danielson | Pinfall
+2023-09-16 | Collision | Vincent > Matt Hardy | Pinfall
+2023-09-20 | Dynamite | Chris Jericho > Sammy Guevara | Pinfall
+2023-09-20 | Dynamite | Eddie Kingston > Claudio Castagnoli | Pinfall
+2023-09-20 | Dynamite | Rey Fénix > Jon Moxley | Pinfall
+2023-09-20 | Dynamite | Saraya > Toni Storm | Pinfall
+2023-09-23 | Collision | Cash Wheeler > JD Drake | Pinfall
+2023-09-23 | Collision | Christian Cage > Luchasaurus | Pinfall
+2023-09-23 | Collision | Jay White > Andrade El Idolo | Pinfall
+2023-09-23 | Collision | Julia Hart > Kiera Hogan | Submission
+2023-09-23 | Collision | Rob Van Dam > Matt Menard | Pinfall
+2023-09-27 | Dynamite | Julia Hart > Willow Nightingale | Pinfall
+2023-09-27 | Dynamite | Nick Jackson > Claudio Castagnoli | Pinfall
+2023-09-27 | Dynamite | Orange Cassidy > Matt Jackson | Pinfall
+2023-09-27 | Dynamite | Rey Fénix > Jeff Jarrett | Pinfall
+2023-09-30 | Collision | Andrade El Idolo > Juice Robinson | Pinfall
+2023-09-30 | Collision | Chris Jericho > Bishop Kaun | Pinfall
+2023-09-30 | Collision | Julia Hart > VertVixen | Pinfall
+2023-10-04 | Dynamite | Chris Jericho > Konosuke Takeshita | Pinfall
+2023-10-04 | Dynamite | Max Caster > Kip Sabian | Pinfall
+2023-10-04 | Dynamite | Rey Fénix > Nick Jackson | Pinfall
+2023-10-04 | Dynamite | Toni Storm > Skye Blue | Pinfall
+2023-10-07 | Collision | Bryan Danielson > Kyle Fletcher | Pinfall
+2023-10-07 | Collision | Eddie Kingston > Komander | Pinfall
+2023-10-07 | Collision | Juice Robinson > Metalik | Pinfall
+2023-10-07 | Collision | Toni Storm > Kiera Hogan | Pinfall
+2023-10-10 | Dynamite | Adam Copeland > Luchasaurus | Pinfall
+2023-10-10 | Dynamite | Bryan Danielson > Swerve Strickland | Pinfall
+2023-10-10 | Dynamite | Eddie Kingston > Minoru Suzuki | Pinfall
+2023-10-10 | Dynamite | Hikaru Shida > Saraya | Pinfall
+2023-10-10 | Dynamite | Jay White > Adam Page | Pinfall
+2023-10-10 | Dynamite | Orange Cassidy > Rey Fénix | Pinfall
+2023-10-10 | Dynamite | Powerhouse Hobbs > Chris Jericho | Pinfall
+2023-10-14 | Collision | Juice Robinson > Christopher Daniels | Pinfall
+2023-10-14 | Collision | Keith Lee > Turbo Floyd | Pinfall
+2023-10-14 | Collision | Kyle Fletcher > Bear Boulder | Submission
+2023-10-18 | Dynamite | Hikaru Shida > Emi Sakura | Pinfall
+2023-10-18 | Dynamite | Jay White > Penta El Zero Miedo | Pinfall
+2023-10-18 | Dynamite | Kenny Omega > Kyle Fletcher | Pinfall
+2023-10-18 | Dynamite | Lance Archer > Barrett Brown | Pinfall
+2023-10-21 | Collision | Austin Gunn > Truth Magnum | Pinfall
+2023-10-21 | Collision | Bryan Danielson > Andrade El Idolo | Pinfall
+2023-10-21 | Collision | Jeff Jarrett > Eddie Kingston | Pinfall
+2023-10-21 | Collision | Ricky Starks > Claudio Castagnoli | Pinfall
+2023-10-21 | Collision | Skye Blue > Hollyhood Haley | Pinfall
+2023-10-25 | Dynamite | Adam Page > Matt Hardy | Pinfall
+2023-10-25 | Dynamite | Bryan Danielson > Kazuchika Okada | Pinfall
+2023-10-25 | Dynamite | Hikaru Shida > Ruby Soho | Pinfall
+2023-10-25 | Dynamite | MJF > Juice Robinson | Pinfall
+2023-10-25 | Dynamite | Rob Van Dam > Alex Reynolds | Submission
+2023-10-28 | Collision | Claudio Castagnoli > Tracy Williams | Pinfall
+2023-10-28 | Collision | Hikaru Shida > Abadon | Pinfall
+2023-10-28 | Collision | Jay White > AR Fox | Pinfall
+2023-10-28 | Collision | MJF > Kenny Omega | Pinfall
+2023-10-28 | Collision | Ricky Starks > Dax Harwood | Pinfall
+2023-10-28 | Collision | Samoa Joe > Rhett Titus | Pinfall
+2023-11-01 | Dynamite | Brian Cage > Adam Page | Pinfall
+2023-11-01 | Dynamite | Chris Jericho > Matt Menard | Pinfall
+2023-11-01 | Dynamite | Hikaru Shida > Willow Nightingale | Pinfall
+2023-11-01 | Dynamite | Jay White > MJF | Pinfall
+2023-11-01 | Dynamite | Orange Cassidy > Claudio Castagnoli | Pinfall
+2023-11-04 | Collision | Cash Wheeler > Ricky Starks | Pinfall
+2023-11-04 | Collision | Darby Allin > Lance Archer | Pinfall
+2023-11-04 | Collision | Mark Briscoe > Kip Sabian | Pinfall
+2023-11-04 | Collision | Max Caster > Dalton Castle | Pinfall
+2023-11-04 | Collision | Swerve Strickland > AR Fox | Pinfall
+2023-11-04 | Collision | Willow Nightingale > Emi Sakura | Pinfall
+2023-11-08 | Dynamite | Austin Gunn > Gurv Sihra | Pinfall
+2023-11-08 | Dynamite | Jay White > Mark Briscoe | Pinfall
+2023-11-08 | Dynamite | Julia Hart > Red Velvet | Pinfall
+2023-11-08 | Dynamite | Sting > Truth Magnum | Submission
+2023-11-08 | Dynamite | Swerve Strickland > Penta El Zero Miedo | Pinfall
+2023-11-10 | Rampage | Cash Wheeler > El Hijo del Vikingo | Pinfall
+2023-11-10 | Rampage | Red Velvet > Ruby Soho | Pinfall
+2023-11-10 | Rampage | Ricky Starks > Preston Vance | Pinfall
+2023-11-11 | Collision | Andrade El Idolo > Daniel Garcia | Submission
+2023-11-11 | Collision | Julia Hart > Willow Nightingale | Pinfall
+2023-11-11 | Collision | Nick Wayne > Dalton Castle | Pinfall
+2023-11-11 | Collision | Roderick Strong > Darius Martin | Pinfall
+2023-11-11 | Collision | Rush > JD Drake | Pinfall
+2023-11-11 | Collision | Sting > Lance Archer | Pinfall
+2023-11-15 | Dynamite | Austin Gunn > Peter Avalon | Pinfall
+2023-11-15 | Dynamite | Chris Jericho > Konosuke Takeshita | Pinfall
+2023-11-15 | Dynamite | Jon Moxley > Orange Cassidy | Pinfall
+2023-11-15 | Dynamite | Matt Jackson > Penta El Zero Miedo | Pinfall
+2023-11-15 | Dynamite | Samoa Joe > Jon Cruz | Submission
+2023-11-15 | Dynamite | Skye Blue > Red Velvet | Pinfall
+2023-11-17 | Collision | Buddy Matthews > Wheeler Yuta | Pinfall
+2023-11-17 | Collision | Malakai Black > Brandon | Pinfall
+2023-11-17 | Collision | Trent Beretta > Penta El Zero Miedo | Pinfall
+2023-11-17 | Rampage | Christian Cage > Trent Beretta | Pinfall
+2023-11-17 | Rampage | Roderick Strong > Action Andretti | Pinfall
+2023-11-17 | Rampage | Toni Storm > Emi Sakura | Pinfall
+2023-11-22 | Dynamite | Jay White > Rush | Pinfall
+2023-11-22 | Dynamite | Jon Moxley > Mark Briscoe | Pinfall
+2023-11-22 | Dynamite | Orange Cassidy > Jake Hager | Submission
+2023-11-22 | Dynamite | Skye Blue > Ruby Soho | Pinfall
+2023-11-22 | Dynamite | Swerve Strickland > Jay Lethal | Pinfall
+2023-11-25 | Collision | Brody King > Eddie Kingston | Pinfall
+2023-11-25 | Collision | Claudio Castagnoli > Daniel Garcia | Pinfall
+2023-11-25 | Collision | Julia Hart > Lady Frost | Submission
+2023-11-25 | Collision | Keith Lee > Lee Moriarty | Pinfall
+2023-11-25 | Collision | Killswitch > Brandon | Pinfall
+2023-11-25 | Collision | Malakai Black > Komander | Pinfall
+2023-11-25 | Rampage | Kris Statlander > Diamanté | Pinfall
+2023-11-25 | Rampage | Wheeler Yuta > Katsuyori Shibata | Pinfall
+2023-11-29 | Dynamite | Dante Martin > Matt Hardy | Pinfall
+2023-11-29 | Dynamite | Jon Moxley > Jay Lethal | Submission
+2023-11-29 | Dynamite | Julia Hart > Emi Sakura | Pinfall
+2023-11-29 | Dynamite | Rush > Mark Briscoe | Pinfall
+2023-11-29 | Dynamite | Swerve Strickland > Jay White | Pinfall
+2023-12-02 | Collision | Abadon > Kiera Hogan | Pinfall
+2023-12-02 | Collision | Andrade El Idolo > Daniel Garcia | Pinfall
+2023-12-02 | Collision | Brody King > Claudio Castagnoli | Pinfall
+2023-12-02 | Collision | Bryan Danielson > Eddie Kingston | Pinfall
+2023-12-02 | Collision | El Hijo del Vikingo > Kip Sabian | Pinfall
+2023-12-02 | Collision | Malakai Black > Christopher Daniels | Pinfall
+2023-12-06 | Dynamite | Christian Cage > Adam Copeland | Pinfall
+2023-12-06 | Dynamite | Jay White > Jay Lethal | Pinfall
+2023-12-06 | Dynamite | Swerve Strickland > Mark Briscoe | Pinfall
+2023-12-06 | Dynamite | Toni Storm > Skye Blue | Pinfall
+2023-12-09 | Collision | Andrade El Idolo > Bryan Danielson | Pinfall
+2023-12-09 | Collision | Eddie Kingston > Claudio Castagnoli | Pinfall
+2023-12-09 | Collision | Kenny Omega > Ethan Page | Pinfall
+2023-12-09 | Collision | Penta El Zero Miedo > Matt Menard | Pinfall
+2023-12-09 | Collision | Willow Nightingale > Mercedes Martinez | Pinfall
+2023-12-13 | Dynamite | Adam Page > Roderick Strong | Pinfall
+2023-12-13 | Dynamite | Andrade El Idolo > Brody King | Pinfall
+2023-12-13 | Dynamite | Jay White > Mark Briscoe | Pinfall
+2023-12-13 | Dynamite | Jon Moxley > Swerve Strickland | Pinfall
+2023-12-13 | Dynamite | Riho > Ruby Soho | Pinfall
+2023-12-13 | Dynamite | Rush > Jay Lethal | Submission
+2023-12-16 | Collision | Abadon > Jazmin Allura | Pinfall
+2023-12-16 | Collision | Brian Cage > Kari Wright | Pinfall
+2023-12-16 | Collision | Bryan Danielson > Brody King | Pinfall
+2023-12-16 | Collision | Claudio Castagnoli > Andrade El Idolo | Pinfall
+2023-12-16 | Collision | Eddie Kingston > Daniel Garcia | Pinfall
+2023-12-16 | Collision | Kris Statlander > Mercedes Martinez | Pinfall
+2023-12-16 | Collision | Orange Cassidy > Bryan Keith | Pinfall
+2023-12-20 | Dynamite | Jay White > Jon Moxley | Pinfall
+2023-12-20 | Dynamite | Mark Briscoe > Jay Lethal | Pinfall
+2023-12-20 | Dynamite | Riho > Saraya | Pinfall
+2023-12-20 | Dynamite | Roderick Strong > Komander | Pinfall
+2023-12-20 | Dynamite | Swerve Strickland > Rush | Pinfall
+2023-12-23 | Collision | Daniel Garcia > Brody King | Pinfall
+2023-12-23 | Collision | Eddie Kingston > Andrade El Idolo | Pinfall
+2023-12-23 | Collision | Keith Lee > Brian Cage | Pinfall
+2023-12-23 | Collision | Max Caster > Dante Martin | Pinfall
+2023-12-23 | Collision | Thunder Rosa > Julia Hart | Pinfall
+2023-12-27 | Dynamite | Eddie Kingston > Bryan Danielson | Pinfall
+2023-12-27 | Dynamite | Jon Moxley > Swerve Strickland | Pinfall
+2023-12-27 | Dynamite | Skye Blue > Kris Statlander | Pinfall
+2023-12-27 | Dynamite | The Devil's masked men > MJF | Pinfall
+2023-12-29 | Rampage | Dante Martin > Rocky Romero | Pinfall
+2023-12-29 | Rampage | Ruby Soho > Marina Shafir | Pinfall
+2023-12-29 | Rampage | Wheeler Yuta > Matt Sydal | Pinfall
+2024-01-03 | Dynamite | Konosuke Takeshita > Darby Allin | Pinfall
+2024-01-03 | Dynamite | Mariah May > Queen Aminata | Pinfall
+2024-01-03 | Dynamite | Orange Cassidy > Dante Martin | Pinfall
+2024-01-03 | Dynamite | Swerve Strickland > Daniel Garcia | Pinfall
+2024-01-03 | Dynamite | Trent Beretta > Brian Cage | Pinfall
+2024-01-06 | Collision | Adam Copeland > Griff Garrison | Pinfall
+2024-01-06 | Collision | Cash Wheeler > Malakai Black | Pinfall
+2024-01-06 | Collision | Claudio Castagnoli > Andrew Everett | Pinfall
+2024-01-06 | Collision | Eddie Kingston > Trent Beretta | Pinfall
+2024-01-06 | Collision | Matt Taven > Komander | Pinfall
+2024-01-06 | Collision | Skye Blue > Kiera Hogan | Submission
+2024-01-06 | Collision | Sting > JD Drake | Pinfall
+2024-01-10 | Dynamite | Adam Copeland > Lance Archer | Pinfall
+2024-01-10 | Dynamite | Adam Page > Claudio Castagnoli | Pinfall
+2024-01-10 | Dynamite | Roderick Strong > Bryan Keith | Pinfall
+2024-01-10 | Dynamite | Sammy Guevara > Ricky Starks | Pinfall
+2024-01-10 | Dynamite | Sting > Konosuke Takeshita | Pinfall
+2024-01-13 | Collision | Adam Page > JD Drake | Pinfall
+2024-01-13 | Collision | Brian Cage > Lance Archer | Pinfall
+2024-01-13 | Collision | Dustin Rhodes > Willie Mack | Pinfall
+2024-01-13 | Collision | Malakai Black > Cash Wheeler | Pinfall
+2024-01-17 | Dynamite | Christian Cage > Dustin Rhodes | Pinfall
+2024-01-17 | Dynamite | Deonna Purrazzo > Anna Jay | Submission
+2024-01-17 | Dynamite | Orange Cassidy > Penta El Zero Miedo | Pinfall
+2024-01-20 | Collision | Adam Copeland > Dante Martin | Submission
+2024-01-20 | Collision | Bryan Danielson > Eddie Kingston | Pinfall
+2024-01-20 | Collision | Daniel Garcia > Buddy Matthews | Pinfall
+2024-01-20 | Collision | Roderick Strong > Matt Sydal | Pinfall
+2024-01-20 | Collision | Thunder Rosa > Queen Aminata | Pinfall
+2024-01-24 | Dynamite | Adam Copeland > Minoru Suzuki | Pinfall
+2024-01-24 | Dynamite | Adam Page > Penta El Zero Miedo | Pinfall
+2024-01-24 | Dynamite | Swerve Strickland > Jeff Hardy | Pinfall
+2024-01-24 | Dynamite | Thunder Rosa > Red Velvet | Pinfall
+2024-01-24 | Dynamite | Wardlow > Trent Beretta | Pinfall
+2024-01-27 | Collision | Bryan Danielson > Yuji Nagata | Pinfall
+2024-01-27 | Collision | Eddie Kingston > Willie Mack | Pinfall
+2024-01-27 | Collision | Mariah May > Lady Frost | Pinfall
+2024-01-27 | Collision | Orange Cassidy > Komander | Pinfall
+2024-01-31 | Dynamite | Adam Page > Toa Liona | Pinfall
+2024-01-31 | Dynamite | Chris Jericho > Kyle Fletcher | Pinfall
+2024-01-31 | Dynamite | Deonna Purrazzo > Taya Valkyrie | Submission
+2024-01-31 | Dynamite | Swerve Strickland > Rob Van Dam | Pinfall
+2024-01-31 | Dynamite | Wardlow > Komander | Pinfall
+2024-02-03 | Collision | Bryan Danielson > Hechicero | Pinfall
+2024-02-03 | Collision | Cash Wheeler > Christian Cage | Pinfall
+2024-02-03 | Collision | Eddie Kingston > Bryan Keith | Pinfall
+2024-02-03 | Collision | HOOK > Truth Magnum | Submission
+2024-02-03 | Collision | Red Velvet > VertVixen | Pinfall
+2024-02-03 | Collision | Serena Deeb > Queen Aminata | Submission
+2024-02-07 | Dynamite | Bryan Danielson > Máscara Dorada | Pinfall
+2024-02-07 | Dynamite | Konosuke Takeshita > Chris Jericho | Submission
+2024-02-07 | Dynamite | Sting > Ricky Starks | Pinfall
+2024-02-07 | Dynamite | Toni Storm > Red Velvet | Submission
+2024-02-10 | Collision | Brody King > Mark Briscoe | Pinfall
+2024-02-10 | Collision | Deonna Purrazzo > Kiera Hogan | Submission
+2024-02-10 | Collision | Orange Cassidy > Tomohiro Ishii | Pinfall
+2024-02-10 | Collision | Toni Storm > Queen Aminata | Pinfall
+2024-02-14 | Dynamite | Jon Moxley > Dax Harwood | Submission
+2024-02-14 | Dynamite | Wardlow > Barrett Brown | Pinfall
+2024-02-14 | Dynamite | Willow Nightingale > Skye Blue | Pinfall
+2024-02-16 | Rampage | Dustin Rhodes > Hitt | Pinfall
+2024-02-16 | Rampage | Queen Aminata > Anna Jay | Pinfall
+2024-02-16 | Rampage | Sammy Guevara > Jeff Hardy | Pinfall
+2024-02-21 | Dynamite | Deonna Purrazzo > Madison Rayne | Submission
+2024-02-21 | Dynamite | Orange Cassidy > Mike Bennett | Pinfall
+2024-02-21 | Dynamite | Samoa Joe > Adam Page | Submission
+2024-02-21 | Dynamite | Toni Storm > Sydni Winnell | Submission
+2024-02-24 | Collision | Bryan Danielson > Jun Akiyama | Pinfall
+2024-02-24 | Collision | Cash Wheeler > Shane Taylor | Pinfall
+2024-02-24 | Collision | Jay White > Bear Bronson | Pinfall
+2024-02-24 | Collision | Malakai Black > Bryan Keith | Pinfall
+2024-02-24 | Collision | Powerhouse Hobbs > Sammy Guevara | Pinfall
+2024-02-24 | Collision | Serena Deeb > Lady Frost | Submission
+2024-02-24 | Collision | Thunder Rosa > Lady Bird Monroe | Pinfall
+2024-02-28 | Dynamite | Orange Cassidy > Nick Wayne | Pinfall
+2024-02-28 | Dynamite | Skye Blue > Kris Statlander | Pinfall
+2024-03-02 | Collision | Christian Cage > Orange Cassidy | Pinfall
+2024-03-02 | Collision | Dante Martin > Penta El Zero Miedo | Pinfall
+2024-03-02 | Collision | Isiah Kassidy > Christopher Daniels | Pinfall
+2024-03-02 | Collision | Mariah May > Angelica Risk | Pinfall
+2024-03-02 | Collision | Max Caster > Evil Uno | Pinfall
+2024-03-02 | Collision | Thunder Rosa > Cassandra Golden | Submission
+2024-03-06 | Dynamite | Killswitch > Matt Menard | Pinfall
+2024-03-06 | Dynamite | Riho > Kris Statlander | Pinfall
+2024-03-06 | Dynamite | Samoa Joe > Matt Taven | Pinfall
+2024-03-06 | Dynamite | Will Ospreay > Kyle Fletcher | Pinfall
+2024-03-08 | Rampage | Dante Martin > Isiah Kassidy | Pinfall
+2024-03-08 | Rampage | Julia Hart > Robyn Renegade | Submission
+2024-03-08 | Rampage | Orange Cassidy > Kip Sabian | Pinfall
+2024-03-09 | Collision | Bryan Danielson > Shane Taylor | Pinfall
+2024-03-09 | Collision | Kazuchika Okada > Jon Cruz | Pinfall
+2024-03-09 | Collision | Malakai Black > Mark Briscoe | Pinfall
+2024-03-09 | Collision | Mariah May > Trish Adora | Pinfall
+2024-03-09 | Collision | Nick Wayne > Adam Priest | Pinfall
+2024-03-13 | Dynamite | Chris Jericho > Bishop Kaun | Submission
+2024-03-13 | Dynamite | Jay White > Darby Allin | Pinfall
+2024-03-13 | Dynamite | Kazuchika Okada > Eddie Kingston | Pinfall
+2024-03-13 | Dynamite | Samoa Joe > Wardlow | Submission
+2024-03-13 | Dynamite | Willow Nightingale > Riho | Pinfall
+2024-03-15 | Rampage | Konosuke Takeshita > Komander | Pinfall
+2024-03-15 | Rampage | Orange Cassidy > Evil Uno | Pinfall
+2024-03-15 | Rampage | Roderick Strong > Dante Martin | Pinfall
+2024-03-15 | Rampage | Toni Storm > Kayla Sparks | Pinfall
+2024-03-16 | Collision | Bryan Danielson > Katsuyori Shibata | Pinfall
+2024-03-16 | Collision | Daniel Garcia > Lee Moriarty | Submission
+2024-03-16 | Collision | Julia Hart > Trish Adora | Pinfall
+2024-03-16 | Collision | Kyle O'Reilly > Bryan Keith | Submission
+2024-03-16 | Collision | Shawn Dean > Brody King | Pinfall
+2024-03-20 | Dynamite | Deonna Purrazzo > Toni Storm | Pinfall
+2024-03-20 | Dynamite | HOOK > Chris Jericho | Pinfall
+2024-03-20 | Dynamite | Kazuchika Okada > Eddie Kingston | Pinfall
+2024-03-20 | Dynamite | Swerve Strickland > The Butcher | Submission
+2024-03-20 | Rampage | Julia Hart > Kris Statlander | Submission
+2024-03-20 | Rampage | Konosuke Takeshita > Rocky Romero | Pinfall
+2024-03-20 | Rampage | Orange Cassidy > Powerhouse Hobbs | Pinfall
+2024-03-27 | Dynamite | Orange Cassidy > Matt Taven | Pinfall
+2024-03-27 | Dynamite | Swerve Strickland > Konosuke Takeshita | Pinfall
+2024-03-27 | Dynamite | Will Ospreay > Katsuyori Shibata | Pinfall
+2024-03-27 | Dynamite | Willow Nightingale > Kris Statlander | Pinfall
+2024-03-30 | Collision | Adam Copeland > Matt Cardona | Pinfall
+2024-03-30 | Collision | Dante Martin > Ricky Starks | Pinfall
+2024-03-30 | Collision | Kyle O'Reilly > JD Drake | Submission
+2024-03-30 | Collision | Thunder Rosa > Lady Frost | Pinfall
+2024-04-03 | Dynamite | Bryan Danielson > Lance Archer | Pinfall
+2024-04-03 | Dynamite | Matt Jackson > Orange Cassidy | Pinfall
+2024-04-03 | Dynamite | Thunder Rosa > Mariah May | Pinfall
+2024-04-03 | Dynamite | Will Ospreay > Powerhouse Hobbs | Pinfall
+2024-04-06 | Collision | Chris Jericho > Shane Taylor | Submission
+2024-04-06 | Collision | Claudio Castagnoli > The Butcher | Pinfall
+2024-04-06 | Collision | Malakai Black > Christopher Daniels | Pinfall
+2024-04-06 | Collision | PAC > Encore Moore | Submission
+2024-04-06 | Collision | Penta El Zero Miedo > Komander | Pinfall
+2024-04-06 | Collision | Yuka Sakazaki > Trish Adora | Pinfall
+2024-04-10 | Dynamite | Adam Copeland > Penta El Zero Miedo | Pinfall
+2024-04-10 | Dynamite | Kazuchika Okada > Cristiano Argento | Pinfall
+2024-04-10 | Dynamite | Mariah May > Anna Jay | Pinfall
+2024-04-10 | Dynamite | Samoa Joe > Dustin Rhodes | Pinfall
+2024-04-10 | Dynamite | Shane Taylor > Chris Jericho | Pinfall
+2024-04-12 | Rampage | Jay White > Matt Sydal | Pinfall
+2024-04-12 | Rampage | Julia Hart > Leyla Hirsch | Pinfall
+2024-04-12 | Rampage | Orange Cassidy > Alex Reynolds | Pinfall
+2024-04-12 | Rampage | Zak Knight > Angelo Parker | Pinfall
+2024-04-13 | Collision | Bryan Danielson > Powerhouse Hobbs | Pinfall
+2024-04-13 | Collision | Daniel Garcia > Angélico | Submission
+2024-04-13 | Collision | Katsuyori Shibata > Lee Moriarty | Pinfall
+2024-04-13 | Collision | Malakai Black > Matt Sydal | Pinfall
+2024-04-13 | Collision | Toni Storm > AZM | Pinfall
+2024-04-17 | Dynamite | Deonna Purrazzo > Mariah May | Pinfall
+2024-04-17 | Dynamite | Kazuchika Okada > PAC | Pinfall
+2024-04-17 | Dynamite | Orange Cassidy > Shane Taylor | Pinfall
+2024-04-17 | Dynamite | Will Ospreay > Claudio Castagnoli | Pinfall
+2024-04-20 | Collision | Adam Copeland > Dante Martin | Pinfall
+2024-04-20 | Collision | PAC > Kazuchika Okada | Pinfall
+2024-04-20 | Collision | Skye Blue > Leyla Hirsch | Submission
+2024-04-20 | Rampage | Kyle O'Reilly > Roderick Strong | Submission
+2024-04-20 | Rampage | Rob Van Dam > Isiah Kassidy | Pinfall
+2024-04-20 | Rampage | Yuka Sakazaki > Emi Sakura | Pinfall
+2024-04-24 | Dynamite | Mina Shirakawa > Anna Jay | Pinfall
+2024-04-24 | Dynamite | Swerve Strickland > Kyle Fletcher | Pinfall
+2024-04-27 | Collision | Jay White > Dante Martin | Pinfall
+2024-04-27 | Collision | Rey Fénix > The Beast Mortos | Pinfall
+2024-04-27 | Collision | Rush > Martin Stone | Pinfall
+2024-04-27 | Collision | Swerve Strickland > Claudio Castagnoli | Pinfall
+2024-04-27 | Collision | Toni Storm > Anna Jay | Pinfall
+2024-04-27 | Rampage | Big Bill > Trevor Blackwell | Pinfall
+2024-04-27 | Rampage | Katsuyori Shibata > Shane Taylor | Pinfall
+2024-04-27 | Rampage | Thunder Rosa > Deonna Purrazzo | Pinfall
+2024-05-01 | Dynamite | Adam Copeland > Buddy Matthews | Pinfall
+2024-05-01 | Dynamite | Chris Jericho > Katsuyori Shibata | Pinfall
+2024-05-01 | Dynamite | Claudio Castagnoli > Brian Cage | Submission
+2024-05-01 | Dynamite | Samoa Joe > Isiah Kassidy | Pinfall
+2024-05-08 | Dynamite | Adam Copeland > Brody King | Pinfall
+2024-05-08 | Dynamite | Chris Jericho > Mo Jabari | Pinfall
+2024-05-08 | Dynamite | Jay White > Rocky Romero | Pinfall
+2024-05-08 | Dynamite | Mariah May > Harley Cameron | Pinfall
+2024-05-08 | Dynamite | Orange Cassidy > Trent Beretta | Pinfall
+2024-05-11 | Collision | Adam Copeland > Kyle O'Reilly | Pinfall
+2024-05-11 | Collision | Brian Cage > Evan Rivers | Pinfall
+2024-05-11 | Collision | Bryan Danielson > Dante Martin | Pinfall
+2024-05-11 | Collision | Daniel Garcia > KM | Submission
+2024-05-11 | Collision | Dax Harwood > Tommy Billington | Pinfall
+2024-05-11 | Collision | Thunder Rosa > Robyn Renegade | Submission
+2024-05-11 | Collision | Will Ospreay > Lee Moriarty | Pinfall
+2024-05-11 | Rampage | Bryan Keith > JD Drake | Pinfall
+2024-05-11 | Rampage | Deonna Purrazzo > Lady Frost | Pinfall
+2024-05-11 | Rampage | PAC > Johnny TV | Submission
+2024-05-11 | Rampage | Trent Beretta > Dalton Castle | Referee's stoppage
+2024-05-15 | Dynamite | Bryan Danielson > Kyle Fletcher | Pinfall
+2024-05-15 | Dynamite | HOOK > Sebastian Wolfe | Submission
+2024-05-15 | Dynamite | Kazuchika Okada > Dax Harwood | Pinfall
+2024-05-15 | Dynamite | Matt Jackson > Christopher Daniels | Pinfall
+2024-05-15 | Dynamite | Swerve Strickland > Brian Cage | Pinfall
+2024-05-15 | Dynamite | Toni Storm > Harley Cameron | Pinfall
+2024-05-18 | Collision | Bryan Danielson > Lance Archer | Pinfall
+2024-05-18 | Collision | Bryan Keith > Bear Boulder | Pinfall
+2024-05-18 | Collision | HOOK > Johnny TV | Submission
+2024-05-18 | Collision | Katsuyori Shibata > Rocky Romero | Submission
+2024-05-18 | Collision | Nick Wayne > Jack Cartwheel | Pinfall
+2024-05-18 | Collision | Orange Cassidy > Isiah Kassidy | Pinfall
+2024-05-18 | Collision | Serena Deeb > Anna Jay | Submission
+2024-05-18 | Collision | Will Ospreay > Shane Taylor | Pinfall
+2024-05-18 | Rampage | Brian Cage > Anthony Bowens | Pinfall
+2024-05-18 | Rampage | Kyle O'Reilly > Lee Moriarty | Submission
+2024-05-18 | Rampage | Rush > Cody Chhun | Pinfall
+2024-05-22 | Dynamite | HOOK > Bryan Keith | Submission
+2024-05-22 | Dynamite | Konosuke Takeshita > Matt Sydal | Pinfall
+2024-05-22 | Dynamite | Malakai Black > Kyle O'Reilly | Pinfall
+2024-05-22 | Dynamite | Roderick Strong > Will Ospreay | Pinfall
+2024-05-22 | Dynamite | Swerve Strickland > Nick Wayne | Pinfall
+2024-05-22 | Dynamite | Toni Storm > Saraya | Pinfall
+2024-05-25 | Collision | Brody King > Max Caster | Pinfall
+2024-05-25 | Collision | Bryan Danielson > Jay Lethal | Pinfall
+2024-05-25 | Collision | Hiroshi Tanahashi > Lance Archer | Pinfall
+2024-05-25 | Collision | Kyle O'Reilly > KM | Submission
+2024-05-25 | Collision | Mariah May > Leyla Hirsch | Pinfall
+2024-05-29 | Dynamite | Jon Moxley > Rocky Romero | Pinfall
+2024-05-29 | Dynamite | Mercedes Moné > Skye Blue | Pinfall
+2024-05-29 | Dynamite | Swerve Strickland > Killswitch | Pinfall
+2024-05-29 | Dynamite | Will Ospreay > Jay White | Escaped the cage
+2024-06-01 | Collision | Brian Cage > KM | Pinfall
+2024-06-01 | Collision | Claudio Castagnoli > Johnny TV | Pinfall
+2024-06-01 | Collision | Katsuyori Shibata > Anthony Henry | Pinfall
+2024-06-01 | Collision | Roderick Strong > Lio Rush | Pinfall
+2024-06-01 | Collision | Shane Taylor > Jorel Nelson | Pinfall
+2024-06-01 | Collision | Thunder Rosa > Reina Dorada | Submission
+2024-06-01 | Collision | Will Ospreay > Kyle O'Reilly | Pinfall
+2024-06-05 | Dynamite | Rey Fénix > Orange Cassidy | Pinfall
+2024-06-05 | Dynamite | Saraya > Mariah May | Submission
+2024-06-05 | Dynamite | Swerve Strickland > Roderick Strong | Pinfall
+2024-06-08 | Collision | Daniel Garcia > Tate Mayfairs | Pinfall
+2024-06-08 | Collision | Dustin Rhodes > Johnny TV | Pinfall
+2024-06-08 | Collision | Kris Statlander > Robyn Renegade | Pinfall
+2024-06-08 | Collision | Orange Cassidy > Kyle O'Reilly | Pinfall
+2024-06-08 | Collision | Toni Storm > Lady Frost | Pinfall
+2024-06-08 | Collision | Tony Nese > Dante Leon | Pinfall
+2024-06-12 | Dynamite | Jack Perry > Dustin Rhodes | Pinfall
+2024-06-12 | Dynamite | Mercedes Moné > Zeuxis | Pinfall
+2024-06-12 | Dynamite | Roderick Strong > Orange Cassidy | Pinfall
+2024-06-12 | Dynamite | Rush > Deonn Rusman | Pinfall
+2024-06-12 | Dynamite | Will Ospreay > Rey Fénix | Pinfall
+2024-06-15 | Collision | Bryan Danielson > Rocky Romero | Pinfall
+2024-06-15 | Collision | Dante Martin > Lee Moriarty | Pinfall
+2024-06-15 | Collision | Hechicero > Dalton Castle | Pinfall
+2024-06-15 | Collision | Malakai Black > Juice Robinson | Pinfall
+2024-06-19 | Dynamite | Daniel Garcia > Rhett Titus | Pinfall
+2024-06-19 | Dynamite | Kris Statlander > Nyla Rose | Pinfall
+2024-06-19 | Dynamite | MJF > Rush | Pinfall
+2024-06-19 | Dynamite | Orange Cassidy > Zack Sabre Jr. | Pinfall
+2024-06-19 | Dynamite | PAC > Claudio Castagnoli | Pinfall
+2024-06-22 | Collision | Chris Jericho > Isiah Kassidy | Pinfall
+2024-06-22 | Collision | Christian Cage > Bulk Bronson | Pinfall
+2024-06-22 | Collision | Hechicero > Matt Menard | Submission
+2024-06-22 | Collision | Kazuchika Okada > Último Guerrero | Pinfall
+2024-06-22 | Collision | Malakai Black > LSG | Pinfall
+2024-06-22 | Collision | Samoa Joe > Tony Nese | Submission
+2024-06-22 | Collision | Toni Storm > Leyla Hirsch | Pinfall
+2024-06-22 | Collision | Will Ospreay > Brian Cage | Pinfall
+2024-06-26 | Dynamite | Jay White > Rey Fénix | Pinfall
+2024-06-26 | Dynamite | Swerve Strickland > Bishop Kaun | Pinfall
+2024-06-26 | Dynamite | Toni Storm > Saraya | Pinfall
+2024-06-26 | Dynamite | Zack Sabre Jr. > Kyle O'Reilly | Submission
+2024-06-28 | Rampage | El Phantasmo > AR Fox | Pinfall
+2024-06-28 | Rampage | Orange Cassidy > Truth Magnum | Pinfall
+2024-06-28 | Rampage | Queen Aminata > Skye Blue | Pinfall
+2024-06-28 | Rampage | Roderick Strong > Shawn Dean | Pinfall
+2024-06-28 | Rampage | Shingo Takagi > Dalton Castle | Pinfall
+2024-06-29 | Collision | Daniel Garcia > The Butcher | Pinfall
+2024-06-29 | Collision | Hikaru Shida > Deonna Purrazzo | Pinfall
+2024-06-29 | Collision | Jack Perry > Mark Briscoe | Pinfall
+2024-06-29 | Collision | Orange Cassidy > Shane Haste | Pinfall
+2024-06-29 | Collision | Serena Deeb > Kelly Madan | Pinfall
+2024-06-29 | Collision | Stephanie Vaquer > Lady Frost | Pinfall
+2024-07-03 | Dynamite | Adam Page > Jeff Jarrett | Pinfall
+2024-07-03 | Dynamite | Bryan Danielson > PAC | Pinfall
+2024-07-03 | Dynamite | Samoa Joe > Brian Cage | Submission
+2024-07-03 | Dynamite | Will Ospreay > Daniel Garcia | Pinfall
+2024-07-03 | Dynamite | Willow Nightingale > Kris Statlander | Pinfall
+2024-07-06 | Collision | Adam Page > Jay White | Pinfall
+2024-07-06 | Collision | Claudio Castagnoli > The Beast Mortos | Pinfall
+2024-07-06 | Collision | Jack Perry > Marko Stunt | Pinfall
+2024-07-06 | Collision | Orange Cassidy > Bulk Bronson | Pinfall
+2024-07-06 | Collision | Riho > Lady Frost | Pinfall
+2024-07-06 | Collision | Toni Storm > Trish Adora | Pinfall
+2024-07-10 | Dynamite | Bryan Danielson > Adam Page | Pinfall
+2024-07-10 | Dynamite | Mariah May > Willow Nightingale | Pinfall
+2024-07-13 | Collision | Dante Martin > Lee Moriarty | Pinfall
+2024-07-13 | Collision | Juice Robinson > London Lightning | Pinfall
+2024-07-13 | Collision | Konosuke Takeshita > Tommy Billington | Pinfall
+2024-07-13 | Collision | Matt Taven > Orange Cassidy | Pinfall
+2024-07-13 | Collision | Nyla Rose > Ava Lawless | Pinfall
+2024-07-13 | Collision | Roderick Strong > Dalton Castle | Pinfall
+2024-07-13 | Collision | Skye Blue > Harley Cameron | Submission
+2024-07-17 | Dynamite | MJF > Will Ospreay | Pinfall
+2024-07-17 | Dynamite | Mercedes Moné > Nyla Rose | Submission
+2024-07-20 | Collision | Darby Allin > The Beast Mortos | Pinfall
+2024-07-20 | Collision | Deonna Purrazzo > Thunder Rosa | Pinfall
+2024-07-20 | Collision | Hologram > Gringo Loco | Pinfall
+2024-07-20 | Collision | Rey Fénix > Tony Nese | Pinfall
+2024-07-20 | Collision | Roderick Strong > Tomohiro Ishii | Pinfall
+2024-07-24 | Dynamite | Chris Jericho > Minoru Suzuki | Pinfall
+2024-07-24 | Dynamite | Dr. Britt Baker D.M.D. > Hikaru Shida | Submission
+2024-07-24 | Dynamite | Mariah May > Kaitland Alexis | Pinfall
+2024-07-24 | Dynamite | PAC > Bear Boulder | Pinfall
+2024-07-27 | Collision | Claudio Castagnoli > Dante Martin | Pinfall
+2024-07-27 | Collision | Hologram > The Beast Mortos | Pinfall
+2024-07-27 | Collision | Kyle O'Reilly > Tony Nese | Submission
+2024-07-27 | Collision | Lance Archer > GKM | Pinfall
+2024-07-27 | Collision | Orange Cassidy > Johnny TV | Pinfall
+2024-07-27 | Collision | PAC > Lio Rush | Submission
+2024-07-27 | Collision | Thunder Rosa > Maya World | Submission
+2024-07-31 | Dynamite | Darby Allin > Adam Page | Pinfall
+2024-07-31 | Dynamite | Kamille > Brittany Jade | Pinfall
+2024-07-31 | Dynamite | Kris Statlander > Willow Nightingale | Pinfall
+2024-07-31 | Dynamite | Roderick Strong > Mark Briscoe | Pinfall
+2024-07-31 | Dynamite | Will Ospreay > Lance Archer | Pinfall
+2024-08-03 | Collision | Claudio Castagnoli > Tomohiro Ishii | Pinfall
+2024-08-03 | Collision | Dax Harwood > Roderick Strong | Pinfall
+2024-08-03 | Collision | Kyle Fletcher > Brian Cage | Pinfall
+2024-08-03 | Collision | Místico > Tony Nese | Pinfall
+2024-08-03 | Collision | Thunder Rosa > Taya Valkyrie | Submission
+2024-08-07 | Dynamite | Bryan Danielson > Jeff Jarrett | Pinfall
+2024-08-07 | Dynamite | Kamille > Jazmyne Hao | Pinfall
+2024-08-07 | Dynamite | Katsuyori Shibata > Bryan Keith | Submission
+2024-08-07 | Dynamite | MJF > Kyle Fletcher | Pinfall
+2024-08-07 | Dynamite | Mariah May > Viva Van | Pinfall
+2024-08-07 | Dynamite | Orange Cassidy > Roderick Strong | Pinfall
+2024-08-10 | Collision | Darby Allin > Tony Nese | Pinfall
+2024-08-10 | Collision | Hikaru Shida > Aleah James | Pinfall
+2024-08-10 | Collision | Rush > Preston Vance | Pinfall
+2024-08-10 | Collision | Swerve Strickland > Tomohiro Ishii | Pinfall
+2024-08-10 | Collision | Thunder Rosa > Deonna Purrazzo | Pinfall
+2024-08-14 | Dynamite | Adam Page > Jay Lethal | Pinfall
+2024-08-14 | Dynamite | Mercedes Moné > Hikaru Shida | Pinfall
+2024-08-14 | Dynamite | Orange Cassidy > Kyle O'Reilly | Pinfall
+2024-08-17 | Collision | Claudio Castagnoli > Lio Rush | Pinfall
+2024-08-17 | Collision | Dr. Britt Baker D.M.D. > Harley Cameron | Pinfall
+2024-08-17 | Collision | Dustin Rhodes > Matt Taven | Pinfall
+2024-08-17 | Collision | Hologram > Angélico | Pinfall
+2024-08-17 | Collision | Jack Perry > Danny Orion | Pinfall
+2024-08-21 | Dynamite | Chris Jericho > Tommy Billington | Pinfall
+2024-08-21 | Dynamite | Dax Harwood > Matt Jackson | Pinfall
+2024-08-21 | Dynamite | Toni Storm > Saraya | Pinfall
+2024-08-24 | Collision | Katsuyori Shibata > Jay Lethal | Submission
+2024-08-24 | Collision | Kris Statlander > Kid Lykos 2 | Pinfall
+2024-08-24 | Collision | Orange Cassidy > Roderick Strong | Submission
+2024-08-24 | Collision | PAC > Lio Rush | Pinfall
+2024-08-24 | Collision | Willow Nightingale > Harley Cameron | Pinfall
+2024-08-28 | Dynamite | Adam Page > Tomohiro Ishii | Pinfall
+2024-08-28 | Dynamite | HOOK > Roderick Strong | Submission
+2024-08-28 | Dynamite | Jamie Hayter > Harley Cameron | Pinfall
+2024-08-28 | Dynamite | Ricochet > Kyle Fletcher | Pinfall
+2024-08-31 | Collision | Buddy Matthews > Komander | Pinfall
+2024-08-31 | Collision | Cash Wheeler > Matt Taven | Pinfall
+2024-08-31 | Collision | Dante Martin > Bear Bronson | Pinfall
+2024-08-31 | Collision | Hikaru Shida > Serena Deeb | Pinfall
+2024-08-31 | Collision | Juice Robinson > Tony Nese | Pinfall
+2024-08-31 | Collision | Kyle Fletcher > Tomohiro Ishii | Pinfall
+2024-08-31 | Collision | Orange Cassidy > Johnny TV | Pinfall
+2024-09-04 | Dynamite | Jamie Hayter > Robyn Renegade | Pinfall
+2024-09-04 | Dynamite | Kazuchika Okada > Kyle Fletcher | Pinfall
+2024-09-04 | Dynamite | Mariah May > Nyla Rose | Pinfall
+2024-09-04 | Dynamite | PAC > Will Ospreay | Pinfall
+2024-09-06 | Collision | Bryan Danielson > Matt Jackson | Pinfall
+2024-09-06 | Collision | Hikaru Shida > Deonna Purrazzo | Pinfall
+2024-09-06 | Collision | Konosuke Takeshita > The Beast Mortos | Pinfall
+2024-09-06 | Collision | Mark Briscoe > Lance Archer | Pinfall
+2024-09-06 | Collision | Orange Cassidy > Bryan Keith | Pinfall
+2024-09-06 | Rampage | Brody King > Mason Madden | Pinfall
+2024-09-06 | Rampage | Dustin Rhodes > Evil Uno | Pinfall
+2024-09-06 | Rampage | Queen Aminata > Missa Kate | Pinfall
+2024-09-11 | Dynamite | Jack Perry > Lio Rush | Pinfall
+2024-09-11 | Dynamite | Mariah May > Queen Aminata | Pinfall
+2024-09-11 | Dynamite | Ricochet > Sammy Guevara | Pinfall
+2024-09-11 | Dynamite | Will Ospreay > Cash Wheeler | Pinfall
+2024-09-14 | Collision | Isiah Kassidy > Jon Cruz | Pinfall
+2024-09-14 | Collision | Jack Perry > Christopher Daniels | Pinfall
+2024-09-14 | Collision | Mark Briscoe > Tony Nese | Pinfall
+2024-09-14 | Collision | Queen Aminata > Robyn Renegade | Pinfall
+2024-09-14 | Collision | Wheeler Yuta > Anthony Henry | Pinfall
+2024-09-14 | Collision | Yuka Sakazaki > Serena Deeb | Pinfall
+2024-09-18 | Dynamite | HOOK > JD Ink | Submission
+2024-09-18 | Dynamite | Orange Cassidy > Chris Jericho | Pinfall
+2024-09-18 | Dynamite | Ricochet > The Beast Mortos | Pinfall
+2024-09-18 | Dynamite | Will Ospreay > Matt Jackson | Pinfall
+2024-09-20 | Rampage | Hikaru Shida > Harley Cameron | Pinfall
+2024-09-20 | Rampage | Mark Briscoe > Bryan Keith | Pinfall
+2024-09-20 | Rampage | Roderick Strong > Joe Keys | Pinfall
+2024-09-20 | Rampage | Wheeler Yuta > The Butcher | Submission
+2024-09-21 | Collision | Darby Allin > Evil Uno | Pinfall
+2024-09-21 | Collision | Dustin Rhodes > Matt Taven | Pinfall
+2024-09-21 | Collision | Mariah May > Lady Frost | Pinfall
+2024-09-21 | Collision | Mark Briscoe > Tony Nese | Pinfall
+2024-09-21 | Collision | Yuka Sakazaki > Serena Deeb | Pinfall
+2024-09-21 | Collision | Zack Gibson > Dax Harwood | Pinfall
+2024-09-25 | Dynamite | Bryan Danielson > Nigel McGuinness | Submission
+2024-09-25 | Dynamite | HOOK > Roderick Strong | Submission
+2024-09-25 | Dynamite | Jon Moxley > Darby Allin | Pinfall
+2024-09-25 | Dynamite | Mariah May > Yuka Sakazaki | Pinfall
+2024-09-25 | Dynamite | Matt Jackson > Will Ospreay | Pinfall
+2024-09-28 | Collision | Brody King > Action Andretti | Pinfall
+2024-09-28 | Collision | Chris Jericho > Orange Cassidy | Pinfall
+2024-09-28 | Collision | Hologram > The Beast Mortos | Pinfall
+2024-09-28 | Collision | Jamie Hayter > Saraya | Pinfall
+2024-09-28 | Collision | Kazuchika Okada > Sammy Guevara | Pinfall
+2024-10-02 | Dynamite | Adam Page > Juice Robinson | Pinfall
+2024-10-02 | Dynamite | Bryan Danielson > Kazuchika Okada | Pinfall
+2024-10-02 | Dynamite | Dr. Britt Baker D.M.D. > Serena Deeb | Submission
+2024-10-05 | Collision | Darby Allin > Johnny TV | Pinfall
+2024-10-05 | Collision | Hologram > Komander | Pinfall
+2024-10-05 | Collision | Isiah Kassidy > Malakai Black | Pinfall
+2024-10-05 | Collision | Kris Statlander > Zoey Lynn | Pinfall
+2024-10-05 | Collision | Orange Cassidy > Tony Nese | Pinfall
+2024-10-05 | Collision | Willow Nightingale > Trish Adora | Pinfall
+2024-10-08 | Dynamite | Bryan Danielson > PAC | Submission
+2024-10-08 | Dynamite | Hologram > Komander | Pinfall
+2024-10-08 | Dynamite | Jay White > Cody Chhun | Pinfall
+2024-10-08 | Dynamite | Mercedes Moné > Emi Sakura | Submission
+2024-10-08 | Dynamite | Willow Nightingale > Saraya | Pinfall
+2024-10-16 | Dynamite | Christian Cage > Jay White | Pinfall
+2024-10-16 | Dynamite | Mercedes Moné > Queen Aminata | Submission
+2024-10-16 | Dynamite | Shelton Benjamin > Lio Rush | Pinfall
+2024-10-19 | Collision | Daniel Garcia > Tony Nese | Pinfall
+2024-10-19 | Collision | Jamie Hayter > Brooke Havok | Pinfall
+2024-10-19 | Collision | Kris Statlander > Harley Cameron | Pinfall
+2024-10-19 | Collision | Kyle Fletcher > Atlantis Jr. | Pinfall
+2024-10-19 | Collision | Malakai Black > Alpha Zo | Pinfall
+2024-10-19 | Collision | Orange Cassidy > Bulk Bronson | Pinfall
+2024-10-19 | Collision | PAC > Dante Martin | Pinfall
+2024-10-19 | Collision | Ricochet > AR Fox | Pinfall
+2024-10-19 | Collision | Rush > Truth Magnum | Pinfall
+2024-10-23 | Dynamite | Daniel Garcia > Matt Jackson | Pinfall
+2024-10-23 | Dynamite | Kamille > Queen Aminata | Pinfall
+2024-10-23 | Dynamite | Lance Archer > Hunter Grey | Pinfall
+2024-10-23 | Dynamite | Malakai Black > Jaden Monroe | Pinfall
+2024-10-23 | Dynamite | Shelton Benjamin > Sammy Guevara | Pinfall
+2024-10-26 | Collision | Anna Jay > Viva Van | Pinfall
+2024-10-26 | Collision | Jay White > Shane Taylor | Pinfall
+2024-10-26 | Collision | Penelope Ford > Robyn Renegade | Submission
+2024-10-26 | Collision | Ricochet > Lio Rush | Pinfall
+2024-10-30 | Dynamite | Adam Cole > Buddy Matthews | Pinfall
+2024-10-30 | Dynamite | Kris Statlander > Kamille | Pinfall
+2024-10-30 | Dynamite | Swerve Strickland > Shelton Benjamin | Pinfall
+2024-11-02 | Collision | Kyle Fletcher > Komander | Pinfall
+2024-11-02 | Collision | Lance Archer > Shaun Smith | Pinfall
+2024-11-02 | Collision | Lio Rush > Ariya Daivari | Pinfall
+2024-11-02 | Collision | Mariah May > Anna Jay | Pinfall
+2024-11-02 | Collision | PAC > Action Andretti | Submission
+2024-11-02 | Collision | Roderick Strong > Shane Taylor | Pinfall
+2024-11-02 | Collision | Thunder Rosa > Harley Cameron | Pinfall
+2024-11-06 | Dynamite | Adam Cole > Malakai Black | Pinfall
+2024-11-06 | Dynamite | Jamie Hayter > Penelope Ford | Pinfall
+2024-11-06 | Dynamite | Mark Briscoe > Chris Jericho | Pinfall
+2024-11-06 | Dynamite | Ricochet > Konosuke Takeshita | Pinfall
+2024-11-09 | Collision | Malakai Black > Bear Bronson | Pinfall
+2024-11-09 | Collision | Nick Wayne > AR Fox | Pinfall
+2024-11-13 | Dynamite | Adam Page > Jay White | Pinfall
+2024-11-13 | Dynamite | Dr. Britt Baker D.M.D. > Penelope Ford | Submission
+2024-11-13 | Dynamite | Konosuke Takeshita > Adam Cole | Pinfall
+2024-11-13 | Dynamite | Malakai Black > Cash Wheeler | Submission
+2024-11-13 | Dynamite | Roderick Strong > Lance Archer | Pinfall
+2024-11-13 | Dynamite | Swerve Strickland > Lio Rush | Pinfall
+2024-11-16 | Collision | Daniel Garcia > Johnny TV | Submission
+2024-11-16 | Collision | Mina Shirakawa > Harley Cameron | Pinfall
+2024-11-16 | Collision | Powerhouse Hobbs > Bear Bronson | Submission
+2024-11-16 | Collision | Shelton Benjamin > Komander | Pinfall
+2024-11-20 | Dynamite | Bobby Lashley > Joe Keys | Submission
+2024-11-20 | Dynamite | Claudio Castagnoli > Darby Allin | Pinfall
+2024-11-20 | Dynamite | Konosuke Takeshita > Will Ospreay | Pinfall
+2024-11-20 | Dynamite | Kris Statlander > Hikaru Shida | Pinfall
+2024-11-20 | Dynamite | Orange Cassidy > Wheeler Yuta | Pinfall
+2024-11-27 | Dynamite | Brody King > Darby Allin | Pinfall
+2024-11-27 | Dynamite | Chris Jericho > Tomohiro Ishii | Pinfall
+2024-11-27 | Dynamite | Claudio Castagnoli > Ricochet | Pinfall
+2024-11-27 | Dynamite | Jamie Hayter > Queen Aminata | Pinfall
+2024-11-27 | Dynamite | Shelton Benjamin > Mark Briscoe | Pinfall
+2024-11-30 | Collision | Adam Page > Wheeler Yuta | Pinfall
+2024-11-30 | Collision | Kyle Fletcher > The Beast Mortos | Pinfall
+2024-11-30 | Collision | Mina Shirakawa > Leila Grey | Pinfall
+2024-11-30 | Collision | Místico > Johnny TV | Pinfall
+2024-11-30 | Collision | Will Ospreay > Juice Robinson | Pinfall
+2024-12-04 | Dynamite | Anna Jay > Penelope Ford | Pinfall
+2024-12-04 | Dynamite | Claudio Castagnoli > Brody King | Pinfall
+2024-12-04 | Dynamite | Jay White > PAC | Pinfall
+2024-12-04 | Dynamite | Kyle Fletcher > Shelton Benjamin | Pinfall
+2024-12-04 | Dynamite | Swerve Strickland > Max Caster | Pinfall
+2024-12-06 | Rampage | Daniel Garcia > The Beast Mortos | Pinfall
+2024-12-06 | Rampage | Kazuchika Okada > Mark Briscoe | Pinfall
+2024-12-06 | Rampage | Ricochet > Komander | Pinfall
+2024-12-07 | Collision | Darby Allin > Komander | Pinfall
+2024-12-07 | Collision | Kyle Fletcher > Kazuchika Okada | Pinfall
+2024-12-07 | Collision | Mark Briscoe > Daniel Garcia | Pinfall
+2024-12-07 | Collision | Mina Shirakawa > Emi Sakura | Pinfall
+2024-12-07 | Collision | The Beast Mortos > Aaron Solo | Pinfall
+2024-12-07 | Collision | Willow Nightingale > Serena Deeb | Pinfall
+2024-12-11 | Dynamite | Adam Cole > Kyle O'Reilly | Pinfall
+2024-12-11 | Dynamite | Mariah May > Mina Shirakawa | Pinfall
+2024-12-11 | Dynamite | Ricochet > Brody King | Pinfall
+2024-12-11 | Dynamite | Will Ospreay > Claudio Castagnoli | Pinfall
+2024-12-14 | Collision | Kazuchika Okada > The Beast Mortos | Pinfall
+2024-12-14 | Collision | Kris Statlander > Tootie Lynn | Pinfall
+2024-12-14 | Collision | Lio Rush > Dante Martin | Pinfall
+2024-12-14 | Collision | Mark Briscoe > Kyle Fletcher | Pinfall
+2024-12-14 | Collision | Orange Cassidy > Mansoor | Pinfall
+2024-12-14 | Collision | Toni Storm > Shazza McKenzie | Pinfall
+2024-12-14 | Collision | Willow Nightingale > Jamie Hayter | Pinfall
+2024-12-18 | Dynamite | Christian Cage > HOOK | Pinfall
+2024-12-18 | Dynamite | Darby Allin > Will Ospreay | Pinfall
+2024-12-18 | Dynamite | Jon Moxley > Adam Page | Pinfall
+2024-12-18 | Dynamite | Mercedes Moné > Anna Jay | Pinfall
+2024-12-18 | Dynamite | Shelton Benjamin > The Beast Mortos | Pinfall
+2024-12-21 | Collision | Claudio Castagnoli > Darby Allin | Pinfall
+2024-12-21 | Collision | Daniel Garcia > Shelton Benjamin | Pinfall
+2024-12-21 | Collision | Kris Statlander > Penelope Ford | Pinfall
+2024-12-21 | Collision | Mark Briscoe > The Beast Mortos | Pinfall
+2024-12-21 | Collision | Ricochet > Will Ospreay | Pinfall
+2024-12-25 | Dynamite | Kazuchika Okada > Shelton Benjamin | Pinfall
+2024-12-25 | Dynamite | Komander > Claudio Castagnoli | Pinfall
+2024-12-25 | Dynamite | Kyle Fletcher > Daniel Garcia | Pinfall
+2024-12-25 | Dynamite | Toni Storm > Taya Valkyrie | Pinfall
+2024-12-25 | Dynamite | Will Ospreay > Brody King | Pinfall
+2024-12-27 | Rampage | Chris Jericho > Anthony Bowens | Pinfall
+2024-12-27 | Rampage | Isiah Kassidy > Leo Sparrow | Pinfall
+2024-12-27 | Rampage | Thunder Rosa > Leila Grey | Submission
+2025-01-01 | Dynamite | Adam Page > Orange Cassidy | Pinfall
+2025-01-01 | Dynamite | Jay White > Swerve Strickland | Pinfall
+2025-01-01 | Dynamite | Julia Hart > Jamie Hayter | Pinfall
+2025-01-01 | Dynamite | Powerhouse Hobbs > Jon Cruz | Pinfall
+2025-01-04 | Collision | Brian Cage > Komander | Pinfall
+2025-01-04 | Collision | Cope > Chris Jericho | Pinfall
+2025-01-04 | Collision | Daniel Garcia > Mark Briscoe | Pinfall
+2025-01-04 | Collision | Isiah Kassidy > Lio Rush | Pinfall
+2025-01-04 | Collision | Jeff Jarrett > Aaron Solo | Pinfall
+2025-01-04 | Collision | Toni Storm > Deonna Purrazzo | Pinfall
+2025-01-08 | Dynamite | Kris Statlander > Toni Storm | Pinfall
+2025-01-08 | Dynamite | Will Ospreay > Buddy Matthews | Pinfall
+2025-01-11 | Collision | Brody King > Trevor Blackwell | Pinfall
+2025-01-11 | Collision | Chris Jericho > Dax Harwood | Pinfall
+2025-01-11 | Collision | Claudio Castagnoli > Truth Magnum | Pinfall
+2025-01-11 | Collision | Daniel Garcia > Katsuyori Shibata | Pinfall
+2025-01-11 | Collision | Mariah May > Harley Cameron | Pinfall
+2025-01-11 | Collision | PAC > Komander | Submission
+2025-01-15 | Dynamite | Bobby Lashley > Mark Briscoe | Pinfall
+2025-01-15 | Dynamite | Kenny Omega > Brian Cage | Pinfall
+2025-01-18 | Collision | Brian Cage > Dante Martin | Pinfall
+2025-01-18 | Collision | Dustin Rhodes > Adam Priest | Pinfall
+2025-01-18 | Collision | Julia Hart > Harley Cameron | Submission
+2025-01-18 | Collision | Kazuchika Okada > Tomohiro Ishii | Pinfall
+2025-01-18 | Collision | Powerhouse Hobbs > Jon Moxley | Pinfall
+2025-01-22 | Dynamite | Adam Page > Tyler Shoop | Pinfall
+2025-01-22 | Dynamite | Cope > PAC | Pinfall
+2025-01-22 | Dynamite | Jamie Hayter > Julia Hart | Pinfall
+2025-01-22 | Dynamite | Swerve Strickland > AR Fox | Pinfall
+2025-01-25 | Collision | Kazuchika Okada > Komander | Pinfall
+2025-01-25 | Collision | Samoa Joe > Nick Wayne | Pinfall
+2025-01-25 | Collision | Yuka Sakazaki > Deonna Purrazzo | Pinfall
+2025-01-29 | Dynamite | Claudio Castagnoli > Jeff Jarrett | Pinfall
+2025-01-29 | Dynamite | Jay White > Wheeler Yuta | Pinfall
+2025-01-29 | Dynamite | Mercedes Moné > Yuka Sakazaki | Pinfall
+2025-01-29 | Dynamite | Ricochet > AR Fox | Pinfall
+2025-01-29 | Dynamite | Will Ospreay > Brian Cage | Pinfall
+2025-02-01 | Collision | Daniel Garcia > Kyle O'Reilly | Pinfall
+2025-02-01 | Collision | Dax Harwood > Jon Moxley | Pinfall
+2025-02-01 | Collision | Harley Cameron > Taya Valkyrie | Pinfall
+2025-02-01 | Collision | Megan Bayne > Hyena Hera | Pinfall
+2025-02-01 | Collision | Rush > Max Caster | Pinfall
+2025-02-01 | Collision | Samoa Joe > Nick Wayne | Pinfall
+2025-02-05 | Dynamite | Konosuke Takeshita > Brody King | Pinfall
+2025-02-05 | Dynamite | Ricochet > Swerve Strickland | Pinfall
+2025-02-05 | Dynamite | Toni Storm > Queen Aminata | Pinfall
+2025-02-05 | Dynamite | Will Ospreay > Mark Davis | Pinfall
+2025-02-08 | Collision | Bandido > Bryan Keith | Pinfall
+2025-02-08 | Collision | Kyle Fletcher > Mark Briscoe | Pinfall
+2025-02-08 | Collision | Mariah May > Shay KarMichael | Pinfall
+2025-02-08 | Collision | Thunder Rosa > Penelope Ford | Pinfall
+2025-02-12 | Dynamite | Adam Page > Max Caster | Pinfall
+2025-02-12 | Dynamite | Kris Statlander > Penelope Ford | Pinfall
+2025-02-12 | Dynamite | Megan Bayne > Maya World | Pinfall
+2025-02-12 | Dynamite | Samoa Joe > Aaron Solo | Pinfall
+2025-02-19 | Dynamite | Megan Bayne > Kris Statlander | Pinfall
+2025-02-19 | Dynamite | Orange Cassidy > Roderick Strong | Pinfall
+2025-02-19 | Dynamite | Samoa Joe > Christian Cage | Submission
+2025-02-22 | Collision | Brody King > Max Caster | Pinfall
+2025-02-22 | Collision | Chris Jericho > Bandido | Pinfall
+2025-02-22 | Collision | Gabe Kidd > The Butcher | Pinfall
+2025-02-22 | Collision | Hologram > The Beast Mortos | Pinfall
+2025-02-22 | Collision | Julia Hart > Queen Aminata | Submission
+2025-02-26 | Dynamite | Adam Cole > Daniel Garcia | Pinfall
+2025-02-26 | Dynamite | Adam Page > Aaron Solo | Pinfall
+2025-02-26 | Dynamite | Konosuke Takeshita > Orange Cassidy | Pinfall
+2025-02-26 | Dynamite | Will Ospreay > Bryan Keith | Pinfall
+2025-03-01 | Collision | Lee Moriarty > Dave Dutra | Pinfall
+2025-03-01 | Collision | Powerhouse Hobbs > Big Bill | Pinfall
+2025-03-01 | Collision | Queen Aminata > Julia Hart | Pinfall
+2025-03-01 | Collision | Swerve Strickland > Clark Connors | Pinfall
+2025-03-01 | Collision | Wheeler Yuta > Willie Mack | Pinfall
+2025-03-05 | Dynamite | Cope > Wheeler Yuta | Pinfall
+2025-03-05 | Dynamite | Jay White > Max Caster | Pinfall
+2025-03-05 | Dynamite | Kazuchika Okada > Swerve Strickland | Pinfall
+2025-03-05 | Dynamite | Megan Bayne > Kris Statlander | Pinfall
+2025-03-05 | Dynamite | Will Ospreay > Lance Archer | Pinfall
+2025-03-08 | Collision | Harley Cameron > Tatevik Hunanyan | Pinfall
+2025-03-08 | Collision | Hologram > Dralístico | Pinfall
+2025-03-08 | Collision | Momo Watanabe > Serena Deeb | Pinfall
+2025-03-12 | Dynamite | Konosuke Takeshita > Max Caster | Pinfall
+2025-03-12 | Dynamite | Mike Bailey > The Beast Mortos | Pinfall
+2025-03-12 | Dynamite | Orange Cassidy > Hechicero | Pinfall
+2025-03-12 | Dynamite | Powerhouse Hobbs > Brian Cage | Pinfall
+2025-03-12 | Dynamite | Samoa Joe > Vinny Pacifico | Pinfall
+2025-03-12 | Dynamite | Willow Nightingale > Penelope Ford | Pinfall
+2025-03-15 | Collision | Dante Martin > Lee Moriarty | Pinfall
+2025-03-15 | Collision | Dax Harwood > Roderick Strong | Pinfall
+2025-03-15 | Collision | Megan Bayne > Thunder Rosa | Pinfall
+2025-03-15 | Collision | Powerhouse Hobbs > Griff Garrison | Pinfall
+2025-03-15 | Collision | Ricochet > Katsuyori Shibata | Pinfall
+2025-03-19 | Dynamite | Jon Moxley > Cope | Submission
+2025-03-19 | Dynamite | Megan Bayne > Kris Statlander | Pinfall
+2025-03-19 | Dynamite | Mercedes Moné > Billie Starkz | Submission
+2025-03-19 | Dynamite | Mike Bailey > Orange Cassidy | Pinfall
+2025-03-19 | Dynamite | Will Ospreay > AR Fox | Pinfall
+2025-03-22 | Collision | HOOK > Max Caster | Submission
+2025-03-22 | Collision | Julia Hart > Queen Aminata | Pinfall
+2025-03-22 | Collision | Konosuke Takeshita > Powerhouse Hobbs | Pinfall
+2025-03-23 | Collision | Bandido > Johnny TV | Pinfall
+2025-03-23 | Collision | Harley Cameron > Aminah Belmont | Pinfall
+2025-03-23 | Collision | Komander > Dralístico | Pinfall
+2025-03-26 | Dynamite | Dante Martin > Devo Knight | Pinfall
+2025-03-26 | Dynamite | Kenny Omega > Blake Christian | Pinfall
+2025-03-26 | Dynamite | Konosuke Takeshita > Mark Briscoe | Pinfall
+2025-03-26 | Dynamite | Kyle Fletcher > Brody King | Pinfall
+2025-03-26 | Dynamite | Megan Bayne > Toni Storm | Pinfall
+2025-03-26 | Dynamite | Powerhouse Hobbs > Mark Davis | Pinfall
+2025-03-29 | Collision | Big Bill > Dante Martin | Pinfall
+2025-03-29 | Collision | Hologram > Blake Christian | Pinfall
+2025-03-29 | Collision | Jamie Hayter > Billie Starkz | Pinfall
+2025-03-29 | Collision | Jay White > Kevin Knight | Pinfall
+2025-03-29 | Collision | Mercedes Moné > Robyn Renegade | Submission
+2025-03-29 | Collision | Wheeler Yuta > Dax Harwood | Pinfall
+2025-04-02 | Dynamite | Brody King > Lance Archer | Pinfall
+2025-04-02 | Dynamite | Cope > Claudio Castagnoli | Pinfall
+2025-04-02 | Dynamite | Swerve Strickland > Jon Moxley | Pinfall
+2025-04-02 | Dynamite | Toni Storm > Penelope Ford | Pinfall
+2025-04-02 | Dynamite | Will Ospreay > Blake Christian | Pinfall
+2025-04-09 | Dynamite | Kris Statlander > Thunder Rosa | Pinfall
+2025-04-09 | Dynamite | Swerve Strickland > PAC | Pinfall
+2025-04-09 | Dynamite | Will Ospreay > Ricochet | Pinfall
+2025-04-12 | Collision | Anthony Bowens > Blake Christian | Pinfall
+2025-04-12 | Collision | Athena > Harley Cameron | Pinfall
+2025-04-12 | Collision | Jamie Hayter > Billie Starkz | Pinfall
+2025-04-12 | Collision | Kevin Knight > AR Fox | Pinfall
+2025-04-12 | Collision | Konosuke Takeshita > Brody King | Pinfall
+2025-04-12 | Collision | Megan Bayne > LMK | Pinfall
+2025-04-16 | Dynamite | Adam Page > Josh Alexander | Pinfall
+2025-04-16 | Dynamite | Mercedes Moné > Athena | Pinfall
+2025-04-16 | Dynamite | Samoa Joe > Jon Moxley | Pinfall
+2025-04-16 | Dynamite | Will Ospreay > Konosuke Takeshita | Pinfall
+2025-04-17 | Collision | Julia Hart > Mercedes Moné | Pinfall
+2025-04-17 | Collision | Kevin Knight > Lance Archer | Pinfall
+2025-04-17 | Collision | Konosuke Takeshita > Tomohiro Ishii | Pinfall
+2025-04-17 | Collision | Megan Bayne > Ashley Vox | Pinfall
+2025-04-17 | Collision | Nick Wayne > Komander | Pinfall
+2025-04-17 | Collision | Rush > KM | Pinfall
+2025-04-23 | Dynamite | Jamie Hayter > Kris Statlander | Pinfall
+2025-04-23 | Dynamite | Konosuke Takeshita > Will Ospreay | Pinfall
+2025-04-23 | Dynamite | Mark Briscoe > Ricochet | Pinfall
+2025-04-23 | Dynamite | Matt Jackson > Mike Bailey | Pinfall
+2025-04-26 | Collision | Anna Jay > Taylor Gainey | Pinfall
+2025-04-26 | Collision | Bandido > Dralístico | Pinfall
+2025-04-26 | Collision | Dax Harwood > Kyle O'Reilly | Pinfall
+2025-04-26 | Collision | Hologram > Max Caster | Pinfall
+2025-04-26 | Collision | Lio Rush > Dante Martin | Pinfall
+2025-04-26 | Collision | Rush > AR Fox | Pinfall
+2025-04-26 | Collision | Swerve Strickland > Blake Christian | Pinfall
+2025-04-26 | Collision | Toni Storm > Queen Aminata | Pinfall
+2025-04-30 | Dynamite | Adam Page > Kyle Fletcher | Pinfall
+2025-04-30 | Dynamite | Kazuchika Okada > Kenny Omega | Pinfall
+2025-04-30 | Dynamite | Nick Wayne > Jay Lethal | Pinfall
+2025-04-30 | Dynamite | Samoa Joe > Rhett Titus | Pinfall
+2025-04-30 | Dynamite | Toni Storm > Miyu Yamashita | Pinfall
+2025-05-03 | Collision | Daniel Garcia > Max Caster | Pinfall
+2025-05-03 | Collision | Dax Harwood > Kyle O'Reilly | Pinfall
+2025-05-03 | Collision | Megan Bayne > Harley Cameron | Pinfall
+2025-05-03 | Collision | Sammy Guevara > Rush | Pinfall
+2025-05-07 | Dynamite | Kazuchika Okada > Kevin Knight | Pinfall
+2025-05-07 | Dynamite | Matt Jackson > Swerve Strickland | Pinfall
+2025-05-07 | Dynamite | Nick Wayne > Rhyno | Pinfall
+2025-05-07 | Dynamite | Samoa Joe > Claudio Castagnoli | Submission
+2025-05-07 | Dynamite | Toni Storm > Thunder Rosa | Submission
+2025-05-08 | Collision | Anthony Bowens > Lee Johnson | Pinfall
+2025-05-08 | Collision | Konosuke Takeshita > Evil Uno | Pinfall
+2025-05-08 | Collision | Kris Statlander > Willow Nightingale | Pinfall
+2025-05-08 | Collision | Kyle Fletcher > Bandido | Pinfall
+2025-05-08 | Collision | Mike Bailey > Dralístico | Pinfall
+2025-05-08 | Collision | Ricochet > Angélico | Pinfall
+2025-05-14 | Dynamite | Adam Page > Konosuke Takeshita | Pinfall
+2025-05-14 | Dynamite | Jon Moxley > Samoa Joe | Pinfall
+2025-05-14 | Dynamite | Mina Shirakawa > Toni Storm | Pinfall
+2025-05-14 | Dynamite | Ricochet > Zach Gowen | Pinfall
+2025-05-17 | Collision | Bandido > Lance Archer | Pinfall
+2025-05-17 | Collision | Big Bill > Bishop Kaun | Pinfall
+2025-05-17 | Collision | Kyle Fletcher > AR Fox | Pinfall
+2025-05-17 | Collision | Megan Bayne > Anna Jay | Pinfall
+2025-05-21 | Dynamite | Mina Shirakawa > Julia Hart | Pinfall
+2025-05-21 | Dynamite | Ricochet > Anthony Bowens | Pinfall
+2025-05-22 | Collision | Josh Alexander > AR Fox | Pinfall
+2025-05-22 | Collision | Konosuke Takeshita > Bandido | Pinfall
+2025-05-22 | Collision | Kyle Fletcher > Jay Lethal | Pinfall
+2025-05-22 | Collision | Kyle O'Reilly > Zack Gibson | Pinfall
+2025-05-22 | Collision | Místico > Volador Jr. | Pinfall
+2025-05-28 | Dynamite | Brody King > Josh Alexander | Pinfall
+2025-05-28 | Dynamite | Megan Bayne > Anna Jay | Pinfall
+2025-05-31 | Collision | Claudio Castagnoli > Komander | Pinfall
+2025-05-31 | Collision | Kazuchika Okada > Anthony Bowens | Pinfall
+2025-05-31 | Collision | Konosuke Takeshita > Kyle O'Reilly | Pinfall
+2025-05-31 | Collision | Mina Shirakawa > Skye Blue | Pinfall
+2025-05-31 | Collision | Máscara Dorada > Hechicero | Pinfall
+2025-05-31 | Collision | Rush > Dante Martin | Pinfall
+2025-06-04 | Collision | Adam Cole > Josh Alexander | Pinfall
+2025-06-04 | Collision | Konosuke Takeshita > Bandido | Pinfall
+2025-06-04 | Collision | Nick Wayne > Sammy Guevara | Pinfall
+2025-06-04 | Collision | Thekla > Lady Frost | Pinfall
+2025-06-04 | Collision | Will Ospreay > Lio Rush | Pinfall
+2025-06-04 | Dynamite | Kenny Omega > Claudio Castagnoli | Pinfall
+2025-06-04 | Dynamite | Mike Bailey > Rush | Pinfall
+2025-06-04 | Dynamite | Powerhouse Hobbs > Max Caster | Pinfall
+2025-06-04 | Dynamite | Toni Storm > Julia Hart | Submission
+2025-06-11 | Collision | Bandido > The Beast Mortos | Pinfall
+2025-06-11 | Collision | Konosuke Takeshita > Adam Cole | Pinfall
+2025-06-11 | Collision | Kyle Fletcher > Anthony Bowens | Pinfall
+2025-06-11 | Collision | Mark Briscoe > Mansoor | Pinfall
+2025-06-11 | Collision | Thekla > Queen Aminata | Submission
+2025-06-11 | Collision | Toni Storm > Julia Hart | Pinfall
+2025-06-11 | Dynamite | Bobby Lashley > Mike Bailey | Pinfall
+2025-06-11 | Dynamite | Místico > Blake Christian | Pinfall
+2025-06-11 | Dynamite | Tay Melo > Megan Bayne | Pinfall
+2025-06-18 | Dynamite | Adam Cole > Konosuke Takeshita | Pinfall
+2025-06-18 | Dynamite | Hologram > Ricochet | Pinfall
+2025-06-18 | Dynamite | Jon Moxley > Will Ospreay | Pinfall
+2025-06-18 | Dynamite | Kazuchika Okada > Mark Briscoe | Pinfall
+2025-06-18 | Dynamite | Mercedes Moné > Zeuxis | Pinfall
+2025-06-21 | Collision | Athena > Queen Aminata | Pinfall
+2025-06-21 | Collision | Dax Harwood > Adam Cole | Pinfall
+2025-06-21 | Collision | Hologram > Mansoor | Pinfall
+2025-06-21 | Collision | Mike Bailey > Bishop Kaun | Pinfall
+2025-06-21 | Collision | Swerve Strickland > Shane Taylor | Pinfall
+2025-06-25 | Dynamite | Adam Page > The Beast Mortos | Pinfall
+2025-06-25 | Dynamite | Kota Ibushi > Trent Beretta | Pinfall
+2025-06-25 | Dynamite | Kris Statlander > Athena | Pinfall
+2025-06-25 | Dynamite | Mark Briscoe > Konosuke Takeshita | Pinfall
+2025-06-26 | Collision | Brody King > Hechicero | Pinfall
+2025-06-26 | Collision | Christian Cage > Big Bill | Pinfall
+2025-06-26 | Collision | Megan Bayne > VertVixen | Pinfall
+2025-06-26 | Collision | Queen Aminata > Skye Blue | Pinfall
+2025-07-02 | Dynamite | Kazuchika Okada > Kota Ibushi | Pinfall
+2025-07-02 | Dynamite | Konosuke Takeshita > Bandido | Pinfall
+2025-07-02 | Dynamite | MJF > Anthony Bowens | Submission
+2025-07-02 | Dynamite | Mercedes Moné > Mina Shirakawa | Pinfall
+2025-07-02 | Dynamite | Swerve Strickland > Dralístico | Pinfall
+2025-07-05 | Collision | Athena > Queen Aminata | Pinfall
+2025-07-05 | Collision | Kevin Knight > Nick Wayne | Pinfall
+2025-07-05 | Collision | Kyle Fletcher > Daniel Garcia | Pinfall
+2025-07-05 | Collision | Místico > Hechicero | Submission
+2025-07-05 | Collision | Willow Nightingale > Vipress | Pinfall
+2025-07-09 | Dynamite | Mike Bailey > Dax Harwood | Pinfall
+2025-07-10 | Collision | Adam Cole > Kyle Fletcher | Pinfall
+2025-07-10 | Collision | Gabe Kidd > Katsuyori Shibata | Pinfall
+2025-07-10 | Collision | Mina Shirakawa > Athena | Pinfall
+2025-07-10 | Collision | Truth Magnum > Dax Harwood | Pinfall
+2025-07-16 | Dynamite | Adam Page > Jon Moxley | Pinfall
+2025-07-16 | Dynamite | Kazuchika Okada > Quintero | Pinfall
+2025-07-16 | Dynamite | Kyle Fletcher > Máscara Dorada | Pinfall
+2025-07-16 | Dynamite | Matt Jackson > Bandido | Submission
+2025-07-16 | Dynamite | Thekla > Kris Statlander | Pinfall
+2025-07-19 | Collision | Alex Windsor > Taya Valkyrie | Submission
+2025-07-19 | Collision | Bandido > Josh Alexander | Pinfall
+2025-07-19 | Collision | Kyle O'Reilly > Max Caster | Submission
+2025-07-19 | Collision | Megan Bayne > Tay Melo | Pinfall
+2025-07-19 | Collision | Ricochet > AR Fox | Pinfall
+2025-07-19 | Collision | Rush > Katsuyori Shibata | Pinfall
+2025-07-23 | Dynamite | Adam Page > Wheeler Yuta | Pinfall
+2025-07-23 | Dynamite | Mark Briscoe > Claudio Castagnoli | Pinfall
+2025-07-23 | Dynamite | Toni Storm > Billie Starkz | Submission
+2025-07-26 | Collision | Anthony Bowens > Max Caster | Pinfall
+2025-07-26 | Collision | Athena > Alex Windsor | Pinfall
+2025-07-26 | Collision | Dustin Rhodes > Lee Moriarty | Pinfall
+2025-07-26 | Collision | Juice Robinson > Big Bill | Pinfall
+2025-07-26 | Collision | Nick Wayne > AR Fox | Pinfall
+2025-07-26 | Collision | Truth Magnum > Lance Archer | Pinfall
+2025-07-30 | Dynamite | Adam Page > Jon Moxley | Pinfall
+2025-07-30 | Dynamite | Athena > Toni Storm | Pinfall
+2025-07-30 | Dynamite | Mark Briscoe > Ricochet | Pinfall
+2025-07-31 | Collision | Brody King > Bishop Kaun | Pinfall
+2025-07-31 | Collision | Dax Harwood > Juice Robinson | Pinfall
+2025-07-31 | Collision | Kyle Fletcher > Dustin Rhodes | Pinfall
+2025-07-31 | Collision | Scorpio Sky > Shane Taylor | Pinfall
+2025-07-31 | Collision | Thekla > Willow Nightingale | Pinfall
+2025-08-06 | Dynamite | Alex Windsor > Skye Blue | Pinfall
+2025-08-06 | Dynamite | Brody King > Matt Jackson | Pinfall
+2025-08-06 | Dynamite | Jon Moxley > Mike Bailey | Pinfall
+2025-08-06 | Dynamite | MJF > Mark Briscoe | Pinfall
+2025-08-09 | Collision | Adam Page > Rush | Pinfall
+2025-08-09 | Collision | Dax Harwood > Joe Keys | Pinfall
+2025-08-09 | Collision | Katsuyori Shibata > Max Caster | Pinfall
+2025-08-09 | Collision | Kyle Fletcher > Tomohiro Ishii | Pinfall
+2025-08-09 | Collision | Megan Bayne > Emily Rose | Pinfall
+2025-08-09 | Collision | Ricochet > Juice Robinson | Pinfall
+2025-08-09 | Collision | Thekla > Queen Aminata | Pinfall
+2025-08-13 | Dynamite | Alex Windsor > Mercedes Moné | Submission
+2025-08-13 | Dynamite | Brody King > Matt Jackson | Pinfall
+2025-08-13 | Dynamite | Jon Moxley > Kevin Knight | Submission
+2025-08-16 | Collision | Jon Moxley > Mike Bailey | Pinfall
+2025-08-16 | Collision | Juice Robinson > Bryan Keith | Pinfall
+2025-08-16 | Collision | Kris Statlander > Julia Hart | Submission
+2025-08-16 | Collision | Kyle O'Reilly > Blake Christian | Pinfall
+2025-08-16 | Collision | Ricochet > Ace Austin | Pinfall
+2025-08-20 | Dynamite | Athena > Toni Storm | Pinfall
+2025-08-20 | Dynamite | Hiroshi Tanahashi > Jon Moxley | Pinfall
+2025-08-23 | Collision | Big Bill > Mark Andrews | Pinfall
+2025-08-23 | Collision | Hiromu Takahashi > Josh Alexander | Pinfall
+2025-08-23 | Collision | Konosuke Takeshita > Tomohiro Ishii | Pinfall
+2025-08-23 | Collision | Megan Bayne > Isla Dawn | Pinfall
+2025-08-23 | Collision | Willow Nightingale > Julia Hart | Pinfall
+2025-08-23 | Collision | Zack Sabre Jr. > Max Caster | Submission
+2025-08-27 | Dynamite | Darby Allin > Claudio Castagnoli | Pinfall
+2025-08-27 | Dynamite | Jon Moxley > Daniel Garcia | Pinfall
+2025-08-27 | Dynamite | Kazuchika Okada > Brody King | Pinfall
+2025-08-27 | Dynamite | Kris Statlander > Megan Bayne | Submission
+2025-08-27 | Dynamite | Samoa Joe > Ricochet | Submission
+2025-08-30 | Collision | Alex Windsor > Ashley Vox | Submission
+2025-08-30 | Collision | Big Bill > Juice Robinson | Pinfall
+2025-08-30 | Collision | Daniel Garcia > Blake Christian | Pinfall
+2025-08-30 | Collision | Dax Harwood > Adam Priest | Submission
+2025-08-30 | Collision | Hologram > Jay Lethal | Pinfall
+2025-08-30 | Collision | Kyle Fletcher > Kyle O'Reilly | Pinfall
+2025-08-30 | Collision | Toni Storm > Julia Hart | Pinfall
+2025-09-03 | Dynamite | Brody King > Claudio Castagnoli | Pinfall
+2025-09-03 | Dynamite | Kyle Fletcher > Adam Page | Pinfall
+2025-09-03 | Dynamite | Mark Briscoe > Lance Archer | Pinfall
+2025-09-03 | Dynamite | Mercedes Moné > Alex Windsor | Pinfall
+2025-09-06 | Collision | Dax Harwood > Tommy Billington | Pinfall
+2025-09-06 | Collision | Jon Moxley > Daniel Garcia | Pinfall
+2025-09-06 | Collision | Konosuke Takeshita > Mark Briscoe | Pinfall
+2025-09-06 | Collision | Toni Storm > Megan Bayne | Pinfall
+2025-09-10 | Dynamite | Adam Page > Josh Alexander | Pinfall
+2025-09-10 | Dynamite | Ricochet > Shelton Benjamin | Pinfall
+2025-09-10 | Dynamite | Riho > Mercedes Moné | Submission
+2025-09-10 | Dynamite | Toni Storm > Skye Blue | Pinfall
+2025-09-13 | Collision | Big Bill > Max Caster | Pinfall
+2025-09-13 | Collision | Jon Moxley > Kyle O'Reilly | Pinfall
+2025-09-13 | Collision | Konosuke Takeshita > Anthony Bowens | Pinfall
+2025-09-13 | Collision | Megan Bayne > Kris Statlander | Pinfall
+2025-09-17 | Dynamite | Bobby Lashley > Toa Liona | Submission
+2025-09-17 | Dynamite | Jon Moxley > Roderick Strong | Submission
+2025-09-17 | Dynamite | Máscara Dorada > The Beast Mortos | Pinfall
+2025-09-17 | Dynamite | Thekla > Queen Aminata | Pinfall
+2025-09-24 | Dynamite | Adam Page > Lee Moriarty | Pinfall
+2025-09-24 | Dynamite | Claudio Castagnoli > Powerhouse Hobbs | Pinfall
+2025-09-24 | Dynamite | Kris Statlander > Mina Shirakawa | Pinfall
+2025-09-24 | Dynamite | Orange Cassidy > Kazuchika Okada | Pinfall
+2025-09-27 | Collision | Dalton Castle > KM | Pinfall
+2025-09-27 | Collision | Eddie Kingston > Big Bill | Submission
+2025-09-27 | Collision | Jamie Hayter > Julia Hart | Pinfall
+2025-09-27 | Collision | Max Caster > Blake Christian | Pinfall
+2025-09-27 | Collision | Wheeler Yuta > Rosario Grillo | Submission
+2025-10-01 | Dynamite | Adam Page > Jon Moxley | Pinfall
+2025-10-01 | Dynamite | Darby Allin > Wheeler Yuta | Pinfall
+2025-10-01 | Dynamite | Kenny Omega > Josh Alexander | Pinfall
+2025-10-01 | Dynamite | Kyle Fletcher > Orange Cassidy | Pinfall
+2025-10-01 | Dynamite | Toni Storm > Tay Melo | Pinfall
+2025-10-04 | Collision | Eddie Kingston > Dralístico | Pinfall
+2025-10-04 | Collision | Jamie Hayter > Anna Jay | Pinfall
+2025-10-04 | Collision | Jon Moxley > Jay Lethal | Referee's stoppage
+2025-10-04 | Collision | Kevin Knight > Dax Harwood | Pinfall
+2025-10-04 | Collision | Kyle Fletcher > Johnny TV | Pinfall
+2025-10-04 | Collision | Rush > Shane Stetson | Pinfall
+2025-10-07 | Dynamite | Bobby Lashley > Ricochet | Pinfall
+2025-10-07 | Dynamite | Kazuchika Okada > Brody King | Pinfall
+2025-10-07 | Dynamite | Kyle Fletcher > Kyle O'Reilly | Pinfall
+2025-10-07 | Dynamite | Mercedes Moné > Lacey Lane | Pinfall
+2025-10-07 | Dynamite | Orange Cassidy > PAC | Pinfall
+2025-10-11 | Collision | Dax Harwood > Mike Bailey | Pinfall
+2025-10-11 | Collision | Eddie Kingston > The Beast Mortos | Pinfall
+2025-10-11 | Collision | Max Caster > Big Bill | Pinfall
+2025-10-15 | Collision | Brody King > Kyle Fletcher | Pinfall
+2025-10-15 | Collision | Megan Bayne > Harley Cameron | Pinfall
+2025-10-15 | Collision | Wheeler Yuta > Kyle O'Reilly | Pinfall
+2025-10-15 | Dynamite | Bishop Kaun > Bobby Lashley | Pinfall
+2025-10-15 | Dynamite | Claudio Castagnoli > Roderick Strong | Pinfall
+2025-10-15 | Dynamite | Jamie Hayter > Skye Blue | Pinfall
+2025-10-15 | Dynamite | Kenny Omega > Josh Alexander | Pinfall
+2025-10-15 | Dynamite | Samoa Joe > Rush | Submission
+2025-10-22 | Dynamite | Jamie Hayter > Julia Hart | Pinfall
+2025-10-22 | Dynamite | Kazuchika Okada > Bandido | Pinfall
+2025-10-22 | Dynamite | Roderick Strong > Claudio Castagnoli | Pinfall
+2025-10-22 | Dynamite | Samoa Joe > Bobby Lashley | Submission
+2025-10-25 | Collision | HOOK > Griff Garrison | Submission
+2025-10-25 | Collision | Olympia > Taya Valkyrie | Pinfall
+2025-10-25 | Collision | PAC > Tomohiro Ishii | Pinfall
+2025-10-25 | Collision | Thekla > Mina Shirakawa | Submission
+2025-10-29 | Dynamite | Julia Hart > Jamie Hayter | Pinfall
+2025-10-29 | Dynamite | Samoa Joe > Bobby Lashley | Submission
+2025-11-01 | Collision | Bandido > Máscara Dorada | Pinfall
+2025-11-01 | Collision | Juice Robinson > Johnny TV | Pinfall
+2025-11-01 | Collision | Kazuchika Okada > Max Caster | Pinfall
+2025-11-01 | Collision | Megan Bayne > Nixon Newell | Pinfall
+2025-11-01 | Collision | Mercedes Moné > Olympia | Submission
+2025-11-01 | Collision | Roderick Strong > Sammy Guevara | Pinfall
+2025-11-05 | Dynamite | Claudio Castagnoli > Orange Cassidy | Pinfall
+2025-11-05 | Dynamite | Darby Allin > Daniel Garcia | Submission
+2025-11-05 | Dynamite | Megan Bayne > Mina Shirakawa | Pinfall
+2025-11-05 | Dynamite | Samoa Joe > Adam Page | Submission
+2025-11-05 | Dynamite | Willow Nightingale > Mercedes Moné | Pinfall
+2025-11-08 | Collision | Jamie Hayter > Skye Blue | Pinfall
+2025-11-08 | Collision | Kyle Fletcher > Ace Austin | Pinfall
+2025-11-08 | Collision | Thekla > Harley Cameron | Pinfall
+2025-11-12 | Dynamite | Adam Page > Powerhouse Hobbs | Pinfall
+2025-11-12 | Dynamite | Darby Allin > Jon Moxley | Submission
+2025-11-15 | Collision | Alex Windsor > Maya World | Pinfall
+2025-11-15 | Collision | Bandido > Dax Harwood | Pinfall
+2025-11-15 | Collision | Kyle Fletcher > Scorpio Sky | Pinfall
+2025-11-15 | Collision | Tay Melo > Taya Valkyrie | Pinfall
+2025-11-19 | Collision | Kazuchika Okada > Máscara Dorada | Pinfall
+2025-11-19 | Collision | Megan Bayne > Tay Melo | Submission
+2025-11-19 | Collision | Mercedes Moné > Red Velvet | Pinfall
+2025-11-19 | Dynamite | Adam Page > Katsuyori Shibata | Pinfall
+2025-11-19 | Dynamite | Bobby Lashley > Ricochet | Pinfall
+2025-11-19 | Dynamite | Jon Moxley > Roderick Strong | Pinfall
+2025-11-19 | Dynamite | Shelton Benjamin > Mike Bailey | Pinfall
+2025-11-19 | Dynamite | Toni Storm > Alex Windsor | Pinfall
+2025-11-26 | Dynamite | Claudio Castagnoli > Orange Cassidy | Pinfall
+2025-11-26 | Dynamite | Jon Moxley > Máscara Dorada | Submission
+2025-11-26 | Dynamite | Kevin Knight > Darby Allin | Pinfall
+2025-11-26 | Dynamite | Kyle Fletcher > Kazuchika Okada | Pinfall
+2025-11-26 | Dynamite | Willow Nightingale > Julia Hart | Pinfall
+2025-12-03 | Dynamite | Claudio Castagnoli > Jon Moxley | Pinfall
+2025-12-03 | Dynamite | Katsuyori Shibata > Evil Uno | Pinfall
+2025-12-03 | Dynamite | Kazuchika Okada > PAC | Pinfall
+2025-12-03 | Dynamite | Kyle Fletcher > Kevin Knight | Pinfall
+2025-12-03 | Dynamite | Toni Storm > Megan Bayne | Pinfall
+2025-12-06 | Collision | Konosuke Takeshita > Jon Moxley | Pinfall
+2025-12-06 | Collision | Mercedes Moné > Leila Grey | Pinfall
+2025-12-06 | Collision | Máscara Dorada > Claudio Castagnoli | Pinfall
+2025-12-06 | Collision | Orange Cassidy > Roderick Strong | Pinfall
+2025-12-06 | Collision | Ricochet > Ace Austin | Pinfall
+2025-12-10 | Dynamite | Adam Page > Katsuyori Shibata | Pinfall
+2025-12-10 | Dynamite | Kazuchika Okada > Jack Perry | Pinfall
+2025-12-10 | Dynamite | Mike Bailey > Kyle Fletcher | Pinfall
+2025-12-10 | Dynamite | Samoa Joe > Eddie Kingston | Submission
+2025-12-10 | Dynamite | Willow Nightingale > Toni Storm | Pinfall
+2025-12-13 | Collision | Kris Statlander > Julia Hart | Pinfall
+2025-12-13 | Collision | Mark Briscoe > Daniel Garcia | Pinfall
+2025-12-13 | Collision | Mike Bailey > Kevin Knight | Pinfall
+2025-12-13 | Collision | Swerve Strickland > Josh Alexander | Pinfall
+2025-12-17 | Collision | Jamie Hayter > Isla Dawn | Pinfall
+2025-12-17 | Collision | Orange Cassidy > Máscara Dorada | Pinfall
+2025-12-17 | Dynamite | Jon Moxley > Roderick Strong | Pinfall
+2025-12-17 | Dynamite | Mercedes Moné > Willow Nightingale | Pinfall
+2025-12-17 | Dynamite | PAC > Kyle Fletcher | Pinfall
+2025-12-20 | Collision | Eddie Kingston > Nathan Cruz | Pinfall
+2025-12-20 | Collision | Jack Perry > Mike Bailey | Pinfall
+2025-12-20 | Collision | Kevin Knight > Kazuchika Okada | Pinfall
+2025-12-24 | Dynamite | Bandido > Ricochet | Pinfall
+2025-12-24 | Dynamite | Jack Perry > PAC | Pinfall
+2025-12-24 | Dynamite | Konosuke Takeshita > Orange Cassidy | Pinfall
+2025-12-24 | Dynamite | MJF > Dustin Waller | Submission
+2025-12-24 | Dynamite | Máscara Dorada > Roderick Strong | Pinfall
+2025-12-31 | Dynamite | Bandido > The Beast Mortos | Pinfall
+2025-12-31 | Dynamite | Brody King > Lee Johnson | Pinfall
+2025-12-31 | Dynamite | Claudio Castagnoli > Orange Cassidy | Pinfall
+2025-12-31 | Dynamite | Ricochet > Jack Perry | Pinfall
+2025-12-31 | Dynamite | Willow Nightingale > Mercedes Moné | Pinfall
+2026-01-03 | Collision | El Clon > Angélico | Pinfall
+2026-01-03 | Collision | Hechicero > Komander | Pinfall
+2026-01-03 | Collision | Megan Bayne > Rache Chanel | Submission
+2026-01-03 | Collision | Mike Bailey > Big Bill | Pinfall
+2026-01-03 | Collision | Shelton Benjamin > Dante Martin | Pinfall
+2026-01-03 | Collision | Toni Storm > Hyan | Pinfall
+2026-01-07 | Dynamite | Adam Page > Powerhouse Hobbs | Submission
+2026-01-07 | Dynamite | Bandido > Sammy Guevara | Pinfall
+2026-01-07 | Dynamite | Jon Moxley > Shelton Benjamin | Pinfall
+2026-01-07 | Dynamite | Matt Jackson > Ricochet | Pinfall
+2026-01-10 | Collision | Brody King > Barrett Brown | Pinfall
+2026-01-10 | Collision | El Clon > Komander | Pinfall
+2026-01-10 | Collision | Kris Statlander > Hyan | Pinfall
+2026-01-10 | Collision | Mina Shirakawa > Lady Frost | Submission
+2026-01-14 | Dynamite | Adam Page > Bryan Keith | Pinfall
+2026-01-14 | Dynamite | Brody King > Jon Cruz | Pinfall
+2026-01-14 | Dynamite | Darby Allin > PAC | Submission
+2026-01-14 | Dynamite | Thekla > Kris Statlander | Pinfall
+2026-01-17 | Collision | Adam Page > Samoa Joe | Pinfall
+2026-01-17 | Collision | Andrade El Idolo > Angélico | Pinfall
+2026-01-17 | Collision | Eddie Kingston > Zack Gibson | Pinfall
+2026-01-17 | Collision | Jack Perry > Anthony Bowens | Pinfall
+2026-01-17 | Collision | Kyle Fletcher > Scorpio Sky | Pinfall
+2026-01-17 | Collision | Marina Shafir > Zayda Steel | Submission
+2026-01-17 | Collision | Megan Bayne > Danielle Kamela | Pinfall
+2026-01-21 | Dynamite | Dax Harwood > Alec Price | Pinfall
+2026-01-21 | Dynamite | Kenny Omega > Josh Alexander | Pinfall
+2026-01-21 | Dynamite | Megan Bayne > Toni Storm | Pinfall
+2026-01-21 | Dynamite | Samoa Joe > Mike Bailey | Pinfall
+2026-01-21 | Dynamite | Swerve Strickland > Kevin Knight | Pinfall
+2026-01-24 | Collision | Adam Page > Katsuyori Shibata | Pinfall
+2026-01-24 | Collision | Andrade El Idolo > Magnus | Pinfall
+2026-01-24 | Collision | Kris Statlander > Isla Dawn | Pinfall
+2026-01-24 | Collision | Mark Davis > Alec Price | Pinfall
+2026-01-24 | Collision | Willow Nightingale > Julia Hart | Pinfall
+2026-01-28 | Dynamite | Andrade El Idolo > Swerve Strickland | Pinfall
+2026-01-28 | Dynamite | Dax Harwood > Mark Davis | Pinfall
+2026-01-28 | Dynamite | Jon Moxley > Ace Austin | Pinfall
+2026-01-28 | Dynamite | Kenny Omega > Rocky Romero | Pinfall
+2026-01-28 | Dynamite | Kris Statlander > Thekla | Pinfall
+2026-01-28 | Dynamite | Mark Briscoe > El Clon | Pinfall
+2026-01-31 | Collision | Darby Allin > Clark Connors | Submission
+2026-01-31 | Collision | Kazuchika Okada > Adam Priest | Pinfall
+2026-01-31 | Collision | Orange Cassidy > Lady Gino Medina | Pinfall
+2026-01-31 | Collision | Tommaso Ciampa > Mark Briscoe | Pinfall
+2026-02-04 | Dynamite | Adam Page > Mark Davis | Pinfall
+2026-02-04 | Dynamite | Andrade El Idolo > Kenny Omega | Pinfall
+2026-02-04 | Dynamite | Brody King > MJF | Pinfall
+2026-02-04 | Dynamite | Konosuke Takeshita > Jon Moxley | Pinfall
+2026-02-04 | Dynamite | Megan Bayne > Willow Nightingale | Pinfall
+2026-02-04 | Dynamite | Ricochet > Jack Perry | Pinfall
+2026-02-04 | Dynamite | Toni Storm > Jordan Oasis | Pinfall
+2026-02-07 | Collision | Eddie Kingston > Zack Gibson | Pinfall
+2026-02-07 | Collision | Kevin Knight > Scorpio Sky | Pinfall
+2026-02-07 | Collision | Mina Shirakawa > Viva Van | Submission
+2026-02-07 | Collision | Thekla > Brittnie Brooks | Pinfall
+2026-02-07 | Collision | Tommaso Ciampa > Claudio Castagnoli | Pinfall
+2026-02-07 | Collision | Wheeler Yuta > Dante Martin | Referee's stoppage
+2026-02-11 | Dynamite | Kyle Fletcher > Tommaso Ciampa | Pinfall
+2026-02-11 | Dynamite | Orange Cassidy > Daniel Garcia | Pinfall
+2026-02-11 | Dynamite | Thekla > Kris Statlander | Pinfall
+2026-02-18 | Dynamite | Jamie Hayter > Viva Van | Pinfall
+2026-02-18 | Dynamite | Jon Moxley > Mark Davis | Submission
+2026-02-18 | Dynamite | Kevin Knight > The Beast Mortos | Pinfall
+2026-02-18 | Dynamite | Swerve Strickland > Kenny Omega | Pinfall
+2026-02-18 | Dynamite | Willow Nightingale > Mina Shirakawa | Pinfall
+2026-02-25 | Dynamite | Brody King > Mark Davis | Pinfall
+2026-02-25 | Dynamite | Gabe Kidd > Orange Cassidy | Pinfall
+2026-02-25 | Dynamite | Jon Moxley > El Clon | Pinfall
+2026-02-25 | Dynamite | Kevin Knight > Mansoor | Pinfall
+2026-02-25 | Dynamite | Matt Jackson > Dax Harwood | Pinfall
+2026-02-28 | Collision | Andrade El Idolo > Tomohiro Ishii | Pinfall
+2026-02-28 | Collision | Kris Statlander > Julia Hart | Pinfall
+2026-02-28 | Collision | Kyle Fletcher > Dante Martin | Pinfall
+2026-02-28 | Collision | Tommaso Ciampa > Jay Lethal | Pinfall
+2026-02-28 | Collision | Toni Storm > Zayda Steel | Pinfall
+2026-03-04 | Dynamite | Adam Page > Mike Stone | Pinfall
+2026-03-04 | Dynamite | Jon Moxley > Hechicero | Pinfall
+2026-03-04 | Dynamite | Kazuchika Okada > Adam Page | Pinfall
+2026-03-04 | Dynamite | Orange Cassidy > Gabe Kidd | Pinfall
+2026-03-04 | Dynamite | Thekla > Thunder Rosa | Pinfall
+2026-03-07 | Collision | Daniel Garcia > Tommaso Ciampa | Pinfall
+2026-03-07 | Collision | David Finlay > Cosmo Orion | Pinfall
+2026-03-07 | Collision | Isiah Kassidy > Rush | Pinfall
+2026-03-07 | Collision | Konosuke Takeshita > Claudio Castagnoli | Pinfall
+2026-03-07 | Collision | Megan Bayne > Toni Storm | Pinfall
+2026-03-07 | Collision | Swerve Strickland > Gravity | Pinfall
+2026-03-11 | Dynamite | Brody King > Jiah Jewell | Pinfall
+2026-03-11 | Dynamite | David Finlay > Darby Allin | Pinfall
+2026-03-11 | Dynamite | Jon Moxley > Konosuke Takeshita | Pinfall
+2026-03-11 | Dynamite | Kyle Fletcher > Mike Bailey | Pinfall
+2026-03-11 | Dynamite | Tommaso Ciampa > Mark Briscoe | Pinfall
+2026-03-11 | Dynamite | Willow Nightingale > Persephone | Pinfall
+2026-03-14 | Collision | Andrade El Idolo > Máscara Dorada | Pinfall
+2026-03-14 | Collision | Lena Kross > Mina Shirakawa | Pinfall
+2026-03-14 | Collision | Mark Davis > Komander | Pinfall
+2026-03-14 | Collision | Ricochet > Juice Robinson | Pinfall
+2026-03-18 | Dynamite | Jack Perry > Kazuchika Okada | Pinfall
+2026-03-18 | Dynamite | Mike Bailey > Mark Davis | Pinfall
+2026-03-18 | Dynamite | Mina Shirakawa > Marina Shafir | Pinfall
+2026-03-18 | Dynamite | Will Ospreay > Blake Christian | Pinfall
+2026-03-22 | Collision | Orange Cassidy > Jay Lethal | Pinfall
+2026-03-22 | Collision | Tommaso Ciampa > Lio Rush | Pinfall
+2026-03-25 | Dynamite | Darby Allin > Rush | Pinfall
+2026-03-25 | Dynamite | Kenny Omega > Swerve Strickland | Pinfall
+2026-03-25 | Dynamite | Mike Bailey > Rocky Romero | Pinfall
+2026-03-25 | Dynamite | Thekla > Mina Shirakawa | Pinfall
+2026-03-28 | Collision | Kazuchika Okada > Kevin Knight | Pinfall
+2026-03-28 | Collision | Kyle Fletcher > Dezmond Xavier | Pinfall
+2026-03-28 | Collision | Mina Shirakawa > Nixi XS | Pinfall
+2026-03-28 | Collision | Myron Reed > Johnny TV | Pinfall
+2026-03-28 | Collision | Tommaso Ciampa > Ace Austin | Pinfall
+2026-04-01 | Dynamite | Kenny Omega > Ricochet | Pinfall
+2026-04-01 | Dynamite | MJF > Mike Bailey | Pinfall
+2026-04-01 | Dynamite | Mina Shirakawa > Thekla | Pinfall
+2026-04-01 | Dynamite | Will Ospreay > PAC | Pinfall
+2026-04-02 | Collision | Andrade El Idolo > Dezmond Xavier | Pinfall
+2026-04-02 | Collision | Dax Harwood > Mo Jabari | Pinfall
+2026-04-02 | Collision | Jon Moxley > Anthony Bowens | Pinfall
+2026-04-02 | Collision | Megan Bayne > Kristara | Pinfall
+2026-04-02 | Collision | Místico > Claudio Castagnoli | Pinfall
+2026-04-02 | Collision | Tommaso Ciampa > Juice Robinson | Pinfall
+2026-04-02 | Collision | Willow Nightingale > Hikaru Shida | Pinfall
+2026-04-08 | Dynamite | Konosuke Takeshita > Darby Allin | Pinfall
+2026-04-08 | Dynamite | Tommaso Ciampa > Máscara Dorada | Pinfall
+2026-04-08 | Dynamite | Willow Nightingale > Queen Aminata | Pinfall
+2026-04-11 | Collision | Kazuchika Okada > Myron Reed | Pinfall
+2026-04-11 | Collision | Rush > Anthony Bowens | Pinfall
+2026-04-15 | Dynamite | Darby Allin > MJF | Pinfall
+2026-04-15 | Dynamite | Kevin Knight > Claudio Castagnoli | Pinfall
+2026-04-15 | Dynamite | Tommaso Ciampa > Dezmond Xavier | Pinfall
+2026-04-15 | Dynamite | Will Ospreay > Hechicero | Pinfall
+2026-04-15 | Dynamite | Willow Nightingale > Kamille | Pinfall
+2026-04-16 | Collision | Brody King > Ricky Gibson | Pinfall
+2026-04-16 | Collision | Jon Moxley > Nick Wayne | Pinfall
+2026-04-16 | Collision | Kris Statlander > Big Anne | Pinfall
+2026-04-16 | Collision | PAC > Lio Rush | Submission
+2026-04-16 | Collision | Thekla > Alex Windsor | Pinfall
+2026-04-22 | Dynamite | Brody King > Lio Rush | Pinfall
+2026-04-22 | Dynamite | Darby Allin > Tommaso Ciampa | Submission
+2026-04-22 | Dynamite | Hikaru Shida > Mina Shirakawa | Pinfall
+2026-04-22 | Dynamite | Samoa Joe > Cody Chhun | Pinfall
+2026-04-25 | Collision | Jack Perry > El Clon | Pinfall
+2026-04-25 | Collision | Kris Statlander > B3CCA | Pinfall
+2026-04-25 | Collision | Rush > Adam Priest | Pinfall
+2026-04-25 | Collision | Thekla > Alex Windsor | Pinfall
+2026-04-29 | Dynamite | Adam Copeland > Rocky Romero | Pinfall
+2026-04-29 | Dynamite | Darby Allin > Brody King | Pinfall
+2026-04-29 | Dynamite | Jamie Hayter > Emily Jaye | Pinfall
+2026-04-29 | Dynamite | Kazuchika Okada > Ace Austin | Pinfall
+2026-04-29 | Dynamite | Kevin Knight > MJF | Pinfall
+2026-04-29 | Dynamite | Lena Kross > Hikaru Shida | Pinfall
+2026-04-29 | Dynamite | Rush > Steven Fuerte | Pinfall
+2026-05-02 | Collision | Jack Perry > Máscara Dorada | Pinfall
+2026-05-02 | Collision | Jon Moxley > Dezmond Xavier | Pinfall
+2026-05-02 | Collision | Juice Robinson > Wheeler Yuta | Pinfall
+2026-05-02 | Collision | Kevin Knight > HOOK | Pinfall
+2026-05-02 | Collision | Orange Cassidy > Johnny TV | Pinfall
+2026-05-02 | Collision | Willow Nightingale > Anna Jay | Pinfall
+2026-05-06 | Collision | Jamie Hayter > Skye Blue | Pinfall
+2026-05-06 | Collision | Mike Bailey > AR Fox | Pinfall
+2026-05-06 | Collision | Rush > Matty Lo | Pinfall
+2026-05-06 | Dynamite | Darby Allin > Kevin Knight | Pinfall
+2026-05-06 | Dynamite | Jon Moxley > Juice Robinson | Submission
+2026-05-06 | Dynamite | Kazuchika Okada > Bryan Keith | Pinfall
+2026-05-06 | Dynamite | Kris Statlander > Mina Shirakawa | Pinfall
+2026-05-06 | Dynamite | Orange Cassidy > Dax Harwood | Pinfall
+2026-05-09 | Collision | Darby Allin > PAC | Pinfall
+2026-05-09 | Collision | Mark Davis > Jack Perry | Pinfall
+2026-05-09 | Collision | Mike Bailey > Kiran Grey | Pinfall
+2026-05-13 | Dynamite | Adam Copeland > Dax Harwood | Pinfall
+2026-05-13 | Dynamite | Darby Allin > Konosuke Takeshita | Pinfall
+2026-05-13 | Dynamite | Kevin Knight > Brian Cage | Pinfall
+2026-05-13 | Dynamite | Mike Bailey > Westbrook | Pinfall
+2026-05-13 | Dynamite | Will Ospreay > Ace Austin | Submission
+2026-05-16 | Collision | Darby Allin > Sammy Guevara | Pinfall
+2026-05-16 | Collision | Mark Davis > Dezmond Xavier | Pinfall
+2026-05-16 | Collision | Willow Nightingale > Red Velvet | Pinfall
+2026-05-20 | Collision | Megan Bayne > Elle Valentine | Pinfall
+2026-05-20 | Collision | Rush > TJ Crawford | Pinfall
+2026-05-20 | Collision | Will Ospreay > Katsuyori Shibata | Pinfall
+2026-05-20 | Dynamite | Athena > Mina Shirakawa | Pinfall
+2026-05-20 | Dynamite | Darby Allin > Mike Bailey | Submission
+2026-05-20 | Dynamite | Mark Briscoe > Tommaso Ciampa | Pinfall
+2026-05-20 | Dynamite | Ricochet > Chris Jericho | Pinfall
+2026-05-27 | Collision | Andrade El Idolo > Ace Austin | Pinfall
+2026-05-27 | Collision | Kris Statlander > Hikaru Shida | Pinfall
+2026-05-27 | Collision | Will Ospreay > Dezmond Xavier | Submission
+2026-05-27 | Dynamite | Brody King > Claudio Castagnoli | Pinfall
+2026-05-27 | Dynamite | Chris Jericho > Ricochet | Pinfall
+2026-05-27 | Dynamite | Mark Davis > Jack Perry | Pinfall
+2026-05-27 | Dynamite | Rush > Orange Cassidy | Pinfall
+2026-05-27 | Dynamite | Tay Melo > Ava Everett | Pinfall
+2026-05-30 | Collision | Brian Cage > Tommy Mars | Pinfall
+2026-05-30 | Collision | Hazuki > Maya World | Pinfall
+2026-05-30 | Collision | Konosuke Takeshita > Daniel Garcia | Pinfall
+2026-05-30 | Collision | Lee Moriarty > Tim Bosby | Submission
+2026-06-03 | Dynamite | Andrade El Idolo > DK Vandu | Pinfall
+2026-06-03 | Dynamite | Kevin Knight > Mike Bailey | Pinfall
+2026-06-03 | Dynamite | MJF > Rush | Submission
+2026-06-03 | Dynamite | Mark Briscoe > Lio Rush | Pinfall
+2026-06-03 | Dynamite | Mercedes Moné > Alex Windsor | Submission
+2026-06-03 | Dynamite | Will Ospreay > Mark Davis | Submission
+2026-06-06 | Collision | Clark Connors > Juice Robinson | Pinfall
+2026-06-06 | Collision | Hazuki > Persephone | Pinfall
+2026-06-06 | Collision | Jon Moxley > Lee Moriarty | Submission
+2026-06-06 | Collision | Megan Bayne > Tay Melo | Pinfall
+2026-06-06 | Collision | Orange Cassidy > Rush | Pinfall
+2026-06-06 | Collision | Shane Taylor > Alan Angels | Pinfall
+2026-06-06 | Collision | Tommaso Ciampa > BEEF | Submission
+2026-06-10 | Dynamite | Andrade El Idolo > Orange Cassidy | Pinfall
+2026-06-10 | Dynamite | Jon Moxley > Shane Taylor | Submission
+2026-06-10 | Dynamite | Mark Briscoe > PAC | Pinfall
+2026-06-10 | Dynamite | Maya World > Skye Blue | Pinfall
+2026-06-10 | Dynamite | Swerve Strickland > Brody King | Pinfall
+2026-06-13 | Collision | Athena > Tiara James | Submission
+2026-06-13 | Collision | David Finlay > Matt Jackson | Pinfall
+2026-06-13 | Collision | Dezmond Xavier > Aaron Atlas | Pinfall
+2026-06-13 | Collision | Hikaru Shida > Zayda Steel | Submission
+2026-06-13 | Collision | Jake Doyle > Mike Bailey | Pinfall
+2026-06-13 | Collision | Jon Moxley > Shane Taylor | Pinfall
+2026-06-13 | Collision | Kenny Omega > Bad Dude Tito | Pinfall
+2026-06-13 | Collision | Kevin Knight > Myron Reed | Pinfall
+2026-06-13 | Collision | Persephone > Julia Hart | Pinfall
+2026-06-17 | Dynamite | Kenny Omega > Tony Nese | Pinfall
+2026-06-17 | Dynamite | MJF > Darby Allin | Submission
+2026-06-17 | Dynamite | Mercedes Moné > Hazuki | Submission
+2026-06-20 | Collision | Bobby Lashley > Warren Johnson | Pinfall
+2026-06-20 | Collision | Kris Statlander > Mina Shirakawa | Pinfall
+2026-06-20 | Collision | Matt Jackson > Jay Lethal | Pinfall
+2026-06-20 | Collision | Maya World > Athena | Pinfall
+2026-06-20 | Collision | Místico > Dante Martin | Pinfall
+2026-06-20 | Collision | PAC > Jay Alexander | Submission
+2026-06-20 | Collision | Zack Sabre Jr. > Adam Priest | Submission
+2026-06-24 | Dynamite | Harley Cameron > Marina Shafir | Pinfall
+2026-06-24 | Dynamite | Jon Moxley > Místico | Pinfall
+2026-06-24 | Dynamite | Konosuke Takeshita > Ricochet | Pinfall
+2026-06-24 | Dynamite | Queen Aminata > Red Velvet | Pinfall
+2026-06-24 | Dynamite | Swerve Strickland > Daniel Garcia | Pinfall
+2026-06-24 | Dynamite | Will Ospreay > El Phantasmo | Pinfall
+2026-06-24 | Dynamite | Zack Sabre Jr. > Jack Perry | Submission
+2026-06-27 | Collision | Chris Jericho > JD Drake | Submission
+2026-06-27 | Collision | Jake Doyle > Adam Priest | Pinfall
+2026-06-27 | Collision | Kevin Knight > Dezmond Xavier | Pinfall
+2026-06-27 | Collision | Mercedes Moné > Maya World | Pinfall
+2026-06-27 | Collision | Místico > Tony Nese | Submission
+2026-06-27 | Collision | Orange Cassidy > HOOK | Pinfall
+2026-06-27 | Collision | Persephone > Billie Starkz | Pinfall
+2026-07-01 | Dynamite | Hikaru Shida > Kris Statlander | Submission
+2026-07-01 | Dynamite | Jon Moxley > Blake Christian | Pinfall
+2026-07-01 | Dynamite | Kevin Knight > Lio Rush | Pinfall
+2026-07-01 | Dynamite | MJF > Mark Briscoe | Pinfall
+2026-07-02 | Collision | Adam Copeland > Shane Taylor | Pinfall
+2026-07-02 | Collision | Andrade El Idolo > Brian Cage | Pinfall
+2026-07-02 | Collision | Athena > Rina | Pinfall
+2026-07-02 | Collision | Claudio Castagnoli > Shingo Takagi | Pinfall
+2026-07-02 | Collision | Kyle Fletcher > El Phantasmo | Pinfall
+2026-07-02 | Collision | Maya World > Julia Hart | Pinfall
+2026-07-02 | Collision | Místico > Dezmond Xavier | Pinfall
+2026-07-02 | Collision | Ricochet > Jordan Oasis | Pinfall
+2026-07-02 | Collision | Rush > Jordan Cruz | Pinfall
+2026-07-02 | Collision | Thunder Rosa > Zara Zakher | Pinfall
+2026-07-08 | Dynamite | Jon Moxley > Anthony Henry | Pinfall
+2026-07-08 | Dynamite | Kenny Omega > MJF | Pinfall
+2026-07-08 | Dynamite | Kyle Fletcher > Konosuke Takeshita | Pinfall
+2026-07-08 | Dynamite | Tommaso Ciampa > Chris Jericho | Pinfall
+2026-07-08 | Dynamite | Willow Nightingale > Athena | Pinfall
+2026-07-11 | Collision | Bandido > Katsuyori Shibata | Pinfall
+2026-07-11 | Collision | Brian Cage > Zachary Wentz | Pinfall
+2026-07-11 | Collision | Darby Allin > Trent Beretta | Pinfall
+2026-07-11 | Collision | Hikaru Shida > Harley Cameron | Submission
+2026-07-11 | Collision | Jon Moxley > Komander | Pinfall
+2026-07-11 | Collision | Mark Davis > Mike Bailey | Pinfall
+2026-07-15 | Dynamite | Adam Copeland > Wheeler Yuta | Pinfall
+2026-07-15 | Dynamite | Andrade El Idolo > Jake Doyle | Pinfall
+2026-07-15 | Dynamite | Brody King > Aaron Solo | Pinfall
+2026-07-15 | Dynamite | Kyle Fletcher > Komander | Pinfall
+2026-07-15 | Dynamite | Mercedes Moné > Willow Nightingale | Pinfall
+2026-07-18 | Collision | Athena > Ava Everett | Submission
+2026-07-18 | Collision | Bandido > Adam Priest | Pinfall
+2026-07-18 | Collision | Brian Cage > Gino Medina | Pinfall
+2026-07-18 | Collision | Hikaru Shida > Queen Aminata | Pinfall
+2026-07-18 | Collision | Jack Perry > Nick Wayne | Pinfall
+2026-07-18 | Collision | Jamie Hayter > Kayla Lopez | Pinfall
+2026-07-18 | Collision | Kevin Knight > AR Fox | Pinfall
+2026-07-18 | Collision | Tommaso Ciampa > Myron Reed | Pinfall
+2026-07-18 | Collision | Will Ospreay > Adam Brooks | Submission
+2026-07-22 | Dynamite | Brody King > Kyle Fletcher | Pinfall
+2026-07-22 | Dynamite | Jay White > Clark Connors | Submission
+2026-07-22 | Dynamite | Kenny Omega > Brian Cage | Pinfall
+2026-07-22 | Dynamite | Kevin Knight > Darby Allin | Pinfall
+2026-07-22 | Dynamite | Megan Bayne > Julia Hart | Pinfall
+2026-07-25 | Collision | El Clon > Lio Rush | Pinfall
+2026-07-25 | Collision | Jay Lethal > Scorpio Sky | Pinfall
+2026-07-25 | Collision | Matt Jackson > Wheeler Yuta | Pinfall
+2026-07-25 | Collision | Nick Wayne > AR Fox | Pinfall
+2026-07-25 | Collision | Orange Cassidy > Dalton Castle | Pinfall
+2026-07-25 | Collision | Persephone > Angelica Risk | Pinfall
+2026-07-25 | Collision | Thekla > Willow Nightingale | Pinfall
+2026-07-25 | Collision | Tommaso Ciampa > Zachary Wentz | Pinfall
+2026-07-29 | Dynamite | Andrade El Idolo > Jack Perry | Pinfall
+2026-07-29 | Dynamite | Maya World > Persephone | Pinfall
+2026-07-29 | Dynamite | Mike Bailey > Kyle Fletcher | Pinfall
+2026-07-29 | Dynamite | Ricochet > Orange Cassidy | Pinfall
+2026-07-30 | Collision | Jamie Hayter > Athena | Pinfall
+2026-07-30 | Collision | Juice Robinson > Jon Moxley | Pinfall
+2026-07-30 | Collision | Komander > Jay Lethal | Pinfall
+2026-07-30 | Collision | Kris Statlander > Aurora Teves | Pinfall
+2026-07-30 | Collision | Ricochet > Dezmond Xavier | Pinfall
+2026-07-30 | Collision | Tommaso Ciampa > Nick Comoroto | Pinfall
+2026-07-30 | Collision | Will Ospreay > Daniel Garcia | Pinfall
+2026-08-05 | Dynamite | Adam Page > Ricochet | Pinfall
+2026-08-05 | Dynamite | Andrade El Idolo > Tommaso Ciampa | Pinfall
+2026-08-05 | Dynamite | Jon Moxley > Adam Copeland | Pinfall
+2026-08-05 | Dynamite | Kyle Fletcher > Mike Bailey | Pinfall
+2026-08-05 | Dynamite | Místico > Kazuchika Okada | Pinfall
+2026-08-05 | Dynamite | Persephone > Kris Statlander | Pinfall
+2026-08-05 | Dynamite | Will Ospreay > Mark Davis | Pinfall
+2026-08-05 | Dynamite | Willow Nightingale > Mercedes Moné | Pinfall
+2026-08-08 | Collision | Claudio Castagnoli > Ace Austin | Pinfall
+2026-08-08 | Collision | Dezmond Xavier > Aaron Solo | Pinfall
+2026-08-08 | Collision | Eddie Kingston > Jake Doyle | Submission
+2026-08-08 | Collision | Hikaru Shida > Maya World | Pinfall
+2026-08-08 | Collision | Jamie Hayter > Viva Van | Pinfall
+2026-08-08 | Collision | Jon Moxley > Jack Perry | Pinfall
+2026-08-08 | Collision | Mike Bailey > Myron Reed | Pinfall
+2026-08-08 | Collision | Orange Cassidy > Matt Sydal | Pinfall
+2026-08-12 | Dynamite | Jay White > David Finlay | Pinfall
+2026-08-12 | Dynamite | Kevin Knight > Chris Jericho | Pinfall
+2026-08-12 | Dynamite | Kris Statlander > Viva Van | Pinfall
+2026-08-12 | Dynamite | Maya World > Hikaru Shida | Pinfall
+2026-08-15 | Collision | Adam Page > Jay Lethal | Pinfall
+2026-08-15 | Collision | Bobby Lashley > Sonico | Pinfall
+2026-08-15 | Collision | Hechicero > Brian Cage | Pinfall
+2026-08-15 | Collision | Kyle O'Reilly > Roderick Strong | Pinfall
+2026-08-15 | Collision | Lio Rush > Jeaux Braxton | Pinfall
+2026-08-15 | Collision | Mercedes Moné > Zayda Steel | Submission
+2026-08-15 | Collision | Nigel McGuinness > Katsuyori Shibata | Pinfall
+2026-08-19 | Dynamite | Andrade El Idolo > Jon Cruz | Pinfall
+2026-08-19 | Dynamite | Kenny Omega > Mark Davis | Pinfall
+2026-08-19 | Dynamite | Maya World > Kris Statlander | Pinfall
+2026-08-19 | Dynamite | Will Ospreay > Lance Archer | Pinfall
+2026-08-22 | Collision | Claudio Castagnoli > Daniel Garcia | Submission
+2026-08-22 | Collision | Jay White > Shane Taylor | Pinfall
+2026-08-22 | Collision | Kyle O'Reilly > Orange Cassidy | Submission
+2026-08-22 | Collision | Megan Bayne > Tiara James | Pinfall
+2026-08-22 | Collision | Tommaso Ciampa > Mike Bailey | Pinfall
+2026-08-22 | Collision | Willow Nightingale > Maya World | Pinfall
+2026-08-26 | Dynamite | Adam Copeland > Jake Doyle | Pinfall
+2026-08-26 | Dynamite | Jon Moxley > Claudio Castagnoli | Submission
+2026-08-26 | Dynamite | Persephone > Maya World | Pinfall
+2026-08-26 | Dynamite | Swerve Strickland > Jack Perry | Pinfall
+2026-08-29 | Collision | Adam Page > Ricochet | Pinfall
+2026-08-29 | Collision | Chris Jericho > Tommaso Ciampa | Pinfall
+2026-08-29 | Collision | Konosuke Takeshita > The Beast Mortos | Pinfall
+2026-08-29 | Collision | Mercedes Moné > Isla Dawn | Submission
+2026-08-29 | Collision | Skye Blue > Harley Cameron | Pinfall
+2026-09-02 | Dynamite | Darby Allin > Mark Davis | Pinfall
+2026-09-02 | Dynamite | Jon Moxley > AR Fox | Pinfall
+2026-09-02 | Dynamite | Megan Bayne > Alex Windsor | Pinfall
+2026-09-02 | Dynamite | Swerve Strickland > Dezmond Xavier | Pinfall
+2026-09-02 | Dynamite | Will Ospreay > Gabe Kidd | Pinfall
+2026-09-05 | Collision | Adam Page > Braddah Kaimi | Pinfall
+2026-09-05 | Collision | Andrade El Idolo > Gabe Kidd | Pinfall
+2026-09-05 | Collision | Athena > Isla Dawn | Pinfall
+2026-09-05 | Collision | Kyle Fletcher > Juice Robinson | Pinfall
+2026-09-05 | Collision | Nick Wayne > Komander | Pinfall
+2026-09-05 | Collision | Persephone > VertVixen | Pinfall
+2026-09-09 | Dynamite | Andrade El Idolo > The Beast Mortos | Pinfall
+2026-09-09 | Dynamite | Darby Allin > Mark Davis | Pinfall
+2026-09-09 | Dynamite | Persephone > Thunder Rosa | Submission
+2026-09-09 | Dynamite | Swerve Strickland > Orange Cassidy | Pinfall
+2026-09-09 | Dynamite | Will Ospreay > David Finlay | Pinfall
+2026-09-12 | Collision | Jay White > Adam Priest | Pinfall
+2026-09-12 | Collision | Jon Moxley > Mike Bailey | Pinfall
+2026-09-12 | Collision | Orange Cassidy > Jay Lethal | Pinfall
+2026-09-12 | Collision | PAC > Juice Robinson | Pinfall
+2026-09-12 | Collision | Queen Aminata > Mina Shirakawa | Pinfall
+2026-09-16 | Dynamite | Adam Copeland > Dax Harwood | Pinfall
+2026-09-16 | Dynamite | Adam Page > Orange Cassidy | Pinfall
+2026-09-16 | Dynamite | Jon Moxley > Will Ospreay | Submission
+2026-09-16 | Dynamite | Lena Kross > Jamie Hayter | Pinfall
+2026-09-16 | Dynamite | Tommaso Ciampa > Myles Hawkins | Pinfall
+2026-09-19 | Collision | Andrade El Idolo > Daniel Garcia | Pinfall
+2026-09-19 | Collision | Darby Allin > Myron Reed | Pinfall
+2026-09-19 | Collision | Jon Moxley > Zachary Wentz | Pinfall
+2026-09-19 | Collision | Mike Bailey > Wheeler Yuta | Pinfall
+2026-09-19 | Collision | Mina Shirakawa > Emily Jaye | Pinfall
+2026-09-19 | Collision | PAC > Adam Priest | Submission
+2026-09-19 | Collision | Thekla > Zayda Steel | Pinfall
+2026-09-23 | Collision | Kyle Fletcher > Truth Magnum | Pinfall
+2026-09-23 | Collision | PAC > Ace Austin | Pinfall
+2026-09-23 | Collision | Queen Aminata > Skye Blue | Pinfall
+2026-09-23 | Dynamite | Jon Moxley > Dezmond Xavier | Submission
+2026-09-23 | Dynamite | Persephone > Hyan | Pinfall
+2026-09-23 | Dynamite | Swerve Strickland > Ricochet | Pinfall
+2026-09-23 | Dynamite | Tommaso Ciampa > Jake Doyle | Pinfall
+2026-09-23 | Dynamite | Will Ospreay > Claudio Castagnoli | Pinfall
+2026-09-30 | Dynamite | Jon Moxley > Orange Cassidy | Pinfall
+2026-09-30 | Dynamite | Marina Shafir > Mercedes Moné | Submission
+2026-09-30 | Dynamite | Will Ospreay > Ricochet | Pinfall
+2026-10-03 | Collision | Claudio Castagnoli > Ace Austin | Submission
+2026-10-03 | Collision | Jon Moxley > Jake Doyle | Submission
+2026-10-03 | Collision | Kofi Kingston > Lee Moriarty | Pinfall
+2026-10-03 | Collision | Mark Davis > Adam Priest | Pinfall
+2026-10-03 | Collision | Megan Bayne > Emily Rose | Pinfall
+2026-10-03 | Collision | Myron Reed > Dante Martin | Pinfall
+2026-10-03 | Collision | Orange Cassidy > Griff Garrison | Pinfall
+2026-10-03 | Collision | Queen Aminata > Julia Hart | Pinfall
+2026-10-06 | Dynamite | Bandido > Kofi Kingston | Pinfall
+2026-10-06 | Dynamite | Darby Allin > Kyle Fletcher | Pinfall
+2026-10-06 | Dynamite | Mark Davis > Jon Moxley | Pinfall
+2026-10-06 | Dynamite | Mercedes Moné > Queen Aminata | Pinfall
+2026-10-06 | Dynamite | Samoa Joe > Jack Perry | Pinfall
+2026-10-06 | Dynamite | Will Ospreay > Kazuchika Okada | Pinfall
+2026-10-10 | Collision | Andrade El Idolo > Michael Oku | Pinfall
+2026-10-10 | Collision | Matt Jackson > David Finlay | Pinfall
+2026-10-10 | Collision | Mike Bailey > Lee Moriarty | Pinfall
+2026-10-10 | Collision | Nick Wayne > Chris Jericho | Pinfall
+2026-10-10 | Collision | Swerve Strickland > Carlie Bravo | Pinfall
+2026-10-14 | Collision | Dani Luna > Persephone | Pinfall
+2026-10-14 | Collision | Darby Allin > Hechicero | Pinfall
+2026-10-14 | Collision | Ricochet > Ace Austin | Pinfall
+2026-10-14 | Dynamite | Adam Copeland > Josh Alexander | Pinfall
+2026-10-14 | Dynamite | Kazuchika Okada > Myron Reed | Pinfall
+2026-10-14 | Dynamite | Konosuke Takeshita > Brian Cage | Submission
+2026-10-14 | Dynamite | Mark Davis > Jon Moxley | Pinfall
+2026-10-14 | Dynamite | Samoa Joe > Will Ospreay | Submission
+2026-10-14 | Dynamite | Thekla > Mercedes Moné | Pinfall
+2026-10-21 | Dynamite | Ilja Dragunov > Mike Bailey | Pinfall
+2026-10-21 | Dynamite | Jay White > Wheeler Yuta | Pinfall
+2026-10-21 | Dynamite | Jon Moxley > Roderick Strong | Submission
+2026-10-21 | Dynamite | Kyle Fletcher > Will Ospreay | Pinfall
+2026-10-21 | Dynamite | Mark Davis > Matt Jackson | Pinfall
+2026-10-21 | Dynamite | Queen Aminata > Maya World | Pinfall
+2026-10-21 | Dynamite | Swerve Strickland > Tome Filip | Pinfall
+2026-10-24 | Collision | Andrade El Idolo > Steve | Pinfall
+2026-10-24 | Collision | Dax Harwood > Alex Shelley | Pinfall
+2026-10-24 | Collision | Jay White > Kyle O'Reilly | Pinfall
+2026-10-24 | Collision | Jon Moxley > Shane Taylor | Submission
+2026-10-24 | Collision | Kris Statlander > Megan Bayne | DQ
+2026-10-24 | Collision | Swerve Strickland > Myron Reed | Pinfall
+2026-10-28 | Dynamite | Darby Allin > Josh Alexander | Pinfall
+2026-10-28 | Dynamite | Kyle Fletcher > Jack Perry | Pinfall
+2026-10-28 | Dynamite | Marina Shafir > Rachel Armstrong | Submission
+2026-10-28 | Dynamite | Queen Aminata > Persephone | Pinfall
+2026-11-04 | Dynamite | Willow Nightingale > Thekla | Submission
+2026-11-07 | Collision | Chris Jericho > Blake Christian | Submission
+2026-11-07 | Collision | Nick Wayne > Marcus Mathers | Pinfall
+2026-11-07 | Collision | Persephone > Mina Shirakawa | Pinfall
+2026-11-07 | Collision | Tommaso Ciampa > Andrade El Idolo | Pinfall
+2026-11-11 | Collision | Matt Jackson > Kevin Knight | Pinfall
+2026-11-11 | Collision | Místico > Blake Christian | Pinfall
+2026-11-11 | Collision | Queen Aminata > Skye Blue | Pinfall
+2026-11-11 | Collision | Wardlow > Nick Comoroto | Pinfall
+2026-11-11 | Dynamite | Alex Shelley > Dax Harwood | Pinfall
+2026-11-11 | Dynamite | David Finlay > Orange Cassidy | Pinfall
+2026-11-11 | Dynamite | Jon Moxley > Jay White | Submission
+2026-11-11 | Dynamite | Persephone > Gypsy Mac | Pinfall
+2026-11-11 | Dynamite | Tommaso Ciampa > Mike Bailey | Pinfall
+2026-11-18 | Dynamite | Bandido > Adam Page | Pinfall
+2026-11-18 | Dynamite | Jacob Kasper > Kevin Koa | Pinfall
+2026-11-18 | Dynamite | Nick Wayne > Mike Bailey | Pinfall
+2026-11-18 | Dynamite | Orange Cassidy > Jon Moxley | Pinfall
+2026-11-18 | Dynamite | Queen Aminata > Mina Shirakawa | Pinfall
+2026-11-18 | Dynamite | Samoa Joe > Jack Perry | Submission
+2026-11-21 | Collision | AZM > Laynie Luck | Pinfall
+2026-11-21 | Collision | Ilja Dragunov > El Clon | Pinfall
+2026-11-21 | Collision | Kevin Knight > Tommaso Ciampa | Pinfall
+2026-11-21 | Collision | Konosuke Takeshita > Rocky Romero | Pinfall
+2026-11-25 | Dynamite | Jay White > Adam Page | Pinfall
+2026-11-25 | Dynamite | Jon Moxley > Kevin Knight | Submission
+2026-11-25 | Dynamite | Kris Statlander > Megan Bayne | Pinfall
+2026-11-25 | Dynamite | Kyle Fletcher > Andrade El Idolo | Pinfall
+2026-11-25 | Dynamite | Mike Bailey > Orange Cassidy | Pinfall
+2026-11-26 | Collision | Athena > Queen Aminata | Pinfall
+2026-11-26 | Collision | Jacob Kasper > Atlas Armstrong | Pinfall
+2026-11-26 | Collision | Ricochet > Brody King | Pinfall
+2026-11-26 | Collision | Tommaso Ciampa > Nick Wayne | Pinfall
+2026-12-02 | Collision | Dax Harwood > Matt Jackson | Pinfall
+2026-12-02 | Collision | Orange Cassidy > Nick Wayne | Pinfall
+2026-12-02 | Collision | Queen Aminata > Billie Starkz | Pinfall
+2026-12-02 | Dynamite | Adam Page > Konosuke Takeshita | Pinfall
+2026-12-02 | Dynamite | Brody King > Jay White | Pinfall
+2026-12-02 | Dynamite | Kyle Fletcher > Místico | Pinfall
+2026-12-02 | Dynamite | Mercedes Moné > Marina Shafir | Pinfall
+2026-12-02 | Dynamite | Tommaso Ciampa > Jon Moxley | Pinfall
+2026-12-05 | Collision | Athena > Charity King | Pinfall
+2026-12-05 | Collision | Jon Moxley > Mike Bailey | Pinfall
+2026-12-05 | Collision | Mercedes Moné > AZM | Pinfall
+2026-12-05 | Collision | Nick Wayne > Kevin Knight | Pinfall
+2026-12-05 | Collision | Persephone > Maya World | Pinfall
+2026-12-05 | Collision | Ricochet > Bandido | Pinfall
+2026-12-09 | Dynamite | Adam Page > Ricochet | Pinfall
+2026-12-09 | Dynamite | Andrade El Idolo > Rocky Romero | Pinfall
+2026-12-09 | Dynamite | Bandido > Brody King | Pinfall
+2026-12-09 | Dynamite | David Finlay > Jon Moxley | Pinfall
+2026-12-09 | Dynamite | Kevin Knight > Orange Cassidy | Pinfall
+2026-12-09 | Dynamite | Konosuke Takeshita > Jay White | Pinfall
+2026-12-09 | Dynamite | Persephone > Johnnie Robbie | Pinfall
+2026-12-12 | Collision | Andrade El Idolo > Calavera Jr. I | Pinfall
+2026-12-12 | Collision | Ilja Dragunov > Josh Alexander | Pinfall
+2026-12-12 | Collision | Kazuchika Okada > Darby Allin | Pinfall
+2026-12-12 | Collision | Matt Jackson > Jay Lethal | Pinfall
+2026-12-12 | Collision | Queen Aminata > VertVixen | Pinfall
+2026-12-16 | Collision | Jay White > Bandido | Pinfall
+2026-12-16 | Dynamite | Adam Page > Brody King | Pinfall
+2026-12-16 | Dynamite | Darby Allin > Wardlow | Pinfall
+2026-12-16 | Dynamite | Jon Moxley > Nick Wayne | Submission
+2026-12-16 | Dynamite | Konosuke Takeshita > Ricochet | Pinfall
+2026-12-16 | Dynamite | Queen Aminata > Thunder Rosa | Pinfall

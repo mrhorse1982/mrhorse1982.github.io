@@ -1,0 +1,326 @@
+# AEW Rampage 2024, from thesmackdownhotel.com. Same line format as import_results.py.
+
+== 2024-01-05 | Rampage #126
+M | Matt Hardy & Jeff Hardy & Mark Briscoe | Kip Sabian & The Butcher & The Blade | def | Trios Match | - | -
+M | Kris Statlander & Willow Nightingale | Notorious Mimi & Kennedi Hardcastle | def | - | - | -
+M | Hikaru Shida | Anna Jay | def | - | - | -
+M | Wheeler Yuta | Komander | def | Pure Rules Match | ROH Pure Championship | RETAIN
+
+== 2024-01-12 | Rampage #127: Homecoming
+M | Eddie Kingston | Wheeler Yuta | def | Continental Crown Championship | - | -
+M | Swerve Strickland | Matt Sydal | def | - | - | -
+M | Hikaru Shida | Queen Aminata | def | - | - | -
+M | Evil Uno & Alex Reynolds & John Silver | Jake Hager & Angelo Parker & Matt Menard | def | Trios Match | - | -
+
+== 2024-01-19 | Rampage #128
+M | Chris Jericho | Matt Sydal | def | - | - | -
+M | Penta El Zero Miedo | Anthony Henry | def | - | - | -
+M | Kris Statlander | Queen Aminata | def | - | - | -
+M | Darby Allin | Jeff Hardy | def | - | - | -
+
+== 2024-01-26 | Rampage #129
+M | Jon Moxley | Lee Moriarty | REF | - | - | -
+M | Konosuke Takeshita | Christopher Daniels | def | - | - | -
+M | Anna Jay | Ruby Soho | def | - | - | -
+M | Komander | El Hijo del Vikingo ; Kip Sabian ; The Butcher | def | "Winner earns an AEW International Championship match on Collision" "Freshly Squeezed" 4-Way Match | - | -
+
+== 2024-02-02 | Rampage #130
+M | Dante Martin & Darius Martin | Isiah Kassidy & Marq Quen | def | - | - | -
+M | Ricky Starks & Big Bill | Alex Reynolds & John Silver | def | "If Dark Order win they get a shot at AEW World Tag Team Championship" Eliminator Match | - | -
+M | Willow Nightingale | Queen Aminata | def | - | - | -
+M | Místico & Máscara Dorada & Volador Jr. & Hechicero | Christopher Daniels & Matt Sydal & Angelo Parker & Matt Menard | def | - | - | -
+
+== 2024-02-09 | Rampage #131
+M | Roderick Strong & Matt Taven & Mike Bennett | Orange Cassidy & Trent Beretta & Rocky Romero | def | Trios Match | - | -
+M | Matt Jackson & Nick Jackson | Mondo Rox & Robbie Lit | def | - | - | -
+M | Místico | Matt Sydal | def | - | - | -
+M | Kris Statlander & Willow Nightingale | Saraya & Ruby Soho | def | - | - | -
+
+== 2024-02-16 | Rampage #132
+M | Sammy Guevara | Jeff Hardy | def | No DQ Match | - | -
+M | Dustin Rhodes & Ross Von Erich & Marshall Von Erich | Hitt & Shimbashi & Romero Crews | def | Trios Match | - | -
+M | Queen Aminata | Anna Jay | def | - | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn & Jay White & Austin Gunn & Colten Gunn | Jay Lethal & Jeff Jarrett & Satnam Singh & Evil Uno & Alex Reynolds & John Silver | def | - | - | -
+
+== 2024-02-23 | Rampage #133
+M | Penta El Zero Miedo & Komander & Bryan Keith | Dante Martin & Darius Martin & Action Andretti ; Isiah Kassidy & Marq Quen & Matt Sydal | def | 3-Way Trios Match | - | -
+M | Matt Jackson & Nick Jackson | Jonny Lyons & Cappuccino Jones | def | - | - | -
+M | Mariah May | Anna Jay | def | - | - | -
+M | Roderick Strong | Jake Hager | def | - | - | -
+
+== 2024-03-01 | Rampage #134
+M | Claudio Castagnoli | Rugido | def | - | - | -
+M | Lance Archer & Vincent & Dutch | Anaya & Luke Langley & Vaught | def | Trios Match | - | -
+M | Riho | Trish Adora | def | - | - | -
+M | Magnus | Matt Sydal | def | "Winner qualifies for All-Star Scramble Match at Revolution" | - | -
+
+== 2024-03-08 | Rampage #135
+M | Orange Cassidy & Trent Beretta | Kip Sabian & The Butcher | def | - | - | -
+M | Julia Hart | Robyn Renegade | def | Open Challenge | AEW TBS Championship | RETAIN
+M | Penta El Zero Miedo | Action Andretti | def | - | - | -
+M | Dante Martin & Darius Martin | Isiah Kassidy & Marq Quen ; Komander & Bryan Keith | def | 3-Way Match | - | -
+
+== 2024-03-15 | Rampage #136
+M | Orange Cassidy & Trent Beretta | Evil Uno & John Silver | def | - | - | -
+M | Toni Storm & Mariah May | Kayla Sparks & Little Mean Kathleen | def | - | - | -
+M | Konosuke Takeshita | Komander | def | - | - | -
+M | Roderick Strong & Matt Taven & Mike Bennett | Dante Martin & Darius Martin & Action Andretti | def | Trios Match | - | -
+
+== 2024-03-20 | Rampage #137
+M | Orange Cassidy & Trent Beretta | Powerhouse Hobbs & Kyle Fletcher | def | AEW World Tag Team Championship Tournament - "Wild Card" Qualifying Match | - | -
+M | Katsuyori Shibata | Kevin Matthews | def | - | - | -
+M | Konosuke Takeshita | Rocky Romero | def | - | - | -
+M | Julia Hart & Skye Blue | Kris Statlander & Willow Nightingale | def | Street Fight | - | -
+
+== 2024-03-29 | Rampage #138
+M | Dustin Rhodes | The Butcher | def | "Grudge Match" | - | -
+M | Deonna Purrazzo | Rose | def | - | - | -
+M | Mariah May | Nikita | def | - | - | -
+M | Roderick Strong | Matt Menard | def | "If Menard wins he gets a shot at AEW International Championship" Eliminator Match | - | -
+
+== 2024-04-05 | Rampage #139
+M | Malakai Black | Christopher Daniels | def | - | - | -
+M | Roderick Strong | London Lightning | def | "If Lightning wins he gets a shot at AEW International Championship" "Roderick Strong International Challenge" Eliminator Match | - | -
+M | Serena Deeb | Trish Adora | def | - | - | -
+M | Daniel Garcia | Action Andretti ; Komander ; Bryan Keith | def | "Final Four" 4-Way Elimination Match | - | -
+
+== 2024-04-12 | Rampage #140
+M | Orange Cassidy | Alex Reynolds | def | - | - | -
+M | Julia Hart | Leyla Hirsch | def | "Brody King is banned from ringside" Open House Rules Match | AEW TBS Championship | RETAIN
+M | Zak Knight | Angelo Parker | def | - | - | -
+M | Jay White | Matt Sydal | def | - | - | -
+
+== 2024-04-20 | Rampage #141
+M | Rob Van Dam | Isiah Kassidy ; Komander ; Lee Johnson | def | "High Flying 420" Elimination 4-Way Match | - | -
+M | Yuka Sakazaki | Emi Sakura | def | - | - | -
+M | Kyle O'Reilly & Rocky Romero & Matt Menard | Roderick Strong & Matt Taven & Mike Bennett | def | Trios Match | - | -
+
+== 2024-04-27 | Rampage #142
+M | Trent Beretta | Chuck Taylor | REF | Parking Lot Fight | - | -
+M | Thunder Rosa | Deonna Purrazzo | def | - | - | -
+M | Big Bill | Trevor Blackwell | def | - | - | -
+M | Katsuyori Shibata & Daniel Garcia | Shane Taylor & Lee Moriarty | def | - | - | -
+
+== 2024-05-01 | Rampage #143
+M | Jay White | Dante Martin | def | - | - | -
+M | Kyle O'Reilly | Rocky Romero | def | - | - | -
+M | Willow Nightingale | Skye Blue | def | "Kris Statlander and Stokely Hathaway are banned from ringside, and if there's any interference Willow will be stripped of the title" Manitoba Massacre Match | AEW TBS Championship | RETAIN
+
+== 2024-05-11 | Rampage #144
+M | Trent Beretta | Dalton Castle | def | - | - | -
+M | Bryan Keith | JD Drake | def | - | - | -
+M | Deonna Purrazzo | Lady Frost | def | - | - | -
+M | PAC | Johnny TV | def | - | - | -
+
+== 2024-05-18 | Rampage #145
+M | Kyle O'Reilly | Lee Moriarty | def | - | - | -
+M | Rush | Cody Chhun | def | - | - | -
+M | Deonna Purrazzo | Robyn Renegade | def | - | - | -
+M | Brian Cage | Anthony Bowens | def | - | - | -
+
+== 2024-05-24 | Rampage #146
+M | PAC | Rocky Romero | def | - | - | -
+M | Samoa Joe | Dom Kubrick | def | - | - | -
+M | Rush | Isiah Kassidy | def | - | - | -
+M | Willow Nightingale & Kris Statlander | Anna Jay & Alex Windsor | def | - | - | -
+
+== 2024-05-31 | Rampage #147
+M | Konosuke Takeshita | Penta El Zero Miedo | def | "Winner qualifies for vacant AEW TNT Championship Ladder Match at Forbidden Door" "Everyone is barred from ringside" Eliminator Match | - | -
+M | Satnam Singh | Peter Avalon | REF | - | - | -
+M | Toni Storm | Viva Van | def | - | - | -
+M | Kyle O'Reilly | Jordan Cruz | def | - | - | -
+M | Rey Fénix | Isiah Kassidy | def | - | - | -
+
+== 2024-06-07 | Rampage #148
+M | Penta El Zero Miedo | The Butcher | def | - | - | -
+M | Max Caster & Anthony Bowens | Hunter Grey & Parviz | def | - | - | -
+M | Bishop Kaun & Toa Liona | Isiah Kassidy & Marq Quen | def | - | - | -
+M | Juice Robinson & Austin Gunn & Colten Gunn | Caleb Crush & Chris Wilde & Tyler Payne | def | Trios Match | - | -
+M | Mina Shirakawa | Serena Deeb | def | - | - | -
+
+== 2024-06-14 | Rampage #149
+M | Toni Storm | Alex Windsor | def | - | - | -
+M | Brian Cage & Bishop Kaun & Toa Liona | Solomon Tupu & Jay Marston & Kevin Gutierrez | def | Trios Match | - | -
+M | Shota Umino | Rocky Romero | def | - | - | -
+M | Satnam Singh | Rosario Grillo | REF | - | - | -
+M | PAC | Jay Lethal | def | - | - | -
+
+== 2024-06-21 | Rampage #150
+M | Isiah Kassidy & Marq Quen | Komander & Metalik | def | - | - | -
+M | Shingo Takagi | AR Fox | def | - | - | -
+M | Rey Fénix | Turbo Floyd | def | - | - | -
+M | Lio Rush | Action Andretti | def | "Winner qualifies for vacant AEW TNT Championship Ladder Match at Forbidden Door" Eliminator Match | - | -
+M | Willow Nightingale | Serena Deeb | def | Owen Hart Foundation Women's Tournament - Quarterfinal | - | -
+
+== 2024-06-28 | Rampage #151
+M | Orange Cassidy | Truth Magnum & Turbo Floyd | def | 2-on-1 Handicap Match | - | -
+M | Roderick Strong & Gabe Kidd | Shawn Dean & Carlie Bravo | def | - | - | -
+M | El Phantasmo | AR Fox | def | "Winner qualifies for vacant AEW TNT Championship Ladder Match at Forbidden Door" Eliminator Match | - | -
+M | Shingo Takagi | Dalton Castle | def | - | - | -
+M | Queen Aminata | Skye Blue | def | - | - | -
+
+== 2024-07-05 | Rampage #152: Beach Break
+M | Rush | Komander | def | - | - | -
+M | Konosuke Takeshita & Kyle Fletcher | Isiah Kassidy & Marq Quen | def | - | - | -
+M | Kyle O'Reilly | GPA | def | - | - | -
+M | Mariah May | Hikaru Shida | def | Owen Hart Foundation Women's Tournament - Semifinal | - | -
+
+== 2024-07-12 | Rampage #153
+M | Malakai Black & Brody King | Tony Nese & Ariya Daivari | def | - | - | -
+M | Roderick Strong | Ben Bishop | def | - | - | -
+M | Rey Fénix | Komander ; Angélico ; AR Fox | def | "High Flying" 4-Way Match | - | -
+M | Thunder Rosa | Rachael Ellering | def | - | - | -
+M | Shane Taylor & Lee Moriarty & Anthony Ogogo | Dante Martin & Darius Martin & Action Andretti | def | Trios Match | - | -
+
+== 2024-07-19 | Rampage #154
+M | Orange Cassidy & Mark Briscoe & Tomohiro Ishii | Roderick Strong & Matt Taven & Mike Bennett | def | Trios Match | - | -
+M | Chris Jericho & Big Bill | Truth Magnum & Turbo Floyd | def | - | - | -
+M | Minoru Suzuki | The Butcher | def | - | - | -
+M | Kris Statlander | Sydni Winnell | def | - | - | -
+M | Penta El Zero Miedo & Rey Fénix | Isiah Kassidy & Marq Quen | def | - | - | -
+
+== 2024-07-26 | Rampage #155: Royal Rampage
+M | Darby Allin | Orange Cassidy ; Claudio Castagnoli ; Brody King ; Kyle O'Reilly ; Tomohiro Ishii ; Roderick Strong ; Mike Bennett ; Brian Cage ; Nick Wayne ; Komander ; Jeff Jarrett ; Jay Lethal ; Lio Rush ; The Beast Mortos ; The Butcher ; Matt Menard ; Kip Sabian ; Brandon Cutler | ELIM | "Winner gets an AEW World Championship match at Grand Slam" 20-Man Royal Rampage Match | - | -
+M | Kris Statlander | Leila Grey | def | - | - | -
+M | Lance Archer | Alejandro | def | - | - | -
+M | Kyle Fletcher & Rush | Isiah Kassidy & Marq Quen ; Vincent & Dutch ; Truth Magnum & Turbo Floyd | def | 4-Way Match | - | -
+
+== 2024-08-02 | Rampage #156
+M | Wheeler Yuta | The Butcher | def | - | - | -
+M | Brian Cage | Manny Lo | def | - | - | -
+M | Nyla Rose | Harley Cameron | def | - | - | -
+M | Bryan Keith | Jackson Drake | def | - | - | -
+M | Mason Madden & Mansoor | Isiah Kassidy & Marq Quen | def | - | - | -
+
+== 2024-08-09 | Rampage #157
+M | Darby Allin | The Butcher | def | - | - | -
+M | Wheeler Yuta | Rocky Romero | def | - | - | -
+M | Isiah Kassidy & Marq Quen | Dave Dawson & Zane Dawson | def | - | - | -
+M | Saraya | Nyla Rose | def | - | - | -
+
+== 2024-08-16 | Rampage #158
+M | Orange Cassidy & Mark Briscoe & Tomohiro Ishii | The Butcher & Truth Magnum & Turbo Floyd | def | Trios Match | - | -
+M | Nyla Rose | Erica Leigh | def | - | - | -
+M | Nick Wayne | Kip Sabian | def | - | - | -
+M | Rush & Kyle Fletcher | Rhett Titus & KM | def | - | - | -
+M | Darius Martin & Dante Martin | Mansoor & Mason Madden | def | - | - | -
+
+== 2024-08-23 | Rampage #159
+M | Mark Briscoe & Kyle O'Reilly & Tomohiro Ishii | Brian Cage & Johnny TV & The Beast Mortos | def | Trios Match | - | -
+M | Roderick Strong | Fuego Del Sol | def | - | - | -
+M | Mina Shirakawa | Robyn Renegade | def | - | - | -
+M | Bishop Kaun & Toa Liona | Bear Boulder & Bear Bronson | def | - | - | -
+M | Ross Von Erich & Marshall Von Erich | Truth Magnum & Turbo Floyd | def | - | - | -
+
+== 2024-08-30 | Rampage #160
+M | Jeff Jarrett & Jay Lethal | Matt Taven & Mike Bennett ; Marq Quen & Isiah Kassidy | def | 3-Way Match | - | -
+M | Mina Shirakawa | Missa Kate | def | - | - | -
+M | Zack Gibson & James Drake | Truth Magnum & Turbo Floyd | def | - | - | -
+M | Nyla Rose | Aminah Belmont | def | - | - | -
+M | Konosuke Takeshita | Lio Rush ; Komander ; The Beast Mortos | def | 4-Way Match | - | -
+
+== 2024-09-06 | Rampage #161
+M | Queen Aminata | Missa Kate | def | - | - | -
+M | Dustin Rhodes & Sammy Guevara & Hologram | Evil Uno & Alex Reynolds & John Silver | def | Trios Match | - | -
+M | Brody King & Buddy Matthews | Mason Madden & Mansoor | def | Friday Night Fashion Fight | - | -
+
+== 2024-09-13 | Rampage #162
+M | Orange Cassidy & Mark Briscoe & Kyle O'Reilly | Evil Uno & Alex Reynolds & John Silver | def | Trios Match | - | -
+M | Kamille | Robyn Renegade | def | - | - | -
+M | Roderick Strong | BEEF | def | - | - | -
+M | Saraya & Harley Cameron | Allysin Kay & Marti Belle | def | - | - | -
+M | Konosuke Takeshita | Action Andretti | def | - | - | -
+
+== 2024-09-20 | Rampage #163
+M | Mark Briscoe | Bryan Keith | def | - | - | -
+M | Wheeler Yuta | The Butcher | def | - | - | -
+M | Hikaru Shida | Harley Cameron | def | - | - | -
+M | Roderick Strong & The Beast Mortos | Joe Keys & Marcus Mathers | def | - | - | -
+M | Nick Wayne | Lio Rush ; Rocky Romero ; Kip Sabian | def | 4-Way Match | - | -
+
+== 2024-09-27 | Rampage #164
+M | Malakai Black & Buddy Matthews | Lio Rush & Action Andretti | def | - | - | -
+M | Anna Jay | Robyn Renegade | def | - | - | -
+M | Konosuke Takeshita | Angélico | def | - | - | -
+M | Max Caster & Anthony Bowens | Ryan Clancy & TJ Crawford | def | - | - | -
+M | Willow Nightingale | Taya Valkyrie | def | - | - | -
+
+== 2024-10-04 | Rampage #165
+M | Queen Aminata | Harley Cameron | def | - | - | -
+M | Orange Cassidy & Kyle O'Reilly | Big Bill & Bryan Keith | def | - | - | -
+M | Kamille | Zoey Lynn | def | - | - | -
+M | Katsuyori Shibata & Isiah Kassidy & Marq Quen | Jack Perry & Matt Jackson & Nick Jackson | def | Trios Match | - | -
+
+== 2024-10-11 | Rampage #166
+M | Orange Cassidy & Kyle O'Reilly | Matt Taven & Mike Bennett | def | - | - | -
+M | Kris Statlander | Amira | def | - | - | -
+M | The Beast Mortos | The Butcher | def | - | - | -
+M | Lance Archer | Matt Brannigan | def | - | - | -
+M | Bryan Keith | Rocky Romero | def | - | - | -
+
+== 2024-10-18 | Rampage #167
+M | Mark Briscoe | The Butcher | def | - | - | -
+M | Kyle O'Reilly | Aaron Solo | def | - | - | -
+M | Anna Jay | Trish Adora | def | - | - | -
+M | Isiah Kassidy & Marq Quen | Mansoor & Mason Madden | def | - | - | -
+
+== 2024-10-25 | Rampage #168
+M | Matt Taven & Mike Bennett | Bishop Kaun & Toa Liona ; Shane Taylor & Lee Moriarty | def | 3-Way Match | - | -
+M | Anna Jay | Leila Grey | def | - | - | -
+M | The Beast Mortos | BEEF | def | - | - | -
+M | Ricochet | Nick Wayne | def | - | - | -
+
+== 2024-11-01 | Rampage #169
+M | Rush & Dralístico & The Beast Mortos | The Butcher & JD Drake & BEEF | def | Trios Match | - | -
+M | Taya Valkyrie | Zoey Lynn | def | - | - | -
+M | Queen Aminata | Leila Grey | def | - | - | -
+M | Dante Martin & Darius Martin & Action Andretti | Evil Uno & Alex Reynolds & John Silver | def | Trios Match | - | -
+M | Komander | Lio Rush | def | - | - | -
+
+== 2024-11-08 | Rampage #170
+M | Hikaru Shida | Viva Van | def | - | - | -
+M | Matt Taven & Mike Bennett | Alex Reynolds & John Silver ; Shawn Dean & Carlie Bravo | def | 3-Way Match | - | -
+M | Dante Martin & Darius Martin | JD Drake & BEEF | def | - | - | -
+M | Lio Rush | Komander | def | - | - | -
+
+== 2024-11-15 | Rampage #171
+M | Hikaru Shida | Leila Grey | def | - | - | -
+M | Mark Briscoe | Ariya Daivari | def | - | - | -
+M | Komander | Rocky Romero | def | - | - | -
+M | Rush & The Beast Mortos | Richard Holliday & Alec Price | def | - | - | -
+M | Ricochet | Dante Martin | def | - | - | -
+
+== 2024-11-22 | Rampage #172
+M | Mariah May & Mina Shirakawa | Nyla Rose & Harley Cameron | def | - | - | -
+M | Juice Robinson | The Butcher | def | - | - | -
+M | Mark Briscoe & Tomohiro Ishii & Rocky Romero | Evil Uno & Alex Reynolds & John Silver | def | Trios Match | - | -
+
+== 2024-11-30 | Rampage #173
+M | Thunder Rosa | Harley Cameron | def | - | - | -
+M | Katsuyori Shibata & Atlantis Jr. & Máscara Dorada | Dante Martin & Darius Martin & Action Andretti | def | Trios Match | - | -
+M | The Beast Mortos | Serpentico | def | - | - | -
+M | Hechicero | Komander | def | - | - | -
+
+== 2024-12-06 | Rampage #174
+M | Kazuchika Okada | Mark Briscoe | def | Continental Classic - Blue League | - | -
+M | Daniel Garcia | The Beast Mortos | def | Continental Classic - Blue League | - | -
+M | Deonna Purrazzo & Taya Valkyrie | Ella Elizabeth & Freya States | def | - | - | -
+M | Ricochet | Komander | def | Continental Classic - Gold League | - | -
+
+== 2024-12-13 | Rampage #175: Winter Is Coming
+M | Matt Cardona | Bryan Keith | def | - | - | -
+M | Toni Storm | Harley Cameron | def | - | - | -
+M | Deonna Purrazzo | Shazza McKenzie | def | - | - | -
+M | Powerhouse Hobbs & Mark Davis | Konosuke Takeshita & Lance Archer | def | - | - | -
+
+== 2024-12-20 | Rampage #176: Holiday Bash
+M | Konosuke Takeshita & Brian Cage | Powerhouse Hobbs & Mark Davis | def | - | - | -
+M | Lio Rush & Action Andretti | Myles Hawkins & Goldy | def | - | - | -
+M | Willow Nightingale | Harley Cameron | def | - | - | -
+M | Brody King | Komander | def | Continental Classic - Gold League | - | -
+
+== 2024-12-27 | Rampage #177: New Year's Smash
+M | Chris Jericho | Anthony Bowens | def | - | - | -
+M | Isiah Kassidy & Marq Quen | Leo Sparrow & Alec Price | def | - | - | -
+M | Thunder Rosa | Leila Grey | def | - | - | -
+M | HOOK | Nick Wayne | REF | - | - | -

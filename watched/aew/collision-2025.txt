@@ -1,0 +1,435 @@
+# AEW Collision 2025, from thesmackdownhotel.com. Same line format as import_results.py.
+
+== 2025-01-04 | Collision #75
+M | Daniel Garcia | Mark Briscoe | def | - | AEW TNT Championship | RETAIN
+M | Jeff Jarrett | Aaron Solo | def | - | - | -
+M | Isiah Kassidy & Marq Quen | Lio Rush & Action Andretti | def | - | AEW World Tag Team Championship | RETAIN
+M | Toni Storm | Deonna Purrazzo | def | - | - | -
+M | Brian Cage | Komander ; Dante Martin ; The Beast Mortos | def | "Winner gets $100,000" "High Speed Collision" 4-Way Match | - | -
+M | Cope & Dax Harwood & Cash Wheeler | Chris Jericho & Big Bill & Bryan Keith | def | Trios Match | - | -
+
+== 2025-01-11 | Collision #76
+M | Cope | Big Bill | REF | - | - | -
+M | PAC | Komander | def | - | - | -
+M | Claudio Castagnoli & Wheeler Yuta | Truth Magnum & Turbo Floyd | def | - | - | -
+M | Mariah May | Harley Cameron | def | - | - | -
+M | Brody King | Trevor Blackwell | def | - | - | -
+M | Daniel Garcia | Katsuyori Shibata | def | - | AEW TNT Championship | RETAIN
+M | Chris Jericho | Dax Harwood | def | - | - | -
+
+== 2025-01-18 | Collision #77: Maximum Carnage
+M | Adam Page | Christopher Daniels | KO | Texas Deathmatch | - | -
+M | Adam Cole & Kyle O'Reilly & Roderick Strong | Lee Moriarty & Shawn Dean & Carlie Bravo | def | Trios Match | - | -
+M | Brian Cage & Lance Archer | Dante Martin & Darius Martin | def | - | - | -
+M | Kazuchika Okada | Tomohiro Ishii | def | - | AEW Continental Championship | RETAIN
+M | Dustin Rhodes | Adam Priest | def | - | - | -
+M | Julia Hart | Harley Cameron | def | - | - | -
+M | Powerhouse Hobbs & Cope & Dax Harwood & Cash Wheeler & Truth Magnum & Turbo Floyd | Jon Moxley & Claudio Castagnoli & Wheeler Yuta & Chris Jericho & Big Bill & Bryan Keith | def | - | - | -
+
+== 2025-01-25 | Collision #78: Homecoming
+M | Samoa Joe | Nick Wayne | def | - | - | -
+M | Kazuchika Okada | Komander | def | - | - | -
+M | Adam Cole & Kyle O'Reilly & Roderick Strong | Daniel Garcia & Angelo Parker & Matt Menard | def | Trios Match | - | -
+M | Brody King & Buddy Matthews | Bishop Kaun & Toa Liona | def | - | - | -
+M | Yuka Sakazaki | Deonna Purrazzo ; Serena Deeb ; Queen Aminata | def | #1 Contender (AEW TBS Championship) 4-Way Match | - | -
+M | Konosuke Takeshita | Katsuyori Shibata | def | - | AEW International Championship | RETAIN
+
+== 2025-02-01 | Collision #79
+M | Samoa Joe & HOOK | Nick Wayne & Kip Sabian | def | - | - | -
+M | The Beast Mortos | Adam Priest | def | - | - | -
+M | Rush | Max Caster | def | "The Best Wrestler Alive" Open Challenge | - | -
+M | Chris Jericho & Bryan Keith | Truth Magnum & Turbo Floyd | def | - | - | -
+M | Harley Cameron | Taya Valkyrie | def | - | - | -
+M | Daniel Garcia | Kyle O'Reilly ; Lee Moriarty | def | 3-Way Match | AEW TNT Championship | RETAIN
+M | Megan Bayne | Hyena Hera | def | - | - | -
+M | Dax Harwood & Cash Wheeler | Jon Moxley & Wheeler Yuta | def | Mid-South Street Fight | - | -
+
+== 2025-02-08 | Collision #80
+M | Adam Cole & Roderick Strong & Kyle O'Reilly | Daniel Garcia & Angelo Parker & Matt Menard ; Shane Taylor & Shawn Dean & Carlie Bravo | def | 3-Way Trios Match | - | -
+M | Bandido | Bryan Keith | def | - | - | -
+M | Rush & Dralístico & The Beast Mortos | Ares Alexander & Jay Alexander & Brick Savage | def | Trios Match | - | -
+M | Dustin Rhodes | Izzy James | def | - | - | -
+M | Thunder Rosa | Penelope Ford | def | - | - | -
+M | Mariah May | Shay KarMichael | def | "Glamourous Exhibition Match" | - | -
+M | Kyle Fletcher | Mark Briscoe | def | - | - | -
+
+== 2025-02-22 | Collision #81
+M | Hologram | The Beast Mortos | def | - | - | -
+M | Gabe Kidd | The Butcher | def | - | - | -
+M | Julia Hart | Queen Aminata | def | - | - | -
+M | Brian Cage & Lance Archer | Mondo Avion & Robby Avion | def | - | - | -
+M | PAC & Claudio Castagnoli & Wheeler Yuta | Daniel Garcia & Angelo Parker & Matt Menard | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Brody King | Max Caster | def | "The Best Wrestler Alive" Open Challenge | - | -
+M | Chris Jericho | Bandido | def | - | ROH World Championship | RETAIN
+
+== 2025-03-01 | Collision #82
+M | Roderick Strong & Kyle O'Reilly | Dax Harwood & Cash Wheeler | def | - | - | -
+M | Wheeler Yuta | Willie Mack | def | - | - | -
+M | Swerve Strickland | Clark Connors | def | - | - | -
+M | Lee Moriarty & Shawn Dean & Carlie Bravo | Dave Dutra & Nick Ruiz & Vinnie Massaro | def | Trios Match | - | -
+M | - | Daniel Garcia ; Adam Cole | NC | - | AEW TNT Championship | DQRETAIN
+M | Queen Aminata | Julia Hart | def | - | - | -
+M | Powerhouse Hobbs & Bandido | Big Bill & Bryan Keith | def | - | - | -
+
+== 2025-03-08 | Collision #83
+M | Samoa Joe & HOOK & Katsuyori Shibata | Jack Banning & Starboy Charlie & Titus Alexander | def | Trios Match | - | -
+M | Momo Watanabe | Serena Deeb | def | - | - | -
+M | Harley Cameron | Tatevik Hunanyan | def | - | - | -
+M | Roderick Strong & Kyle O'Reilly | Shawn Dean & Carlie Bravo | def | - | - | -
+M | Hologram | Dralístico | def | - | - | -
+M | Truth Magnum & Turbo Floyd | Tony Nese & Ariya Daivari | def | - | - | -
+M | Daniel Garcia | Lee Moriarty | def | - | AEW TNT Championship | RETAIN
+
+== 2025-03-15 | Collision #84
+M | Ricochet | Katsuyori Shibata | def | #1 Contender (AEW International Championship) Eliminator Tournament - Round 1 | - | -
+M | Powerhouse Hobbs | Griff Garrison | def | - | - | -
+M | Mark Davis | Mark Briscoe | def | #1 Contender (AEW International Championship) Eliminator Tournament - Round 1 | - | -
+M | Lance Archer & Brian Cage | Matt Vandagriff & Sonico & Bryce Saturn & El Fatal | def | 4-on-2 Handicap Match | - | -
+M | Dante Martin & Darius Martin & Hologram | Lee Moriarty & Shawn Dean & Carlie Bravo | def | Trios Match | - | -
+M | Megan Bayne | Thunder Rosa | def | - | - | -
+M | Dax Harwood & Cash Wheeler | Roderick Strong & Kyle O'Reilly | def | - | - | -
+
+== 2025-03-22 | Collision #85: Slam Dunk (Saturday)
+M | - | Daniel Garcia ; Adam Cole | DRAW | "Everyone is banned from ringside" | AEW TNT Championship | DQRETAIN
+M | HOOK | Max Caster | def | "The Best Wrestler Alive" Open Challenge | - | -
+M | Julia Hart | Queen Aminata | def | "Hart–Aminata III - The Rubber Match" | - | -
+M | Konosuke Takeshita & Lance Archer & Brian Cage | Powerhouse Hobbs & Mark Briscoe & Rocky Romero | def | "Grudge" Trios Match | - | -
+
+== 2025-03-23 | Collision #85: Slam Dunk (Sunday)
+M | PAC & Claudio Castagnoli & Wheeler Yuta | AR Fox & Dante Martin & Darius Martin | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Bandido | Johnny TV | def | - | - | -
+M | Harley Cameron | Aminah Belmont | def | - | - | -
+M | Komander & Hologram | Dralístico & The Beast Mortos | def | "Grudge Match" | - | -
+
+== 2025-03-29 | Collision #86
+M | Jay White | Kevin Knight | def | - | - | -
+M | Mercedes Moné | Robyn Renegade | def | - | - | -
+M | Big Bill & Bryan Keith | Dante Martin & Darius Martin | def | - | - | -
+M | Wheeler Yuta | Dax Harwood | def | - | - | -
+M | Hologram | Blake Christian | def | - | - | -
+M | Jamie Hayter | Billie Starkz | def | - | - | -
+
+== 2025-04-05 | Collision #87
+M | Konosuke Takeshita & Kyle Fletcher | Powerhouse Hobbs & Tomohiro Ishii | def | - | - | -
+M | Mark Briscoe | Max Caster | def | "The Best Wrestler Alive" Open Challenge | - | -
+M | Dante Martin & Darius Martin | Action Andretti & Lio Rush | def | - | - | -
+M | PAC | Cash Wheeler | def | - | - | -
+M | Mike Bailey | Dralístico | def | - | - | -
+M | Athena & Julia Hart | Mercedes Moné & Harley Cameron | def | - | - | -
+
+== 2025-04-12 | Collision #88
+M | Jamie Hayter | Billie Starkz | def | Owen Hart Foundation Women's Tournament - Quarterfinal | - | -
+M | Bishop Kaun & Toa Liona | Juni Underwood & Ricky Pryce | def | - | - | -
+M | Anthony Bowens | Blake Christian | def | - | - | -
+M | Megan Bayne | LMK & Kelly Madan | def | 2-on-1 Handicap Match | - | -
+M | Kevin Knight | AR Fox | def | - | - | -
+M | Dax Harwood & Cash Wheeler | Angelo Parker & Matt Menard | def | - | - | -
+M | Athena | Harley Cameron | def | Owen Hart Foundation Women's Tournament - Quarterfinal | - | -
+M | Konosuke Takeshita | Brody King | def | Owen Hart Foundation Men's Tournament - Quarterfinal | - | -
+
+== 2025-04-17 | Collision #89: Spring Break-Thru
+M | Kevin Knight | Lance Archer | def | - | - | -
+M | Konosuke Takeshita & Josh Alexander | Tomohiro Ishii & Rocky Romero | def | - | - | -
+M | Megan Bayne | Ashley Vox & Rebecca Scott | def | 2-on-1 Handicap Match | - | -
+M | Adam Cole | Claudio Castagnoli | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Rush & Dralístico & The Beast Mortos | KM & LSG & Rosario Grillo | def | Trios Match | - | -
+M | Nick Wayne | Komander | def | - | ROH World Television Championship | CHANGE
+M | Julia Hart & Kris Statlander | Mercedes Moné & Harley Cameron | def | - | - | -
+
+== 2025-04-26 | Collision #90: Playoff Palooza
+M | Swerve Strickland | Blake Christian | def | - | - | -
+M | Toni Storm | Queen Aminata | def | "If Aminata wins she gets a shot at AEW Women's World Championship" Open Challenge Eliminator Match | - | -
+M | Hologram | Max Caster | def | "The Best Wrestler Alive" Open Challenge | - | -
+M | Anna Jay | Taylor Gainey | def | - | - | -
+M | Lio Rush & Action Andretti | Dante Martin & Darius Martin | def | Tornado Match | - | -
+M | Bandido | Dralístico | def | - | ROH World Championship | RETAIN
+M | Rush | AR Fox | def | - | - | -
+M | Dax Harwood & Cash Wheeler | Kyle O'Reilly & Roderick Strong | def | - | - | -
+
+== 2025-05-03 | Collision #91
+M | Toni Storm | Lady Frost | def | "If Frost wins she gets a shot at AEW Women's World Championship" Eliminator Match | - | -
+M | Sammy Guevara | Rush ; AR Fox ; Kevin Knight | def | "$100K High Speed Collision" 4-Way Match | - | -
+M | Megan Bayne | Harley Cameron | def | - | - | -
+M | - | Josh Alexander ; Brody King | DRAW | - | - | -
+M | Daniel Garcia | Max Caster | def | "The Best Wrestler Alive" Open Challenge | - | -
+M | Bishop Kaun & Toa Liona | Ray Jaz & Goldy | def | - | - | -
+M | Dax Harwood & Cash Wheeler | Kyle O'Reilly & Roderick Strong | def | 2 out of 3 Falls Match | - | -
+
+== 2025-05-08 | Collision #92
+M | Ricochet | Angélico | def | - | - | -
+M | Kyle Fletcher & Lance Archer & Trent Beretta & Rocky Romero | Bandido & AR Fox & Truth Magnum & Turbo Floyd | def | "All Star Match" | - | -
+M | Anthony Bowens | Lee Johnson | def | - | - | -
+M | Kris Statlander | Willow Nightingale | def | - | - | -
+M | Konosuke Takeshita & Josh Alexander | Evil Uno & Alex Reynolds | def | - | - | -
+M | Mike Bailey | Dralístico | def | - | - | -
+M | - | Dax Harwood ; Daniel Garcia | NC | - | - | -
+
+== 2025-05-17 | Collision #93: Beach Break
+M | Megan Bayne | Anna Jay | def | - | - | -
+M | Kyle Fletcher | AR Fox | def | - | - | -
+M | Bandido & Brody King & Tomohiro Ishii | Lance Archer & Trent Beretta & Rocky Romero | def | Trios Match | - | -
+M | Mike Bailey | Blake Christian | def | - | - | -
+M | Big Bill & Bryan Keith | Bishop Kaun & Toa Liona | def | Chicago Street Fight | - | -
+M | Dustin Rhodes & Sammy Guevara | Lio Rush & Action Andretti | def | #1 Contenders (AEW World Tag Team Championship) | - | -
+M | Powerhouse Hobbs | Wheeler Yuta | def | - | - | -
+
+== 2025-05-22 | Collision #94
+M | Konosuke Takeshita & Trent Beretta & Rocky Romero | Bandido & Truth Magnum & Turbo Floyd | def | Trios Match | - | -
+M | Mercedes Moné | Reyna Isis | def | - | AEW TBS Championship | RETAIN
+M | Kyle Fletcher | Jay Lethal | def | - | - | -
+M | Kyle O'Reilly & Roderick Strong | Zack Gibson & James Drake | def | - | - | -
+M | Josh Alexander | AR Fox | def | - | - | -
+M | Místico & Máscara Dorada & Templario | Volador Jr. & Magnus & Rugido | def | CMLL Trios Match | - | -
+M | Mike Bailey & Komander | Rush & Dralístico | def | - | - | -
+
+== 2025-05-31 | Collision #95
+M | Claudio Castagnoli | Komander | def | "Winner qualify for AEW International Championship 4-Way Match" | - | -
+M | Konosuke Takeshita & Trent Beretta & Rocky Romero | Kyle O'Reilly & Roderick Strong & Tomohiro Ishii | def | Trios Match | - | -
+M | Kazuchika Okada | Anthony Bowens | def | "If Bowens wins she gets a shot at AEW Continental Championship" Eliminator Match | - | -
+M | Mina Shirakawa | Skye Blue | def | - | - | -
+M | Bishop Kaun & Toa Liona | Cosmo Orion & Gmo Kaminari | def | - | - | -
+M | Rush & Dralístico & The Beast Mortos | Dante Martin & Darius Martin & AR Fox | def | Trios Match | - | -
+M | Máscara Dorada | Hechicero | def | "Winner qualify for AEW International Championship 4-Way Match" | - | -
+
+== 2025-06-04 | Collision #96: Fyter Fest
+M | Will Ospreay | Lio Rush | def | - | - | -
+M | Dax Harwood & Cash Wheeler | Atlantis Jr. & Templario | def | - | - | -
+M | Konosuke Takeshita & Kyle Fletcher & Hechicero | Bandido & Truth Magnum & Turbo Floyd | def | Trios Match | - | -
+M | Nick Wayne | Sammy Guevara ; AR Fox ; Lee Johnson | def | 4-Way Match | ROH World Television Championship | RETAIN
+M | Thekla | Lady Frost | def | - | - | -
+M | Adam Cole & Kyle O'Reilly & Roderick Strong & Daniel Garcia | Josh Alexander & Lance Archer & Trent Beretta & Rocky Romero | def | - | - | -
+
+== 2025-06-11 | Collision #97: Summer Blockbuster
+M | Kyle Fletcher | Anthony Bowens | def | - | - | -
+M | Toni Storm | Julia Hart | def | - | - | -
+M | Mark Briscoe & Tomohiro Ishii & Willow Nightingale | Mansoor & Mason Madden & Taya Valkyrie | def | Trios Match | - | -
+M | Bandido | The Beast Mortos | def | - | - | -
+M | Thekla | Queen Aminata | def | - | - | -
+M | Konosuke Takeshita & Josh Alexander & Lance Archer & Hechicero | Adam Cole & Kyle O'Reilly & Roderick Strong & Daniel Garcia | def | - | - | -
+
+== 2025-06-21 | Collision #98
+M | Jon Moxley | AR Fox | def | - | - | -
+M | Dax Harwood & Cash Wheeler & Konosuke Takeshita & Kyle Fletcher | Adam Cole & Kyle O'Reilly & Roderick Strong & Daniel Garcia | def | "All Star Match" | - | -
+M | Swerve Strickland | Shane Taylor | def | - | - | -
+M | Hologram & Mark Briscoe & Willow Nightingale | Mansoor & Mason Madden & Taya Valkyrie | def | Trios Match | - | -
+M | Mike Bailey & Kevin Knight | Bishop Kaun & Toa Liona | def | - | - | -
+M | Athena & Megan Bayne & Penelope Ford & Thekla | Queen Aminata & Anna Jay & Tay Melo & Thunder Rosa | def | "All Star Match" | - | -
+
+== 2025-06-26 | Collision #99
+M | Christian Cage & Nick Wayne | Big Bill & Bryan Keith | def | - | - | -
+M | Brody King & Templario | Hechicero & Rocky Romero | def | - | - | -
+M | Megan Bayne | VertVixen | def | - | - | -
+M | Adam Cole | Josh Alexander | def | AEW TNT Title | - | -
+M | Queen Aminata | Skye Blue | def | - | - | -
+M | Kyle Fletcher | Kyle O'Reilly | def | - | - | -
+
+== 2025-07-05 | Collision #100
+M | Kevin Knight | Nick Wayne ; Shelton Benjamin | def | Three Way Match | - | -
+M | Místico & Hologram & Mark Briscoe | Hechicero & Rocky Romero & Trent Beretta | def | - | - | -
+M | Scorpio Sky | Max Caster | def | "The Best Wrestler Alive" Open Challenge | - | -
+M | Willow Nightingale | Vipress | def | - | - | -
+M | Dax Harwood & Cash Wheeler | Truth Magnum & Turbo Floyd | def | - | - | -
+M | Athena & Julia Hart & Megan Bayne & Thekla | Queen Aminata & Anna Jay & Tay Melo & Thunder Rosa | def | - | - | -
+M | Kyle Fletcher | Daniel Garcia | def | #1 Contender (TNT Championship) | - | -
+
+== 2025-07-10 | Collision #101
+M | Adam Cole & Kyle O'Reilly & Roderick Strong | Kyle Fletcher & Rocky Romero & Trent Beretta | def | Trios Match | - | -
+M | Místico | The Beast Mortos | def | - | - | -
+M | Truth Magnum & Turbo Floyd & Mike Bailey & Kevin Knight | Dax Harwood & Cash Wheeler & Christian Cage & Nick Wayne | def | - | - | -
+M | Gabe Kidd | Katsuyori Shibata | def | - | - | -
+M | Mina Shirakawa & Queen Aminata & Thunder Rosa & Willow Nightingale | Athena & Julia Hart & Megan Bayne & Thekla | def | - | - | -
+
+== 2025-07-19 | Collision #102
+M | Ricochet | AR Fox | def | - | - | -
+M | Megan Bayne | Tay Melo | def | "Everyone is banned from ringside" | - | -
+M | Alex Windsor | Taya Valkyrie | def | - | - | -
+M | Bishop Kaun & Toa Liona | Austin Gunn & Colten Gunn ; Lio Rush & Action Andretti ; Big Bill & Bryan Keith | def | "Winners get $200,000" 4-Way Match | - | -
+M | Kyle O'Reilly | Max Caster | def | "The Best Wrestler Alive" Open Challenge | - | -
+M | Rush | Katsuyori Shibata | def | - | - | -
+M | Bandido & Máscara Dorada & Mike Bailey & Kevin Knight | Josh Alexander & Lance Archer & Hechicero & Rocky Romero | def | "All-Star Match" | - | -
+
+== 2025-07-26 | Collision #103
+M | Dustin Rhodes | Lee Moriarty | def | - | AEW TNT Championship | RETAIN
+M | Juice Robinson & Austin Gunn | Big Bill & Bryan Keith | def | #1 Contenders (AEW World Tag Team Championship) Eliminator Tournament - Round 1 | - | -
+M | Anthony Bowens | Max Caster | def | "The Best Wrestler Alive" Open Challenge | - | -
+M | Truth Magnum & Turbo Floyd & Tomohiro Ishii & Hologram | Lance Archer & Hechicero & Shawn Dean & Carlie Bravo | def | "Winners get $400,000" | - | -
+M | Thekla & Julia Hart & Skye Blue | Rachael Ellering & Mazzerati & Laynie Luck | def | Trios Match | - | -
+M | Nick Wayne & Kip Sabian | AR Fox & Angélico | def | - | - | -
+M | Athena | Alex Windsor | def | - | ROH Women's World Championship | RETAIN
+
+== 2025-07-31 | Collision #104
+M | Brody King & Bandido | Bishop Kaun & Toa Liona | def | #1 Contenders (AEW World Tag Team Championship) Eliminator Tournament - Round 1 | - | -
+M | Kris Statlander | Lena Kross | def | - | - | -
+M | Thekla | Willow Nightingale | def | - | - | -
+M | Dax Harwood & Cash Wheeler | Juice Robinson & Austin Gunn | def | #1 Contenders (AEW World Tag Team Championship) Eliminator Tournament - Semifinal | - | -
+M | Rush | Max Caster | def | "The Best Wrestler Alive" 5-Minute Open Challenge | - | -
+M | Scorpio Sky & Dante Martin & Darius Martin | Shane Taylor & Shawn Dean & Carlie Bravo | def | Trios Match | - | -
+M | Kyle Fletcher | Dustin Rhodes | def | Chicago Street Fight | AEW TNT Championship | CHANGE
+
+== 2025-08-09 | Collision #105
+M | Kyle Fletcher | Tomohiro Ishii | def | - | AEW TNT Championship | RETAIN
+M | Megan Bayne | Emily Rose | def | - | - | -
+M | Ricochet | Juice Robinson | def | - | - | -
+M | Dax Harwood & Cash Wheeler & Stokely | Joe Keys & Josh Fuller & Ryan Zukko | def | Trios Match | - | -
+M | Hechicero | AR Fox | def | - | - | -
+M | Thekla & Julia Hart & Skye Blue | Queen Aminata & Willow Nightingale & Tay Melo | def | Trios Match | - | -
+M | Katsuyori Shibata | Max Caster | def | "The Best Wrestler Alive" 5-Minute Open Challenge | - | -
+M | Adam Page & Mike Bailey & Kevin Knight | Rush & Dralístico & The Beast Mortos | def | Trios Match | - | -
+
+== 2025-08-16 | Collision #106
+M | Jon Moxley & Wheeler Yuta | Mike Bailey & Kevin Knight | def | - | - | -
+M | Ricochet | Ace Austin | def | - | - | -
+M | Kyle O'Reilly & Roderick Strong | Blake Christian & Lee Johnson | def | - | - | -
+M | Kris Statlander | Julia Hart ; Anna Jay ; Penelope Ford | def | "Winner gets 100.000$" 4-Way Match | - | -
+M | Juice Robinson | Bryan Keith | def | - | - | -
+M | Nigel McGuinness | Daniel Garcia ; Hechicero ; Lee Moriarty | def | #1 Contender (IWGP World Heavyweight Championship) 4-Way Match | - | -
+
+== 2025-08-23 | Collision #107
+M | Hiromu Takahashi & Scorpio Sky & Dante Martin & Darius Martin | Josh Alexander & Lance Archer & Hechicero & Rocky Romero | def | - | - | -
+M | Megan Bayne | Isla Dawn | def | - | - | -
+M | Willow Nightingale & Queen Aminata | Julia Hart & Skye Blue | def | - | - | -
+M | Zack Sabre Jr. | Max Caster | def | "The Best Wrestler Alive" 5-Minute Open Challenge | - | -
+M | Konosuke Takeshita | Tomohiro Ishii | def | - | - | -
+M | Big Bill | Mark Andrews | def | - | - | -
+M | Bishop Kaun & Toa Liona | Zack Gibson & James Drake | def | - | - | -
+M | Matt Jackson & Nick Jackson | Kyle O'Reilly & Roderick Strong | def | - | - | -
+
+== 2025-08-30 | Collision #108
+M | Daniel Garcia | Blake Christian | def | - | - | -
+M | Kyle Fletcher & Josh Alexander | Kyle O'Reilly & Tomohiro Ishii | def | - | - | -
+M | Hologram | Jay Lethal | def | - | - | -
+M | Alex Windsor | Ashley Vox | def | - | - | -
+M | Dax Harwood & Cash Wheeler | Adam Priest & JD Drake | def | - | - | -
+M | Big Bill | Juice Robinson | def | - | - | -
+M | Toni Storm & Mina Shirakawa & Queen Aminata | Julia Hart & Skye Blue & Billie Starkz | def | Trios Match | - | -
+
+== 2025-09-06 | Collision #109
+M | Jon Moxley | Daniel Garcia | def | - | - | -
+M | Dax Harwood & Cash Wheeler | Tommy Billington & Adam Priest | def | - | - | -
+M | Toni Storm & Mina Shirakawa & Kris Statlander & Harley Cameron | Megan Bayne & Thekla & Julia Hart & Skye Blue | def | - | - | -
+M | Konosuke Takeshita | Mark Briscoe | def | - | - | -
+
+== 2025-09-13 | Collision #110
+M | Konosuke Takeshita | Anthony Bowens | def | AEW Unified Championship Tournament - Eliminator Match | - | -
+M | Megan Bayne & Penelope Ford & Thekla & Julia Hart & Skye Blue | Kris Statlander & Jamie Hayter & Harley Cameron & Tay Melo & Anna Jay | def | "Winners get $500,000" | - | -
+M | Big Bill | Max Caster | def | "The Best Wrestler Alive" 5-Minute Open Challenge | - | -
+M | Dax Harwood & Cash Wheeler | Tommy Billington & Adam Priest | def | - | - | -
+M | Kazuchika Okada | Michael Oku | def | AEW Unified Championship Tournament - Eliminator Match | - | -
+M | Jon Moxley & Daniel Garcia | Kyle O'Reilly & Roderick Strong | def | - | - | -
+
+== 2025-09-17 | Collision #111: September to Remember
+M | Mike Bailey & Kevin Knight | Killswitch & Kip Sabian | def | "Winners qualify for AEW World Tag Team Championship 4-Way Ladder Match at All Out" | - | -
+M | Riho | Robyn Renegade | def | - | - | -
+M | Josh Alexander & Hechicero | Dante Martin & Darius Martin | def | "Winners qualify for AEW World Tag Team Championship 4-Way Ladder Match at All Out" | - | -
+
+== 2025-09-27 | Collision #112
+M | Jon Moxley & Claudio Castagnoli & Daniel Garcia | Kyle O'Reilly & Roderick Strong & Matt Menard | def | Trios Match | - | -
+M | Wheeler Yuta & Marina Shafir | Rosario Grillo & Rachael Ellering | def | - | - | -
+M | Max Caster & Anthony Bowens | Blake Christian & Lee Johnson | def | - | - | -
+M | Dalton Castle & Truth Magnum & Turbo Floyd | KM & Corey Sparks & Cowpoke Paul | def | Trios Match | - | -
+M | Kyle Fletcher | Komander | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Eddie Kingston & HOOK | Big Bill & Bryan Keith | def | Tornado Match | - | -
+M | Jamie Hayter | Julia Hart | def | - | - | -
+
+== 2025-10-04 | Collision #113
+M | Jon Moxley & Claudio Castagnoli & Daniel Garcia | Jay Lethal & Tommy Billington & Adam Priest | def | Trios Match | - | -
+M | Jamie Hayter | Anna Jay | def | - | - | -
+M | Rush & Sammy Guevara | Shane Stetson & Cha Cha Charlie | def | - | - | -
+M | Eddie Kingston | Dralístico | def | - | - | -
+M | Kyle Fletcher & Konosuke Takeshita & Josh Alexander | Johnny TV & Mansoor & Mason Madden | def | "MxM TV's Casting Call" Open Challenge Trios Match | - | -
+M | Kevin Knight | Dax Harwood | def | - | - | -
+M | Kyle O'Reilly & Roderick Strong & Orange Cassidy | Hechicero & Lance Archer & Rocky Romero | def | Trios Match | - | -
+
+== 2025-10-11 | Collision #114: Homecoming
+M | Josh Alexander | Kota Ibushi | CO | - | - | -
+M | Max Caster & Anthony Bowens | Big Bill & Bryan Keith | def | - | - | -
+M | Tay Melo & Anna Jay | Dream Girl Ellie & Carolina Cruz | def | - | - | -
+M | Thekla & Julia Hart & Skye Blue | Kris Statlander & Toni Storm & Harley Cameron | def | - | - | -
+M | Rush & Sammy Guevara & Dralístico | Johnny TV & Mansoor & Mason Madden | def | "MxM TV's Casting Call" Open Challenge Trios Match | - | -
+M | Eddie Kingston | The Beast Mortos | def | - | - | -
+M | Dax Harwood & Cash Wheeler & Megan Bayne | Mike Bailey & Kevin Knight & Willow Nightingale | def | Trios Match | - | -
+
+== 2025-10-15 | Collision #115
+M | Wheeler Yuta & Daniel Garcia | Kyle O'Reilly & Orange Cassidy | def | - | - | -
+M | Megan Bayne | Harley Cameron | def | - | - | -
+M | Brody King & Bandido & Mark Briscoe | Kyle Fletcher & Lance Archer & Rocky Romero | def | Trios Match | - | -
+
+== 2025-10-25 | Collision #116
+M | PAC | Tomohiro Ishii | def | - | - | -
+M | Thekla | Mina Shirakawa | def | - | - | -
+M | Olympia | Taya Valkyrie | def | "MxM TV's Casting Call" Open Challenge | - | -
+M | Ace Austin | Bryan Keith | def | - | - | -
+M | HOOK | Griff Garrison | def | - | - | -
+M | Ace Austin | Bryan Keith | def | - | - | -
+M | Jack Perry & Luchasaurus & Mike Bailey & Kevin Knight | Dax Harwood & Cash Wheeler & Matt Jackson & Nick Jackson | def | "Winners get $400.000" "All-Star Match" | - | -
+
+== 2025-11-01 | Collision #117: Fright Night
+M | Kazuchika Okada & Konosuke Takeshita | Max Caster & Anthony Bowens | def | - | - | -
+M | Mercedes Moné | Olympia | def | - | CMLL World Women's Championship | RETAIN
+M | Megan Bayne & Marina Shafir | Nixon Newell & Miranda Alize | def | - | - | -
+M | Roderick Strong & Mark Briscoe & Komander | Sammy Guevara & Dralístico & The Beast Mortos | def | Trios Match | - | -
+M | Juice Robinson & Austin Gunn & Ace Austin | Johnny TV & Mansoor & Mason Madden | def | "MxM TV's Casting Call" Open Challenge Trios Match | - | -
+M | Bandido | Máscara Dorada | def | - | ROH World Championship | RETAIN
+
+== 2025-11-08 | Collision #118
+M | Juice Robinson & Austin Gunn | Dax Harwood & Cash Wheeler | def | - | - | -
+M | Kyle Fletcher | Ace Austin | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Tay Melo & Anna Jay | Maya World & Hyan | def | - | - | -
+M | Jamie Hayter | Skye Blue | def | "Women's Blood & Guts Advantage Battle" Best of 3 Series - Match #2 | - | -
+M | Thekla | Harley Cameron | def | "Women's Blood & Guts Advantage Battle" Best of 3 Series - Match #3 | - | -
+M | Roderick Strong | Jon Moxley | CO | "Men's Blood & Guts Advantage Battle" Best of 3 Series - Match #3 | - | -
+
+== 2025-11-15 | Collision #119
+M | PAC & Wheeler Yuta & Daniel Garcia | Jay Lethal & Tommy Billington & Adam Priest | def | Trios Match | - | -
+M | Mark Briscoe | Mark Davis | def | "Battle of the Marks" | - | -
+M | Tay Melo | Taya Valkyrie | def | "MxM TV's Casting Call" Open Challenge | - | -
+M | Kyle Fletcher | Scorpio Sky | def | - | AEW TNT Championship | RETAIN
+M | Alex Windsor & Riho | Maya World & Hyan | def | - | - | -
+M | Bandido & Juice Robinson & Mike Bailey & Kevin Knight | Dax Harwood & Cash Wheeler & Rush & Sammy Guevara | def | - | - | -
+
+== 2025-11-19 | Collision #120
+M | Megan Bayne & Marina Shafir | Tay Melo & Anna Jay | def | AEW Women's World Tag Team Championship Tournament - Quarterfinal | - | -
+M | Kazuchika Okada | Máscara Dorada | def | "If Dorada wins, he gets a shot at AEW Unified Titles; if Okada wins, he gets a shot at CMLL World Trios Championship for Don Callis Family" Double Jeopardy Match | - | -
+M | Mercedes Moné | Red Velvet | def | vs. Interim ROH Women's World Television Championship Unification Match | ROH Women's World Television Championship | NEWCJ
+
+== 2025-11-27 | Collision #121: Thanksgiving
+M | PAC | Mike Bailey | def | Continental Classic - Gold League | - | -
+M | Daniel Garcia | Matt Menard | REF | - | - | -
+M | Dalton Castle & Truth Magnum & Turbo Floyd | Johnny TV & Mansoor & Mason Madden | def | "MxM TV's Casting Call" Open Challenge Trios Match | - | -
+M | Eddie Kingston | Katsuyori Shibata | def | - | - | -
+M | Thekla | Tay Melo | def | - | - | -
+M | Konosuke Takeshita | Roderick Strong | def | Continental Classic - Blue League | - | -
+
+== 2025-12-06 | Collision #122
+M | Orange Cassidy | Roderick Strong | def | Continental Classic - Blue League | - | -
+M | Máscara Dorada | Claudio Castagnoli | def | Continental Classic - Blue League | - | -
+M | Mercedes Moné | Leila Grey | def | - | AEW TBS Championship | RETAIN
+M | Ricochet | Ace Austin | def | - | AEW National Championship | RETAIN
+M | Konosuke Takeshita | Jon Moxley | def | Continental Classic - Blue League | - | -
+
+== 2025-12-13 | Collision #123: Winter is Coming
+M | Swerve Strickland | Josh Alexander | def | - | - | -
+M | Kris Statlander & Jamie Hayter | Julia Hart & Skye Blue | def | - | - | -
+M | - | Konosuke Takeshita ; Claudio Castagnoli | DRAW | Continental Classic - Blue League | - | -
+M | Mike Bailey | Kevin Knight | def | Continental Classic - Blue League | - | -
+M | Mark Briscoe | Daniel Garcia | def | - | AEW TNT Championship | RETAIN
+
+== 2025-12-17 | Collision #124: Holiday Bash (Night 1)
+M | Orange Cassidy | Máscara Dorada | def | Continental Classic - Blue League | - | -
+M | Jamie Hayter | Isla Dawn | def | - | - | -
+M | Dax Harwood & Cash Wheeler | Juice Robinson & Austin Gunn | def | - | AEW World Tag Team Championship | RETAIN
+
+== 2025-12-20 | Collision #124: Holiday Bash (Night 2)
+M | Jack Perry | Mike Bailey | def | Continental Classic - Gold League | - | -
+M | Eddie Kingston | Nathan Cruz | def | - | - | -
+M | Alex Windsor | Mercedes Moné | def | - | Undisputed British Women's Championship | CHANGE
+M | Kevin Knight | Kazuchika Okada | def | Continental Classic - Gold League | - | -
+
+== 2025-12-25 | Collision #125: Christmas Collision
+M | Kyle Fletcher | Jack Perry | def | Continental Classic - Gold League | - | -
+M | Konosuke Takeshita | Máscara Dorada | def | Continental Classic - Blue League | - | -
+M | Roderick Strong | Claudio Castagnoli | def | Continental Classic - Blue League | - | -
+M | - | PAC ; Kevin Knight | DRAW | Continental Classic - Blue League | - | -
+M | Willow Nightingale & Harley Cameron | Hyan & Maya World | def | - | - | -
+M | Jon Moxley | Orange Cassidy | def | Continental Classic - Blue League | - | -
+M | Kazuchika Okada | Mike Bailey | def | Continental Classic - Blue League | - | -

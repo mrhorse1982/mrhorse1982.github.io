@@ -9,6 +9,8 @@ Sources
   folder, a list of events in the same compact format as data.json (see EXTRA FORMAT below).
 
 - people.json: wrestlers who have died (dagger and dates on the page).
+- rumbles_history.txt: the Royal Rumbles before 2023, for the Royal Rumbles tab only.
+- aew/: every Dynamite, Collision and Rampage, a file per show per year.
 - rumbles.txt: every Royal Rumble entrant, with times and eliminations (the source only has the last two).
 - finishes.txt: how a match was won (pinfall, submission...), for results that don't say.
 - titles.json: hand-kept title history (see its _readme) used for the title pages.
@@ -19,7 +21,7 @@ after adding files to results/. Any "CHECK" lines printed mean a champion walked
 who isn't the champion in the title history: a change was missed, or a result is wrong.
 """
 import json, re, sys, glob, os, collections, unicodedata
-from import_results import parse_match
+from import_results import parse_aew, parse_match
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 START = "2023-01-01"
@@ -33,6 +35,18 @@ RENAMES = {
     "Bruto Americano": "Brutus Creed", "Julio Americano": "Julius Creed", '"Original" El Grande Americano': "Chad Gable",
     "Nattie": "Natalya", "Mia Yim": "Michin", "Ron Killings": "R-Truth", "Humberto": "Berto",
     "Riddick Moss": "Madcap Moss", "Zack Ryder": "Matt Cardona",
+    # seen in both companies under different names
+    "Cody": "Cody Rhodes", "Kofi": "Kofi Kingston", "Austin Creed": "Xavier Woods", "Miro": "Rusev", "Malakai Black": "Aleister Black",
+    "Mariah May": "Blake Monroe", "Ricky Starks": "Ricky Saints", "Edge": "Adam Copeland", "Cope": "Adam Copeland",
+    "Will Hobbs": "Royce Keys", "Powerhouse Hobbs": "Royce Keys", "Big Bill": "Big Cass", "W. Morrissey": "Big Cass", "Big Bill Morrissey": "Big Cass",
+    "Penta El Zero Miedo": "Penta", "Pentagón Jr.": "Penta", "Penta Oscuro": "Penta", "Rey Fénix": "Rey Fenix", "Andrade El Idolo": "Andrade",
+    "Doc Gallows": "Luke Gallows", "Erick Redbeard": "Erick Rowan", "Lacey Lane": "Kayden Carter", "Nixon Newell": "Tegan Nox",
+    "ma.çé": "Mason Madden", "mån.sôör": "Mansoor",
+    # AEW only
+    "Killswitch": "Luchasaurus", "Jungle Boy": "Jack Perry", "Tay Conti": "Tay Melo", "Anna Jay A.S.": "Anna Jay", "Trent": "Trent Beretta",
+    "Matt Lee": "Matt Menard", "Jeff Parker": "Angelo Parker", "Allie": "The Bunny", "Johnny Elite": "Johnny TV", "Santana": "Mike Santana",
+    "Billy": "Billy Gunn", "Daddy Ass": "Billy Gunn", "MT Nakazawa": "Michael Nakazawa", "Bulk Bronson": "Bear Bronson", "Stokely": "Stokely Hathaway",
+    "Pineapple Pete": "Suge D", "Paul Wight": "Big Show", "Black Taurus": "The Beast Mortos",
 }
 AMERICANO = "El Grande Americano"
 AMERICANO_SWAP = "2025-06-30"  # Chad Gable was injured and Ludwig Kaiser took over the mask on this Raw
@@ -129,18 +143,30 @@ def unify_names(events):
 def secs(t):
     return sum(int(x) * 60 ** i for i, x in enumerate(reversed(t.split(":"))))
 
-def add_rumbles(events):
-    """Put all the entrants from rumbles.txt into their Royal Rumble matches; returns the entrant tables."""
+def read_rumbles(name):
     out = []
-    for line in open(os.path.join(HERE, "rumbles.txt"), encoding="utf-8"):
+    for line in open(os.path.join(HERE, name), encoding="utf-8"):
         line = line.strip()
         if not line or line.startswith("#"): continue
         if line.startswith("=="):
-            date, who = [x.strip() for x in line[2:].split("|")]
-            out.append({"date": date, "who": who, "rows": []}); continue
-        no, n, order, by, time, elims = line.split("|")
+            date, who, *where = [x.strip() for x in line[2:].split("|")]
+            out.append({"date": date, "who": who, "rows": []} | ({"venue": where[0], "city": where[1]} if where else {})); continue
+        no, n, order, by, time, elims, *person = line.split("|")
         out[-1]["rows"].append({"no": int(no), "n": n, "out": int(order) if order.isdigit() else order,
-                                "by": by.split(";") if by else [], "t": secs(time), "el": int(elims)})
+                                "by": by.split(";") if by else [], "t": secs(time) if time else 0, "el": int(elims)} | ({"person": person[0]} if person else {}))
+    return out
+
+def past_rumbles():
+    """The Royal Rumbles from before 2023. They stay out of the events, so no record, title or wrestler page counts them.
+    Each keeps the names used that night, with "id" pointing at the one name that person's totals go under (the last column in the file)."""
+    out = read_rumbles("rumbles_history.txt")
+    for r in out:
+        r["id"] = {x["n"]: x.pop("person") for x in r["rows"] if x.get("person")}
+    return out
+
+def add_rumbles(events):
+    """Put all the entrants from rumbles.txt into their Royal Rumble matches; returns the entrant tables."""
+    out = read_rumbles("rumbles.txt")
     for i, r in enumerate(out):
         winner = next(x["n"] for x in r["rows"] if x["out"] == "W")
         ev, m = next((e, m) for e in events if e["date"] == r["date"] for m in e["matches"]
@@ -227,8 +253,11 @@ def add_finishes(events):
                 for a, b in (m["teams"][:2], m["teams"][1::-1]):
                     if (e["date"], e["show"], a["n"][0], b["n"][0]) in rows: a["w"], m["nc"] = True, False
             win, lose = [t for t in m["teams"] if t["w"]], [t for t in m["teams"] if not t["w"]]
-            key = bool(win and lose) and (e["date"], e["show"], win[0]["n"][0], lose[0]["n"][0])
-            if key in rows and (not finish(m) or m.get("fin_src") == rows[key]): m["fin_src"] = rows.pop(key)
+            if not (win and lose): continue
+            was = m.get("as", {})  # finishes.txt may use the name used that night
+            a, b = win[0]["n"][0], lose[0]["n"][0]
+            key = next((k for k in ((e["date"], e["show"], x, y) for x in (was.get(a, a), a) for y in (was.get(b, b), b)) if k in rows), None)
+            if key and (not finish(m) or m.get("fin_src") == rows[key]): m["fin_src"] = rows.pop(key)
     for r in rows: print("CHECK finishes.txt: no match found for", *r)
 
 def belts_for(title, titles):
@@ -271,7 +300,7 @@ def build_titles(events):
             else:
                 new(x["champs"], x["date"], where=x["where"], beat=x.get("beat", []), note=x.get("note", ""))
         for i, e in enumerate(events):
-            while todo and (todo[0]["date"] < e["date"] or (todo[0]["date"] == e["date"] and todo[0]["how"] == "partner")):
+            while todo and (todo[0]["date"] < e["date"] or (todo[0]["date"] == e["date"] and (todo[0]["how"] == "partner" or todo[0].get("before")))):
                 off_show(todo.pop(0))
             for k, m in enumerate(e["matches"]):
                 if d["id"] not in m["belts"]: continue
@@ -305,7 +334,7 @@ def build_titles(events):
         # a vacancy ends when the next reign starts
         for a, b in zip(reigns, reigns[1:]):
             if not a.get("to"): a["to"] = b["from"]
-        out.append({k: d[k] for k in ("id", "name", "about", "tag", "trophy", "guest") if k in d} | {"reigns": reigns})
+        out.append({k: d[k] for k in ("id", "co", "name", "about", "tag", "trophy", "guest") if k in d} | {"reigns": reigns})
     return out
 
 def main():
@@ -316,6 +345,8 @@ def main():
         events = [e for e in json.load(open(path, encoding="utf-8"))["events"] if e["id"].startswith("wwe")]
         for e in events:
             for m in e["matches"]: m.pop("fin_src", None)  # put back from finishes.txt and CORRECTIONS
+    folder = os.path.join(HERE, "aew")
+    events += [e for f in sorted(os.listdir(folder)) if f.endswith(".txt") for e in parse_aew(os.path.join(folder, f))]
     extra_path = os.path.join(HERE, "extra.json")
     if os.path.exists(extra_path):
         extra = json.load(open(extra_path, encoding="utf-8"))
@@ -345,7 +376,7 @@ def main():
         i, j = txt.find("const MEETS"), txt.find("const HOF")
         if i >= 0 and j > i: met.update(re.findall(r'\{n:"([^"]+)"', txt[i:j]))
     died = json.load(open(os.path.join(HERE, "people.json"), encoding="utf-8"))["died"]
-    json.dump({"built": __import__("datetime").date.today().isoformat(), "events": events, "titles": titles, "rumbles": rumbles, "died": died, "live": sorted({LIVE_NAMES.get(n) or RENAMES.get(n, n) for n in live}), "met": sorted(met)},
+    json.dump({"built": __import__("datetime").date.today().isoformat(), "events": events, "titles": titles, "rumbles": rumbles, "past": past_rumbles(), "died": died, "live": sorted({LIVE_NAMES.get(n) or RENAMES.get(n, n) for n in live}), "met": sorted(met)},
               open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     c = collections.Counter(e["show"] for e in events)
     print(len(events), "events,", sum(len(e["matches"]) for e in events), "matches", dict(c))

@@ -1,0 +1,1283 @@
+# Royal Rumbles from before the watched shows start in January 2023, shown on the Royal Rumbles tab only
+# One block per match: date | men or women | venue | city. Rows are laid out as in rumbles.txt; a reason in place of who threw them out starts with =. A 7th column gives the name their totals go under when it differs.
+# Source: Wikipedia's Royal Rumble pages, order and eliminations checked against thesmackdownhotel.com
+
+== 1988-01-24 | men | Copps Coliseum | Hamilton, Ontario, Canada
+1|Bret Hart|8|Don Muraco|25:42|1
+2|Tito Santana|2|Bret Hart;Jim Neidhart|10:41|0
+3|Butch Reed|1|Jake Roberts|3:18|0
+4|Jim Neidhart|6|Hillbilly Jim|19:06|1
+5|Jake Roberts|10|One Man Gang|21:52|2
+6|Harley Race|4|Don Muraco|10:03|0
+7|Jim Brunzell|5|Nikolai Volkoff|12:06|1
+8|Sam Houston|7|Ron Bass|14:39|0
+9|Danny Davis|13|Jim Duggan|17:51|0
+10|Boris Zhukov|3|Jake Roberts;Jim Brunzell|2:33|0
+11|Don Muraco|17|Dino Bravo;One Man Gang|16:10|3
+12|Nikolai Volkoff|11|Jim Duggan|11:40|1
+13|Jim Duggan|W||14:43|3
+14|Ron Bass|16|Don Muraco|10:14|2
+15|B. Brian Blair|9|One Man Gang|5:50|0
+16|Hillbilly Jim|12|One Man Gang|5:55|1
+17|Dino Bravo|18|One Man Gang|8:12|2
+18|Ultimate Warrior|14|Dino Bravo;One Man Gang|3:51|0
+19|One Man Gang|19|Jim Duggan|6:50|6|Akeem
+20|Junkyard Dog|15|Ron Bass|2:30|0
+
+== 1989-01-15 | men | The Summit | Houston, Texas
+1|Ax|4|Mr. Perfect|14:37|0
+2|Smash|1|André the Giant|4:55|0
+3|André the Giant|5|André the Giant|14:55|3
+4|Mr. Perfect|11|Hulk Hogan|27:58|1
+5|Ronnie Garvin|2|André the Giant|2:39|0
+6|Greg Valentine|8|Randy Savage|19:52|0
+7|Jake Roberts|3|André the Giant|2:08|0
+8|Ron Bass|7|Shawn Michaels;Marty Jannetty|12:36|0
+9|Shawn Michaels|9|Arn Anderson;Randy Savage|14:30|1
+10|Bushwhacker Butch|13|Hulk Hogan;Bad News Brown|18:13|1
+11|The Honky Tonk Man|6|Bushwhacker Butch;Tito Santana|4:12|0
+12|Tito Santana|12|Arn Anderson;Randy Savage|12:47|1
+13|Bad News Brown|19|Hulk Hogan|16:24|1
+14|Marty Jannetty|10|Tully Blanchard|7:52|1
+15|Randy Savage|20|Hulk Hogan|12:26|3
+16|Arn Anderson|16|Hulk Hogan|10:00|2
+17|Tully Blanchard|17|Hulk Hogan|8:02|1
+18|Hulk Hogan|21|Akeem;Big Boss Man|11:31|10
+19|Bushwhacker Luke|15|Hulk Hogan|3:08|0
+20|Koko B. Ware|14|Hulk Hogan|1:08|0
+21|The Warlord|18|Hulk Hogan|0:02|0
+22|Big Boss Man|22|Hulk Hogan|4:18|1
+23|Akeem|28|Big John Studd|18:36|2
+24|Brutus Beefcake|24|Ted DiBiase;The Barbarian|13:56|0
+25|The Red Rooster|23|Ted DiBiase|11:17|0
+26|The Barbarian|26|Rick Martel|11:15|2
+27|Big John Studd|W||12:21|2
+28|Hercules|25|Ted DiBiase;The Barbarian|6:11|0
+29|Rick Martel|27|Akeem|5:29|1
+30|Ted DiBiase|29|Big John Studd|6:27|3
+
+== 1990-01-21 | men | Orlando Arena | Orlando, Florida
+1|Ted DiBiase|18|Ultimate Warrior|44:47|4
+2|Koko B. Ware|1|Ted DiBiase|1:36|0
+3|Marty Jannetty|2|Ted DiBiase|1:35|0
+4|Jake Roberts|3|Randy Savage|10:03|0
+5|Randy Savage|4|Dusty Rhodes|10:10|1
+6|Roddy Piper|7|Bad News Brown|12:20|1
+7|The Warlord|5|André the Giant|8:16|0
+8|Bret Hart|9|Dusty Rhodes|16:16|0
+9|Bad News Brown|6|Roddy Piper|6:04|1
+10|Dusty Rhodes|12|Canadian Earthquake|18:18|2
+11|André the Giant|10|Ax;Smash|10:16|2
+12|The Red Rooster|8|André the Giant|1:58|0
+13|Ax|13|Canadian Earthquake|12:50|1
+14|Haku|20|Hulk Hogan|22:31|2
+15|Smash|16|Haku|15:01|2
+16|Akeem|11|Jimmy Snuka|2:31|0
+17|Jimmy Snuka|19|Hulk Hogan|17:03|2
+18|Dino Bravo|15|Ultimate Warrior|6:13|1
+19|Canadian Earthquake|14|Jim Neidhart;Haku;Smash;Jimmy Snuka;Dino Bravo;Ted DiBiase|2:31|2|Earthquake
+20|Jim Neidhart|17|Ultimate Warrior;Ted DiBiase;Rick Martel|8:42|1
+21|Ultimate Warrior|25|Hulk Hogan;The Barbarian;Rick Rude|14:29|6
+22|Rick Martel|24|Ultimate Warrior|8:14|2
+23|Tito Santana|21|Ultimate Warrior;Rick Martel|5:09|0
+24|The Honky Tonk Man|22|Hulk Hogan|4:01|0
+25|Hulk Hogan|W||12:49|6
+26|Shawn Michaels|23|Ultimate Warrior|0:12|0
+27|The Barbarian|26|Hercules|5:47|1
+28|Rick Rude|28|Hulk Hogan;Mr. Perfect|6:29|2
+29|Hercules|27|Rick Rude|3:02|1
+30|Mr. Perfect|29|Hulk Hogan|3:32|1
+
+== 1991-01-19 | men | Miami Arena | Miami, Florida
+1|Bret Hart|4|The Undertaker|20:33|0
+2|Dino Bravo|1|Greg Valentine|3:06|0
+3|Greg Valentine|14|Hulk Hogan|44:03|1
+4|Paul Roma|3|Jake Roberts|14:05|0
+5|The Texas Tornado|7|The Undertaker|24:17|0
+6|Rick Martel|25|The British Bulldog|52:17|4
+7|Saba Simba|2|Rick Martel|2:27|0
+8|Bushwhacker Butch|5|The Undertaker|10:07|0
+9|Jake Roberts|6|Rick Martel|12:58|1
+10|Hercules|17|Brian Knobbs|37:36|1
+11|Tito Santana|15|Earthquake|30:23|0
+12|The Undertaker|9|Hawk;Animal|14:16|3
+13|Jimmy Snuka|8|Hawk|8:06|0
+14|The British Bulldog|26|Earthquake;Brian Knobbs|36:43|3
+15|Smash|13|Hulk Hogan|18:22|0
+16|Hawk|10|Rick Martel;Hercules|6:37|2
+17|Shane Douglas|20|Brian Knobbs|26:23|0
+18|Randy Savage|X|||0
+19|Animal|11|Earthquake|6:39|1|Road Warrior Animal
+20|Crush|18|Hulk Hogan|18:34|0
+21|Jim Duggan|12|Mr. Perfect|4:44|0
+22|Earthquake|28|Hulk Hogan|24:42|4
+23|Mr. Perfect|22|The British Bulldog|16:14|1
+24|Hulk Hogan|W||21:00|7
+25|Haku|24|The British Bulldog|13:24|0
+26|Jim Neidhart|23|Rick Martel|11:11|0
+27|Bushwhacker Luke|16|Earthquake|0:04|0
+28|Brian Knobbs|27|Hulk Hogan|10:07|3
+29|The Warlord|19|Hulk Hogan|1:35|0
+30|Tugboat|21|Hulk Hogan|2:32|0|Typhoon
+
+== 1992-01-19 | men | Knickerbocker Arena | Albany, New York
+1|The British Bulldog|7|Ric Flair|23:33|3
+2|Ted DiBiase|1|The British Bulldog|1:18|0
+3|Ric Flair|W||1:00:02|5
+4|Jerry Sags|2|The British Bulldog|1:06|0
+5|Haku|3|The British Bulldog|1:51|0
+6|Shawn Michaels|10|Tito Santana|15:46|1
+7|Tito Santana|9|Shawn Michaels|13:55|1
+8|The Barbarian|11|Hercules|12:55|0
+9|The Texas Tornado|8|Ric Flair|9:20|0
+10|Repo Man|6|Big Boss Man|6:23|2|Smash
+11|Greg Valentine|5|Repo Man|4:12|0
+12|Nikolai Volkoff|4|Repo Man|1:03|0
+13|Big Boss Man|13|Ric Flair|3:38|2
+14|Hercules|12|Big Boss Man|0:56|1
+15|Roddy Piper|26|Sid Justice|34:06|1
+16|Jake Roberts|15|Randy Savage|10:55|0
+17|Jim Duggan|19|Virgil|20:45|1
+18|Irwin R. Schyster|23|Roddy Piper|27:01|0
+19|Jimmy Snuka|14|The Undertaker|2:27|0
+20|The Undertaker|17|Hulk Hogan|13:51|1
+21|Randy Savage|27|Ric Flair;Sid Justice|22:26|2
+22|The Berzerker|18|Hulk Hogan|9:00|0
+23|Virgil|20|Jim Duggan|7:29|1
+24|Col. Mustafa|16|Randy Savage|2:36|0
+25|Rick Martel|25|Sid Justice|12:39|1
+26|Hulk Hogan|28|Sid Justice|11:29|3
+27|Skinner|21|Rick Martel|2:13|0
+28|Sgt. Slaughter|22|Sid Justice|4:37|0
+29|Sid Justice|29|Ric Flair|5:55|6
+30|The Warlord|24|Hulk Hogan;Sid Justice|1:43|0
+
+== 1993-01-24 | men | ARCO Arena | Sacramento, California
+1|Ric Flair|4|Mr. Perfect|18:38|1
+2|Bob Backlund|28|Yokozuna|1:01:10|2
+3|Papa Shango|1|Ric Flair|0:28|0|The Godfather
+4|Ted DiBiase|13|The Undertaker|24:55|4
+5|Brian Knobbs|2|Ted DiBiase|2:58|0
+6|Virgil|7|The Berzerker|17:08|0
+7|Jerry Lawler|6|Mr. Perfect|14:35|2
+8|Max Moon|3|Jerry Lawler|1:56|0
+9|Genichiro Tenryu|10|The Undertaker|13:17|0
+10|Mr. Perfect|8|Jerry Lawler;Koko B. Ware;Ted DiBiase|9:15|3
+11|Skinner|5|Mr. Perfect|3:05|0
+12|Koko B. Ware|12|Ted DiBiase|8:31|1
+13|Samu|9|The Undertaker|4:49|0
+14|The Berzerker|14|The Undertaker|5:21|1
+15|The Undertaker|15|Giant González|4:14|4
+16|Terry Taylor|11|Ted DiBiase|0:24|0|The Red Rooster
+17|Damien Demento|17|Carlos Colón|12:27|0
+18|Irwin R. Schyster|19|Earthquake|16:00|0
+19|Tatanka|20|Yokozuna|17:34|0
+20|Jerry Sags|24|Owen Hart|21:50|0
+21|Typhoon|16|Earthquake|5:12|0
+22|Fatu|18|Bob Backlund|6:32|0|Rikishi
+23|Earthquake|22|Yokozuna|11:00|2
+24|Carlos Colón|21|Yokozuna|7:25|1
+25|Tito Santana|23|Yokozuna|11:01|0
+26|Rick Martel|27|Bob Backlund|11:23|0
+27|Yokozuna|W||14:53|7
+28|Owen Hart|25|Yokozuna|5:39|1
+29|Repo Man|26|Randy Savage|3:33|0|Smash
+30|Randy Savage|29|Yokozuna|9:01|1
+
+== 1994-01-22 | men | Providence Civic Center | Providence, Rhode Island
+1|Scott Steiner|4|Diesel|9:00|1
+2|Samu|1|Scott Steiner|3:13|0
+3|Rick Steiner|2|Owen Hart|3:57|0
+4|Kwang|6|Diesel|5:57|0|Savio Vega
+5|Owen Hart|5|Diesel|4:10|1
+6|Bart Gunn|3|Diesel|2:30|0
+7|Diesel|13|Crush;Bam Bam Bigelow;Mabel;Thurman "Sparky" Plugg;Shawn Michaels|17:41|7|Kevin Nash
+8|Bob Backlund|7|Diesel|0:41|0
+9|Billy Gunn|8|Diesel|0:14|0
+10|Virgil|9|Diesel|0:32|0
+11|Randy Savage|11|Crush|4:38|1
+12|Jeff Jarrett|10|Randy Savage|1:19|0
+13|Crush|16|Bam Bam Bigelow;Thurman "Sparky" Plugg;Lex Luger;Bret Hart|25:03|3
+14|Doink the Clown|12|Bam Bam Bigelow|1:48|0
+15|Bam Bam Bigelow|23|Lex Luger|30:12|5
+16|Mabel|14|Crush;Bam Bam Bigelow;Thurman "Sparky" Plugg;Shawn Michaels;Greg Valentine;Tatanka;The Great Kabuki|9:57|1|Viscera
+17|Thurman "Sparky" Plugg|17|Shawn Michaels;Bret Hart|21:33|3|Hardcore Holly
+18|Shawn Michaels|27|Lex Luger|29:17|4
+19|Mo|21|Fatu|22:46|0
+20|Greg Valentine|18|Rick Martel|20:39|1
+21|Tatanka|22|Bam Bam Bigelow|20:07|2
+22|The Great Kabuki|15|Lex Luger|2:46|1
+23|Lex Luger|W||21:58|7
+24|Genichiro Tenryu|25|Lex Luger;Bret Hart|17:21|0
+25|Bastion Booger|X|||0
+26|Rick Martel|19|Tatanka|11:22|1
+27|Bret Hart|W||15:08|5
+28|Fatu|26|Bret Hart|13:04|1|Rikishi
+29|Marty Jannetty|24|Shawn Michaels|8:18|0
+30|Adam Bomb|20|Lex Luger|4:55|0
+
+== 1995-01-22 | men | USF Sun Dome | Tampa, Florida
+1|Shawn Michaels|W||38:41|8
+2|The British Bulldog|29|Shawn Michaels|38:41|4
+3|Eli Blu|9|Sione|9:56|1
+4|Duke Droese|3|Shawn Michaels|8:13|0
+5|Jimmy Del Ray|1|The British Bulldog|1:25|0
+6|Sione|10|Eli Blu|6:55|3|The Barbarian
+7|Tom Prichard|6|Shawn Michaels|5:30|0
+8|Doink the Clown|7|Kwang|4:50|0
+9|Kwang|8|Sione|4:01|1|Savio Vega
+10|Rick Martel|5|Sione|2:29|0
+11|Owen Hart|2|The British Bulldog|0:03|0
+12|Timothy Well|4|The British Bulldog|0:23|0
+13|Bushwhacker Luke|11|Shawn Michaels|0:12|0
+14|Jacob Blu|12|Shawn Michaels|0:17|0
+15|King Kong Bundy|14|Mabel|3:00|1
+16|Mo|13|King Kong Bundy|0:03|0
+17|Mabel|16|Lex Luger|1:58|1|Viscera
+18|Bushwhacker Butch|15|Shawn Michaels|0:19|0
+19|Lex Luger|27|Crush;Shawn Michaels|18:51|4
+20|Mantaur|18|Lex Luger|9:33|0
+21|Aldo Montoya|23|Shawn Michaels|13:21|1
+22|Henry O. Godwinn|26|Lex Luger|14:40|1
+23|Billy Gunn|20|Crush;Dick Murdoch|7:25|0
+24|Bart Gunn|19|Crush;Dick Murdoch|6:19|0
+25|Bob Backlund|17|Lex Luger|0:16|0
+26|Steven Dunn|21|Aldo Montoya|4:29|0
+27|Dick Murdoch|25|Henry O. Godwinn|5:08|2
+28|Adam Bomb|22|Crush|5:20|0
+29|Fatu|24|Crush|5:32|0|Rikishi
+30|Crush|28|The British Bulldog|8:51|5
+
+== 1996-01-21 | men | Selland Arena | Fresno, California
+1|Hunter Hearst Helmsley|19|Diesel|48:04|1|Triple H
+2|Henry O. Godwinn|2|Jake Roberts|16:24|0
+3|Bob Backlund|1|Yokozuna|12:22|0
+4|Jerry Lawler|16|Shawn Michaels|36:02|0
+5|Bob Holly|18|The Ringmaster|39:35|0|Hardcore Holly
+6|King Mabel|3|Yokozuna|12:14|0|Viscera
+7|Jake Roberts|6|Vader|14:39|2
+8|Dory Funk Jr.|5|Savio Vega|10:53|0
+9|Yokozuna|11|Shawn Michaels|19:14|3
+10|1-2-3 Kid|13|Shawn Michaels|15:40|0|X-Pac
+11|Takao Omori|4|Hunter Hearst Helmsley;Jake Roberts|2:48|0
+12|Savio Vega|10|Vader|12:28|1
+13|Vader|12|Shawn Michaels|11:04|4
+14|Doug Gilbert|7|Vader|2:59|0
+15|Squat Team #1|8|Vader|1:11|0
+16|Squat Team #2|9|Yokozuna|0:24|0
+17|Owen Hart|21|Diesel;Shawn Michaels|20:43|2
+18|Shawn Michaels|W||26:10|8
+19|Hakushi|14|Owen Hart|1:53|0
+20|Tatanka|17|Diesel|4:09|1
+21|Aldo Montoya|15|Tatanka|1:52|0
+22|Diesel|29|Shawn Michaels|17:51|5|Kevin Nash
+23|Kama|28|Diesel|15:57|1|The Godfather
+24|The Ringmaster|23|Fatu|10:57|1|Stone Cold Steve Austin
+25|Barry Horowitz|20|Owen Hart|4:15|0
+26|Fatu|24|Isaac Yankem, DDS|7:07|1|Rikishi
+27|Isaac Yankem, DDS|25|Shawn Michaels|7:05|1|Kane
+28|Marty Jannetty|22|The British Bulldog|2:35|0
+29|The British Bulldog|27|Shawn Michaels|3:39|1
+30|Duke Droese|26|Diesel;Kama|1:10|0
+
+== 1997-01-19 | men | Alamodome | San Antonio, Texas
+1|Crush|3|Phineas I. Godwinn|6:17|0
+2|Ahmed Johnson|2|Ahmed Johnson|3:02|2
+3|Razor Ramon|1|Ahmed Johnson|0:17|0|Rick Bognar
+4|Phineas I. Godwinn|4|Stone Cold Steve Austin|2:52|1
+5|Stone Cold Steve Austin|W||45:07|10
+6|Bart Gunn|5|Stone Cold Steve Austin|0:26|0
+7|Jake "The Snake" Roberts|6|Stone Cold Steve Austin|1:10|0|Jake Roberts
+8|The British Bulldog|8|Owen Hart|8:04|1
+9|Pierroth|10|Mil Máscaras|10:32|1
+10|The Sultan|7|The British Bulldog|3:23|0|Rikishi
+11|Mil Máscaras|11|Mil Máscaras|7:28|2
+12|Hunter Hearst Helmsley|12|Goldust|6:42|0|Triple H
+13|Owen Hart|17|Stone Cold Steve Austin|8:29|2
+14|Goldust|13|Owen Hart|5:33|1|Dustin Rhodes
+15|Cibernetico|9|Mil Máscaras;Pierroth|1:25|0
+16|Marc Mero|16|Stone Cold Steve Austin|3:53|0
+17|Latin Lover|14|Faarooq|1:47|0
+18|Faarooq|15|Ahmed Johnson|0:41|1
+19|Savio Vega|18|Stone Cold Steve Austin|0:46|0
+20|Jesse James|19|Stone Cold Steve Austin|0:29|0|Road Dogg
+21|Bret Hart|29|Stone Cold Steve Austin|21:12|2
+22|Jerry Lawler|20|Bret Hart|0:04|0
+23|Diesel|28|Bret Hart|17:49|0|Kane
+24|Terry Funk|24|Mankind|15:18|0
+25|Rocky Maivia|23|Mankind|13:00|0|The Rock
+26|Mankind|25|The Undertaker|12:20|2|Mick Foley
+27|Flash Funk|21|Vader|6:12|0
+28|Vader|26|Stone Cold Steve Austin|10:06|1
+29|Henry O. Godwinn|22|The Undertaker|6:11|0
+30|The Undertaker|27|Stone Cold Steve Austin|6:46|2
+
+== 1998-01-18 | men | San Jose Arena | San Jose, California
+1|Cactus Jack|2|Chainsaw Charlie|9:21|1|Mick Foley
+2|Chainsaw Charlie|6|Mankind|25:19|3|Terry Funk
+3|Tom Brandi|1|Cactus Jack;Chainsaw Charlie|0:12|0
+4|"The Rock" Rocky Maivia|28|Stone Cold Steve Austin|51:32|3|The Rock
+5|Mosh|3|Kurrgan|13:09|0
+6|Phineas I. Godwinn|12|Mark Henry|28:48|1
+7|8-Ball|14|Stone Cold Steve Austin|30:43|1
+8|Blackjack Bradshaw|15|Dude Love|35:45|1|John Layfield
+9|Owen Hart|10|Chyna;Triple H|2:00|1
+10|Steve Blackman|4|Kurrgan|5:58|0
+11|D'Lo Brown|16|Faarooq|32:21|1
+12|Kurrgan|5|8-Ball;Blackjack Bradshaw;Ken Shamrock;Chainsaw Charlie;Phineas I. Godwinn;"The Rock" Rocky Maivia|3:38|2
+13|Marc Mero|13|Stone Cold Steve Austin|19:38|0
+14|Ken Shamrock|9|"The Rock" Rocky Maivia|9:15|1
+15|Thrasher|18|Stone Cold Steve Austin|28:08|0
+16|Mankind|7|The Artist Formerly Known as Goldust|2:07|1|Mick Foley
+17|The Artist Formerly Known as Goldust|23|Chainz|26:01|2|Dustin Rhodes
+18|Jeff Jarrett|8|Owen Hart|1:05|0
+19|The Honky Tonk Man|17|Vader|19:55|0
+20|Ahmed Johnson|11|D'Lo Brown;Mark Henry|3:18|0
+21|Mark Henry|25|Faarooq|19:07|2
+22|Skull|X|||0
+23|Kama Mustafa|19|Stone Cold Steve Austin|13:58|0|The Godfather
+24|Stone Cold Steve Austin|W||15:58|7
+25|Henry O. Godwinn|22|Dude Love|11:32|0
+26|Savio Vega|20|Stone Cold Steve Austin|9:29|0
+27|Faarooq|27|"The Rock" Rocky Maivia|10:03|3
+28|Dude Love|26|Faarooq|7:53|2|Mick Foley
+29|Chainz|24|Stone Cold Steve Austin|4:56|1
+30|Vader|21|The Artist Formerly Known as Goldust|2:15|1
+
+== 1999-01-24 | men | Arrowhead Pond of Anaheim | Anaheim, California
+1|Stone Cold Steve Austin|29|Mr. McMahon|56:38|8
+2|Mr. McMahon|W||56:38|1
+3|Golga|1|Stone Cold Steve Austin|0:15|0|Earthquake
+4|Droz|7|Mabel|12:30|0
+5|Edge|8|Road Dogg|11:51|1|Adam Copeland
+6|Gillberg|2|Edge|0:06|0
+7|Steve Blackman|4|Mabel|7:22|0
+8|Dan Severn|3|Mabel|5:43|0
+9|Tiger Ali Singh|5|Mabel|4:02|0
+10|The Blue Meanie|6|Mabel|2:59|0
+11|Mabel|9|Bradshaw;Faarooq;Mideon|1:26|5|Viscera
+12|Road Dogg|12|Kane|10:41|3
+13|Gangrel|10|Road Dogg|0:26|0
+14|Kurrgan|13|Kane|6:54|0
+15|Al Snow|11|Road Dogg|0:47|0
+16|Goldust|15|Kane|4:02|0|Dustin Rhodes
+17|The Godfather|14|Kane|1:40|0
+18|Kane|16|Kane|0:53|4
+19|Ken Shamrock|17|Stone Cold Steve Austin|4:50|0
+20|Billy Gunn|18|Stone Cold Steve Austin|7:05|0
+21|Test|19|Stone Cold Steve Austin|12:48|0
+22|Big Boss Man|28|Stone Cold Steve Austin|18:53|2
+23|Triple H|25|Stone Cold Steve Austin|14:21|2
+24|Val Venis|24|Triple H|12:41|0
+25|X-Pac|20|Big Boss Man|5:44|0
+26|Mark Henry|22|Chyna|7:57|0
+27|Jeff Jarrett|21|Triple H|3:39|0
+28|D'Lo Brown|27|Big Boss Man|9:11|0
+29|Owen Hart|26|Stone Cold Steve Austin|6:31|0
+30|Chyna|23|Stone Cold Steve Austin|0:35|1
+
+== 2000-01-23 | men | Madison Square Garden | Manhattan, New York
+1|D'Lo Brown|3|Rikishi|6:08|0
+2|Grand Master Sexay|4|Rikishi|7:42|0
+3|Mosh|1|Rikishi|3:37|0
+4|Christian|2|Rikishi|2:08|0|Christian Cage
+5|Rikishi|8|Big Boss Man;Bob Backlund;Edge;Gangrel;Test;The British Bulldog|16:23|7
+6|Scotty 2 Hotty|5|Rikishi|1:02|0
+7|Steve Blackman|6|Rikishi|0:44|0
+8|Viscera|7|Rikishi|1:25|0
+9|Big Boss Man|15|The Rock|22:47|3
+10|Test|17|Big Show|26:17|1
+11|The British Bulldog|13|Road Dogg|15:22|1
+12|Gangrel|18|Big Show|23:19|1
+13|Edge|14|Al Snow;Val Venis|14:48|1|Adam Copeland
+14|Bob Backlund|9|Chris Jericho|2:00|1
+15|Chris Jericho|10|Chyna|3:47|1
+16|Crash Holly|16|The Rock|14:54|0
+17|Chyna|11|Big Boss Man|0:38|1
+18|Faarooq|12|Big Boss Man|0:18|0
+19|Road Dogg|25|Billy Gunn|19:02|2
+20|Al Snow|24|The Rock|17:17|2
+21|Val Venis|20|Kane|11:47|1
+22|Prince Albert|21|Kane|11:23|0|Albert
+23|Hardcore Holly|22|Al Snow|11:48|0
+24|The Rock|W||14:47|4
+25|Billy Gunn|26|Kane|9:38|2
+26|Big Show|29|The Rock|11:12|4
+27|Bradshaw|19|Billy Gunn;Road Dogg|0:25|0|John Layfield
+28|Kane|27|X-Pac|6:11|3
+29|The Godfather|23|Big Show|1:32|0
+30|X-Pac|28|Big Show|3:32|1
+
+== 2001-01-21 | men | New Orleans Arena | New Orleans, Louisiana
+1|Jeff Hardy|4|Matt Hardy|6:36|3
+2|Bull Buchanan|1|Jeff Hardy;Matt Hardy|2:08|0
+3|Matt Hardy|3|Jeff Hardy|4:45|3
+4|Faarooq|2|Jeff Hardy;Matt Hardy|0:58|0
+5|Drew Carey|5|Drew Carey|2:54|1
+6|Kane|29|Stone Cold Steve Austin|53:46|11
+7|Raven|9|Kane|8:51|0
+8|Al Snow|8|Kane|7:08|0
+9|Perry Saturn|10|Kane|5:02|0
+10|Steve Blackman|7|Kane|3:08|0
+11|Grand Master Sexay|6|Kane|1:03|0
+12|The Honky Tonk Man|11|Kane|1:16|0
+13|The Rock|28|Kane|38:42|3
+14|The Goodfather|12|The Rock|0:13|0|The Godfather
+15|Tazz|13|Kane|0:10|0
+16|Bradshaw|18|The Undertaker|17:40|0|John Layfield
+17|Albert|20|Kane|15:53|0
+18|Hardcore Holly|21|The Undertaker|14:04|0
+19|K-Kwik|16|Big Show|7:53|0|R-Truth
+20|Val Venis|22|The Undertaker|10:22|0
+21|William Regal|14|Test|2:01|0
+22|Test|15|Big Show|2:08|1
+23|Big Show|17|The Rock|1:23|2
+24|Crash Holly|19|Kane|2:31|0
+25|The Undertaker|25|Rikishi|10:45|4
+26|Scotty 2 Hotty|23|Kane;The Undertaker|0:47|0
+27|Stone Cold Steve Austin|W||9:38|3
+28|Billy Gunn|27|Stone Cold Steve Austin|7:22|0
+29|Haku|24|Stone Cold Steve Austin|2:51|0
+30|Rikishi|26|The Rock|2:35|1
+
+== 2002-01-20 | men | Philips Arena | Atlanta, Georgia
+1|Rikishi|6|The Undertaker|13:39|1
+2|Goldust|4|The Undertaker|12:52|0|Dustin Rhodes
+3|Big Boss Man|1|Rikishi|3:05|0
+4|Bradshaw|3|Billy|7:17|0|John Layfield
+5|Lance Storm|2|Al Snow|4:46|0
+6|Al Snow|5|The Undertaker|5:12|1
+7|Billy|7|The Undertaker|3:37|1|Billy Gunn
+8|The Undertaker|10|Maven|7:40|7
+9|Matt Hardy|9|The Undertaker|4:16|0
+10|Jeff Hardy|8|The Undertaker|1:30|0
+11|Maven|11|The Undertaker|3:34|1
+12|Scotty 2 Hotty|12|Diamond Dallas Page|2:36|0
+13|Christian|16|Stone Cold Steve Austin|12:14|3|Christian Cage
+14|Diamond Dallas Page|13|Christian|5:15|1
+15|Chuck|17|Stone Cold Steve Austin|9:04|2|Chuck Palumbo
+16|The Godfather|15|Chuck;Christian|1:48|0
+17|Albert|14|Chuck;Christian|0:48|0
+18|Perry Saturn|18|Stone Cold Steve Austin|2:57|0
+19|Stone Cold Steve Austin|27|Kurt Angle;Mr. Perfect|26:46|7
+20|Val Venis|19|Stone Cold Steve Austin|2:58|0
+21|Test|20|Stone Cold Steve Austin|1:42|0
+22|Triple H|W||23:14|4
+23|The Hurricane|21|Stone Cold Steve Austin;Triple H|0:39|0
+24|Faarooq|22|Triple H|0:36|0
+25|Mr. Perfect|28|Triple H|15:18|1
+26|Kurt Angle|29|Triple H|16:09|2
+27|Big Show|23|Kane|2:45|0
+28|Kane|24|Kurt Angle|1:02|1
+29|Rob Van Dam|25|Booker T|2:12|0
+30|Booker T|26|Stone Cold Steve Austin|0:33|1
+
+== 2003-01-19 | men | FleetCenter | Boston, Massachusetts
+1|Shawn Michaels|1|Chris Jericho|2:05|0
+2|Chris Jericho|14|Test|39:00|6
+3|Christopher Nowinski|2|Rey Mysterio|4:37|0
+4|Rey Mysterio|3|Chris Jericho|5:55|1
+5|Edge|10|Chris Jericho|11:00|3|Adam Copeland
+6|Christian|9|Chris Jericho|9:03|1|Christian Cage
+7|Chavo Guerrero|8|Edge|7:10|0
+8|Tajiri|6|Chris Jericho|4:41|0
+9|Bill DeMott|4|Edge|2:13|0
+10|Tommy Dreamer|5|Chris Jericho;Christian|0:48|0
+11|B-2|7|Edge|0:24|0|Bull Buchanan
+12|Rob Van Dam|26|Kane|33:00|2
+13|Matt Hardy|21|Brock Lesnar|27:13|0
+14|Eddie Guerrero|13|Booker T|16:29|0
+15|Jeff Hardy|11|Rob Van Dam|7:26|0
+16|Rosey|12|Kane|10:16|0
+17|Test|17|Batista|18:45|1
+18|John Cena|22|The Undertaker|19:45|0
+19|Charlie Haas|19|Brock Lesnar|17:16|2
+20|Rikishi|18|Batista|14:55|0
+21|Jamal|23|The Undertaker|16:07|0|Umaga
+22|Kane|28|The Undertaker|20:24|3
+23|Shelton Benjamin|20|Brock Lesnar|10:54|2
+24|Booker T|16|Charlie Haas;Shelton Benjamin|6:20|1
+25|A-Train|25|Kane;Rob Van Dam|11:00|0|Albert
+26|Maven|24|The Undertaker|8:19|0
+27|Goldust|15|Charlie Haas;Shelton Benjamin|0:47|0|Dustin Rhodes
+28|Batista|27|The Undertaker|9:55|2
+29|Brock Lesnar|W||9:00|4
+30|The Undertaker|29|Brock Lesnar|6:45|5
+
+== 2004-01-25 | men | Wachovia Center | Philadelphia, Pennsylvania
+1|Chris Benoit|W||1:01:31|6
+2|Randy Orton|18|Mick Foley|33:44|5
+3|Mark Henry|3|Chris Benoit|5:14|1
+4|Tajiri|2|Rhyno|3:39|0
+5|Bradshaw|1|Chris Benoit|0:38|0|John Layfield
+6|Rhyno|7|Chris Benoit|14:00|1
+7|Matt Hardy|8|René Duprée|14:18|0
+8|Scott Steiner|5|Booker T|6:49|0
+9|Matt Morgan|10|Chris Benoit|12:14|1
+10|The Hurricane|4|Matt Morgan|0:19|0
+11|Booker T|12|Randy Orton|9:11|2
+12|Kane|6|Booker T|1:40|0
+13|Spike Dudley|X|||0
+14|Rikishi|11|Randy Orton|3:48|1
+15|René Duprée|9|Rikishi|0:33|1
+16|A-Train|13|Chris Benoit|1:44|0|Albert
+17|Shelton Benjamin|14|Randy Orton|0:37|0
+18|Ernest Miller|15|Randy Orton|0:56|0
+19|Kurt Angle|27|Big Show|29:04|1
+20|Rico|16|Randy Orton|1:06|0
+21|Mick Foley|17|Mick Foley|0:43|2
+22|Christian|19|Chris Jericho|7:39|0|Christian Cage
+23|Nunzio|22|Goldberg|3:48|0
+24|Big Show|28|Chris Benoit|22:38|4
+25|Chris Jericho|26|Big Show|14:58|1
+26|Charlie Haas|20|Goldberg;Rob Van Dam|6:53|0
+27|Billy Gunn|21|Goldberg|5:37|0
+28|John Cena|24|Big Show|7:37|0
+29|Rob Van Dam|25|Big Show|6:48|1
+30|Goldberg|23|Kurt Angle|2:04|3
+
+== 2005-01-30 | men | Save Mart Center | Fresno, California
+1|Eddie Guerrero|10|Edge|28:11|3
+2|Chris Benoit|24|Batista;Ric Flair|47:26|3
+3|Daniel Puder|1|Hardcore Holly|4:09|0
+4|Hardcore Holly|2|Chris Benoit;Eddie Guerrero|1:59|1
+5|The Hurricane|3|Chris Benoit;Eddie Guerrero|1:04|0
+6|Kenzo Suzuki|4|Rey Mysterio|3:31|0
+7|Edge|27|Batista;John Cena|40:19|5|Adam Copeland
+8|Rey Mysterio|26|Edge|38:25|2
+9|Shelton Benjamin|9|Edge|14:35|1
+10|Booker T|8|Rey Mysterio;Eddie Guerrero|10:42|3
+11|Chris Jericho|20|Batista|28:22|2
+12|Luther Reigns|6|Booker T|7:13|1
+13|Muhammad Hassan|5|Booker T;Chris Benoit;Chris Jericho;Edge;Luther Reigns;Shelton Benjamin|0:54|0
+14|Orlando Jordan|7|Booker T|3:36|0
+15|Scotty 2 Hotty|X|||0
+16|Charlie Haas|12|Shawn Michaels|6:20|0
+17|René Duprée|15|Chris Jericho|11:32|0
+18|Simon Dean|11|Shawn Michaels|0:20|0
+19|Shawn Michaels|14|Kurt Angle|4:56|3
+20|Kurt Angle|13|Shawn Michaels|0:37|1
+21|Jonathan Coachman|22|Ric Flair|13:48|0
+22|Mark Jindrak|18|Kane|8:15|0
+23|Viscera|16|John Cena|3:00|0
+24|Paul London|17|Gene Snitsky|3:15|0
+25|John Cena|28|Batista|15:28|3
+26|Gene Snitsky|19|Batista|3:38|1
+27|Kane|21|John Cena|3:54|1
+28|Batista|W||10:54|6
+29|Christian|23|Batista|2:09|0|Christian Cage
+30|Ric Flair|25|Edge|1:58|2
+
+== 2006-01-29 | men | American Airlines Arena | Miami, Florida
+1|Triple H|28|Rey Mysterio|1:00:16|6
+2|Rey Mysterio|W||1:02:15|6
+3|Simon Dean|1|Rey Mysterio;Triple H|0:45|0
+4|Psicosis|2|Rey Mysterio|1:15|0
+5|Ric Flair|3|Triple H|1:20|0
+6|Big Show|7|Triple H|9:02|2
+7|Jonathan Coachman|4|Big Show|0:30|0
+8|Bobby Lashley|6|Big Show;Kane|4:17|1
+9|Kane|8|Triple H|3:33|1
+10|Sylvan|5|Bobby Lashley|0:18|0
+11|Carlito|26|Rob Van Dam|38:29|2
+12|Chris Benoit|17|Randy Orton|30:31|2
+13|Booker T|9|Chris Benoit|0:18|0
+14|Joey Mercury|22|Shawn Michaels;Johnny Nitro|29:14|1
+15|Tatanka|12|Joey Mercury;Johnny Nitro|14:09|0
+16|Johnny Nitro|23|Shawn Michaels|25:45|2|Johnny TV
+17|Trevor Murdoch|13|Shawn Michaels|13:41|0
+18|Eugene|15|Chris Benoit|16:25|0
+19|Road Warrior Animal|10|Rob Van Dam|2:49|0
+20|Rob Van Dam|27|Triple H;Rey Mysterio|23:52|4
+21|Orlando Jordan|21|Randy Orton|16:09|0
+22|Chavo Guerrero|11|Triple H|0:59|0
+23|Matt Hardy|14|Viscera|7:42|0
+24|Super Crazy|16|Rey Mysterio;Rob Van Dam|7:40|0
+25|Shawn Michaels|25|Shane McMahon|12:55|4
+26|Chris Masters|19|Carlito|7:01|1
+27|Viscera|18|Carlito;Chris Masters|5:20|1
+28|Shelton Benjamin|24|Shawn Michaels|6:51|0
+29|Goldust|20|Rob Van Dam|3:09|0|Dustin Rhodes
+30|Randy Orton|29|Rey Mysterio|13:04|2
+
+== 2007-01-28 | men | AT&T Center | San Antonio, Texas
+1|Ric Flair|1|Edge|5:40|0
+2|Finlay|12|Shawn Michaels|32:32|0
+3|Kenny Dykstra|2|Edge|4:05|0
+4|Matt Hardy|9|Randy Orton|18:55|0
+5|Edge|28|Shawn Michaels|44:02|5|Adam Copeland
+6|Tommy Dreamer|3|Kane|6:41|0
+7|Sabu|4|Kane|5:27|0
+8|Gregory Helms|5|King Booker|6:50|0|The Hurricane
+9|Shelton Benjamin|14|Shawn Michaels|22:22|1
+10|Kane|11|King Booker|13:21|3
+11|CM Punk|22|The Great Khali|27:16|1
+12|King Booker|10|Kane|9:23|3|Booker T
+13|Super Crazy|7|Edge;Randy Orton|4:32|0
+14|Jeff Hardy|8|Edge|3:38|0
+15|The Sandman|6|King Booker|0:13|0
+16|Randy Orton|27|Shawn Michaels|27:14|2
+17|Chris Benoit|19|The Great Khali|17:52|3
+18|Rob Van Dam|21|The Great Khali|16:30|2
+19|Viscera|13|Chris Benoit;CM Punk;Edge;Hardcore Holly;Johnny Nitro;Kevin Thorn;Rob Van Dam;Shawn Michaels;Shelton Benjamin|6:22|0
+20|Johnny Nitro|15|Chris Benoit|6:18|1|Johnny TV
+21|Kevin Thorn|16|Chris Benoit|6:15|1
+22|Hardcore Holly|18|The Great Khali|10:21|1
+23|Shawn Michaels|29|The Undertaker|24:11|5
+24|Chris Masters|17|Rob Van Dam|3:32|0
+25|Chavo Guerrero|24|The Great Khali|6:24|0
+26|Montel Vontavious Porter|26|The Undertaker|7:31|0|MVP
+27|Carlito|23|The Great Khali|3:19|0
+28|The Great Khali|25|The Undertaker|3:45|7
+29|The Miz|20|The Great Khali|0:07|0
+30|The Undertaker|W||13:15|3
+
+== 2008-01-27 | men | Madison Square Garden | Manhattan, New York
+1|The Undertaker|11|Shawn Michaels|32:33|3
+2|Shawn Michaels|12|Mr. Kennedy|32:39|2
+3|Santino Marella|1|The Undertaker|0:25|0
+4|The Great Khali|2|The Undertaker|1:09|0
+5|Hardcore Holly|6|Umaga|13:46|0
+6|John Morrison|14|Kane|29:23|0|Johnny TV
+7|Tommy Dreamer|3|Batista|2:09|0
+8|Batista|28|Triple H|37:46|4
+9|Hornswoggle|16|=never came back to the ring|26:17|1
+10|Chuck Palumbo|5|CM Punk|4:00|1
+11|Jamie Noble|4|Chuck Palumbo|0:28|0
+12|CM Punk|17|Chavo Guerrero|23:50|1
+13|Cody Rhodes|18|Triple H|23:14|0
+14|Umaga|26|Batista|26:05|1
+15|Snitsky|10|The Undertaker|12:26|0|Gene Snitsky
+16|The Miz|13|Hornswoggle|13:07|0
+17|Shelton Benjamin|7|Shawn Michaels|0:18|0
+18|Jimmy Snuka|9|Kane|2:43|0
+19|Roddy Piper|8|Kane|1:00|0
+20|Kane|27|Batista;Triple H|17:58|3
+21|Carlito|22|John Cena|15:07|0
+22|Mick Foley|20|Triple H|11:29|0
+23|Mr. Kennedy|25|Batista|13:32|1
+24|Big Daddy V|19|Triple H|7:49|0|Viscera
+25|Mark Henry|24|John Cena|9:12|0
+26|Chavo Guerrero|23|John Cena|7:33|1
+27|Finlay|15|=disqualified|0:00|0
+28|Elijah Burke|21|Triple H|2:11|0
+29|Triple H|29|John Cena|11:22|6
+30|John Cena|W||8:28|4
+
+== 2009-01-25 | men | Joe Louis Arena | Detroit, Michigan
+1|Rey Mysterio|20|Big Show|49:26|1
+2|John Morrison|5|Triple H|19:35|0|Johnny TV
+3|Carlito|3|Vladimir Kozlov|6:11|0
+4|Montel Vontavious Porter|2|Vladimir Kozlov|3:52|0|MVP
+5|The Great Khali|1|Vladimir Kozlov|1:30|0
+6|Vladimir Kozlov|4|Triple H|2:40|3
+7|Triple H|29|Randy Orton|50:00|6
+8|Randy Orton|W||48:30|3
+9|JTG|7|The Undertaker|11:59|0
+10|Ted DiBiase Jr.|27|Triple H|45:11|1
+11|Chris Jericho|23|The Undertaker|37:17|1
+12|Mike Knox|19|Big Show|32:42|0
+13|The Miz|6|Triple H|1:21|0
+14|Finlay|21|Kane|30:00|0
+15|Cody Rhodes|28|Triple H|37:01|2
+16|The Undertaker|26|Big Show|33:30|4
+17|Goldust|8|Cody Rhodes|1:11|0|Dustin Rhodes
+18|CM Punk|18|Big Show|22:29|1
+19|Mark Henry|9|The Undertaker;Rey Mysterio|3:14|0
+20|Shelton Benjamin|10|The Undertaker|4:17|0
+21|William Regal|11|CM Punk|4:23|0
+22|Kofi Kingston|12|The Brian Kendrick|6:58|0
+23|Kane|24|Cody Rhodes;Randy Orton;Ted DiBiase Jr.|18:21|3
+24|R-Truth|17|Big Show|12:06|0
+25|Rob Van Dam|22|Chris Jericho|14:00|0
+26|The Brian Kendrick|13|Triple H|0:15|1
+27|Dolph Ziggler|14|Kane|0:21|0
+28|Santino Marella|15|Kane|0:01|0
+29|Jim Duggan|16|Big Show|2:50|0
+30|Big Show|25|Randy Orton|9:32|6
+
+== 2010-01-31 | men | Philips Arena | Atlanta, Georgia
+1|Dolph Ziggler|2|CM Punk|2:29|0
+2|Evan Bourne|1|CM Punk|2:26|0|Matt Sydal
+3|CM Punk|7|Triple H|10:04|5
+4|JTG|3|CM Punk|0:25|0
+5|The Great Khali|4|Beth Phoenix|1:37|0
+6|Beth Phoenix|5|CM Punk|1:39|1
+7|Zack Ryder|6|CM Punk|0:32|0|Matt Cardona
+8|Triple H|17|Shawn Michaels|17:55|3
+9|Drew McIntyre|16|Shawn Michaels;Triple H|14:43|0
+10|Ted DiBiase|14|Shawn Michaels|13:40|0|Ted DiBiase Jr.
+11|John Morrison|15|Shawn Michaels|11:37|0|Johnny TV
+12|Kane|11|Triple H|8:59|1
+13|Cody Rhodes|13|Shawn Michaels|8:54|0
+14|Montel Vontavious Porter|8|Montel Vontavious Porter|0:07|1|MVP
+15|Carlito|12|Shawn Michaels|5:09|0
+16|The Miz|9|Montel Vontavious Porter|0:17|0
+17|Matt Hardy|10|Kane|0:20|0
+18|Shawn Michaels|27|Batista|23:45|6
+19|John Cena|29|Edge|27:11|4
+20|Shelton Benjamin|18|John Cena|0:48|0
+21|Yoshi Tatsu|19|John Cena|0:29|0
+22|Big Show|22|R-Truth|5:04|1
+23|Mark Henry|21|R-Truth|3:09|0
+24|Chris Masters|20|Big Show|0:29|0
+25|R-Truth|24|Kofi Kingston|4:22|2
+26|Jack Swagger|23|Kofi Kingston|2:06|0|Jake Hager
+27|Kofi Kingston|25|John Cena|3:09|2
+28|Chris Jericho|26|Edge|2:24|0
+29|Edge|W||7:37|2|Adam Copeland
+30|Batista|28|John Cena|5:24|1
+
+== 2011-01-30 | men | TD Garden | Boston, Massachusetts
+1|CM Punk|21|John Cena|35:21|7
+2|Daniel Bryan|8|CM Punk|20:55|2|Bryan Danielson
+3|Justin Gabriel|1|Daniel Bryan|0:58|0
+4|Zack Ryder|2|Daniel Bryan|0:43|0|Matt Cardona
+5|William Regal|3|Ted DiBiase|4:10|0
+6|Ted DiBiase|7|Michael McGillicutty;Husky Harris|12:16|1|Ted DiBiase Jr.
+7|John Morrison|10|CM Punk;David Otunga;Michael McGillicutty;Husky Harris|13:24|0|Johnny TV
+8|Yoshi Tatsu|5|Mark Henry|5:35|0
+9|Husky Harris|15|The Great Khali|15:48|3|Bray Wyatt
+10|Chavo Guerrero|4|Mark Henry|2:01|0
+11|Mark Henry|11|CM Punk;David Otunga;Michael McGillicutty;Husky Harris|7:04|2
+12|JTG|6|Michael McGillicutty|1:48|0
+13|Michael McGillicutty|20|John Cena|15:07|4|Curtis Axel
+14|Chris Masters|9|CM Punk|1:58|0
+15|David Otunga|19|John Cena|11:56|2
+16|Tyler Reks|12|CM Punk|0:34|0
+17|Vladimir Kozlov|13|CM Punk|0:40|0
+18|R-Truth|14|CM Punk|1:02|0
+19|The Great Khali|16|Mason Ryan|1:17|1
+20|Mason Ryan|18|John Cena|4:32|2
+21|Booker T|17|Mason Ryan|1:08|0
+22|John Cena|36|The Miz|34:17|7
+23|Hornswoggle|24|Sheamus|9:39|0
+24|Tyson Kidd|22|John Cena|0:53|0
+25|Heath Slater|23|John Cena|0:57|0
+26|Kofi Kingston|31|Randy Orton|26:04|1
+27|Jack Swagger|25|Rey Mysterio|4:41|0|Jake Hager
+28|Sheamus|32|Randy Orton|20:49|1
+29|Rey Mysterio|35|Wade Barrett|22:34|2
+30|Wade Barrett|37|Randy Orton|21:23|2
+31|Dolph Ziggler|27|Big Show|7:12|0
+32|Diesel|26|Wade Barrett|2:45|0|Kevin Nash
+33|Drew McIntyre|29|Big Show|4:46|0
+34|Alex Riley|28|John Cena;Kofi Kingston|2:50|0
+35|Big Show|30|Ezekiel Jackson|1:30|2
+36|Ezekiel Jackson|33|Kane|7:14|1
+37|Santino Marella|39|Alberto Del Rio|12:54|0
+38|Alberto Del Rio|W||9:33|2
+39|Randy Orton|38|Alberto Del Rio|8:18|3
+40|Kane|34|Rey Mysterio|1:36|1
+
+== 2012-01-29 | men | Scottrade Center | St. Louis, Missouri
+1|The Miz|25|Big Show|45:39|2
+2|Alex Riley|1|The Miz|1:15|0
+3|R-Truth|2|The Miz|4:57|0
+4|Cody Rhodes|24|Big Show|41:55|6
+5|Justin Gabriel|4|Mick Foley;Ricardo Rodriguez|6:12|0
+6|Primo|3|Mick Foley|1:57|0
+7|Mick Foley|8|Cody Rhodes|6:34|3
+8|Ricardo Rodriguez|5|Santino Marella|2:19|1
+9|Santino Marella|7|Cody Rhodes|2:31|1
+10|Epico|6|Mick Foley|0:11|0
+11|Kofi Kingston|18|Sheamus|17:55|0
+12|Jerry Lawler|9|Cody Rhodes|0:43|1
+13|Ezekiel Jackson|11|The Great Khali|3:46|0
+14|Jinder Mahal|10|The Great Khali|1:17|0
+15|The Great Khali|13|Cody Rhodes;Dolph Ziggler|7:29|2
+16|Hunico|16|Kharma|9:00|0
+17|Booker T|14|Cody Rhodes;Dolph Ziggler|4:40|1
+18|Dolph Ziggler|26|Big Show|19:46|3
+19|Jim Duggan|12|Cody Rhodes|0:56|0
+20|Michael Cole|15|Booker T;Jerry Lawler|1:23|0
+21|Kharma|17|Dolph Ziggler|1:00|1
+22|Sheamus|W||22:21|3
+23|Road Dogg|19|Wade Barrett|4:55|0
+24|Jey Uso|20|Randy Orton|7:03|0
+25|Jack Swagger|23|Big Show;Sheamus|7:59|0|Jake Hager
+26|Wade Barrett|21|Randy Orton|3:55|1
+27|David Otunga|22|Chris Jericho|3:15|0
+28|Randy Orton|28|Chris Jericho|5:46|3
+29|Chris Jericho|29|Sheamus|11:34|2
+30|Big Show|27|Randy Orton|1:51|4
+
+== 2013-01-27 | men | US Airways Center | Phoenix, Arizona
+1|Dolph Ziggler|27|Sheamus|49:47|2
+2|Chris Jericho|25|Dolph Ziggler|47:53|2
+3|Cody Rhodes|12|John Cena|27:39|4
+4|Kofi Kingston|9|Cody Rhodes|21:18|2
+5|Santino Marella|1|Cody Rhodes|0:55|0
+6|Drew McIntyre|2|Chris Jericho|2:40|0
+7|Titus O'Neil|3|Sheamus|7:30|0
+8|Goldust|5|Cody Rhodes|9:41|0|Dustin Rhodes
+9|David Otunga|4|Sheamus|4:24|0
+10|Heath Slater|11|John Cena|15:49|1
+11|Sheamus|28|Ryback|37:23|5
+12|Tensai|7|Kofi Kingston|5:37|0|Albert
+13|Brodus Clay|6|Chris Jericho;Cody Rhodes;Darren Young;Heath Slater;Sheamus|3:47|0
+14|Rey Mysterio|13|Wade Barrett|10:33|0
+15|Darren Young|8|Kofi Kingston|2:51|1
+16|Bo Dallas|21|Sin Cara;Wade Barrett|21:42|1|Uncle Howdy
+17|The Godfather|10|Dolph Ziggler|0:05|0
+18|Wade Barrett|20|Bo Dallas|20:34|2
+19|John Cena|W||26:39|4
+20|Damien Sandow|22|Ryback|16:26|0
+21|Daniel Bryan|16|Antonio Cesaro;Kane|7:55|2|Bryan Danielson
+22|Antonio Cesaro|18|John Cena|8:50|1|Claudio Castagnoli
+23|The Great Khali|14|Daniel Bryan;Kane|3:08|0
+24|Kane|15|Daniel Bryan|1:46|2
+25|Zack Ryder|17|Randy Orton|2:34|0|Matt Cardona
+26|Randy Orton|26|Ryback|10:20|1
+27|Jinder Mahal|19|Sheamus|2:10|0
+28|The Miz|24|Ryback|5:08|0
+29|Sin Cara|23|Ryback|3:27|1
+30|Ryback|29|John Cena|9:06|5
+
+== 2014-01-26 | men | Consol Energy Center | Pittsburgh, Pennsylvania
+1|CM Punk|27|Kane|49:13|3
+2|Seth Rollins|25|Roman Reigns|48:31|3
+3|Damien Sandow|1|CM Punk|2:17|0
+4|Cody Rhodes|11|Goldust|21:01|1
+5|Kane|2|CM Punk|1:10|1
+6|Alexander Rusev|3|CM Punk;Cody Rhodes;Kofi Kingston;Seth Rollins|7:06|0|Rusev
+7|Jack Swagger|6|Kevin Nash|12:24|0|Jake Hager
+8|Kofi Kingston|7|Roman Reigns|12:42|1
+9|Jimmy Uso|5|Dean Ambrose|7:53|0
+10|Goldust|12|Roman Reigns|12:00|1|Dustin Rhodes
+11|Dean Ambrose|26|Roman Reigns|33:56|3|Jon Moxley
+12|Dolph Ziggler|8|Roman Reigns|6:09|0
+13|R-Truth|4|Dean Ambrose|0:36|0
+14|Kevin Nash|9|Roman Reigns|0:36|1
+15|Roman Reigns|29|Batista|33:58|12
+16|The Great Khali|10|Roman Reigns;Seth Rollins;Dean Ambrose|0:53|0
+17|Sheamus|28|Roman Reigns|28:22|1
+18|The Miz|16|Luke Harper|12:09|0
+19|Fandango|13|El Torito|3:02|0
+20|El Torito|14|Roman Reigns|1:49|1
+21|Antonio Cesaro|24|Roman Reigns|17:16|0|Claudio Castagnoli
+22|Luke Harper|23|Roman Reigns|15:21|2|Mr. Brodie Lee
+23|Jey Uso|17|Luke Harper|4:32|0
+24|John Layfield|15|Roman Reigns|0:49|0
+25|Erick Rowan|18|Batista|5:05|0
+26|Ryback|19|Batista|4:01|0
+27|Alberto Del Rio|20|Batista|3:00|0
+28|Batista|W||13:02|4
+29|Big E Langston|21|Sheamus|2:49|0|Big E
+30|Rey Mysterio|22|Seth Rollins|2:10|0
+
+== 2015-01-25 | men | Wells Fargo Center | Philadelphia, Pennsylvania
+1|The Miz|1|Bubba Ray Dudley|4:01|0
+2|R-Truth|2|Bubba Ray Dudley|4:13|0
+3|Bubba Ray Dudley|3|Bray Wyatt|5:22|2
+4|Luke Harper|4|Bray Wyatt|3:42|0|Mr. Brodie Lee
+5|Bray Wyatt|25|Big Show;Kane|47:29|7
+6|Erick Rowan|5|Bray Wyatt|0:50|0
+7|The Boogeyman|6|Bray Wyatt|0:47|0
+8|Sin Cara|7|Bray Wyatt|0:37|0|Hunico
+9|Zack Ryder|8|Bray Wyatt|0:34|0|Matt Cardona
+10|Daniel Bryan|12|Bray Wyatt|10:36|1|Bryan Danielson
+11|Fandango|11|Rusev|7:50|0
+12|Tyson Kidd|9|Daniel Bryan|2:29|0
+13|Stardust|16|Roman Reigns|12:49|0|Cody Rhodes
+14|Diamond Dallas Page|10|Rusev|2:28|0
+15|Rusev|29|Roman Reigns|35:40|6
+16|Goldust|15|Roman Reigns|6:35|0|Dustin Rhodes
+17|Kofi Kingston|14|Rusev|3:04|1
+18|Adam Rose|13|Rusev;Kofi Kingston|1:01|0
+19|Roman Reigns|W||27:29|6
+20|Big E|19|Rusev|15:04|0
+21|Damien Mizdow|17|Rusev|0:18|0|Damien Sandow
+22|Jack Swagger|21|Big Show|13:06|0|Jake Hager
+23|Ryback|20|Big Show;Kane|11:15|0
+24|Kane|27|Roman Reigns|17:13|4
+25|Dean Ambrose|26|Big Show;Kane|10:40|1|Jon Moxley
+26|Titus O'Neil|18|Dean Ambrose;Roman Reigns|0:04|0
+27|Bad News Barrett|22|Dolph Ziggler|6:10|0|Wade Barrett
+28|Cesaro|23|Dolph Ziggler|5:16|0|Claudio Castagnoli
+29|Big Show|28|Roman Reigns|8:39|5
+30|Dolph Ziggler|24|Big Show;Kane|2:29|2
+
+== 2016-01-24 | men | Amway Center | Orlando, Florida
+1|Roman Reigns|28|Triple H|59:48|5
+2|Rusev|1|Roman Reigns|1:30|0
+3|AJ Styles|11|Kevin Owens|28:58|2
+4|Tyler Breeze|2|Roman Reigns;AJ Styles|1:18|0
+5|Curtis Axel|3|AJ Styles|1:30|0
+6|Chris Jericho|26|Dean Ambrose|51:20|1
+7|Kane|9|Braun Strowman|19:07|1
+8|Goldust|4|Titus O'Neil|6:18|0|Dustin Rhodes
+9|Ryback|8|Big Show|12:37|0
+10|Kofi Kingston|6|Chris Jericho|8:26|0
+11|Titus O'Neil|7|Big Show|9:06|1
+12|R-Truth|5|Kane|0:59|0
+13|Luke Harper|19|Brock Lesnar|24:16|4|Mr. Brodie Lee
+14|Stardust|14|Luke Harper|14:12|0|Cody Rhodes
+15|Big Show|10|Braun Strowman|4:58|2
+16|Neville|13|Luke Harper|10:17|0|PAC
+17|Braun Strowman|20|Brock Lesnar|18:01|5
+18|Kevin Owens|12|Sami Zayn|4:58|1
+19|Dean Ambrose|29|Triple H|29:57|1|Jon Moxley
+20|Sami Zayn|16|Braun Strowman|4:55|1
+21|Erick Rowan|17|Brock Lesnar|4:35|2
+22|Mark Henry|15|Braun Strowman;Erick Rowan;Luke Harper|0:47|0
+23|Brock Lesnar|21|Braun Strowman;Erick Rowan;Luke Harper|9:31|4
+24|Jack Swagger|18|Brock Lesnar|0:15|0|Jake Hager
+25|The Miz|22|Roman Reigns|8:55|0
+26|Alberto Del Rio|23|Roman Reigns|7:02|0
+27|Bray Wyatt|25|Sheamus;Triple H|11:25|0
+28|Dolph Ziggler|24|Triple H|7:10|0
+29|Sheamus|27|Roman Reigns|8:46|1
+30|Triple H|W||9:03|4
+
+== 2017-01-29 | men | Alamodome | San Antonio, Texas
+1|Big Cass|3|Braun Strowman|9:57|0
+2|Chris Jericho|27|Roman Reigns|1:00:13|2
+3|Kalisto|4|Braun Strowman|8:17|0|Samuray Del Sol
+4|Mojo Rawley|2|Braun Strowman|6:16|0
+5|Jack Gallagher|1|Mark Henry|3:20|0
+6|Mark Henry|5|Braun Strowman|3:17|1
+7|Braun Strowman|9|Baron Corbin|13:11|7
+8|Sami Zayn|25|The Undertaker|46:55|0
+9|Big Show|6|Braun Strowman|1:42|0
+10|Tye Dillinger|8|Braun Strowman|5:27|0|Shawn Spears
+11|James Ellsworth|7|Braun Strowman|0:15|0
+12|Dean Ambrose|16|Brock Lesnar|26:55|0|Jon Moxley
+13|Baron Corbin|21|The Undertaker|32:39|1
+14|Kofi Kingston|10|Cesaro;Sheamus|16:13|0
+15|The Miz|24|The Undertaker|32:44|0
+16|Sheamus|14|Chris Jericho|12:13|3
+17|Big E|12|Cesaro;Sheamus|9:46|0
+18|Rusev|20|Goldberg|22:31|0
+19|Cesaro|13|Chris Jericho|6:44|3|Claudio Castagnoli
+20|Xavier Woods|11|Cesaro;Sheamus|4:47|0
+21|Bray Wyatt|28|Roman Reigns|24:11|0
+22|Apollo Crews|15|Luke Harper|5:46|0
+23|Randy Orton|W||20:52|1
+24|Dolph Ziggler|17|Brock Lesnar|4:21|0
+25|Luke Harper|22|Goldberg|9:56|1|Mr. Brodie Lee
+26|Brock Lesnar|19|Goldberg|4:30|3
+27|Enzo Amore|18|Brock Lesnar|0:18|0
+28|Goldberg|23|The Undertaker|3:21|3
+29|The Undertaker|26|Roman Reigns|8:46|4
+30|Roman Reigns|29|Randy Orton|5:05|3
+
+== 2018-01-28 | men | Wells Fargo Center | Philadelphia, Pennsylvania
+1|Rusev|12|Bray Wyatt;Matt Hardy|30:28|0
+2|Finn Bálor|27|John Cena|57:38|4
+3|Rhyno|1|Baron Corbin|2:06|0
+4|Baron Corbin|2|Finn Bálor|1:06|1
+5|Heath Slater|4|Bray Wyatt|0:33|1
+6|Elias|15|John Cena|26:00|0
+7|Andrade "Cien" Almas|18|Randy Orton|29:24|1|Andrade
+8|Bray Wyatt|14|Matt Hardy|20:38|3
+9|Big E|8|Jinder Mahal|14:14|0
+10|Sami Zayn|5|Shinsuke Nakamura|6:57|0
+11|Sheamus|3|Heath Slater|0:02|0
+12|Xavier Woods|7|Jinder Mahal|8:24|0
+13|Apollo Crews|6|Cesaro|5:16|0
+14|Shinsuke Nakamura|W||44:38|3
+15|Cesaro|9|Seth Rollins|5:08|1|Claudio Castagnoli
+16|Kofi Kingston|11|Andrade "Cien" Almas|5:41|1
+17|Jinder Mahal|10|Kofi Kingston|3:48|2
+18|Seth Rollins|22|Roman Reigns|19:01|2
+19|Matt Hardy|13|Bray Wyatt|1:17|2
+20|John Cena|28|Shinsuke Nakamura|29:14|3
+21|The Hurricane|16|John Cena|0:45|0
+22|Aiden English|17|Finn Bálor|2:16|0
+23|Adam Cole|19|Rey Mysterio|6:52|0
+24|Randy Orton|25|Roman Reigns|13:55|1
+25|Titus O'Neil|20|Roman Reigns|6:07|0
+26|The Miz|21|Roman Reigns;Seth Rollins|5:20|0
+27|Rey Mysterio|26|Finn Bálor|9:40|1
+28|Roman Reigns|29|Shinsuke Nakamura|21:52|4
+29|Goldust|23|Dolph Ziggler|2:43|0|Dustin Rhodes
+30|Dolph Ziggler|24|Finn Bálor|2:01|1
+
+== 2018-01-28 | women | Wells Fargo Center | Philadelphia, Pennsylvania
+1|Sasha Banks|27|Brie Bella;Nikki Bella|54:46|3|Mercedes Moné
+2|Becky Lynch|14|Ruby Riott|30:54|2
+3|Sarah Logan|7|Molly Holly|16:30|0|Valhalla
+4|Mandy Rose|1|Lita|3:52|0
+5|Lita|3|Becky Lynch|5:51|2
+6|Kairi Sane|4|Dana Brooke|4:49|0
+7|Tamina|2|Lita|1:34|0
+8|Dana Brooke|5|Torrie Wilson|2:59|1
+9|Torrie Wilson|6|Sonya Deville|3:04|1
+10|Sonya Deville|8|Michelle McCool|6:41|1
+11|Liv Morgan|9|Michelle McCool|5:12|0
+12|Molly Holly|10|Michelle McCool|4:04|1|Mighty Molly
+13|Lana|11|Michelle McCool|2:54|0
+14|Michelle McCool|13|Natalya|8:38|5
+15|Ruby Riott|17|Nia Jax|11:32|2|Ruby Soho
+16|Vickie Guerrero|12|Becky Lynch;Michelle McCool;Ruby Riott;Sasha Banks|0:57|0
+17|Carmella|21|Nikki Bella|18:45|0
+18|Natalya|25|Trish Stratus|25:34|3
+19|Kelly Kelly|16|Nia Jax|5:02|0
+20|Naomi|18|Nia Jax|6:49|0
+21|Jacqueline|15|Nia Jax|1:52|0
+22|Nia Jax|23|Asuka;Bayley;Brie Bella;Natalya;Nikki Bella;Trish Stratus|17:56|4
+23|Ember Moon|20|Asuka|6:14|0|Athena
+24|Beth Phoenix|19|Natalya|2:22|0
+25|Asuka|W||19:41|3
+26|Mickie James|22|Trish Stratus|8:24|0
+27|Nikki Bella|29|Asuka|16:30|4
+28|Brie Bella|28|Nikki Bella|11:58|2
+29|Bayley|24|Sasha Banks|5:04|1
+30|Trish Stratus|26|Sasha Banks|5:36|3
+
+== 2019-01-27 | women | Chase Field | Phoenix, Arizona
+1|Lacey Evans|11|Charlotte Flair|29:20|2
+2|Natalya|23|Nia Jax|56:01|2
+3|Mandy Rose|9|Naomi|25:50|1
+4|Liv Morgan|1|Natalya|0:08|0
+5|Mickie James|2|Tamina|11:38|0
+6|Ember Moon|24|Alexa Bliss|52:10|0|Athena
+7|Billie Kay|4|Lacey Evans|9:25|1|Jessie McKay
+8|Nikki Cross|3|Billie Kay;Peyton Royce|9:00|0
+9|Peyton Royce|5|Lacey Evans|8:38|1|Cassie Lee
+10|Tamina|7|Charlotte Flair|8:22|1
+11|Xia Li|6|Charlotte Flair|4:48|0
+12|Sarah Logan|8|Natalya;Kairi Sane|5:38|0|Valhalla
+13|Charlotte Flair|29|Becky Lynch|50:01|5
+14|Kairi Sane|15|Ruby Riott|17:00|1
+15|Maria Kanellis|12|Alicia Fox|8:12|0
+16|Naomi|10|Mandy Rose|1:28|1
+17|Candice LeRae|14|Ruby Riott|9:35|0
+18|Alicia Fox|13|Ruby Riott|6:55|1
+19|Kacy Catanzaro|16|Rhea Ripley|10:45|0|Katana Chance
+20|Zelina Vega|18|Rhea Ripley|11:42|0
+21|Ruby Riott|20|Bayley|13:08|3|Ruby Soho
+22|Dana Brooke|17|Rhea Ripley|7:17|0
+23|Io Shirai|22|Nia Jax|13:21|0|IYO SKY
+24|Rhea Ripley|21|Bayley|7:55|3
+25|Sonya Deville|19|Alexa Bliss|4:26|0
+26|Alexa Bliss|25|Bayley;Carmella|12:59|2
+27|Bayley|27|Nia Jax;Charlotte Flair|14:27|3
+28|Becky Lynch|W||13:20|2
+29|Nia Jax|28|Becky Lynch|11:59|3
+30|Carmella|26|Charlotte Flair|7:12|1
+
+== 2019-01-27 | men | Chase Field | Phoenix, Arizona
+1|Elias|5|Seth Rollins|15:07|1
+2|Jeff Jarrett|1|Elias|1:20|0
+3|Shinsuke Nakamura|8|Mustafa Ali|17:46|1
+4|Kurt Angle|2|Shinsuke Nakamura|3:15|0
+5|Big E|4|Samoa Joe|6:01|0
+6|Johnny Gargano|9|Dean Ambrose|13:50|1
+7|Jinder Mahal|3|Johnny Gargano|0:30|0
+8|Samoa Joe|14|Mustafa Ali|24:05|3
+9|Curt Hawkins|7|Samoa Joe|4:09|1
+10|Seth Rollins|W||43:00|3
+11|Titus O'Neil|6|Curt Hawkins|0:05|0
+12|Kofi Kingston|12|Drew McIntyre|8:53|0
+13|Mustafa Ali|23|Nia Jax|30:05|2
+14|Dean Ambrose|13|Aleister Black|14:42|1|Jon Moxley
+15|No Way Jose|10|Samoa Joe|0:02|0
+16|Drew McIntyre|22|Dolph Ziggler;Braun Strowman|20:06|4
+17|Xavier Woods|11|Drew McIntyre|0:03|0
+18|Pete Dunne|17|Drew McIntyre|11:13|0
+19|Andrade|27|Braun Strowman|26:30|1
+20|Apollo Crews|15|Baron Corbin|5:47|0
+21|Aleister Black|16|Baron Corbin|6:09|1
+22|Shelton Benjamin|20|Braun Strowman|9:21|0
+23|Baron Corbin|19|Braun Strowman|7:19|2
+24|Jeff Hardy|21|Braun Strowman;Drew McIntyre|7:55|0
+25|Rey Mysterio|25|Randy Orton|12:30|1
+26|Bobby Lashley|18|Seth Rollins|0:13|0
+27|Braun Strowman|29|Seth Rollins|14:37|6
+28|Dolph Ziggler|28|Braun Strowman|11:34|1
+29|Randy Orton|26|Andrade|6:00|1
+30|Nia Jax|24|Rey Mysterio|3:09|1
+
+== 2020-01-26 | women | Minute Maid Park | Houston, Texas
+1|Alexa Bliss|15|Bianca Belair|26:34|3
+2|Bianca Belair|16|Charlotte Flair|33:20|8
+3|Mighty Molly|3|Bianca Belair|10:21|0
+4|Nikki Cross|5|Bianca Belair|15:08|0
+5|Lana|1|Liv Morgan|2:29|1
+6|Mercedes Martinez|4|Mandy Rose;Sonya Deville|8:14|0
+7|Liv Morgan|2|Lana|0:44|1
+8|Mandy Rose|6|Bianca Belair|8:49|1
+9|Candice LeRae|8|Bianca Belair|9:01|0
+10|Sonya Deville|7|Bianca Belair|5:31|1
+11|Kairi Sane|9|Alexa Bliss|5:22|0
+12|Mia Yim|11|Alexa Bliss|6:30|0|Michin
+13|Dana Brooke|14|Bianca Belair|5:26|0
+14|Tamina|10|Bianca Belair|0:39|0
+15|Dakota Kai|12|Chelsea Green|1:32|0
+16|Chelsea Green|13|Alexa Bliss|0:12|1
+17|Charlotte Flair|W||27:19|4
+18|Naomi|26|Shayna Baszler|22:01|0
+19|Beth Phoenix|28|Shayna Baszler|23:05|1
+20|Toni Storm|25|Shayna Baszler|18:40|0
+21|Kelly Kelly|18|Charlotte Flair|2:29|0
+22|Sarah Logan|17|Charlotte Flair|0:28|0|Valhalla
+23|Natalya|27|Beth Phoenix|14:43|0
+24|Xia Li|20|Shayna Baszler|10:49|0
+25|Zelina Vega|22|Shayna Baszler|9:31|0
+26|Shotzi Blackheart|23|Shayna Baszler|7:57|0|Shotzi
+27|Carmella|24|Shayna Baszler|6:36|0
+28|Tegan Nox|21|Shayna Baszler|3:50|0
+29|Santina Marella|19|Santina Marella|1:01|1|Santino Marella
+30|Shayna Baszler|29|Charlotte Flair|4:27|8
+
+== 2020-01-26 | men | Minute Maid Park | Houston, Texas
+1|Brock Lesnar|14|Drew McIntyre|26:24|13
+2|Elias|1|Brock Lesnar|1:00|0
+3|Erick Rowan|2|Brock Lesnar|0:08|0
+4|Robert Roode|3|Brock Lesnar|0:41|0
+5|John Morrison|4|Brock Lesnar|0:09|0|Johnny TV
+6|Kofi Kingston|7|Brock Lesnar|5:06|0
+7|Rey Mysterio|5|Brock Lesnar|2:54|0
+8|Big E|6|Brock Lesnar|0:53|0
+9|Cesaro|8|Brock Lesnar|0:18|0|Claudio Castagnoli
+10|Shelton Benjamin|9|Brock Lesnar|0:37|0
+11|Shinsuke Nakamura|10|Brock Lesnar|0:20|0
+12|MVP|11|Brock Lesnar|0:24|0
+13|Keith Lee|12|Brock Lesnar;Braun Strowman|3:32|1
+14|Braun Strowman|13|Brock Lesnar;Keith Lee|1:50|1
+15|Ricochet|15|Drew McIntyre|3:09|0
+16|Drew McIntyre|W||34:11|6
+17|The Miz|16|Drew McIntyre|0:30|0
+18|AJ Styles|17|Edge|7:49|0
+19|Dolph Ziggler|22|Roman Reigns|12:20|0
+20|Karl Anderson|21|Randy Orton|9:46|0
+21|Edge|28|Roman Reigns|23:43|3|Adam Copeland
+22|King Corbin|19|Drew McIntyre|4:06|1|Baron Corbin
+23|Matt Riddle|18|King Corbin|0:41|0
+24|Luke Gallows|20|Edge|2:00|0
+25|Randy Orton|27|Edge|14:37|1
+26|Roman Reigns|29|Drew McIntyre|16:01|2
+27|Kevin Owens|24|Seth Rollins;Akam;Rezar|6:59|0
+28|Aleister Black|23|Seth Rollins|5:06|0
+29|Samoa Joe|25|Seth Rollins|4:25|0
+30|Seth Rollins|26|Drew McIntyre|4:01|3
+
+== 2021-01-31 | women | WWE ThunderDome at Tropicana Field | St. Petersburg, Florida
+1|Bayley|12|Bianca Belair|29:08|1
+2|Naomi|22|Nia Jax;Shayna Baszler|47:39|0
+3|Bianca Belair|W||56:49|4
+4|Billie Kay|3|Ruby Riott;Liv Morgan|8:11|1|Jessie McKay
+5|Shotzi Blackheart|1|Shayna Baszler|3:46|0|Shotzi
+6|Shayna Baszler|24|Nia Jax|41:46|6
+7|Toni Storm|4|Rhea Ripley|11:21|0
+8|Jillian Hall|2|Billie Kay|8:03|0
+9|Ruby Riott|7|Bayley|10:53|1|Ruby Soho
+10|Victoria|5|Shayna Baszler|7:15|0
+11|Peyton Royce|10|Charlotte Flair|13:40|1|Cassie Lee
+12|Santana Garrett|6|Rhea Ripley|4:32|0
+13|Liv Morgan|8|Peyton Royce|6:37|1
+14|Rhea Ripley|29|Bianca Belair|39:06|7
+15|Charlotte Flair|28|Rhea Ripley;Bianca Belair|33:47|1
+16|Dana Brooke|9|Rhea Ripley|2:58|0
+17|Torrie Wilson|11|Shayna Baszler|3:59|0
+18|Lacey Evans|20|Shayna Baszler|19:21|1
+19|Mickie James|14|Lacey Evans|7:20|0
+20|Nikki Cross|17|Carmella|7:37|0
+21|Alicia Fox|13|Mandy Rose|1:48|0
+22|Mandy Rose|16|Rhea Ripley|3:49|1
+23|Dakota Kai|15|Rhea Ripley|2:06|0
+24|Carmella|18|Carmella|0:47|1
+25|Tamina|23|Nia Jax;Shayna Baszler|8:31|0
+26|Lana|26|Natalya|9:58|1
+27|Alexa Bliss|19|Rhea Ripley|1:02|0
+28|Ember Moon|21|Nia Jax|1:51|0|Athena
+29|Nia Jax|25|Lana|2:44|4
+30|Natalya|27|Bianca Belair|2:00|1
+
+== 2021-01-31 | men | WWE ThunderDome at Tropicana Field | St. Petersburg, Florida
+1|Edge|W||1:00:02|3|Adam Copeland
+2|Randy Orton|29|Edge|1:00:02|0
+3|Sami Zayn|2|Big E|13:04|0
+4|Mustafa Ali|4|Big E|13:18|1
+5|Jeff Hardy|1|Dolph Ziggler|3:25|0
+6|Dolph Ziggler|9|Kane|20:30|1
+7|Shinsuke Nakamura|12|King Corbin|22:01|0
+8|Carlito|5|Elias|8:26|0
+9|Xavier Woods|3|Mustafa Ali|3:42|0
+10|Big E|19|Omos|29:45|4
+11|John Morrison|7|Damian Priest|8:14|0|Johnny TV
+12|Ricochet|10|Kane|11:37|0
+13|Elias|6|Damian Priest|2:30|1
+14|Damian Priest|16|Bobby Lashley|15:34|4
+15|The Miz|8|Damian Priest|1:02|0
+16|Riddle|25|Seth Rollins|31:17|1|Matt Riddle
+17|Daniel Bryan|24|Seth Rollins|28:50|1|Bryan Danielson
+18|Kane|11|Damian Priest|1:51|2
+19|King Corbin|14|Dominik Mysterio|3:34|2|Baron Corbin
+20|Otis|13|King Corbin|0:53|0
+21|Dominik Mysterio|15|Bobby Lashley|2:00|1
+22|Bobby Lashley|18|Big E;Christian;Daniel Bryan;Riddle|4:03|3
+23|Hurricane Helms|17|Big E;Bobby Lashley|0:30|0|The Hurricane
+24|Christian|26|Seth Rollins|18:12|1|Christian Cage
+25|AJ Styles|23|Braun Strowman|10:27|0
+26|Rey Mysterio|20|Omos|3:47|0
+27|Sheamus|22|Braun Strowman|5:56|0
+28|Cesaro|21|Braun Strowman|4:10|0|Claudio Castagnoli
+29|Seth Rollins|28|Edge|8:48|3
+30|Braun Strowman|27|Edge|7:24|3
+
+== 2022-01-29 | women | The Dome at America's Center | St. Louis, Missouri
+1|Sasha Banks|3|Queen Zelina|9:44|2|Mercedes Moné
+2|Melina|1|Sasha Banks|0:53|0
+3|Tamina|5|Natalya|16:41|0
+4|Kelly Kelly|2|Sasha Banks|1:05|0
+5|Aliyah|10|Charlotte Flair|22:50|0
+6|Liv Morgan|17|Brie Bella|37:20|0
+7|Queen Zelina|9|Rhea Ripley|17:25|1|Zelina Vega
+8|Bianca Belair|28|Charlotte Flair|47:30|1
+9|Dana Brooke|4|Michelle McCool|2:12|0
+10|Michelle McCool|13|Mickie James|20:50|1
+11|Sonya Deville|7|Naomi|2:00|2
+12|Natalya|24|Bianca Belair|36:17|2
+13|Cameron|6|Sonya Deville|0:51|0
+14|Naomi|11|Sonya Deville|7:18|1
+15|Carmella|8|Rhea Ripley|0:50|0
+16|Rhea Ripley|26|Charlotte Flair|30:59|3
+17|Charlotte Flair|29|Ronda Rousey|31:23|5
+18|Ivory|12|Rhea Ripley|0:25|0
+19|Brie Bella|22|Ronda Rousey|19:21|3
+20|Mickie James|18|Lita|11:40|1
+21|Alicia Fox|15|Nikki Bella|6:30|0
+22|Nikki A.S.H.|20|Ronda Rousey|12:13|1|Nikki Cross
+23|Summer Rae|14|Natalya|0:52|0
+24|Nikki Bella|21|Brie Bella|8:40|2
+25|Sarah Logan|16|Brie Bella;Nikki Bella|0:43|0|Valhalla
+26|Lita|25|Charlotte Flair|10:21|1
+27|Mighty Molly|19|Nikki A.S.H.|0:20|0
+28|Ronda Rousey|W||10:16|4
+29|Shotzi|23|Ronda Rousey|2:56|0
+30|Shayna Baszler|27|Charlotte Flair|5:31|0
+
+== 2022-01-29 | men | The Dome at America's Center | St. Louis, Missouri
+1|AJ Styles|14|Madcap Moss|29:06|6
+2|Shinsuke Nakamura|2|AJ Styles|5:51|0
+3|Austin Theory|11|AJ Styles|22:06|1
+4|Robert Roode|1|AJ Styles|0:54|0
+5|Ridge Holland|12|AJ Styles|19:11|1
+6|Montez Ford|6|Omos|9:10|0
+7|Damian Priest|7|Omos|11:04|0
+8|Sami Zayn|4|AJ Styles|3:17|1
+9|Johnny Knoxville|3|Sami Zayn|1:26|0
+10|Angelo Dawkins|5|Omos|2:15|0
+11|Omos|8|AJ Styles;Austin Theory;Chad Gable;Dominik Mysterio;Ricochet;Ridge Holland|4:24|3
+12|Ricochet|9|Happy Corbin|4:23|1
+13|Chad Gable|13|Rick Boogs|8:18|1
+14|Dominik Mysterio|10|Happy Corbin|3:44|1
+15|Happy Corbin|17|Drew McIntyre|10:47|3|Baron Corbin
+16|Dolph Ziggler|20|Bad Bunny|20:46|0
+17|Sheamus|19|Bad Bunny|17:55|0
+18|Rick Boogs|15|Happy Corbin|4:33|1
+19|Madcap Moss|16|Drew McIntyre|4:24|1
+20|Riddle|27|Brock Lesnar|19:46|2|Matt Riddle
+21|Drew McIntyre|29|Brock Lesnar|19:18|2
+22|Kevin Owens|22|Shane McMahon|11:13|1
+23|Rey Mysterio|21|Otis|9:05|0
+24|Kofi Kingston|18|Kevin Owens|0:21|0
+25|Otis|24|Riddle;Randy Orton|8:52|1
+26|Big E|23|Riddle;Randy Orton|6:37|0
+27|Bad Bunny|26|Brock Lesnar|7:41|2
+28|Shane McMahon|28|Brock Lesnar|5:38|1
+29|Randy Orton|25|Brock Lesnar|2:21|2
+30|Brock Lesnar|W||2:32|5

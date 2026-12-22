@@ -1,0 +1,226 @@
+# AEW Collision 2023, from thesmackdownhotel.com. Same line format as import_results.py.
+
+== 2023-06-17 | Collision #1
+M | Luchasaurus | Wardlow | def | - | AEW TNT Championship | CHANGE
+M | Andrade El Idolo | Buddy Matthews | def | - | - | -
+M | Miro | Tony Nese | def | - | - | -
+M | Willow Nightingale & Skye Blue | Toni Storm & Ruby Soho | def | - | - | -
+M | CM Punk & Dax Harwood & Cash Wheeler | Samoa Joe & Jay White & Juice Robinson | def | Trios Match | - | -
+
+== 2023-06-24 | Collision #2
+M | Hiroshi Tanahashi | Swerve Strickland | def | - | - | -
+M | Andrade El Idolo | Brody King | DQ | - | - | -
+M | Willow Nightingale | Nyla Rose | def | Owen Hart Foundation Women's Tournament - Quarterfinal | - | -
+M | Powerhouse Hobbs | Jeremy Prophet | def | - | - | -
+M | Jay White & Juice Robinson & Austin Gunn & Colten Gunn | CM Punk & Dax Harwood & Cash Wheeler & Ricky Starks | def | - | - | -
+
+== 2023-07-01 | Collision #3
+M | MJF | Kip Morst | def | - | - | -
+M | MJF | Ethan Page | def | Open Challenge | AEW World Championship | RETAIN
+M | Powerhouse Hobbs | Dustin Rhodes | def | Owen Hart Foundation Men's Tournament - Quarterfinal | - | -
+M | Miro | Anthony Henry | def | - | - | -
+M | Ricky Starks | Juice Robinson | PIN | Owen Hart Foundation Men's Tournament - Quarterfinal | - | -
+M | Kris Statlander | Lady Frost | def | - | AEW TBS Championship | RETAIN
+M | Samoa Joe | Roderick Strong | def | Owen Hart Foundation Men's Tournament - Quarterfinal | - | -
+
+== 2023-07-08 | Collision #4
+M | Ricky Starks | Powerhouse Hobbs | def | Owen Hart Foundation Men's Tournament - Semifinal | - | -
+M | Julia Hart | Bambi Hall | def | - | - | -
+M | Jay White & Juice Robinson | Dax Harwood & Cash Wheeler | def | "If Bullet Club Gold win they get a shot at AEW World Tag Team Championship" Eliminator Match | - | -
+M | Scorpio Sky | Action Andretti | def | - | - | -
+M | CM Punk | Samoa Joe | def | Owen Hart Foundation Men's Tournament - Semifinal | - | -
+
+== 2023-07-15 | Collision #5
+M | Dax Harwood & Cash Wheeler | Jay White & Juice Robinson | def | 2 out of 3 Falls Match | AEW World Tag Team Championship | RETAIN
+M | Willow Nightingale | Ruby Soho | def | Owen Hart Foundation Women's Tournament - Final | - | -
+M | Malakai Black & Brody King | Randy Myers & Artemis Spencer | def | - | - | -
+M | Ricky Starks | CM Punk | def | Owen Hart Foundation Men's Tournament - Final | - | -
+
+== 2023-07-22 | Collision #6
+M | Jay White & Juice Robinson | Darius Martin & Action Andretti | def | - | - | -
+M | Miro | Nick Comoroto | def | - | - | -
+M | Malakai Black & Brody King & Buddy Matthews | Max Caster & Anthony Bowens & Billy Gunn | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Taya Valkyrie | Skye Blue | def | - | - | -
+M | Ricky Starks & Christian Cage | CM Punk & Darby Allin | def | - | - | -
+
+== 2023-07-29 | Collision #7
+M | Andrade El Idolo | Buddy Matthews | def | "Winner gets Andrade El Idolo's mask" Ladder Match | - | -
+M | Darby Allin | Minoru Suzuki | def | - | - | -
+M | Samoa Joe | Gravity | def | - | - | -
+M | Juice Robinson & Austin Gunn & Colten Gunn | El Hijo del Vikingo & Darius Martin & Action Andretti | def | Trios Match | - | -
+M | Mercedes Martinez | Kiera Hogan | def | - | - | -
+M | Dax Harwood & Cash Wheeler | MJF & Adam Cole | def | - | AEW World Tag Team Championship | RETAIN
+
+== 2023-08-05 | Collision #8
+M | Dax Harwood & Cash Wheeler | Brian Cage & Big Bill | def | - | AEW World Tag Team Championship | RETAIN
+M | Kris Statlander | Mercedes Martinez | def | - | AEW TBS Championship | RETAIN
+M | Samoa Joe | Serpentico | def | - | - | -
+M | Malakai Black & Brody King & Buddy Matthews | Darius Martin & Action Andretti & Lee Johnson | def | Open House Trios Match | AEW World Trios Championship | RETAIN
+M | Jay White | Metalik | def | - | - | -
+M | CM Punk | Ricky Starks | def | "Punk's unsanctioned Real World Championship on the line" | - | -
+
+== 2023-08-12 | Collision #9
+M | Max Caster & Anthony Bowens | Bear Bronson & Bear Boulder | def | - | - | -
+M | Kris Statlander & Willow Nightingale | Mercedes Martinez & Diamanté | def | - | - | -
+M | Samoa Joe | Andrew Everett | def | - | - | -
+M | Malakai Black & Brody King & Buddy Matthews | CM Punk & Dax Harwood & Cash Wheeler | def | Trios Match | AEW World Trios Championship | RETAIN
+
+== 2023-08-19 | Collision #10: Fight for the Fallen
+M | Jay White | Dalton Castle | def | - | - | -
+M | Juice Robinson & Austin Gunn & Colten Gunn | Bear Bronson & Bear Boulder & Jacked Jameson | def | Trios Match | - | -
+M | Big Bill | Derek Neal | def | - | - | -
+M | Willow Nightingale | Diamanté | def | - | - | -
+M | Powerhouse Hobbs | Kevin Ku | def | - | - | -
+M | Darby Allin | Christian Cage | def | - | - | -
+
+== 2023-08-26 | Collision #11: Fyter Fest
+M | Orange Cassidy & Penta El Zero Miedo & Eddie Kingston | Kip Sabian & The Butcher & The Blade | def | Trios Match | - | -
+M | Alex Reynolds & John Silver | Darius Martin & Action Andretti | def | - | - | -
+M | Big Bill | Vary Morales | def | - | - | -
+M | Willow Nightingale | Robyn Renegade | def | - | - | -
+M | Keith Lee | Zicky Dice | def | - | - | -
+M | CM Punk & Sting & Darby Allin & HOOK | Jay White & Luchasaurus & Swerve Strickland & Brian Cage | def | "All In All-Star Match" | - | -
+
+== 2023-09-02 | Collision #12
+M | Max Caster & Anthony Bowens & Billy Gunn | Daniel Garcia & Matt Menard & Angelo Parker | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Mark Davis & Kyle Fletcher | Nick Wayne & Komander | def | - | - | -
+M | Saraya & Toni Storm & Ruby Soho | Dr. Britt Baker D.M.D. & Hikaru Shida & Kris Statlander | def | Trios Match | - | -
+M | Powerhouse Hobbs | GPA | def | - | - | -
+M | Jay White | Dax Harwood | def | - | - | -
+
+== 2023-09-09 | Collision #13
+M | Jon Moxley | Action Andretti | def | - | AEW International Championship | RETAIN
+M | Kris Statlander | Robyn Renegade | def | Open Challenge | AEW TBS Championship | RETAIN
+M | Juice Robinson & Austin Gunn & Colten Gunn | Aerostar & Dios del Inframundo & Gravity | def | Trios Match | - | -
+M | Rey Fénix | Angélico | def | - | - | -
+M | Roderick Strong | Darby Allin | def | #1 Contender (AEW World Championship) Grand Slam Eliminator Tournament - Semifinal | - | -
+M | Samoa Joe | Penta El Zero Miedo | def | #1 Contender (AEW World Championship) Grand Slam Eliminator Tournament - Semifinal | - | -
+
+== 2023-09-16 | Collision #14
+M | Ricky Starks & Big Bill | Bryan Danielson & Claudio Castagnoli | def | - | - | -
+M | Cash Wheeler & Dax Harwood | Bear Bronson & Bear Boulder | def | - | AEW World Tag Team Championship | RETAIN
+M | John Silver | Anthony Bowens | def | "Max Caster and Billy Gunn are banned from ringside" | - | -
+M | Mark Davis & Kyle Fletcher | Pretty Boy Smooth & Wes Barkley | def | - | - | -
+M | Andrade El Idolo | Scorpio Sky | def | - | - | -
+M | Vincent & Dutch | Matt Hardy & Jeff Hardy | def | - | - | -
+M | Kris Statlander | Dr. Britt Baker D.M.D. | def | - | AEW TBS Championship | RETAIN
+
+== 2023-09-23 | Collision #15
+M | Christian Cage | Luchasaurus ; Darby Allin | def | 3-Way Match | AEW TNT Championship | CHANGE
+M | Rob Van Dam & HOOK | Matt Menard & Angelo Parker | def | - | - | -
+M | Julia Hart | Kiera Hogan | def | - | - | -
+M | Jay White | Andrade El Idolo | def | - | - | -
+M | Cash Wheeler & Dax Harwood | JD Drake & Anthony Henry | def | - | AEW World Tag Team Championship | RETAIN
+M | Bryan Danielson | Ricky Starks | KO | Texas Death Match | - | -
+
+== 2023-09-30 | Collision #16
+M | Andrade El Idolo | Juice Robinson | def | - | - | -
+M | Matt Taven & Mike Bennett | Chuck Taylor & Trent Beretta | def | - | - | -
+M | Julia Hart | VertVixen | def | - | - | -
+M | Chris Jericho & Kenny Omega | Bishop Kaun & Toa Liona | def | - | - | -
+M | Vincent & Dutch | Travis Williams & Judas Icarus | def | - | - | -
+M | Mark Davis & Kyle Fletcher & Ricky Starks & Big Bill | Cash Wheeler & Dax Harwood & Bryan Danielson & Wheeler Yuta | def | "All Star Match" | - | -
+
+== 2023-10-07 | Collision #17
+M | Ricky Starks & Big Bill | Dax Harwood & Cash Wheeler | def | - | AEW World Tag Team Championship | CHANGE
+M | Bryan Danielson | Kyle Fletcher | def | - | - | -
+M | Juice Robinson & Austin Gunn & Colten Gunn | Metalik & Gravity & Angélico | def | Trios Match | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn | Bear Boulder & Bear Bronson & Jacked Jameson | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Toni Storm | Kiera Hogan | def | - | - | -
+M | Eddie Kingston | Komander | def | - | ROH World Championship | RETAIN
+
+== 2023-10-14 | Collision #18
+M | Samoa Joe | Willie Mack | def | - | ROH World Television Championship | RETAIN
+M | Juice Robinson | Christopher Daniels | def | - | - | -
+M | Kyle Fletcher | Bear Boulder | def | - | - | -
+M | Kris Statlander | Skye Blue | def | - | AEW TBS Championship | RETAIN
+M | Keith Lee | Turbo Floyd | def | - | - | -
+M | Christian Cage | Bryan Danielson | def | "Luchasaurus and Nick Wayne are banned from ringside" | AEW TNT Championship | RETAIN
+
+== 2023-10-21 | Collision #19
+M | Bryan Danielson | Andrade El Idolo | def | "Dream Match" | - | -
+M | Skye Blue | Hollyhood Haley | def | - | - | -
+M | Austin Gunn & Colten Gunn | Truth Magnum & Turbo Floyd | def | - | - | -
+M | Jeff Jarrett | Eddie Kingston | def | "If Jarrett wins Jay Lethal get a shot at Kingston's ROH World Championship" Memphis Street Fight | - | -
+M | Miro | Action Andretti | REF | - | - | -
+M | Dax Harwood & Cash Wheeler | Bad Thad Brown & Darian Bengston | def | - | - | -
+M | Ricky Starks & Big Bill | Claudio Castagnoli & Wheeler Yuta | def | - | AEW World Tag Team Championship | RETAIN
+
+== 2023-10-28 | Collision #20
+M | Jay White | AR Fox | def | - | - | -
+M | Austin Gunn & Colten Gunn | Brandon & Brent | def | - | - | -
+M | Hikaru Shida | Abadon | def | Fright Night Fight | AEW Women's World Championship | RETAIN
+M | Samoa Joe | Rhett Titus | def | - | ROH World Television Championship | RETAIN
+M | Ricky Starks | Dax Harwood | def | - | - | -
+M | Claudio Castagnoli | Tracy Williams | def | - | - | -
+M | MJF | Kenny Omega | def | - | AEW World Championship | RETAIN
+
+== 2023-11-04 | Collision #21
+M | Swerve Strickland | AR Fox | def | - | - | -
+M | Matt Taven & Mike Bennett | James McGregor & Brixton Nash | def | - | - | -
+M | Darby Allin | Lance Archer | def | - | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn | Dalton Castle & Brandon & Brent | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Mark Briscoe & Dustin Rhodes & Keith Lee | Kip Sabian & JD Drake & Anthony Henry | def | Trios Match | - | -
+M | Willow Nightingale | Emi Sakura | def | - | - | -
+M | Cash Wheeler & Dax Harwood & Rush & Preston Vance | Ricky Starks & Big Bill & Bishop Kaun & Toa Liona | def | - | - | -
+
+== 2023-11-11 | Collision #22
+M | Andrade El Idolo | Daniel Garcia | def | - | - | -
+M | Nick Wayne | Dalton Castle | def | - | - | -
+M | Rush & Dralístico | JD Drake & Anthony Henry | def | - | - | -
+M | Roderick Strong | Darius Martin | def | - | - | -
+M | Julia Hart | Willow Nightingale | def | "Winner qualifies for AEW TBS Championship 3-Way Match at Full Gear" | - | -
+M | Powerhouse Hobbs | Alexander | def | - | - | -
+M | Sting & Darby Allin & Adam Copeland | Lance Archer & Vincent & Dutch | def | Trios Match | - | -
+
+== 2023-11-17 | Collision #23: Special Night
+M | Miro | Daniel Garcia | REF | - | - | -
+M | Malakai Black & Brody King | Brandon & Brent | def | - | - | -
+M | Trent Beretta | Penta El Zero Miedo ; Brian Cage ; Komander | def | #1 Contender (AEW TNT Championship) 4-Way Match | - | -
+M | Wardlow | Evan Daniels | REF | - | - | -
+M | - | Dax Harwood ; Rush | NC | - | - | -
+M | Buddy Matthews | Wheeler Yuta | def | - | - | -
+M | Hikaru Shida & Kris Statlander | Saraya & Ruby Soho | PIN | - | - | -
+
+== 2023-11-25 | Collision #24
+M | Claudio Castagnoli | Daniel Garcia | def | Continental Classic - Blue League | - | -
+M | Killswitch | Brandon & Brent | def | 2-on-1 Handicap Match | - | -
+M | Malakai Black & Buddy Matthews | Komander & Gravity | def | - | - | -
+M | Julia Hart | Lady Frost | def | House Rules No Count-out Match | AEW TBS Championship | RETAIN
+M | Dax Harwood & Cash Wheeler | Vincent & Dutch | def | - | - | -
+M | Keith Lee | Lee Moriarty | def | - | - | -
+M | Brody King | Eddie Kingston | def | Continental Classic - Blue League | - | -
+
+== 2023-12-02 | Collision #25
+M | Brody King | Claudio Castagnoli | def | Continental Classic - Blue League | - | -
+M | Abadon | Kiera Hogan | def | - | - | -
+M | Andrade El Idolo | Daniel Garcia | def | Continental Classic - Blue League | - | -
+M | Matt Taven & Mike Bennett | Bear Bronson & Bear Boulder | def | - | - | -
+M | Malakai Black & Buddy Matthews | Christopher Daniels & Matt Sydal | def | - | - | -
+M | El Hijo del Vikingo | Kip Sabian | def | - | - | -
+M | Bryan Danielson | Eddie Kingston | def | Continental Classic - Blue League | - | -
+
+== 2023-12-09 | Collision #26
+M | Eddie Kingston | Claudio Castagnoli | def | Continental Classic - Blue League | - | -
+M | Willow Nightingale | Mercedes Martinez | def | - | - | -
+M | Wardlow | Willie Mack | REF | - | - | -
+M | Kenny Omega | Ethan Page | def | - | - | -
+M | Penta El Zero Miedo & Komander | Matt Menard & Angelo Parker | def | - | - | -
+M | Andrade El Idolo | Bryan Danielson | def | Continental Classic - Blue League | - | -
+
+== 2023-12-16 | Collision #27: Winter is Coming
+M | Claudio Castagnoli | Andrade El Idolo | def | Continental Classic - Blue League | - | -
+M | Abadon | Jazmin Allura | def | - | - | -
+M | Orange Cassidy | Bryan Keith | def | - | AEW International Championship | RETAIN
+M | Kris Statlander & Willow Nightingale | Mercedes Martinez & Diamanté | def | Texas Street Fight | - | -
+M | Brian Cage | Kari Wright | def | - | - | -
+M | Eddie Kingston | Daniel Garcia | def | Continental Classic - Blue League | - | -
+M | Bryan Danielson | Brody King | def | Continental Classic - Blue League | - | -
+
+== 2023-12-23 | Collision #28: Holiday Bash
+M | - | Bryan Danielson ; Claudio Castagnoli | DRAW | Continental Classic - Blue League | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn | Dante Martin & Darius Martin & Action Andretti | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Keith Lee | Brian Cage | def | - | - | -
+M | Daniel Garcia | Brody King | def | Continental Classic - Blue League | - | -
+M | Thunder Rosa & Abadon | Julia Hart & Skye Blue | def | - | - | -
+M | Eddie Kingston | Andrade El Idolo | def | Continental Classic - Blue League | - | -

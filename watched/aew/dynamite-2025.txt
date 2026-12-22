@@ -1,0 +1,371 @@
+# AEW Dynamite 2025, from thesmackdownhotel.com. Same line format as import_results.py.
+
+== 2025-01-01 | Dynamite #274: Fight for the Fallen
+M | Adam Page | Orange Cassidy | def | "First-Time Ever" | - | -
+M | Bobby Lashley & Shelton Benjamin | Max Caster & Anthony Bowens | def | - | - | -
+M | Julia Hart | Jamie Hayter | def | - | - | -
+M | Jay White | Swerve Strickland ; Roderick Strong | def | "Winner gets #1 spot in next week Casino Gauntlet Match" 3-Way Match | - | -
+M | Powerhouse Hobbs | Jon Cruz & Rob Killjoy | def | 2-on-1 Handicap Match | - | -
+M | Cope & Dax Harwood & Cash Wheeler | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | def | Trios Match | - | -
+
+== 2025-01-08 | Dynamite #275
+M | Will Ospreay | Buddy Matthews | def | - | - | -
+M | Bobby Lashley | Mark Briscoe | REF | - | - | -
+M | Powerhouse Hobbs | Jay White ; Adam Page ; Wheeler Yuta ; Ricochet ; Adam Cole ; Daniel Garcia ; Lance Archer ; Kyle O'Reilly ; Jeff Jarrett | ELIM | "Winner gets an AEW World Championship match next week" 11-Man Casino Gauntlet Match | - | -
+M | Kris Statlander | Toni Storm ; Willow Nightingale | def | "Winner gets #1 spot in next week Casino Gauntlet Match" 3-Way Match | - | -
+
+== 2025-01-15 | Dynamite #276: Maximum Carnage
+M | Kenny Omega | Brian Cage | def | - | - | -
+M | Bobby Lashley & Shelton Benjamin & MVP | Mark Briscoe & Isiah Kassidy & Marq Quen | def | Trios Match | - | -
+M | HOOK | Christian Cage | DQ | - | - | -
+M | Toni Storm | Kris Statlander ; Jamie Hayter ; Megan Bayne ; Julia Hart ; Willow Nightingale ; Harley Cameron | ELIM | "Winner gets an AEW Women's World Championship match at Grand Slam Australia" 7-Woman Casino Gauntlet Match | - | -
+M | Jon Moxley | Powerhouse Hobbs | REF | - | AEW World Championship | RETAIN
+
+== 2025-01-22 | Dynamite #277
+M | Bobby Lashley & Shelton Benjamin | Isiah Kassidy & Marq Quen | def | - | AEW World Tag Team Championship | CHANGE
+M | Swerve Strickland | AR Fox | def | - | - | -
+M | Adam Page | Tyler Shoop | def | - | - | -
+M | Jamie Hayter | Julia Hart | def | - | - | -
+M | Cope | PAC | def | - | - | -
+
+== 2025-01-29 | Dynamite #278
+M | Will Ospreay | Brian Cage | def | - | - | -
+M | Claudio Castagnoli | Jeff Jarrett | def | - | - | -
+M | Ricochet | AR Fox | def | - | - | -
+M | Jay White | Wheeler Yuta | def | - | - | -
+M | Mercedes Moné | Yuka Sakazaki | def | - | AEW TBS Championship | RETAIN
+
+== 2025-02-05 | Dynamite #279
+M | Will Ospreay | Mark Davis | def | - | - | -
+M | Konosuke Takeshita & Kyle Fletcher | Brody King & Buddy Matthews | def | "International All-Star Match" | - | -
+M | Toni Storm | Queen Aminata | def | - | - | -
+M | Ricochet | Swerve Strickland | def | - | - | -
+
+== 2025-02-12 | Dynamite #280
+M | Adam Page | Max Caster | def | "The Best Wrestler Alive" Open Challenge | - | -
+M | Claudio Castagnoli & PAC & Wheeler Yuta | Adam Cole & Roderick Strong & Kyle O'Reilly | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Samoa Joe & Katsuyori Shibata & HOOK | Aaron Solo & Jon Cruz & Rosario Grillo | def | Trios Match | - | -
+M | MJF | Dustin Rhodes | REF | - | - | -
+M | Megan Bayne | Maya World | def | - | - | -
+M | Kris Statlander | Penelope Ford | def | - | - | -
+M | Bobby Lashley & Shelton Benjamin | Austin Gunn & Colten Gunn | def | - | AEW World Tag Team Championship | RETAIN
+
+== 2025-02-19 | Dynamite #281
+M | Samoa Joe & Katsuyori Shibata & HOOK | Christian Cage & Nick Wayne & Kip Sabian | def | Trios Match | - | -
+M | Powerhouse Hobbs | Big Bill | KO | Street Fight | - | -
+M | Megan Bayne | Kris Statlander | def | - | - | -
+M | Orange Cassidy | Roderick Strong | def | "Winner will have an AEW International Championship match next week" "AEW Revolution International Championship Series" | - | -
+
+== 2025-02-26 | Dynamite #282
+M | Adam Page | Aaron Solo | def | - | - | -
+M | Will Ospreay | Bryan Keith | def | "Bounty Match" | - | -
+M | Lance Archer & Brian Cage | Truth Magnum & Turbo Floyd | def | - | - | -
+M | Adam Cole & Roderick Strong & Kyle O'Reilly | Daniel Garcia & Dax Harwood & Cash Wheeler | def | Trios Match | - | -
+M | Harley Cameron | Deonna Purrazzo | PIN | - | - | -
+M | Konosuke Takeshita | Orange Cassidy | def | "AEW Revolution International Championship Series" | AEW International Championship | RETAIN
+
+== 2025-03-05 | Dynamite #283
+M | Will Ospreay & Powerhouse Hobbs & Orange Cassidy & Mark Briscoe | Lance Archer & Brian Cage & Mark Davis & Bryan Keith | def | Trios Match | - | -
+M | Cope | Wheeler Yuta | def | - | - | -
+M | Megan Bayne & Penelope Ford | Kris Statlander & Thunder Rosa | def | - | - | -
+M | Jay White | Max Caster | def | "The Best Wrestler Alive" Open Challenge | - | -
+M | Kazuchika Okada & Ricochet | Swerve Strickland & Brody King | def | "Road to Revolution Match" | - | -
+
+== 2025-03-12 | Dynamite #284
+M | Samoa Joe & Katsuyori Shibata & HOOK | Vinny Pacifico & Eli Theseus & Gabriel Aeros | def | - | - | -
+M | Powerhouse Hobbs & Hologram | Brian Cage & Dralístico | def | - | - | -
+M | Mike Bailey | The Beast Mortos | def | #1 Contender (AEW International Championship) Eliminator Tournament - Round 1 | - | -
+M | Konosuke Takeshita | Max Caster | def | "The Best Wrestler Alive" Open Challenge | - | -
+M | Willow Nightingale | Penelope Ford | def | - | - | -
+M | Orange Cassidy | Hechicero | def | #1 Contender (AEW International Championship) Eliminator Tournament - Round 1 | - | -
+
+== 2025-03-19 | Dynamite #285
+M | Mike Bailey & Ricochet | Orange Cassidy & Mark Davis | def | #1 Contender (AEW International Championship) Eliminator Tournament - Final 4-Way Match | - | -
+M | Mercedes Moné | Billie Starkz | def | - | AEW TBS Championship | RETAIN
+M | Jon Moxley | Cope | def | Street Fight | AEW World Championship | RETAIN
+M | Will Ospreay | AR Fox | def | - | - | -
+M | Megan Bayne | Kris Statlander | def | - | - | -
+
+== 2025-03-26 | Dynamite #286
+M | Kenny Omega | Blake Christian | def | - | - | -
+M | Kyle Fletcher | Brody King | def | - | - | -
+M | Powerhouse Hobbs | Mark Davis | def | - | - | -
+M | Dante Martin & Darius Martin | Devo Knight & Alex Findley | def | - | - | -
+M | Konosuke Takeshita | Mark Briscoe | def | - | - | -
+M | Megan Bayne & Penelope Ford | Toni Storm & Thunder Rosa | def | - | - | -
+
+== 2025-04-02 | Dynamite #287
+M | Swerve Strickland & Willow Nightingale | Jon Moxley & Marina Shafir | def | Mixed Tornado Tag Match | - | -
+M | Toni Storm | Penelope Ford | def | - | - | -
+M | Big Bill & Bryan Keith | CJ Esparza & Gaige Noonan | def | - | - | -
+M | Will Ospreay & Kevin Knight | Blake Christian & Lee Johnson | def | - | - | -
+M | Brody King | Lance Archer | def | - | - | -
+M | Cope | Claudio Castagnoli | def | - | - | -
+
+== 2025-04-09 | Dynamite #288
+M | Jon Moxley | Katsuyori Shibata | REF | - | - | -
+M | Swerve Strickland | PAC | def | - | - | -
+M | Will Ospreay & Mike Bailey & Mark Briscoe & Kevin Knight | Ricochet & The Beast Mortos & Lio Rush & Action Andretti | def | "$400,000 Explosive Match" | - | -
+M | Kris Statlander | Thunder Rosa | def | Owen Hart Foundation Women's Tournament - Quarterfinal | - | -
+M | Samoa Joe & HOOK | Claudio Castagnoli & Wheeler Yuta | def | - | - | -
+
+== 2025-04-16 | Dynamite #289: Spring Break-Thru
+M | Mercedes Moné | Athena | def | Owen Hart Foundation Women's Tournament - Semifinal | - | -
+M | Adam Page | Josh Alexander | def | Owen Hart Foundation Men's Tournament - Quarterfinal | - | -
+M | Bobby Lashley & Shelton Benjamin | Bishop Kaun & Toa Liona | def | - | AEW World Tag Team Championship | RETAIN
+M | Will Ospreay | Konosuke Takeshita | def | Owen Hart Foundation Men's Tournament - Semifinal | - | -
+M | Samoa Joe & Katsuyori Shibata & Powerhouse Hobbs | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | def | Trios Match | AEW World Trios Championship | CHANGE
+
+== 2025-04-23 | Dynamite #290
+M | Mark Briscoe | Ricochet | def | - | - | -
+M | Matt Jackson & Nick Jackson | Mike Bailey & Kevin Knight | def | - | - | -
+M | Konosuke Takeshita & Josh Alexander | Will Ospreay & Brody King | def | - | - | -
+M | Jamie Hayter | Kris Statlander | def | Owen Hart Foundation Women's Tournament - Semifinal | - | -
+
+== 2025-04-30 | Dynamite #291
+M | Kazuchika Okada & Matt Jackson & Nick Jackson & Ricochet | Kenny Omega & Mark Briscoe & Mike Bailey & Kevin Knight | def | "All-Star Match" | - | -
+M | Samoa Joe & Katsuyori Shibata & Powerhouse Hobbs | Rhett Titus & Nick Comoroto & Myles Hawkins | def | Trios Match | - | -
+M | Toni Storm | Miyu Yamashita | def | "If Yamashita wins, she gets a shot at AEW Women's World Championship" Eliminator Match | - | -
+M | Nick Wayne | Jay Lethal | def | - | ROH World Television Championship | RETAIN
+M | Adam Page | Kyle Fletcher | def | Owen Hart Foundation Men's Tournament - Semifinal | - | -
+
+== 2025-05-07 | Dynamite #292
+M | Toni Storm | Thunder Rosa ; Anna Jay ; Penelope Ford | def | "If Rosa, Jay or Ford wins, she gets a shot at AEW Women's World Championship" 4-Way Eliminator Match | - | -
+M | Nick Wayne | Rhyno | def | - | ROH World Television Championship | RETAIN
+M | Matt Jackson & Nick Jackson & Ricochet | Swerve Strickland & Mike Bailey & Mark Briscoe | def | "All-Star" Trios Match | - | -
+M | Kazuchika Okada | Kevin Knight | def | - | AEW Continental Championship | RETAIN
+M | Samoa Joe | Claudio Castagnoli | def | - | - | -
+
+== 2025-05-14 | Dynamite #293: Beach Break
+M | Adam Page & Will Ospreay | Konosuke Takeshita & Josh Alexander | def | - | - | -
+M | Ricochet | Zach Gowen | def | - | - | -
+M | Bobby Lashley & Shelton Benjamin | Dante Martin & Darius Martin | def | "If Top Flight win, they get a shot at AEW World Tag Team Championship" Eliminator Match | - | -
+M | Mina Shirakawa | Toni Storm ; Skye Blue ; AZM | def | "If Shirakwa, AZM or Blue wins, she gets a shot at AEW Women's World Championship" 4-Way Eliminator Match | - | -
+M | Jon Moxley | Samoa Joe | def | Steel Cage Match | AEW World Championship | RETAIN
+
+== 2025-05-21 | Dynamite #294
+M | Swerve Strickland & Samoa Joe & Powerhouse Hobbs | Jon Moxley & Matt Jackson & Nick Jackson | def | "All-Star" Trios Match | - | -
+M | Ricochet | Anthony Bowens | def | - | - | -
+M | Mina Shirakawa | Julia Hart | def | - | - | -
+
+== 2025-05-28 | Dynamite #295
+M | Jon Moxley & Marina Shafir & Gabe Kidd | Mark Briscoe & Mike Bailey & Willow Nightingale | def | Trios Match | - | -
+M | Megan Bayne & Penelope Ford | Anna Jay & Harley Cameron | def | No DQ Match | - | -
+M | Samoa Joe & Katsuyori Shibata & Powerhouse Hobbs | Preston Vance & Griff Garrison & Cole Karter | def | Trios Match | - | -
+M | Adam Cole | Kyle Fletcher | DQ | - | AEW TNT Championship | RETAIN
+M | Brody King | Josh Alexander | def | "Winner qualify for AEW International Championship 4-Way Match" | - | -
+
+== 2025-06-04 | Dynamite #296: Fyter Fest
+M | Jon Moxley | Mark Briscoe | REF | - | - | -
+M | Toni Storm & Mina Shirakawa | Julia Hart & Skye Blue | def | - | - | -
+M | Mike Bailey & Kevin Knight & Komander | Rush & Dralístico & The Beast Mortos | def | Trios Match | - | -
+M | Powerhouse Hobbs | Max Caster | def | "The Best Wrestler Alive" Open Challenge | - | -
+M | Kenny Omega | Claudio Castagnoli ; Brody King ; Máscara Dorada | def | 4-Way Match | AEW International Championship | RETAIN
+
+== 2025-06-11 | Dynamite #297: Summer Blockbuster
+M | - | Will Ospreay ; Swerve Strickland | DRAW | - | - | -
+M | Místico | Blake Christian | def | - | - | -
+M | Bobby Lashley & Shelton Benjamin & MJF | Mike Bailey & Kevin Knight & Máscara Dorada | def | Trios Match | - | -
+M | Tay Melo & Anna Jay | Megan Bayne & Penelope Ford | def | - | - | -
+
+== 2025-06-18 | Dynamite #298: Grand Slam Mexico
+M | Adam Cole & Daniel Garcia & Brody King & Bandido & Atlantis & Atlantis Jr. & Templario | Konosuke Takeshita & Kyle Fletcher & Josh Alexander & Lance Archer & Hechicero & Dax Harwood & Volador Jr. | def | - | - | -
+M | Kazuchika Okada | Mark Briscoe | def | - | - | -
+M | Místico | MJF | DQ | - | - | -
+M | Hologram | Ricochet ; Lio Rush ; Máscara Dorada | def | "4 Million Pesos High Flying" 4-Way Match | - | -
+M | Mercedes Moné | Zeuxis | def | - | CMLL World Women's Championship | CHANGE
+M | Jon Moxley & Wheeler Yuta & Matt Jackson & Nick Jackson & The Beast Mortos | Will Ospreay & Swerve Strickland & Samoa Joe & Katsuyori Shibata & Powerhouse Hobbs | def | - | - | -
+
+== 2025-06-25 | Dynamite #299
+M | Kota Ibushi | Trent Beretta | def | - | - | -
+M | Mark Briscoe | Konosuke Takeshita ; Bandido ; Roderick Strong | def | "Winner gets #1 spot in Men's Casino Gauntlet Match at All In" 4-Way Match | - | -
+M | Kris Statlander | Athena ; Willow Nightingale ; Thunder Rosa | def | "Winner gets #1 spot in Women's Casino Gauntlet Match at All In" 4-Way Match | - | -
+M | Adam Page | The Beast Mortos | def | - | - | -
+
+== 2025-07-02 | Dynamite #300
+M | Mercedes Moné | Mina Shirakawa | def | - | AEW TBS Championship | RETAIN
+M | MJF | Anthony Bowens ; AR Fox ; Brody King | def | "Winner gets #2 spot in Men's Casino Gauntlet Match at All In" 4-Way Match | - | -
+M | Konosuke Takeshita & Matt Jackson & Nick Jackson | Bandido & Kyle O'Reilly & Roderick Strong | def | Trios Match | - | -
+M | Swerve Strickland & Will Ospreay | Dralístico & The Beast Mortos | def | - | - | -
+M | Kazuchika Okada | Kota Ibushi | def | - | - | -
+
+== 2025-07-09 | Dynamite #301
+M | Adam Cole & Kyle O'Reilly & Roderick Strong | Kyle Fletcher & Trent Beretta & Rocky Romero | def | Trios Match | - | -
+M | Místico | The Beast Mortos | def | - | - | -
+M | Mike Bailey & Kevin Knight & Truth Magnum & Turbo Floyd | Dax Harwood & Cash Wheeler & Christian Cage & Nick Wayne | def | - | - | -
+M | Gabe Kidd | Katsuyori Shibata | def | - | - | -
+M | Willow Nightingale & Mina Shirakawa & Thunder Rosa & Queen Aminata | Athena & Megan Bayne & Thekla & Julia Hart | def | "All-Star Match" | - | -
+
+== 2025-07-16 | Dynamite #302
+M | Kyle Fletcher | Máscara Dorada | def | - | - | -
+M | Matt Jackson & Nick Jackson & Josh Alexander & Hechicero | Bandido & Brody King & Mike Bailey & Kevin Knight | def | "All-Star Match" | - | -
+M | Thekla | Kris Statlander ; Willow Nightingale ; Queen Aminata | def | "Winner gets $100,000" 4-Way Match | - | -
+M | Kazuchika Okada | Quintero | def | - | - | -
+M | Adam Page & Powerhouse Hobbs & Mark Briscoe | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | def | Trios Match | - | -
+
+== 2025-07-23 | Dynamite #303
+M | Adam Page | Wheeler Yuta | def | - | - | -
+M | Dax Harwood & Cash Wheeler | Mike Bailey & Kevin Knight | def | #1 Contenders (AEW World Tag Team Championship) Eliminator Tournament - Round 1 | - | -
+M | Toni Storm | Billie Starkz | def | "If Starkz wins, she gets a shot at AEW Women's World Championship" Eliminator Match | - | -
+M | Swerve Strickland | Hechicero | DQ | - | - | -
+M | Mark Briscoe | Claudio Castagnoli | def | - | - | -
+
+== 2025-07-30 | Dynamite #304
+M | Matt Jackson & Nick Jackson | Truth Magnum & Turbo Floyd | def | #1 Contenders (AEW World Tag Team Championship) Eliminator Tournament - Round 1 | - | -
+M | Adam Page | Jon Moxley | def | "Everyone is banned from ringside" | AEW World Championship | RETAIN
+M | Athena & Billie Starkz | Toni Storm & Alex Windsor | def | - | - | -
+M | Mark Briscoe | Ricochet | def | - | - | -
+
+== 2025-08-06 | Dynamite #305
+M | Jon Moxley | Mike Bailey | def | - | - | -
+M | Alex Windsor | Skye Blue ; Queen Aminata ; Billie Starkz | def | "Winner qualifies for AEW TBS Championship 4-Way Match at Forbidden Door" 4-Way Match | - | -
+M | Brody King & Bandido | Matt Jackson & Nick Jackson | def | #1 Contenders (AEW World Tag Team Championship) Eliminator Tournament - Semifinal | - | -
+M | MJF | Mark Briscoe | def | "Grudge Match" | - | -
+
+== 2025-08-13 | Dynamite #306
+M | Jon Moxley | Kevin Knight | def | - | - | -
+M | Alex Windsor & Willow Nightingale & Queen Aminata | Mercedes Moné & Thekla & Skye Blue | def | Trios Match | - | -
+M | Adam Copeland | Stokely | DQ | - | - | -
+M | Brody King & Tomohiro Ishii & Hiromu Takahashi & Hologram | Matt Jackson & Nick Jackson & Kyle Fletcher & Josh Alexander | def | - | - | -
+M | Samoa Joe & Katsuyori Shibata & Powerhouse Hobbs | Rush & Dralístico & The Beast Mortos | def | Trios Match | - | -
+
+== 2025-08-20 | Dynamite #307
+M | Hiroshi Tanahashi & Mike Bailey & Kevin Knight | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | def | Trios Match | - | -
+M | - | Dax Harwood & Cash Wheeler ; Brody King & Bandido | DRAW | #1 Contenders (AEW World Tag Team Championship) Eliminator Tournament - Final | - | -
+M | Athena & Mercedes Moné | Toni Storm & Alex Windsor | def | - | - | -
+
+== 2025-08-27 | Dynamite #308
+M | Jon Moxley | Daniel Garcia | def | - | - | -
+M | Kris Statlander & Harley Cameron | Megan Bayne & Penelope Ford | def | - | - | -
+M | Kazuchika Okada & Konosuke Takeshita & Josh Alexander & Hechicero | Brody King & Bandido & Mike Bailey & Kevin Knight | def | - | - | -
+M | Samoa Joe & Katsuyori Shibata & Powerhouse Hobbs | Ricochet & Bishop Kaun & Toa Liona | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Darby Allin | Claudio Castagnoli | def | Falls Count Anywhere Match | - | -
+
+== 2025-09-03 | Dynamite #309
+M | Mercedes Moné | Alex Windsor | def | - | AEW TBS Championship | RETAIN
+M | Mark Briscoe | Lance Archer | def | - | - | -
+M | Brody King & Bandido | Claudio Castagnoli & Wheeler Yuta | def | - | AEW World Tag Team Championship | RETAIN
+M | Kyle Fletcher & Josh Alexander & Matt Jackson & Nick Jackson | Adam Page & Kenny Omega & Mike Bailey & Kevin Knight | def | "All-Star Match" | - | -
+
+== 2025-09-10 | Dynamite #310
+M | Adam Page | Josh Alexander | def | "Grudge Match" | - | -
+M | Riho & Alex Windsor | Mercedes Moné & Emi Sakura | def | - | - | -
+M | Ricochet | Shelton Benjamin | def | - | - | -
+M | Toni Storm | Skye Blue | def | Philly Street Fight | - | -
+M | Jon Moxley & Claudio Castagnoli & Wheeler Yuta & Matt Jackson & Nick Jackson | Brody King & Bandido & Samoa Joe & Powerhouse Hobbs & Katsuyori Shibata | def | "Winners get $500,000" | - | -
+
+== 2025-09-17 | Dynamite #311: September to Remember
+M | Jon Moxley | Roderick Strong | def | - | - | -
+M | Bobby Lashley | Toa Liona | def | - | - | -
+M | Matt Jackson & Nick Jackson | Juice Robinson & Austin Gunn | def | "Winners qualify for AEW World Tag Team Championship 4-Way Ladder Match at All Out" | - | -
+M | Máscara Dorada | The Beast Mortos | def | AEW Unified Championship Tournament - Eliminator Match | - | -
+M | Thekla | Queen Aminata | def | No Holds Barred Match | - | -
+
+== 2025-09-24 | Dynamite #312
+M | Brody King & Bandido | Bishop Kaun & Toa Liona | def | - | AEW World Tag Team Championship | RETAIN
+M | Adam Page | Lee Moriarty | def | Open Challenge | AEW World Championship | RETAIN
+M | Orange Cassidy & Mark Briscoe & Hologram | Kazuchika Okada & Konosuke Takeshita & Hechicero | def | Trios Match | - | -
+M | Claudio Castagnoli | Powerhouse Hobbs | def | - | - | -
+M | Kris Statlander | Mina Shirakawa | def | - | AEW Women's World Championship | RETAIN
+
+== 2025-10-01 | Dynamite #313: 6th Anniversary Show
+M | Kenny Omega & Brody King & Bandido | Josh Alexander & Matt Jackson & Nick Jackson | def | Trios Match | - | -
+M | Kyle Fletcher | Orange Cassidy | def | - | AEW TNT Championship | RETAIN
+M | Adam Page & Samoa Joe & Powerhouse Hobbs | Jon Moxley & Claudio Castagnoli & Daniel Garcia | def | Trios Match | - | -
+M | Toni Storm | Tay Melo | def | - | - | -
+M | Bishop Kaun & Toa Liona | Blake Christian & Lee Johnson | def | - | - | -
+M | Darby Allin & Kris Statlander | Wheeler Yuta & Marina Shafir | def | Tornado Match | - | -
+
+== 2025-10-07 | Dynamite #314: Homecoming: Title Tuesday
+M | Jon Moxley | Tomohiro Ishii | REF | - | - | -
+M | Bobby Lashley & Shelton Benjamin & MVP | Ricochet & Bishop Kaun & Toa Liona | def | Street Fight | - | -
+M | Jack Perry & Luchasaurus | KM & Orion | def | - | - | -
+M | Kyle Fletcher | Kyle O'Reilly | def | - | AEW TNT Championship | RETAIN
+M | Mercedes Moné | Lacey Lane | def | Open Challenge | AEW TBS Championship | RETAIN
+M | Kazuchika Okada & Konosuke Takeshita | Brody King & Bandido | def | "If Don Callis Family wins, they get a shot at the AEW Tag Team Titles; if Brodido wins, whoever gets the pinfall gets a shot at the AEW Unified Title" Double Jeopardy Eliminator Match | - | -
+M | Orange Cassidy | PAC | def | - | - | -
+
+== 2025-10-15 | Dynamite #315
+M | Bishop Kaun & Toa Liona | Bobby Lashley & Shelton Benjamin | def | - | - | -
+M | Claudio Castagnoli | Roderick Strong | def | - | - | -
+M | Kenny Omega & Jack Perry & Luchasaurus | Josh Alexander & Hechicero & Mark Davis | def | Trios Match | - | -
+M | Jamie Hayter | Skye Blue | def | - | - | -
+M | Samoa Joe & Katsuyori Shibata & Powerhouse Hobbs | Rush & Dralístico & The Beast Mortos | def | Trios Match | AEW World Trios Championship | RETAIN
+
+== 2025-10-22 | Dynamite #316
+M | Samoa Joe & Katsuyori Shibata & Powerhouse Hobbs | Bobby Lashley & Shelton Benjamin & MVP | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Jamie Hayter & Queen Aminata | Julia Hart & Skye Blue ; Megan Bayne & Penelope Ford ; Willow Nightingale & Harley Cameron | def | 4-Way Match | - | -
+M | Kyle O'Reilly | Jon Moxley | DQ | - | - | -
+M | Roderick Strong & Orange Cassidy & Mark Briscoe | Claudio Castagnoli & Wheeler Yuta & Daniel Garcia | def | Trios Match | - | -
+M | Kazuchika Okada | Bandido | def | - | AEW Unified Championship | RETAIN
+
+== 2025-10-29 | Dynamite #317: Fright Night
+M | Darby Allin & Orange Cassidy | Wheeler Yuta & Daniel Garcia | def | "Trick or Treat" Tornado Match | - | -
+M | Dax Harwood & Cash Wheeler | Matt Jackson & Nick Jackson ; Jack Perry & Luchasaurus ; Mike Bailey & Kevin Knight | def | #1 Contenders (AEW World Tag Team Championship) 4-Way Fight | - | -
+M | - | Jon Moxley ; Kyle O'Reilly | NC | - | - | -
+M | Julia Hart & Skye Blue | Jamie Hayter & Queen Aminata | def | AEW Women's World Tag Team Championship Tournament - Quarterfinal | - | -
+M | Samoa Joe | Bobby Lashley ; Ricochet ; HOOK | def | #1 Contender (AEW World Championship) 4-Way Fight | - | -
+
+== 2025-11-05 | Dynamite #318
+M | Claudio Castagnoli | Orange Cassidy | def | "Men's Blood & Guts Advantage Battle" Best of 3 Series - Match #1 | - | -
+M | Willow Nightingale & Harley Cameron | Mercedes Moné & Athena | def | AEW Women's World Tag Team Championship Tournament - Quarterfinal | - | -
+M | Darby Allin | Daniel Garcia | def | "Men's Blood & Guts Advantage Battle" Best of 3 Series - Match #2 | - | -
+M | Megan Bayne | Mina Shirakawa | def | "Women's Blood & Guts Advantage Battle" Best of 3 Series - Match #1 | - | -
+M | Samoa Joe & Katsuyori Shibata & Powerhouse Hobbs | Adam Page & Eddie Kingston & HOOK | def | Trios Match | AEW World Trios Championship | RETAIN
+
+== 2025-11-12 | Dynamite #319: Blood & Guts
+M | Mercedes Moné & Megan Bayne & Marina Shafir & Thekla & Julia Hart & Skye Blue | Kris Statlander & Toni Storm & Jamie Hayter & Mina Shirakawa & Willow Nightingale & Harley Cameron | def | Blood & Guts Match | - | -
+M | Adam Page | Powerhouse Hobbs | def | Falls Count Anywhere Match | - | -
+M | Darby Allin & Roderick Strong & Kyle O'Reilly & Orange Cassidy & Mark Briscoe | Jon Moxley & Claudio Castagnoli & PAC & Wheeler Yuta & Daniel Garcia | def | Blood & Guts Match | - | -
+
+== 2025-11-19 | Dynamite #320
+M | Bobby Lashley | Ricochet | def | "Winner gets #1 spot in Casino Gauntlet at Full Gear" | - | -
+M | Josh Alexander & Matt Jackson & Nick Jackson | Scorpio Sky & Darius Martin & Dante Martin | def | Trios Match | - | -
+M | Shelton Benjamin | Mike Bailey | def | "Winner gets #2 spot in Casino Gauntlet at Full Gear" | - | -
+M | Jon Moxley & Claudio Castagnoli | Roderick Strong & Orange Cassidy | def | - | - | -
+M | Toni Storm & Mina Shirakawa | Alex Windsor & Riho | def | AEW Women's World Tag Team Championship Tournament - Quarterfinal | - | -
+M | Adam Page | Katsuyori Shibata | def | - | - | -
+
+== 2025-11-26 | Dynamite #321: Thanksgiving Eve
+M | Kyle Fletcher | Kazuchika Okada | def | Continental Classic - Gold League | - | -
+M | Willow Nightingale & Harley Cameron | Julia Hart & Skye Blue | def | AEW Women's World Tag Team Championship Tournament - Semifinal | - | -
+M | Jon Moxley | Máscara Dorada | def | Continental Classic - Blue League | - | -
+M | Kevin Knight | Darby Allin | def | Continental Classic - Gold League | - | -
+M | Claudio Castagnoli | Orange Cassidy | def | Continental Classic - Blue League | - | -
+
+== 2025-12-03 | Dynamite #322
+M | Kazuchika Okada | PAC | def | Continental Classic - Gold League | - | -
+M | Kyle Fletcher | Kevin Knight | def | Continental Classic - Gold League | - | -
+M | Toni Storm & Mina Shirakawa | Megan Bayne & Marina Shafir | def | AEW Women's World Tag Team Championship Tournament - Semifinal Hardcore Holiday Deathmatch | - | -
+M | Katsuyori Shibata & Powerhouse Hobbs & HOOK | Evil Uno & Alex Reynolds & John Silver | def | Trios Match | - | -
+M | Claudio Castagnoli | Jon Moxley | def | Continental Classic - Blue League | - | -
+
+== 2025-12-10 | Dynamite #323: Winter is Coming
+M | Willow Nightingale & Harley Cameron | Toni Storm & Mina Shirakawa | def | Tournament - Final | AEW Women's World Tag Team Championship | NEWCJ
+M | Kazuchika Okada | Jack Perry | def | Continental Classic - Gold League | - | -
+M | Adam Page & Swerve Strickland | Katsuyori Shibata & Powerhouse Hobbs | def | Tornado Match | - | -
+M | Mike Bailey | Kyle Fletcher | def | Continental Classic - Gold League | - | -
+M | Samoa Joe | Eddie Kingston | def | - | AEW World Championship | RETAIN
+
+== 2025-12-17 | Dynamite #324: Holiday Bash
+M | Jon Moxley | Roderick Strong | def | Continental Classic - Blue League | - | -
+M | Kenny Omega & Matt Jackson & Nick Jackson | Kazuchika Okada & Konosuke Takeshita & Hechicero | def | "Winners get $1,000,0000" Trios Match | - | -
+M | Mercedes Moné & Athena & Megan Bayne & Marina Shafir | Willow Nightingale & Harley Cameron & Toni Storm & Mina Shirakawa | def | - | - | -
+M | PAC | Kyle Fletcher | def | Continental Classic - Gold League | - | -
+M | Ricochet ; Bandido | Shelton Benjamin ; Brody King ; Josh Alexander ; Luchasaurus ; Ace Austin ; Max Caster ; Anthony Bowens ; Bishop Kaun ; Toa Liona ; Mark Davis | ELIM | "Last two will face next week for the Dynamite Diamond Ring" 12-Man Battle Royale | - | -
+
+== 2025-12-24 | Dynamite #325: Dynamite on 34th Street
+M | Konosuke Takeshita | Orange Cassidy | def | Continental Classic - Blue League | - | -
+M | Máscara Dorada | Roderick Strong | def | Continental Classic - Gold League | - | -
+M | MJF | Dustin Waller | def | - | - | -
+M | Bandido | Ricochet | def | "Winner gets Dynamite Diamond Ring and a shot at AEW World Title at Maximum Carnage" | - | -
+M | Marina Shafir | Mina Shirakawa | REF | - | - | -
+M | Jack Perry | PAC | def | Continental Classic - Gold League | - | -
+
+== 2025-12-31 | Dynamite #326: New Year's Smash
+M | Claudio Castagnoli & Daniel Garcia & Marina Shafir | Orange Cassidy & Roderick Strong & Toni Storm | def | "New Year's Eve" Tornado Trios Match | - | -
+M | Bandido | The Beast Mortos | def | - | - | -
+M | Brody King | Lee Johnson | def | - | - | -
+M | Jon Moxley | Josh Alexander | REF | "If Alexander wins, he gets a shot at AEW Continental Championship" Eliminator Match | - | -
+M | Ricochet | Jack Perry | def | - | AEW National Championship | RETAIN
+M | Willow Nightingale | Mercedes Moné | def | - | AEW TBS Championship | CHANGE

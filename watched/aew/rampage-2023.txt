@@ -1,0 +1,315 @@
+# AEW Rampage 2023, from thesmackdownhotel.com. Same line format as import_results.py.
+
+== 2023-01-06 | Rampage #74
+M | Jon Moxley & Bryan Danielson | Dante Martin & Darius Martin | def | - | - | -
+M | Jamie Hayter & Dr. Britt Baker D.M.D. | Charlette Renegade & Robyn Renegade | def | - | - | -
+M | Preston Vance | Sonico | def | - | - | -
+M | Darby Allin | Mike Bennett | def | Open Challenge | AEW TNT Championship | RETAIN
+
+== 2023-01-13 | Rampage #75
+M | Darby Allin | Juice Robinson | def | - | AEW TNT Championship | RETAIN
+M | Malakai Black & Brody King | Eddie Kingston & Ortiz | def | - | - | -
+M | Ruby Soho & Willow Nightingale | Tay Melo & Anna Jay A.S. | def | Street Fight | - | -
+
+== 2023-01-20 | Rampage #76
+M | Jack Perry | Ethan Page | def | - | - | -
+M | Brian Cage | Willie Mack | def | - | - | -
+M | Jade Cargill & Leila Grey | Jordyn Vanity & Jaida Vanity | def | - | - | -
+M | Action Andretti | Daniel Garcia | def | - | - | -
+
+== 2023-01-27 | Rampage #77
+M | Adam Page | Wheeler Yuta | def | - | - | -
+M | Jay Lethal & Jeff Jarrett & Satnam Singh | Chuck Taylor & Trent Beretta & Danhausen | def | Trios Match | - | -
+M | Powerhouse Hobbs | Tony Mud | def | - | - | -
+M | Jamie Hayter | Emi Sakura | def | "If Sakura wins she gets a shot at AEW Women's World Championship" Eliminator Match | - | -
+
+== 2023-02-03 | Rampage #78
+M | Kenny Omega & Matt Jackson & Nick Jackson | Ethan Page & Matt Hardy & Isiah Kassidy | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Swerve Strickland | Brian Pillman Jr. | def | - | - | -
+M | Saraya & Toni Storm | Robyn Renegade & Charlette Renegade | def | - | - | -
+M | Rush | Christopher Daniels | def | - | - | -
+
+== 2023-02-10 | Rampage #79
+M | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | The Butcher & The Blade & Kip Sabian | def | Trios Match | - | -
+M | Ruby Soho | Marina Shafir | def | - | - | -
+M | Jack Perry | Ryan Nemeth | def | - | - | -
+M | Orange Cassidy | Lee Moriarty | def | - | AEW All-Atlantic Championship | RETAIN
+
+== 2023-02-17 | Rampage #80: Slam Dunk
+M | Kenny Omega & Matt Jackson & Nick Jackson | AR Fox & Dante Martin & Darius Martin | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Ricky Starks | Daniel Garcia | def | - | - | -
+M | Jade Cargill | VertVixen | def | Open Challenge | AEW TBS Championship | RETAIN
+M | Dustin Rhodes | Swerve Strickland | DQ | - | - | -
+
+== 2023-02-24 | Rampage #81
+M | Matt Jackson & Nick Jackson | Mark Davis & Kyle Fletcher | def | - | - | -
+M | Toni Storm | Willow Nightingale | def | - | - | -
+M | Lance Archer | Bryce Saturn | def | - | - | -
+M | Sammy Guevara | Action Andretti | def | - | - | -
+
+== 2023-03-03 | Rampage #82
+M | Claudio Castagnoli & Wheeler Yuta | Dante Martin & Darius Martin ; Alex Reynolds & John Silver ; Mark Davis & Kyle Fletcher | def | 4-Way Match | - | -
+M | Riho | Emi Sakura | def | - | - | -
+M | Powerhouse Hobbs | Serpentico | def | - | - | -
+M | Dustin Rhodes & Keith Lee | Swerve Strickland & Parker Boudreaux | def | - | - | -
+
+== 2023-03-10 | Rampage #83
+M | Sammy Guevara | Action Andretti | def | - | - | -
+M | Max Caster & Anthony Bowens | Jack Cartwheel & Starboy Charlie | def | - | - | -
+M | Konosuke Takeshita | Preston Vance | def | - | - | -
+M | Riho | Nyla Rose | def | - | - | -
+
+== 2023-03-17 | Rampage #84: St. Patrick's Day Slam
+M | Powerhouse Hobbs | Rey Fénix | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Taya Valkyrie | Ava Lawless | def | "Taya Valkyrie's AEW in-ring debut" | - | -
+M | Angelo Parker & Matt Menard | Gurv Sihra & Harv Sihra | def | - | - | -
+M | Daniel Garcia | Brody King | def | - | - | -
+
+== 2023-03-25 | Rampage #85: Special Night
+M | Powerhouse Hobbs | Penta El Zero Miedo | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Brody King | Jake Hager | def | - | - | -
+M | Taya Valkyrie | Leila Grey | def | - | - | -
+M | Max Caster & Anthony Bowens | Matt Taven & Mike Bennett | def | - | - | -
+
+== 2023-03-31 | Rampage #86
+M | Sammy Guevara | Konosuke Takeshita | def | - | - | -
+M | Chuck Taylor & Trent Beretta | Malakai Black & Brody King | DQ | - | - | -
+M | Taya Valkyrie | Marina Shafir | def | - | - | -
+M | Juice Robinson | Action Andretti | def | - | - | -
+
+== 2023-04-07 | Rampage #87
+M | HOOK | Ethan Page | def | FTW Rules Match | FTW Championship | RETAIN
+M | Angelo Parker & Matt Menard & Max Caster & Anthony Bowens | Shawn Dean & Carlie Bravo & LSG & Bobby Orlando | def | - | - | -
+M | Darby Allin | Lee Moriarty | def | - | - | -
+M | Julia Hart | Anna Jay A.S. | def | - | - | -
+
+== 2023-04-14 | Rampage #88
+M | Mark Davis & Kyle Fletcher | Chuck Taylor & Trent Beretta | def | - | IWGP Tag Team Championship | RETAIN
+M | Mark Briscoe & Jay Lethal & Jeff Jarrett & Satnam Singh | Angélico & Luther & Serpentico & Jake Manning | def | - | - | -
+M | Taya Valkyrie | Emi Sakura | def | - | - | -
+M | Jack Perry | Shawn Spears | def | - | - | -
+
+== 2023-04-22 | Rampage #89: Special Night
+M | Jon Moxley | Christopher Daniels | def | - | - | -
+M | Julia Hart | Kiera Hogan | def | - | - | -
+M | Cash Wheeler & Dax Harwood & Jay Lethal & Jeff Jarrett | Tony Nese & Josh Woods & Ariya Daivari & Slim J | def | - | - | -
+M | El Hijo del Vikingo | Dralístico | def | - | AAA Mega Championship | RETAIN
+
+== 2023-04-28 | Rampage #90
+M | Jay White & Juice Robinson | Ricky Starks & Shawn Spears | def | - | - | -
+M | Dustin Rhodes & Keith Lee | Brady Pierce & Charlie James | def | - | - | -
+M | Anna Jay A.S. | Ashley D'Amboise | def | - | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn | Ryzin & Cameron Stewart & Dante Casanova | def | Trios Match | - | -
+M | Jay Lethal | Cash Wheeler | def | - | - | -
+
+== 2023-05-05 | Rampage #91
+M | Penta El Zero Miedo & Rey Fénix & El Hijo del Vikingo | QT Marshall & Powerhouse Hobbs & Aaron Solo | def | Trios Match | - | -
+M | Jade Cargill | Gia Scott | def | - | - | -
+M | Mark Briscoe | Preston Vance | def | - | - | -
+M | Matt Hardy & Jeff Hardy & HOOK & Isiah Kassidy | Stokely Hathaway & Ethan Page & Big Bill & Lee Moriarty | def | "The Firm Deletion" | - | -
+
+== 2023-05-13 | Rampage #92: Special Night
+M | Max Caster & Anthony Bowens & Billy Gunn | Kip Sabian & The Butcher & The Blade | def | Trios Match | - | -
+M | Toni Storm | Allysin Kay | def | - | - | -
+M | Kyle Fletcher | Action Andretti | def | - | - | -
+M | Brian Cage & Swerve Strickland | Alex Reynolds & John Silver | def | - | - | -
+
+== 2023-05-19 | Rampage #93
+M | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | Bandido & Chuck Taylor & Trent Beretta | def | Trios Match | - | -
+M | Jade Cargill | Danni Bee | def | Open Challenge | AEW TBS Championship | RETAIN
+M | Jade Cargill | Genesis | def | Open Challenge | AEW TBS Championship | RETAIN
+M | Max Caster & Anthony Bowens & Billy Gunn | Tony Nese & Josh Woods & Ariya Daivari | def | Trios Match | - | -
+M | Keith Lee | Bishop Kaun | def | - | - | -
+
+== 2023-05-26 | Rampage #94
+M | Max Caster & Anthony Bowens & Billy Gunn | Rush & Dralístico & Preston Vance | def | Trios Match | - | -
+M | Ethan Page & Austin Gunn & Colten Gunn | Frescomatic & Watson & Jeaux Braxton | def | Trios Match | - | -
+M | Dr. Britt Baker D.M.D. & Hikaru Shida | Nyla Rose & Marina Shafir | def | - | - | -
+M | Big Bill & Lee Moriarty | Chuck Taylor & Trent Beretta | def | - | - | -
+
+== 2023-06-02 | Rampage #95: Championship Friday
+M | El Hijo del Vikingo | Dralístico ; Komander | def | 3-Way Match | AAA Mega Championship | RETAIN
+M | Zack Sabre Jr. | Action Andretti | def | - | NJPW World Television Championship | RETAIN
+M | Willow Nightingale | Emi Sakura | def | - | NJPW Strong Women's Championship | RETAIN
+M | Katsuyori Shibata | Lee Moriarty | def | Pure Rules Match | ROH Pure Championship | RETAIN
+
+== 2023-06-09 | Rampage #96
+M | Penta El Zero Miedo & Rey Fénix & Bandido | Ethan Page & Big Bill & Lee Moriarty | def | Trios Match | - | -
+M | Powerhouse Hobbs | Caleb Crush | def | - | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn | Angélico & Luther & Serpentico | def | Trios Match | - | -
+M | Skye Blue | Dr. Britt Baker D.M.D. ; Nyla Rose ; Mercedes Martinez | def | #1 Contender (AEW Women's World Championship) 4-Way Match | - | -
+
+== 2023-06-16 | Rampage #97
+M | Will Ospreay & Jeff Cobb & Kyle Fletcher | Rocky Romero & Chuck Taylor & Trent Beretta | def | Trios Match | - | -
+M | Taya Valkyrie | Trish Adora | def | - | - | -
+M | Mark Briscoe & Papa Briscoe & Aubrey Edwards | Jay Lethal & Jeff Jarrett & Karen Jarrett | def | Trios Match | - | -
+M | Konosuke Takeshita | Bandido | def | - | - | -
+
+== 2023-06-23 | Rampage #98
+M | Will Ospreay & Jeff Cobb & Kyle Fletcher & Swerve Strickland | Rocky Romero & YOH & Chuck Taylor & Trent Beretta | def | - | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn | Axel Rico & Darius Latrell & Koda Hernandez | def | Trios Match | - | -
+M | Skye Blue | Anna Jay A.S. | def | Owen Hart Foundation Women's Tournament - Quarterfinal | - | -
+M | Jack Perry | DOUKI | def | - | - | -
+
+== 2023-06-30 | Rampage #99
+M | Claudio Castagnoli | Komander | REF | - | ROH World Championship | RETAIN
+M | Shawn Spears | The Blade | def | - | - | -
+M | QT Marshall & Johnny TV | Matt Hardy & Isiah Kassidy | def | - | - | -
+M | Hikaru Shida | Taya Valkyrie | def | - | - | -
+
+== 2023-07-07 | Rampage #100: Rampage 100
+M | Evil Uno & Alex Reynolds & John Silver | Adam Page & Matt Jackson & Nick Jackson | def | Trios Match | - | -
+M | Sammy Guevara & Daniel Garcia | Jeff Jarrett & Matt Hardy | def | Blind Eliminator Tag Team Tournament - Quarterfinal | - | -
+M | Hikaru Shida | Marina Shafir | def | - | - | -
+M | Brian Cage & Big Bill | Trent Beretta & Matt Sydal | def | Blind Eliminator Tag Team Tournament - Quarterfinal | - | -
+
+== 2023-07-14 | Rampage #101
+M | Dustin Rhodes & Keith Lee | Angelo Parker & Matt Menard | def | - | - | -
+M | Taya Valkyrie | Izzy McQueen | def | - | - | -
+M | Lance Archer | Trent Beretta | def | - | - | -
+M | Konosuke Takeshita | Mentallo | def | - | - | -
+M | Willow Nightingale | Athena | def | Owen Hart Foundation Women's Tournament - Semifinal | - | -
+
+== 2023-07-21 | Rampage #102: Royal Rampage
+M | Darby Allin | Swerve Strickland ; Minoru Suzuki ; Matt Hardy ; Ethan Page ; Isiah Kassidy ; Brian Cage ; Bishop Kaun ; Toa Liona ; Jay Lethal ; Jeff Jarrett ; Jake Hager ; Angelo Parker ; Matt Menard ; Big Bill ; Matt Sydal ; Komander ; Nick Wayne ; The Blade ; The Butcher | ELIM | #1 Contender (AEW TNT Championship) 20-Man Royal Rampage Match | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn | QT Marshall & Johnny TV & Aaron Solo | def | Trios Match | - | -
+M | Kris Statlander | Marina Shafir | def | - | AEW TBS Championship | RETAIN
+
+== 2023-07-28 | Rampage #103
+M | Brian Cage & Big Bill | Matt Hardy & Jeff Hardy ; Angelo Parker & Matt Menard ; Ethan Page & Isiah Kassidy ; Jay Lethal & Satnam Singh ; Christopher Daniels & Matt Sydal ; Luther & Serpentico ; The Butcher & The Blade | ELIM | #1 Contenders (AEW World Tag Team Championship) 8-Tag Team Battle Royal | - | -
+M | Komander | Kip Sabian | def | - | - | -
+M | Matt Taven & Mike Bennett | Jae Lee & Hayden Backlund | def | - | - | -
+M | Hikaru Shida | Nyla Rose | def | - | - | -
+
+== 2023-08-04 | Rampage #104
+M | Matt Hardy & Jeff Hardy & Keith Lee | Kip Sabian & The Butcher & The Blade | def | Trios Match | - | -
+M | Anna Jay A.S. | Skye Blue | def | - | - | -
+M | Swerve Strickland & AR Fox | Logan Cruz & Tyshaun Perez | def | - | - | -
+M | Jon Moxley & Claudio Castagnoli | Chuck Taylor & Trent Beretta | def | Parking Lot Brawl | - | -
+
+== 2023-08-11 | Rampage #105
+M | Darby Allin | Brian Cage | def | - | - | -
+M | Orange Cassidy | Johnny TV | def | - | AEW International Championship | RETAIN
+M | Mark Davis & Kyle Fletcher | Truth Magnum & Turbo Floyd | def | - | - | -
+M | Saraya | Skye Blue | def | "Winner gets a spot into AEW Women's Championship 4-Way Match at All In" | - | -
+
+== 2023-08-18 | Rampage #106: Fight for the Fallen
+M | Rey Fénix | Komander | def | - | - | -
+M | Mark Davis & Kyle Fletcher | Ethan Page & Isiah Kassidy | def | - | - | -
+M | Sammy Guevara | Jon Cruz | def | - | - | -
+M | Hikaru Shida & Skye Blue | Toni Storm & Ruby Soho | def | - | - | -
+
+== 2023-08-25 | Rampage #107: Fyter Fest
+M | Orange Cassidy | Aaron Solo | def | - | AEW All-Atlantic Championship | RETAIN
+M | QT Marshall | Gravity | def | - | AAA Latin American Championship | RETAIN
+M | Luchasaurus | R. Jones | def | - | - | -
+M | Saraya & Toni Storm | Hikaru Shida & Dr. Britt Baker D.M.D. | def | - | - | -
+
+== 2023-09-01 | Rampage #108
+M | Alex Reynolds & John Silver | Matt Hardy & Jeff Hardy ; Mark Davis & Kyle Fletcher ; Chuck Taylor & Trent Beretta ; Bishop Kaun & Toa Liona ; Vincent & Dutch ; Darius Martin & Action Andretti ; The Butcher & The Blade ; Peter Avalon & Ryan Nemeth ; Truth Magnum & Turbo Floyd | ELIM | #1 Contenders (ROH World Tag Team Championship) 10-Tag Team Battle Royal | - | -
+M | El Hijo del Vikingo & Nick Wayne | Kip Sabian & Gringo Loco | def | - | - | -
+M | Adam Page | Bryan Keith | def | - | - | -
+M | Willow Nightingale & Skye Blue | Taya Valkyrie & Anna Jay | def | - | - | -
+
+== 2023-09-08 | Rampage #109
+M | Penta El Zero Miedo | Jay Lethal | def | #1 Contender (AEW World Championship) Grand Slam Eliminator Tournament - Quarterfinal | - | -
+M | Dr. Britt Baker D.M.D. & Hikaru Shida & Skye Blue | Taya Valkyrie & Anna Jay & The Bunny | def | Trios Match | - | -
+M | Matt Jackson & Nick Jackson | Angelo Parker & Matt Menard | def | - | - | -
+M | Samoa Joe | Jeff Hardy | def | #1 Contender (AEW World Championship) Grand Slam Eliminator Tournament - Quarterfinal | - | -
+
+== 2023-09-15 | Rampage #110
+M | Matt Hardy & Jeff Hardy & Penta El Zero Miedo & Rey Fénix | Jay Lethal & Jeff Jarrett & The Butcher & The Blade | def | - | - | -
+M | Matt Taven & Mike Bennett | Christopher Daniels & Matt Sydal | def | - | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn | Peter Avalon & Truth Magnum & Turbo Floyd | def | Trios Match | - | -
+M | Mark Davis & Kyle Fletcher | Damian Chambers & Lord Crewe | def | - | - | -
+M | Kris Statlander | Jade Cargill | def | - | AEW TBS Championship | RETAIN
+
+== 2023-09-22 | Rampage #111: Grand Slam
+M | Sting & Darby Allin | Christian Cage & Luchasaurus | def | - | - | -
+M | Orange Cassidy & HOOK & Kris Statlander | Angelo Parker & Matt Menard & Anna Jay | def | Trios Match | - | -
+M | Vincent & Dutch | Matt Hardy & Jeff Hardy ; Chuck Taylor & Trent Beretta ; Matt Taven & Mike Bennett | def | #1 Contender (ROH World Tag Team Championship) 4-Way Match | - | -
+M | Max Caster & Anthony Bowens & Billy Gunn | Evil Uno & Alex Reynolds & John Silver | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Julia Hart | Skye Blue | def | - | - | -
+M | Mike Santana | Bear Bronson | def | - | - | -
+M | Adam Page & Matt Jackson & Nick Jackson | Brian Cage & Bishop Kaun & Toa Liona | def | Trios Match | ROH World Six-Man Tag Team Championship | CHANGE
+
+== 2023-09-29 | Rampage #112
+M | Max Caster & Anthony Bowens & Daddy Ass | Matt Hardy & Jeff Hardy & Isiah Kassidy | def | Open Challenge Trios Match | AEW World Trios Championship | RETAIN
+M | Eddie Kingston | Rocky Romero | def | - | NJPW Strong Openweight Championship | RETAIN
+M | Vincent & Dutch | Gunnar & Caleb Crush | def | - | - | -
+M | Hikaru Shida | Ruby Soho | def | #1 Contender (AEW Women's World Championship) "Title Tuesday Opportunity Match" | - | -
+
+== 2023-10-06 | Rampage #113
+M | Matt Hardy & Jeff Hardy & Chuck Taylor & Trent Beretta | Daniel Garcia & Jake Hager & Angelo Parker & Matt Menard | def | - | - | -
+M | Claudio Castagnoli & Wheeler Yuta | Levi Shapiro & Wise Guy Ruiz | def | - | - | -
+M | Komander | Penta El Zero Miedo ; Johnny TV ; Lince Dorado | def | #1 Contender (ROH World Championship) 4-Way Match | - | -
+M | Kris Statlander & Hikaru Shida | Nyla Rose & Marina Shafir | def | - | - | -
+
+== 2023-10-13 | Rampage #114
+M | Daniel Garcia & Angelo Parker & Matt Menard | Matt Hardy & Jeff Hardy & Isiah Kassidy | def | Trios Match | - | -
+M | Jay Lethal | Trent Beretta | def | - | - | -
+M | Skye Blue | Emi Sakura | def | - | - | -
+M | Claudio Castagnoli & Wheeler Yuta | Bishop Kaun & Toa Liona | def | - | - | -
+
+== 2023-10-20 | Rampage #115
+M | Místico | Rocky Romero | def | 2 out of 3 Falls Match | - | -
+M | John Silver | Isiah Kassidy ; Kip Sabian | def | #1 Contender (AEW International Championship) 3-Way Match | - | -
+M | Claudio Castagnoli & Wheeler Yuta | Bryan Keith & Exodus Prime | def | - | - | -
+M | Ruby Soho | Skye Blue | def | - | - | -
+
+== 2023-10-27 | Rampage #116
+M | Mike Santana | Ortiz | def | No Count-out & No DQ Match | - | -
+M | Abadon | Skye Blue ; Willow Nightingale ; Anna Jay | def | #1 Contender (AEW Women's World Championship) 4-Way Match | - | -
+M | Konosuke Takeshita | Kyle Fletcher | def | - | - | -
+
+== 2023-11-03 | Rampage #117
+M | Penta El Zero Miedo | El Hijo del Vikingo ; Komander | def | "Lucha del Día de los Muertos" 3-Way Match | - | -
+M | Austin Gunn & Colten Gunn | Christopher Daniels & Matt Sydal | def | - | - | -
+M | Skye Blue | Marina Shafir | def | - | - | -
+M | Daniel Garcia | Trent Beretta | def | - | - | -
+
+== 2023-11-10 | Rampage #118
+M | Ricky Starks | Preston Vance | def | - | - | -
+M | Red Velvet | Ruby Soho | def | - | - | -
+M | Matt Taven & Mike Bennett | Danny Rose & Ricky Gee | def | - | - | -
+M | Cash Wheeler & Dax Harwood | El Hijo del Vikingo & Komander | def | - | - | -
+
+== 2023-11-17 | Rampage #119
+M | Christian Cage | Trent Beretta | def | - | AEW TNT Championship | RETAIN
+M | Toni Storm | Emi Sakura | def | - | - | -
+M | Roderick Strong | Action Andretti | def | - | - | -
+
+== 2023-11-25 | Rampage #120: Special Night
+M | HOOK | Rocky Romero | REF | - | - | -
+M | Kris Statlander | Diamanté | def | - | - | -
+M | Matt Taven & Mike Bennett | Duke Davis & Ganon Jones | def | - | - | -
+M | Wheeler Yuta | Katsuyori Shibata | def | Pure Rules Match | ROH Pure Championship | CHANGE
+
+== 2023-12-01 | Rampage #121
+M | Orange Cassidy & Trent Beretta & HOOK & Danhausen | Angelo Parker & Matt Menard & Evil Uno & Alex Reynolds | def | - | - | -
+M | Konosuke Takeshita & Powerhouse Hobbs & Kyle Fletcher | Jah-C & Kit Sackett & Renny D | def | Trios Match | - | -
+M | Hikaru Shida & Kris Statlander & Skye Blue | Saraya & Ruby Soho & Anna Jay | def | Trios Match | - | -
+M | Penta El Zero Miedo & El Hijo del Vikingo & Komander | Brian Cage & JD Drake & Anthony Henry | def | Trios Match | - | -
+
+== 2023-12-08 | Rampage #122
+M | Orange Cassidy | Angélico | def | - | AEW International Championship | RETAIN
+M | Abadon | Trish Adora | def | - | - | -
+M | Konosuke Takeshita & Powerhouse Hobbs | Christopher Daniels & Matt Sydal | def | - | - | -
+M | Bryan Danielson | Daniel Garcia | REF | Continental Classic - Blue League | - | -
+
+== 2023-12-15 | Rampage #123: Winter is Coming
+M | Orange Cassidy & Marshall Von Erich & Ross Von Erich | Jake Hager & Matt Menard & Angelo Parker | def | Trios Match | - | -
+M | Powerhouse Hobbs & Kyle Fletcher | Hunter Grey & Paul Titan | def | - | - | -
+M | Anna Jay | Red Velvet | def | - | - | -
+M | Dante Martin & Darius Martin & Action Andretti | Penta El Zero Miedo & El Hijo del Vikingo & Komander | def | Trios Match | - | -
+
+== 2023-12-22 | Rampage #124: Holiday Bash
+M | Orange Cassidy | Rocky Romero | def | - | AEW International Championship | RETAIN
+M | Matt Taven & Mike Bennett | Matt Hardy & Jeff Hardy | def | - | - | -
+M | Skye Blue | Queen Aminata | def | - | - | -
+M | El Hijo del Vikingo | Black Taurus | def | - | AAA Mega Championship | RETAIN
+
+== 2023-12-29 | Rampage #125: New Year's Smash
+M | Wheeler Yuta | Matt Sydal | def | Pure Rules Match | ROH Pure Championship | RETAIN
+M | Ruby Soho | Marina Shafir | def | - | - | -
+M | Dante Martin & Darius Martin & Action Andretti | Rocky Romero & Orange Cassidy & Trent Beretta | def | Trios Match | - | -

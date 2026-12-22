@@ -1,0 +1,380 @@
+# AEW Dynamite 2026, from thesmackdownhotel.com. Same line format as import_results.py.
+
+== 2026-01-07 | Dynamite #327
+M | Jon Moxley | Shelton Benjamin | def | "If Benjamin wins he gets a shot at AEW Continental Championship" Eliminator Match | - | -
+M | Matt Jackson & Nick Jackson & Jack Perry | Ricochet & Bishop Kaun & Toa Liona | def | Trios Match | - | -
+M | Bandido | Sammy Guevara | def | - | - | -
+M | Toni Storm | Marina Shafir | DQ | - | - | -
+M | Adam Page & Swerve Strickland | Powerhouse Hobbs & HOOK | def | Lights Out Match | - | -
+
+== 2026-01-14 | Dynamite #328
+M | Darby Allin | PAC | def | - | - | -
+M | Adam Page | Bryan Keith | def | - | - | -
+M | Brody King | Jon Cruz | def | - | - | -
+M | Jake Doyle & Mark Davis | Matt Jackson & Nick Jackson ; Mike Bailey & Kevin Knight ; Bishop Kaun & Toa Liona | def | #1 Contender (AEW World Tag Team Championship) 4-Way Match | - | -
+M | Thekla & Julia Hart & Skye Blue | Kris Statlander & Willow Nightingale & Harley Cameron | def | Trios Match | - | -
+M | MJF | Bandido | REF | - | AEW World Championship | RETAIN
+
+== 2026-01-21 | Dynamite #329
+M | Samoa Joe | Mike Bailey | def | - | - | -
+M | Jon Moxley & Wheeler Yuta & Daniel Garcia | Hechicero & Lance Archer & Rocky Romero | def | Trios Street Fight | - | -
+M | Dax Harwood & Cash Wheeler | Alec Price & Jordan Oliver | def | - | - | -
+M | Kenny Omega | Josh Alexander | def | - | - | -
+M | Megan Bayne & Penelope Ford | Toni Storm & Mina Shirakawa | def | - | - | -
+M | Swerve Strickland | Kevin Knight | def | - | - | -
+
+== 2026-01-28 | Dynamite #330
+M | Kenny Omega | Rocky Romero | def | - | - | -
+M | Jon Moxley | Ace Austin | def | "If Austin wins he gets a shot at AEW Continental Championship" Eliminator Match | - | -
+M | Mark Briscoe | El Clon | def | - | AEW TNT Championship | RETAIN
+M | Kris Statlander | Thekla | def | - | AEW Women's World Championship | RETAIN
+M | Dax Harwood & Cash Wheeler | Mark Davis & Jake Doyle | def | - | AEW World Tag Team Championship | RETAIN
+M | Andrade El Idolo | Swerve Strickland | def | - | - | -
+
+== 2026-02-04 | Dynamite #331
+M | Konosuke Takeshita & Josh Alexander & El Clon | Jon Moxley & PAC & Daniel Garcia | def | Trios Match | - | -
+M | Toni Storm & Orange Cassidy | Jordan Oasis & Brittnie Brooks | def | - | - | -
+M | Adam Page | Mark Davis | def | "Winner will have a #1 Contender (AEW World Championship) Match at Grand Slam: Australia" | - | -
+M | Andrade El Idolo | Kenny Omega | def | "Winner will have a #1 Contender (AEW World Championship) Match at Grand Slam: Australia" | - | -
+M | Megan Bayne & Penelope Ford | Willow Nightingale & Harley Cameron | def | "If MegaBad win they get a shot at AEW Women's World Tag Team Championship" Eliminator Match | - | -
+M | Ricochet | Jack Perry | def | - | AEW National Championship | RETAIN
+M | Brody King | MJF | def | "If King wins he gets a shot at AEW World Championship" Eliminator Match | - | -
+
+== 2026-02-11 | Dynamite #332
+M | Jon Moxley & Claudio Castagnoli & PAC | Konosuke Takeshita & Josh Alexander & Mark Davis | def | Trios Match | - | -
+M | Kyle Fletcher | Tommaso Ciampa | def | - | AEW TNT Championship | CHANGE
+M | Orange Cassidy & Roderick Strong | Daniel Garcia & Clark Connors | def | - | - | -
+M | Matt Jackson & Nick Jackson | Dezmond Xavier & Myron Reed ; Marq Quen & Isiah Kassidy | def | #1 Contenders (AEW World Tag Team Championship) 3-Way Match | - | -
+M | Thekla | Kris Statlander | def | Strap Match | AEW Women's World Championship | CHANGE
+
+== 2026-02-18 | Dynamite #333
+M | Jon Moxley | Mark Davis | def | "If Davis wins he gets a shot at AEW Continental Championship" Eliminator Match | - | -
+M | Willow Nightingale | Mina Shirakawa ; Marina Shafir ; Megan Bayne | def | 4-Way Match | AEW TBS Championship | RETAIN
+M | Orange Cassidy & Tomohiro Ishii | Gabe Kidd & Clark Connors | def | - | - | -
+M | Jamie Hayter & Alex Windsor | Viva Van & B3CCA | def | - | - | -
+M | Kevin Knight | The Beast Mortos | def | "If Mortos wins he gets a shot at AEW World Trios Championship with La Facción Ingobernable" | - | -
+M | Swerve Strickland | Kenny Omega | def | - | - | -
+
+== 2026-02-25 | Dynamite #334
+M | Jon Moxley | El Clon | def | "If Clon wins he gets a shot at AEW Continental Championship" Eliminator Match | - | -
+M | Gabe Kidd | Orange Cassidy | def | - | - | -
+M | Kevin Knight | Mansoor | def | - | - | -
+M | Willow Nightingale & Harley Cameron | Megan Bayne & Penelope Ford | DQ | - | AEW Women's World Tag Team Championship | RETAIN
+M | Brody King | Mark Davis | def | - | - | -
+M | Matt Jackson & Nick Jackson & Jack Perry & Dezmond Xavier & Zachary Wentz | Dax Harwood & Cash Wheeler & Ricochet & Bishop Kaun & Toa Liona | def | "Mile High Madness" Anything Goes Match | - | -
+
+== 2026-03-04 | Dynamite #335
+M | MJF | Kevin Knight | def | - | AEW World Championship | RETAIN
+M | Orange Cassidy & Darby Allin | Gabe Kidd & Clark Connors | def | - | - | -
+M | Jamie Hayter & Alex Windsor | Cassie Lee & Jessie McKay | def | - | - | -
+M | Adam Page | Mike Stone | def | - | - | -
+M | Jon Moxley | Hechicero | def | "If Hechicero wins he gets a shot at AEW Continental Championship" Eliminator Match | - | -
+M | Thekla | Thunder Rosa | def | - | AEW Women's World Championship | RETAIN
+M | Kazuchika Okada & Kyle Fletcher & Mark Davis | Adam Page & Mike Bailey & Kevin Knight | def | Trios Match | AEW World Trios Championship | CHANGE
+
+== 2026-03-11 | Dynamite #336
+M | Jon Moxley & Claudio Castagnoli | Konosuke Takeshita & Hechicero | def | - | - | -
+M | Kyle Fletcher | Mike Bailey | def | - | AEW TNT Championship | RETAIN
+M | Brody King | Jiah Jewell | def | - | - | -
+M | David Finlay & Gabe Kidd | Darby Allin & Orange Cassidy | def | - | - | -
+M | Willow Nightingale | Persephone | def | - | AEW TBS Championship | RETAIN
+M | Tommaso Ciampa & Dax Harwood & Cash Wheeler | Mark Briscoe & Matt Jackson & Nick Jackson | def | Trios Match | - | -
+
+== 2026-03-18 | Dynamite #337
+M | Will Ospreay | Blake Christian | def | - | - | -
+M | Jon Moxley & Claudio Castagnoli | Juice Robinson & Ace Austin | def | - | - | -
+M | Darby Allin | Gabe Kidd | def | Coffin Match | - | -
+M | Mike Bailey | Mark Davis | def | - | - | -
+M | Mina Shirakawa | Marina Shafir | def | No Holds Barred Match | - | -
+M | Jack Perry & Matt Jackson & Nick Jackson | Kazuchika Okada & Rocky Romero & Trent Beretta | def | Trios Match | - | -
+
+== 2026-03-25 | Dynamite #338
+M | Kenny Omega | Swerve Strickland | def | "If Strickland wins he get's Omega EVP status" #1 Contender [AEW World Championship) | - | -
+M | Jon Moxley & Daniel Garcia & Marina Shafir | Dante Martin & Darius Martin & Zayda Steel | def | Trios Match | - | -
+M | Mike Bailey | Rocky Romero | def | - | - | -
+M | David Finlay & Clark Connors | Orange Cassidy & Roderick Strong | def | - | - | -
+M | Thekla | Mina Shirakawa | def | - | AEW Women's World Championship | RETAIN
+M | Darby Allin | Rush | def | No Count-out Match | - | -
+
+== 2026-04-01 | Dynamite #339
+M | Kenny Omega & Jack Perry & Brody King | Ricochet & Bishop Kaun & Toa Liona | def | Trios Match | - | -
+M | Will Ospreay | PAC | def | - | - | -
+M | Mina Shirakawa & Jamie Hayter & Alex Windsor | Thekla & Julia Hart & Skye Blue | def | Trios Match | - | -
+M | MJF | Mike Bailey | def | "If Bailey wins he gets a shot at AEW World Championship" Eliminator Match | - | -
+
+== 2026-04-08 | Dynamite #340
+M | Konosuke Takeshita & Andrade El Idolo & Mark Davis | Darby Allin & Jack Perry & Bandido | def | Trios Match | - | -
+M | Willow Nightingale | Queen Aminata | def | - | AEW TBS Championship | RETAIN
+M | Tommaso Ciampa | Máscara Dorada | def | "Winner gets #1 spot in AEW TNT Championship Casino Gauntlet Match at Dynasty" | - | -
+M | Will Ospreay & Callum Newman & HENARE & Francesco Akira | Jon Moxley & Claudio Castagnoli & PAC & Daniel Garcia | def | "Chaos in Canada" Anything Goees Match | - | -
+
+== 2026-04-15 | Dynamite #341: Spring BreakThru
+M | Tommaso Ciampa | Dezmond Xavier | def | - | - | -
+M | Kevin Knight | Claudio Castagnoli | def | - | AEW TNT Championship | RETAIN
+M | Will Ospreay | Hechicero | def | - | - | -
+M | Willow Nightingale | Kamille | def | - | AEW TBS Championship | RETAIN
+M | Darby Allin | MJF | def | - | AEW World Championship | CHANGE
+
+== 2026-04-22 | Dynamite #342
+M | Brody King | Lio Rush | def | - | - | -
+M | Hikaru Shida | Mina Shirakawa | def | - | - | -
+M | Mark Davis | Will Ospreay | REF | - | - | -
+M | Samoa Joe | Cody Chhun | def | - | - | -
+M | Darby Allin | Tommaso Ciampa | def | - | AEW World Championship | RETAIN
+
+== 2026-04-29 | Dynamite #343
+M | Kevin Knight | MJF | def | - | AEW TNT Championship | RETAIN
+M | Jamie Hayter & Alex Windsor | Emily Jaye & Jordan Blade | def | - | - | -
+M | Kazuchika Okada | Ace Austin | def | - | AEW International Championship | RETAIN
+M | Adam Copeland & Christian Cage | Rocky Romero & Trent Beretta | def | - | - | -
+M | Lena Kross & Megan Bayne | Hikaru Shida & Kris Statlander | def | - | AEW Women's World Tag Team Championship | RETAIN
+M | Rush | Steven Fuerte | def | - | - | -
+M | Darby Allin | Brody King | def | - | AEW World Championship | RETAIN
+
+== 2026-05-06 | Dynamite #344
+M | Jon Moxley | Juice Robinson | def | "If Robinson wins he gets a shot at AEW Continental Championship" Eliminator Match | - | -
+M | Orange Cassidy | Dax Harwood | def | "If Harwood wins, FTR get an AEW World Trios Championship match; if Cassidy wins, The Conglomeration get an AEW World Tag Team Championship match" Double Jeopardy Match | - | -
+M | Kazuchika Okada | Bryan Keith | def | - | AEW International Championship | RETAIN
+M | Kris Statlander & Hikaru Shida | Mina Shirakawa & Harley Cameron | def | - | - | -
+M | Darby Allin | Kevin Knight | def | - | AEW World Championship | RETAIN
+
+== 2026-05-13 | Dynamite #345
+M | Adam Copeland & Christian Cage & Matt Jackson & Nick Jackson & Orange Cassidy | Dax Harwood & Cash Wheeler & David Finlay & Clark Connors & Tommaso Ciampa | def | - | - | -
+M | Mike Bailey | Westbrook | def | - | - | -
+M | Kevin Knight | Brian Cage | def | Open Challenge | AEW TNT Championship | RETAIN
+M | Will Ospreay | Ace Austin | def | - | - | -
+M | Hikaru Shida & Jamie Hayter & Alex Windsor | Thekla & Julia Hart & Skye Blue | DQ | Trios Match | - | -
+M | Darby Allin | Konosuke Takeshita | def | - | AEW World Championship | RETAIN
+
+== 2026-05-20 | Dynamite #346
+M | Ricochet & Andrade El Idolo & Mark Davis | Chris Jericho & Matt Jackson & Nick Jackson | def | Trios Match | - | -
+M | Mark Briscoe | Tommaso Ciampa | def | Anything Goes Match | - | -
+M | - | Jon Moxley ; Kyle O'Reilly | DRAW | "If O'Reilly wins he gets a shot at AEW Continental Championship" Eliminator Match | - | -
+M | Athena & Thekla & Julia Hart & Skye Blue | Mina Shirakawa & Thunder Rosa & Jamie Hayter & Alex Windsor | def | - | - | -
+M | Darby Allin | Mike Bailey | def | - | AEW World Championship | RETAIN
+
+== 2026-05-27 | Dynamite #347
+M | Chris Jericho | Ricochet | def | "Everyone is banned from ringside" | - | -
+M | Rush | Orange Cassidy ; Lio Rush ; Brian Cage | def | "Superstation Showcase" 4-Way Match | - | -
+M | Brody King | Claudio Castagnoli | def | Men's Owen Hart Cup - Quarterfinal | - | -
+M | Tay Melo & Anna Jay | Ava Everett & Allie Katch | def | - | - | -
+M | Mark Davis | Jack Perry | def | Men's Owen Hart Cup - Quarterfinal | - | -
+
+== 2026-06-03 | Dynamite #348
+M | MJF | Rush | def | No Count-out Match | AEW World Championship | RETAIN
+M | Mark Briscoe | Lio Rush | def | - | - | -
+M | Andrade El Idolo | DK Vandu | def | - | - | -
+M | Kevin Knight | Mike Bailey | def | - | AEW TNT Championship | RETAIN
+M | Mercedes Moné | Alex Windsor | def | Women's Owen Hart Cup - Quarterfinal | - | -
+M | Will Ospreay | Mark Davis | def | Men's Owen Hart Cup - Semifinal | - | -
+
+== 2026-06-10 | Dynamite #349: Summer Blockbuster
+M | Jon Moxley | Shane Taylor | def | - | AEW Continental Championship | RETAIN
+M | Mark Briscoe | PAC | def | - | - | -
+M | Andrade El Idolo | Orange Cassidy | def | - | - | -
+M | Maya World | Skye Blue | def | Women's Owen Hart Cup - Quarterfinal | - | -
+M | Swerve Strickland | Brody King | def | Men's Owen Hart Cup - Semifinal | - | -
+
+== 2026-06-17 | Dynamite #350
+M | Kenny Omega | Tony Nese | def | - | - | -
+M | Brody King & Bandido | Jon Moxley & Daniel Garcia | def | - | - | -
+M | Mercedes Moné | Hazuki | def | Women's Owen Hart Cup - Semifinal | - | -
+M | MJF & Kazuchika Okada & Kyle Fletcher & Andrade El Idolo & Kevin Knight & Jake Doyle | Darby Allin & Konosuke Takeshita & Orange Cassidy & Kyle O'Reilly & Roderick Strong & Mark Briscoe | def | - | - | -
+
+== 2026-06-24 | Dynamite #351
+M | Jon Moxley & Claudio Castagnoli & Wheeler Yuta | Místico & Brody King & Bandido | def | Trios Match | - | -
+M | Harley Cameron | Marina Shafir | def | "Winner qualifies for Survival of the Fittest for the vacant AEW TBS Championship" | - | -
+M | Will Ospreay | El Phantasmo | def | - | - | -
+M | Swerve Strickland | Daniel Garcia | def | - | - | -
+M | Zack Sabre Jr. | Jack Perry | def | - | - | -
+M | Matt Jackson & Nick Jackson | Mikey Nicholls & Bad Dude Tito | def | - | - | -
+M | Queen Aminata | Red Velvet | def | "Winner qualifies for Survival of the Fittest for the vacant AEW TBS Championship" | - | -
+M | Konosuke Takeshita | Ricochet | def | - | AEW International Championship | RETAIN
+
+== 2026-07-01 | Dynamite #352
+M | MJF | Mark Briscoe | def | - | AEW World Championship | RETAIN
+M | Kevin Knight | Lio Rush | def | - | AEW TNT Championship | RETAIN
+M | Jon Moxley & Will Ospreay | Blake Christian & Lee Johnson | def | - | - | -
+M | Hikaru Shida | Kris Statlander ; Harley Cameron ; Persephone ; Queen Aminata ; Maika | def | Survival of the Fittest 6-Way Elimination Match | AEW TBS Championship | NEWCJ
+
+== 2026-07-08 | Dynamite #353: Beach Break
+M | Tommaso Ciampa | Chris Jericho | def | - | - | -
+M | Kyle Fletcher | Konosuke Takeshita | def | - | AEW International Championship | CHANGE
+M | Jon Moxley & Will Ospreay | Anthony Henry & JD Drake | def | - | - | -
+M | Willow Nightingale | Athena ; Maya World ; Skye Blue ; Mina Shirakawa ; Rina ; Julia Hart ; Thunder Rosa | def | #1 Contender (AEW Women's World Championship) 8-Woman Casino Gauntlet Match | - | -
+M | Kenny Omega | MJF | def | "If Omega loses, he'll never be able to challenge for the AEW World Championship again" Last Chance Match | AEW World Championship | CHANGE
+
+== 2026-07-15 | Dynamite #354
+M | Adam Copeland & Christian Cage | Wheeler Yuta & Daniel Garcia | def | - | AEW World Tag Team Championship | RETAIN
+M | Andrade El Idolo | Jake Doyle | def | "If Andrade wins, he gets an AEW National Championship shot vs. Mark Davis" | - | -
+M | Brody King & Bandido | Aaron Solo & Nick Comoroto | def | - | - | -
+M | Kyle Fletcher | Komander | def | - | AEW International Championship | RETAIN
+M | Darby Allin | Brian Cage | def | - | - | -
+M | Mercedes Moné & Megan Bayne & Lena Kross | Willow Nightingale & Maya World & Hyan | def | Trios Match | - | -
+
+== 2026-07-22 | Dynamite #355
+M | Kevin Knight | Darby Allin | def | - | AEW TNT Championship | RETAIN
+M | Brody King & Bandido | Kyle Fletcher & Kazuchika Okada | def | - | - | -
+M | Jay White | Clark Connors | def | - | - | -
+M | Megan Bayne & Lena Kross | Julia Hart & Skye Blue | def | No DQ Match | AEW Women's World Tag Team Championship | RETAIN
+M | Kenny Omega & Jon Moxley & Will Ospreay | Brian Cage & Hechicero & Jake Doyle | def | Trios Match | - | -
+
+== 2026-07-29 | Dynamite #356
+M | Andrade El Idolo | Jack Perry ; Nick Wayne | def | 3-Way Match | AEW National Championship | RETAIN
+M | Mike Bailey & Brody King & Bandido | Kyle Fletcher & Brian Cage & Jake Doyle | def | Trios Match | - | -
+M | Maya World | Persephone | def | - | AEW TBS Championship | RETAIN
+M | Jon Moxley | Komander | def | - | AEW Continental Championship | RETAIN
+M | Ricochet & Bishop Kaun & Toa Liona | Orange Cassidy & Kyle O'Reilly & Roderick Strong | def | Trios Match | AEW World Trios Championship | CHANGE
+
+== 2026-08-05 | Dynamite #357: Grand Slam Mexico
+M | Jon Moxley & PAC & Wheeler Yuta & Daniel Garcia | Adam Copeland & Christian Cage & Matt Jackson & Nick Jackson | def | - | - | -
+M | Andrade El Idolo | Tommaso Ciampa ; Komander | def | "Winner gets #1 spot in the Casino Gauntlet Match at All In" 3-Way Match | - | -
+M | Willow Nightingale & Jamie Hayter & Alex Windsor | Mercedes Moné & Megan Bayne & Lena Kross | def | Trios Match | - | -
+M | Kyle Fletcher | Mike Bailey | def | - | AEW International Championship | RETAIN
+M | Místico & Chris Jericho & Darby Allin | Kazuchika Okada & Kevin Knight & Hechicero | def | Trios Match | - | -
+M | Persephone | Kris Statlander | def | - | - | -
+M | Adam Page & Brody King & Bandido | Ricochet & Bishop Kaun & Toa Liona | def | Trios Match | AEW World Trios Championship | CHANGE
+M | Will Ospreay | Mark Davis | def | No Outside Interference Mexico City Street Fight | - | -
+
+== 2026-08-12 | Dynamite #358
+M | MJF | Mike Bailey ; Nick Wayne | def | "Winner gets #2 spot in the Casino Gauntlet Match at All In" 3-Way Match | - | -
+M | Jay White | David Finlay | def | AEW Continental Challenge Cup - Round 1 | - | -
+M | Kevin Knight | Chris Jericho | def | - | AEW TNT Championship | RETAIN
+M | Kris Statlander | Viva Van | def | - | - | -
+M | Maya World & Thunder Rosa | Hikaru Shida & Persephone | def | - | - | -
+M | Jon Moxley | Jack Perry | def | AEW Continental Challenge Cup - Round 1 | - | -
+
+== 2026-08-19 | Dynamite #359
+M | Will Ospreay & HENARE & Francesco Akira | Lance Archer & Brian Cage & Rocky Romero | def | Trios Match | - | -
+M | Maya World | Kris Statlander ; Hikaru Shida ; Persephone | def | 4-Way Match | AEW TBS Championship | RETAIN
+M | Jon Moxley | Jay White | def | AEW Continental Challenge Cup - Quarterfinal | - | -
+M | Andrade El Idolo | Jon Cruz | def | - | - | -
+M | Nigel McGuinness | Hechicero | def | AEW Continental Challenge Cup - Quarterfinal | - | -
+M | Kenny Omega & Matt Jackson & Nick Jackson | Mark Davis & Jake Doyle & El Clon | def | Trios Match | - | -
+
+== 2026-08-26 | Dynamite #360
+M | Jon Moxley | Claudio Castagnoli | def | AEW Continental Challenge Cup - Semifinal | - | -
+M | Adam Copeland & Matt Jackson & Nick Jackson | Jake Doyle & Brian Cage & Rocky Romero | def | Trios Match | - | -
+M | Nigel McGuinness | Kyle O'Reilly | def | AEW Continental Challenge Cup - Semifinal | - | -
+M | Persephone & Megan Bayne & Lena Kross | Maya World & Jamie Hayter & Alex Windsor | def | Trios Match | - | -
+M | Swerve Strickland | Jack Perry | def | - | - | -
+
+== 2026-09-02 | Dynamite #361
+M | Swerve Strickland & Kofi Kingston & Austin Creed | Dezmond Xavier & Zachary Wentz & Myron Reed | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Darby Allin | Mark Davis | def | - | AEW TNT Championship | RETAIN
+M | Megan Bayne | Alex Windsor | def | - | - | -
+M | Jon Moxley | AR Fox | def | "If Fox wins he gets a shot at AEW Continental Championship" Eliminator Match | - | -
+M | Will Ospreay & Andrade El Idolo & Callum Newman & HENARE & Francesco Akira | Gabe Kidd & Clark Connors & Ricochet & Bishop Kaun & Toa Liona | def | - | - | -
+
+== 2026-09-09 | Dynamite #362: Rebel Heart
+M | Swerve Strickland & Kofi Kingston & Austin Creed | Orange Cassidy & Kyle O'Reilly & Roderick Strong | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Persephone & Dr. Britt Baker D.M.D. & Hikaru Shida | Thunder Rosa & Maya World & Hyan | def | Trios Match | - | -
+M | Andrade El Idolo | The Beast Mortos | def | - | AEW National Championship | RETAIN
+M | Will Ospreay | David Finlay | def | "If Finlay wins he gets a shot at AEW World Championship" Eliminator Match | - | -
+M | Darby Allin & Steven Borden | Mark Davis & Josh Alexander | def | - | - | -
+M | Kyle Fletcher & Kevin Knight | Matt Jackson & Nick Jackson | def | Tables Match | - | -
+
+== 2026-09-16 | Dynamite #363
+M | Adam Copeland & Christian Cage & Darby Allin & Steven Borden | Dax Harwood & Cash Wheeler & Kyle Fletcher & Kevin Knight | def | - | - | -
+M | Adam Page & Brody King & Bandido | Orange Cassidy & Kyle O'Reilly & Roderick Strong | def | #1 Contenders (AEW World Trios Championship) "World Trios Championship Series" Trios Match | - | -
+M | Tommaso Ciampa | Myles Hawkins | def | - | - | -
+M | Lena Kross | Jamie Hayter | def | - | - | -
+M | Jon Moxley & PAC & Gabe Kidd | Will Ospreay & Andrade El Idolo & Francesco Akira | def | Trios Match | - | -
+
+== 2026-09-23 | Dynamite #364
+M | Swerve Strickland & Kofi Kingston & Austin Creed | Ricochet & Bishop Kaun & Toa Liona | def | Trios Match | AEW World Trios Championship | RETAIN
+M | Jon Moxley | Dezmond Xavier | def | "If Xavier wins he gets a shot at AEW Continental Championship" Eliminator Match | - | -
+M | Tommaso Ciampa | Jake Doyle | def | - | - | -
+M | Persephone | Hyan | def | - | AEW TBS Championship | RETAIN
+M | Will Ospreay & Mike Bailey | Claudio Castagnoli & Gabe Kidd | def | - | - | -
+
+== 2026-09-30 | Dynamite #365: A Tribute to PAC
+M | Jon Moxley | Orange Cassidy | def | - | AEW Continental Championship | RETAIN
+M | Kenny Omega & Adam Page & Matt Jackson & Nick Jackson | Kyle Fletcher & Kevin Knight & Trent Beretta & Rocky Romero | def | - | - | -
+M | Will Ospreay | Ricochet | def | - | - | -
+M | Marina Shafir & Thunder Rosa & Hyan | Mercedes Moné & Persephone & Dr. Britt Baker D.M.D. | def | Trios Match | - | -
+M | Claudio Castagnoli & Gabe Kidd & Wheeler Yuta & Daniel Garcia & Bryan Danielson | Josh Alexander & Mark Davis & Lance Archer & Jake Doyle & Wardlow | def | - | - | -
+
+== 2026-10-06 | Dynamite #366: Grand Slam France
+M | Bandido | Kofi Kingston | def | - | ROH World Championship | RETAIN
+M | Samoa Joe | Jack Perry | def | "Winner qualifies for the Clockwork Carnage Match at WrestleDream" | - | -
+M | Mark Davis & Jake Doyle | Jon Moxley & Gabe Kidd | def | - | - | -
+M | Darby Allin | Kyle Fletcher | def | - | AEW TNT Championship | RETAIN
+M | Mercedes Moné | Queen Aminata | def | - | AEW Women's World Championship | RETAIN
+M | Will Ospreay | Kazuchika Okada | def | - | AEW World Championship | RETAIN
+
+== 2026-10-14 | Dynamite #367
+M | Mark Davis & Jake Doyle & Wardlow | Jon Moxley & Gabe Kidd & Daniel Garcia | def | Trios Match | - | -
+M | Adam Copeland | Josh Alexander | def | "Winner qualifies for the Clockwork Carnage Match at WrestleDream" | - | -
+M | Konosuke Takeshita | Brian Cage | def | "Winner qualifies for the Clockwork Carnage Match at WrestleDream" | - | -
+M | Kazuchika Okada | Myron Reed | def | "Winner qualifies for the Clockwork Carnage Match at WrestleDream" | AEW International Championship | RETAIN
+M | Thekla & Julia Hart & Skye Blue | Mercedes Moné & Megan Bayne & Lena Kross | def | Trios Match | - | -
+M | Samoa Joe & Tommaso Ciampa | Will Ospreay & Andrade El Idolo | def | - | - | -
+
+== 2026-10-21 | Dynamite #368
+M | Mark Davis & Jake Doyle | Matt Jackson & Nick Jackson | def | "If Davis & Doyle win they get a shot at AEW World Tag Team Championship" Eliminator Match | - | -
+M | Kyle Fletcher & Kevin Knight | Will Ospreay & Adam Copeland | def | - | - | -
+M | Swerve Strickland | Tome Filip | def | - | - | -
+M | Jay White & Orange Cassidy | Wheeler Yuta & Daniel Garcia | def | - | - | -
+M | Jon Moxley | Roderick Strong | def | "If Strong wins he gets a shot at AEW Continental Championship" Eliminator Match | - | -
+M | Queen Aminata | Maya World | def | #1 Contender (AEW TBS Championship) | - | -
+M | Ilja Dragunov | Mike Bailey | def | - | - | -
+
+== 2026-10-28 | Dynamite #369: Fright Night
+M | Jay White & David Finlay | Jon Moxley & Daniel Garcia | def | - | - | -
+M | Kyle Fletcher | Jack Perry | def | - | - | -
+M | Alex Shelley & Chris Sabin | Dax Harwood & Cash Wheeler | def | Best of 5 Series - Match 3 | - | -
+M | Marina Shafir | Rachel Armstrong | def | - | - | -
+M | Darby Allin | Josh Alexander | def | - | AEW TNT Championship | RETAIN
+M | Queen Aminata | Persephone | def | - | AEW TBS Championship | CHANGE
+
+== 2026-11-04 | Dynamite #370: Blood & Guts
+M | Willow Nightingale & Queen Aminata & Jamie Hayter & Alex Windsor & Kris Statlander & Harley Cameron | Thekla & Julia Hart & Skye Blue & Megan Bayne & Lena Kross & Persephone | def | Blood & Guts Match | - | -
+M | Kyle Fletcher & Kazuchika Okada & Kevin Knight & Wardlow & Mark Davis & Jake Doyle | Will Ospreay & Adam Copeland & Darby Allin & Steven Borden & Matt Jackson & Nick Jackson | def | Blood & Guts Match | - | -
+
+== 2026-11-11 | Dynamite #371
+M | - | Brody King & Bandido ; Kofi Kingston & Austin Creed | NC | - | - | -
+M | David Finlay | Orange Cassidy | def | - | - | -
+M | Persephone | Gypsy Mac | def | - | - | -
+M | Alex Shelley & Chris Sabin | Dax Harwood & Cash Wheeler | def | #1 Contenders (AEW World Tag Team Championship) Best of 5 Series - Match 5 | - | -
+M | Tommaso Ciampa | Mike Bailey | def | - | AEW National Championship | RETAIN
+M | Jon Moxley & Marina Shafir | Jay White & Mercedes Moné | def | "Everyone is banned from ringside" | - | -
+
+== 2026-11-18 | Dynamite #372
+M | Orange Cassidy | Jon Moxley | def | Continental Classic - Gold League | - | -
+M | Nick Wayne | Mike Bailey | def | Continental Classic - Gold League | - | -
+M | Jacob Kasper & Drew Kasper | Kevin Koa & Cody Devine | def | - | - | -
+M | Samoa Joe | Jack Perry | def | - | - | -
+M | Queen Aminata | Mina Shirakawa ; Maya World ; AZM | def | 4-Way Match | AEW TBS Championship | RETAIN
+M | Bandido | Adam Page | def | Continental Classic - Blue League | - | -
+
+== 2026-11-25 | Dynamite #373: Thanksgiving Eve
+M | Mike Bailey | Orange Cassidy | def | Continental Classic - Gold League | - | -
+M | Jon Moxley | Kevin Knight | def | Continental Classic - Gold League | - | -
+M | Kazuchika Okada & Mark Davis & Jake Doyle & Josh Alexander & Wardlow & Brian Cage & Hechicero & Trent Beretta & Rocky Romero | Griff Garrison & Nick Comoroto & Jay Marston & Solomon Tupu & Webster Prince & Tanner Renken & Brandon Nytroe & Kit Sackett & Atlas Armstrong | def | - | - | -
+M | Jay White | Adam Page | def | Continental Classic - Blue League | - | -
+M | Kris Statlander & Harley Cameron | Megan Bayne & Lena Kross | def | - | AEW Women's World Tag Team Championship | RETAIN
+M | Kyle Fletcher | Andrade El Idolo | def | - | - | -
+
+== 2026-12-02 | Dynamite #374
+M | Tommaso Ciampa | Jon Moxley | def | Continental Classic - Gold League | - | -
+M | Brody King | Jay White | def | Continental Classic - Blue League | - | -
+M | Adam Page | Konosuke Takeshita | def | Continental Classic - Blue League | - | -
+M | Kyle Fletcher | Místico ; Mark Davis | def | "Winner faces MJF at Worlds End for the vacant AEW World Championship" 3-Way Eliminator Match | - | -
+M | Mercedes Moné | Marina Shafir | def | No Holds Barred Match | AEW Women's World Championship | RETAIN
+
+== 2026-12-09 | Dynamite #375: Winter Is Coming
+M | David Finlay & Clark Connors & Austin Gunn & Colten Gunn & Mercedes Moné | Jon Moxley & Claudio Castagnoli & Gabe Kidd & Wheeler Yuta & Marina Shafir | def | Mixed Mayhem in Mexico | - | -
+M | Konosuke Takeshita | Jay White | def | Continental Classic - Blue League | - | -
+M | Andrade El Idolo | Rocky Romero | def | - | - | -
+M | Bandido | Brody King | def | Continental Classic - Blue League | - | -
+M | Kevin Knight | Orange Cassidy | def | Continental Classic - Gold League | - | -
+M | Persephone | Johnnie Robbie | def | - | - | -
+M | Adam Page | Ricochet | def | Continental Classic - Blue League | - | -
+
+== 2026-12-16 | Dynamite #376
+M | Jon Moxley | Nick Wayne | def | Continental Classic - Gold League | - | -
+M | Konosuke Takeshita | Ricochet | def | Continental Classic - Blue League | - | -
+M | Darby Allin | Wardlow | def | - | AEW TNT Championship | RETAIN
+M | Queen Aminata | Thunder Rosa | def | - | AEW TBS Championship | RETAIN
+M | Adam Page | Brody King | def | Continental Classic - Blue League | - | -
