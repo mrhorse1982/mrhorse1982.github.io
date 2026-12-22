@@ -36,6 +36,39 @@ def sides(s):
     return [[n.strip() for n in side.split(" & ") if n.strip()] for side in s.split(" ; ")]
 
 
+def parse_match(line, where):
+    """One "M | ..." line as a match."""
+    f = [x.strip() for x in line.split("|")[1:]]
+    f += ["-"] * (7 - len(f))
+    win, lose = sides(f[0]), sides(f[1])
+    res, mtype, title, status = f[2].upper().rstrip("."), f[3], f[4], f[5].upper()
+    dur = None
+    if len(f) > 6 and re.match(r"^\d+:\d\d$", f[6] or ""):
+        mm, ss = f[6].split(":"); dur = int(mm) * 60 + int(ss)
+    nc = res in ("NC", "DRAW")
+    teams = [{"n": t, "w": not nc, "c": False, "tn": ""} for t in win] + \
+            [{"n": t, "w": False, "c": False, "tn": ""} for t in lose]
+    title = "" if title == "-" else title
+    if title and teams:
+        if status == "RETAIN" and win:
+            teams[0]["c"] = True
+        elif status in ("CHANGE", "DQRETAIN") and lose:
+            teams[len(win)]["c"] = True
+    names = lambda ts: ", ".join(" & ".join(t["n"]) for t in ts)
+    if nc:
+        desc = f"{names(teams).replace(', ', ' vs. ')} ends in a No Contest"
+    else:
+        desc = f"{names(teams[:len(win)])} defeats {names(teams[len(win):])}" + {"DQ": " by disqualification", "CO": " by count-out"}.get(res, "")
+    m = {"type": "" if mtype == "-" else mtype, "title": title, "nc": nc, "dur": dur, "desc": desc, "teams": teams}
+    if res in ("DQ", "CO"):
+        m["dq"] = True
+    if res in FINISH:
+        m["fin_src"] = FINISH[res]
+    elif not nc and res != "DEF":
+        print("CHECK", where, "unknown result code:", f[2])
+    return m
+
+
 def parse(path):
     show_key, date = re.match(r"([a-z]+)-(\d{4}-\d{2}-\d{2})\.txt$", os.path.basename(path)).groups()
     ev = {"id": f"x-{show_key}-{date}", "date": date, "show": SHOW[show_key], "title": "",
@@ -50,35 +83,7 @@ def parse(path):
                 ev["venue"] = parts[0]
             ev["city"] = ", ".join(p for p in parts[1:] if p.lower() != "unknown")
         elif line.startswith("M |"):
-            f = [x.strip() for x in line.split("|")[1:]]
-            f += ["-"] * (7 - len(f))
-            win, lose = sides(f[0]), sides(f[1])
-            res, mtype, title, status = f[2].upper().rstrip("."), f[3], f[4], f[5].upper()
-            dur = None
-            if len(f) > 6 and re.match(r"^\d+:\d\d$", f[6] or ""):
-                mm, ss = f[6].split(":"); dur = int(mm) * 60 + int(ss)
-            nc = res in ("NC", "DRAW")
-            teams = [{"n": t, "w": not nc, "c": False, "tn": ""} for t in win] + \
-                    [{"n": t, "w": False, "c": False, "tn": ""} for t in lose]
-            title = "" if title == "-" else title
-            if title and teams:
-                if status == "RETAIN" and win:
-                    teams[0]["c"] = True
-                elif status in ("CHANGE", "DQRETAIN") and lose:
-                    teams[len(win)]["c"] = True
-            names = lambda ts: ", ".join(" & ".join(t["n"]) for t in ts)
-            if nc:
-                desc = f"{names(teams).replace(', ', ' vs. ')} ends in a No Contest"
-            else:
-                desc = f"{names(teams[:len(win)])} defeats {names(teams[len(win):])}" + {"DQ": " by disqualification", "CO": " by count-out"}.get(res, "")
-            m = {"type": "" if mtype == "-" else mtype, "title": title, "nc": nc, "dur": dur, "desc": desc, "teams": teams}
-            if res in ("DQ", "CO"):
-                m["dq"] = True
-            if res in FINISH:
-                m["fin_src"] = FINISH[res]
-            elif not nc and res != "DEF":
-                print("CHECK", os.path.basename(path), "unknown result code:", f[2])
-            ev["matches"].append(m)
+            ev["matches"].append(parse_match(line, os.path.basename(path)))
     return ev
 
 

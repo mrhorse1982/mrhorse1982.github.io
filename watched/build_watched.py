@@ -10,6 +10,7 @@ Sources
 
 - people.json: wrestlers who have died (dagger and dates on the page).
 - rumbles.txt: every Royal Rumble entrant, with times and eliminations (the source only has the last two).
+- finishes.txt: how a match was won (pinfall, submission...), for results that don't say.
 - titles.json: hand-kept title history (see its _readme) used for the title pages.
 
 Usage: python3 build_watched.py [/path/to/wrestling-dashboard]
@@ -18,6 +19,7 @@ after adding files to results/. Any "CHECK" lines printed mean a champion walked
 who isn't the champion in the title history: a change was missed, or a result is wrong.
 """
 import json, re, sys, glob, os, collections, unicodedata
+from import_results import parse_match
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 START = "2023-01-01"
@@ -48,6 +50,18 @@ TEAM_FIXES = {
     ("2026-01-26", "Otis"): (1, [["Otis", "Akira Tozawa"], ["Kofi Kingston", "Xavier Woods"], ["Brutus Creed", "Julius Creed"], ["Bravo Americano", "Rayo Americano"]]),
     ("2026-04-19", "Penta"): (1, [["Penta"], ["Je'Von Evans"], ["Dragon Lee"], ["JD McDonagh"], ["Rusev"], ["Rey Mysterio"]]),
     ("2026-05-08", "Jacy Jayne"): (1, [["Jacy Jayne", "Fallon Henley", "Lainey Reid"], ["Rhea Ripley", "Alexa Bliss", "Charlotte Flair"]]),
+}
+
+# Results the WWE source has wrong or left out, each checked against two results sites.
+# (date, show): [(start of the wrong match's text or None to add one, position, corrected match or None to drop it)]
+CORRECTIONS = {
+    ("2023-05-29", "Raw"): [("Finn Bálor defeats Shinsuke Nakamura", 0, None)],  # happened a week earlier
+    ("2023-11-13", "Raw"): [(None, 5, "M | The Miz | Ivar | PIN")],
+    ("2024-08-12", "Raw"): [(None, 1, "M | Odyssey Jones | Vincent Winey | PIN")],
+    ("2024-09-02", "Raw"): [("The Wyatt Sicks", 0, "M | Brutus Creed & Julius Creed & Ivy Nile | Otis & Akira Tozawa & Maxxine Dupri | SUB")],
+    ("2024-09-09", "Raw"): [("American Made", 0, "M | Erick Rowan & Dexter Lumis & Joe Gacy & Nikki Cross | Chad Gable & Brutus Creed & Julius Creed & Ivy Nile | PIN | Street Fight"),
+                            ("Finn Bálor defeats Rey Mysterio via DQ", 4, "M | Rey Mysterio | Finn Bálor | DQ")],
+    ("2025-04-04", "SmackDown"): [(None, 1, "M | LA Knight | Tama Tonga | PIN")],
 }
 
 def clean(txt):
@@ -191,6 +205,32 @@ def finish(m):
     last = re.search(r"by last eliminating (.+)$", d)
     return f"Last eliminated {base_name(last.group(1))}" if last else ""
 
+def correct(events):
+    for e in events:
+        for old, at, line in CORRECTIONS.get((e["date"], e["show"]), []):
+            ms, new = e["matches"], parse_match(line, "CORRECTIONS") if line else None
+            # also drops the copy a previous build put in data.json
+            ms[:] = [m for m in ms if not (old and m["desc"].startswith(old)) and not (new and m["desc"] == new["desc"])]
+            if new: ms.insert(at, new)
+
+def add_finishes(events):
+    """Fill in how matches were won from finishes.txt, where the result itself doesn't say."""
+    rows = {}
+    for line in open(os.path.join(HERE, "finishes.txt"), encoding="utf-8"):
+        if line.strip() and not line.startswith("#"):
+            date, show, names, how = [x.strip() for x in line.split(" | ")]
+            rows[(date, show, *names.split(" > "))] = how
+    for e in events:
+        for m in e["matches"]:
+            if len(m["teams"]) < 2: continue
+            if m["nc"]:
+                for a, b in (m["teams"][:2], m["teams"][1::-1]):
+                    if (e["date"], e["show"], a["n"][0], b["n"][0]) in rows: a["w"], m["nc"] = True, False
+            win, lose = [t for t in m["teams"] if t["w"]], [t for t in m["teams"] if not t["w"]]
+            key = bool(win and lose) and (e["date"], e["show"], win[0]["n"][0], lose[0]["n"][0])
+            if key in rows and (not finish(m) or m.get("fin_src") == rows[key]): m["fin_src"] = rows.pop(key)
+    for r in rows: print("CHECK finishes.txt: no match found for", *r)
+
 def belts_for(title, titles):
     """Championship ids a match was for. Qualifiers, contender and tournament matches return []."""
     t = title.replace("’", "'").replace("Womens", "Women's")
@@ -274,6 +314,8 @@ def main():
         events = load_wwe(sys.argv[1])
     else:
         events = [e for e in json.load(open(path, encoding="utf-8"))["events"] if e["id"].startswith("wwe")]
+        for e in events:
+            for m in e["matches"]: m.pop("fin_src", None)  # put back from finishes.txt and CORRECTIONS
     extra_path = os.path.join(HERE, "extra.json")
     if os.path.exists(extra_path):
         extra = json.load(open(extra_path, encoding="utf-8"))
@@ -282,11 +324,13 @@ def main():
     for e in events:
         for m in e["matches"]:
             for t in m["teams"]: t["n"] = [ALIASES.get(p, p) for p in t["n"]]
+    correct(events)
     rumbles = add_rumbles(events)
     unify_names(events)
     join_names(events)
     fix_teams(events)
     events.sort(key=lambda e: (e["date"], ["WWE PLE", "Raw", "SmackDown", "Dynamite", "Collision", "Rampage"].index(e["show"]) if e["show"] in ["WWE PLE","Raw","SmackDown","Dynamite","Collision","Rampage"] else 9))
+    add_finishes(events)
     titles = build_titles(events)
     for i, r in enumerate(rumbles):  # point the entrant tables at each person's page
         used = next(m for e in events if e["id"] == r["ev"] for m in e["matches"] if m.get("rr") == i).get("as", {})
