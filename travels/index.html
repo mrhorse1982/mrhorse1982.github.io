@@ -471,7 +471,7 @@ const STATES_VISITED = ["Alabama","Arizona","Arkansas","California","Colorado","
 /* =====================================================================
    TRIPS — every visit, from my travel timeline app. To add a trip, add a line.
    [country (as named above), "YYYY-MM" start, "YYYY-MM" end or "", how I got there]
-   how: p plane · t train · c car · b boat · f ferry
+   how: p plane · t train · c car · b boat · f ferry · optional 5th item: where (e.g. a region or city)
    ===================================================================== */
 const TRIPS = [
  ["United States","2008-07","","p"],
@@ -575,9 +575,9 @@ const TRIPS = [
  ["Estonia","2025-06","","f"],
  ["Poland","2025-07","","p"],
  ["Greece","2025-10","","p"],
- ["Wales","2026-03","",""],
- ["France","2026-07","2026-08",""],
- ["Italy","2026-11","",""],
+ ["Wales","2026-03","","c"],
+ ["France","2026-07","2026-08","p","Corsica"],
+ ["Italy","2026-11","","p"],
 ];
 
 /* MATCHES ABROAD — from my football page. [date, country, home, score, away, competition]
@@ -678,7 +678,7 @@ const tripWhen = t => !t.to ? ymLabel(t.from) : t.from.slice(0,4) === t.to.slice
 const modeIcons = m => [...m].map(k => MODES[k] ? `<span title="${MODES[k][1]}">${MODES[k][0]}</span>` : "").join("");
 const countryByName = Object.fromEntries(COUNTRIES.map(c => [c.name, c]));
 TRIPS.forEach(t => { if (!countryByName[t[0]]) console.warn("Trip country not in COUNTRIES:", t[0]); });
-const TL = TRIPS.filter(t => countryByName[t[0]]).map((t, i) => ({name:t[0], from:t[1], to:t[2], modes:t[3], i, c:countryByName[t[0]]}))
+const TL = TRIPS.filter(t => countryByName[t[0]]).map((t, i) => ({name:t[0], from:t[1], to:t[2], modes:t[3], where:t[4] || "", i, c:countryByName[t[0]]}))
   .sort((a,b) => a.from.localeCompare(b.from) || a.i - b.i);
 { const seen = new Set(); TL.forEach(t => { t.first = !seen.has(t.name); seen.add(t.name); }); }
 const MX = MATCHES.map(m => ({date:m[0], name:m[1], home:m[2], score:m[3], away:m[4], comp:m[5]}));
@@ -1049,7 +1049,7 @@ function renderTimeline(){
     mons.forEach((ts, ym) => {
       const road = ts.length >= 3 && ts.every(t => t.modes === "c");
       html += `<div class="mrow"><div class="mon">${MON[+ym.slice(5,7) - 1]}${road ? `<small>🚗 road trip</small>` : ts.length > 1 ? `<small>${ts.length} places</small>` : ""}</div><div class="ents">${ts.map(t =>
-        `<button class="ent${t.matches ? " fb" : ""}" data-n="${esc(t.name)}">${img(t.c.flag)}<span class="n">${esc(t.name)}</span>${t.first ? `<span class="tag y">NEW</span>` : ""}<span class="md">${modeIcons(t.modes)}</span>${t.to ? `<span class="d">${tripWhen(t)}</span>` : ""}${t.matches ? `<span class="mx">${t.matches.map(m => `<span>⚽ ${esc(m.home)} ${m.score} ${esc(m.away)} <small>· ${dLabel(m.date)} · ${esc(m.comp)}</small></span>`).join("")}</span>` : ""}</button>`).join("")}</div></div>`;
+        `<button class="ent${t.matches ? " fb" : ""}" data-n="${esc(t.name)}">${img(t.c.flag)}<span class="n">${esc(t.name)}${t.where ? ` <span class="d">· ${esc(t.where)}</span>` : ""}</span>${t.first ? `<span class="tag y">NEW</span>` : ""}<span class="md">${modeIcons(t.modes)}</span>${t.to ? `<span class="d">${tripWhen(t)}</span>` : ""}${t.matches ? `<span class="mx">${t.matches.map(m => `<span>⚽ ${esc(m.home)} ${m.score} ${esc(m.away)} <small>· ${dLabel(m.date)} · ${esc(m.comp)}</small></span>`).join("")}</span>` : ""}</button>`).join("")}</div></div>`;
     });
     html += `</div>`;
   });
@@ -1076,7 +1076,7 @@ function renderPlace(name){
     const others = TL.filter(o => o !== t && o.from === t.from && !o.c.home).map(o => o.name);
     const n = arr.length - i;
     return `<div class="visit"><div class="w">${tripWhen(t)}<small>${t.first ? "first visit" : `visit ${n} of ${arr.length}`}</small></div><div>
-      <div class="how">${modeWords(t.modes)}</div>
+      <div class="how">${t.where ? `<b>${esc(t.where)}</b> · ` : ""}${modeWords(t.modes)}</div>
       ${t.matches ? `<div class="mlist" style="margin-top:6px;color:var(--c);font-weight:600;font-size:.88rem">${t.matches.map(m => `⚽ ${esc(m.home)} ${m.score} ${esc(m.away)} <small style="color:var(--muted);font-weight:500">· ${dLabel(m.date)} · ${esc(m.comp)}</small>`).join("<br>")}</div>` : ""}
       ${others.length ? `<div class="with">Same month: ${others.map(chipBtn).join("")}</div>` : ""}</div></div>`;
   }).join("");
