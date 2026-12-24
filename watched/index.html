@@ -90,6 +90,10 @@
   .tl::before{content:"";position:absolute;left:-7px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--gold)}.tl.vac::before{background:#ff6b79}.tl.off::before{background:var(--panel);border:2px solid var(--gold)}
   .tl .d{color:var(--muted);font-size:.8rem}.tl .ch{font-weight:700;font-size:1.05rem}
   .dag{color:#c9c6d6;font-weight:700}.memorial{border-left:3px solid #c9c6d6;margin-bottom:14px}
+  .mems{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}@media(max-width:360px){.mems{grid-template-columns:1fr}}
+  .mem{border-left:3px solid #c9c6d6;display:flex;flex-direction:column;gap:10px}.mem .hero{margin:0;gap:12px}.mem .hero .av{width:52px;height:52px;font-size:1.5rem;background:linear-gradient(150deg,#8d89a3,#2a2836)}
+  .mem .hero h3{font:400 1.8rem/1 "Bebas Neue",Impact,sans-serif;letter-spacing:.02em;text-transform:none;color:var(--text);margin:0}.mem .when{color:#c9c6d6;font-weight:600;font-size:.9rem}
+  .mem .last{border-top:1px solid var(--line);padding-top:10px;margin-top:auto;font-size:.92rem}.mem .last small{color:var(--muted)}
   .chip{display:inline-flex;gap:8px;align-items:center}
   .more{display:block;margin:10px auto;font:600 .9rem Inter,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:9px 18px;cursor:pointer}
   .loading{color:var(--muted);padding:60px 0;text-align:center}
@@ -110,6 +114,7 @@
     <a href="#rumbles" data-t="rumbles">👑 Royal Rumbles</a>
     <a href="#wrestlers" data-t="wrestlers">🤼 Wrestlers</a>
     <a href="#titles" data-t="titles">🏆 Titles</a>
+    <a href="#memoriam" data-t="memoriam">🕊️ In Memoriam</a>
   </nav>
 
   <section id="t-overview"><div class="loading">Loading…</div></section>
@@ -125,6 +130,7 @@
     <p class="count" id="wcount"></p><div class="people" id="wlist"></div>
   </section>
   <section id="t-titles"><div id="tlist"></div></section>
+  <section id="t-memoriam"></section>
   <section id="t-event"></section>
   <section id="t-rumbles"></section>
   <section id="t-rumble"></section>
@@ -187,7 +193,7 @@ function init(data){
   const from = EV[0].date, to = EV[EV.length-1].date;
   const shows = Object.keys(SHOWS).filter(s => EV.some(e => e.show === s)).map(s => s === "WWE PLE" ? "PLEs" : s);
   $("#cover").textContent = `${shows.join(" · ")} · ${fd(from)} to ${fd(to)}`;
-  renderOverview(); setupShows(); renderPLEs(); renderRumbles(); renderPeople(); renderTitles();
+  renderOverview(); setupShows(); renderPLEs(); renderRumbles(); renderPeople(); renderTitles(); renderMemoriam();
   route();
 }
 
@@ -536,6 +542,27 @@ function renderWrestler(s){
   $("#mf").onclick = e => { const b = e.target.closest(".pill"); if (!b) return; if (b.dataset.clear) who = null; else f = b.dataset.k; draw(); };
   el.querySelectorAll(".cntbtn").forEach(b => b.onclick = () => { who = {f:b.dataset.f, n:b.dataset.n}; f = "all"; draw(); $("#wm").scrollIntoView({behavior:"smooth"}); });
   draw();
+}
+
+/* ---------- in memoriam ---------- */
+// Only people on these shows or seen live. Entrants of Rumbles before 2023 stay on the Royal Rumbles tab.
+const longDate = d => `${+d.slice(8,10)} ${MONL[+d.slice(5,7)-1]} ${d.slice(0,4)}`;
+function renderMemoriam(){
+  const newest = (a,b) => b.date.localeCompare(a.date);
+  const card = (n, name, g, sub, last) => `<div class="card mem"><div class="hero"><span class="av">${initials(n)}</span><div><h3>${name}</h3><div class="when">Died ${longDate(g.date)}, <span style="white-space:nowrap">aged ${g.age}</span></div></div></div>
+    ${sub ? `<div class="how">${sub}</div>` : ""}<div>${g.note ? `${esc(g.note)} ` : ""}<a class="lk how" href="${esc(g.src)}" rel="noopener">Source</a></div><div class="last">${last}</div></div>`;
+  const watched = Object.keys(DIED).filter(n => P[n]).map(n => ({n, ...DIED[n]})).sort(newest).map(g => {
+    const p = P[g.n], x = p.a[p.a.length-1], m = x.m, mates = x.t.n.filter(q => q !== g.n), others = m.teams.filter(t => t !== x.t);
+    const vs = isElim(m) && others.length > 3 ? `${others.length} others` : others.map(t => pnames(t.n, m)).join(", ");
+    return card(g.n, `<a class="lk" href="#wrestler-${slug(g.n)}">${esc(g.n)}</a>${LIVE.has(g.n) ? " 🎟️" : ""}${MET.has(g.n) ? " 🤝" : ""}`, g,
+      [aka(p).length ? `Also ${esc(aka(p).join(", "))}` : "", `${plural(p.a.length, "match").replace("matchs", "matches")} watched, ${plural(p.w, "win")}`].filter(Boolean).join(" · "),
+      `<h3 style="margin:0 0 4px">Last match watched</h3><span class="res ${x.res}">${x.res === "W" ? "WON" : x.res === "L" ? "LOST" : "NC"}</span> ${mates.length ? `<span class="how">with</span> ${pnames(mates, m)} ` : ""}<span class="how">vs</span> ${vs}<br><small>${evLink(x.e)} · ${fd(x.e.date)}</small>`);
+  });
+  const live = (D.seenLive || []).slice().sort(newest).map(g => card(g.n, esc(g.n), g, g.aka ? `Also ${esc(g.aka)}` : "",
+    `<h3 style="margin:0 0 4px">🎟️ Seen live</h3>${g.seen.map(([d, t]) => `<div>${esc(t)}<br><small>${fd(d)}</small></div>`).join("")}`));
+  $("#t-memoriam").innerHTML = `<h2 style="margin-top:14px">In Memoriam</h2><p class="sub">Remembering the wrestlers I've watched who are no longer with us.</p>
+    <h2>From the shows</h2><div class="mems">${watched.join("")}</div>
+    ${live.length ? `<h2>Seen live</h2><p class="how">From my <a class="lk" href="/wrestling/">Live Events</a>.</p><div class="mems">${live.join("")}</div>` : ""}`;
 }
 
 /* ---------- one show ---------- */

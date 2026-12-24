@@ -8,7 +8,7 @@ Sources
 - Anything else (AEW Dynamite / Collision / Rampage, newer WWE shows): extra.json in this
   folder, a list of events in the same compact format as data.json (see EXTRA FORMAT below).
 
-- people.json: wrestlers who have died (dagger and dates on the page).
+- people.json: wrestlers who have died (dagger, dates and the In Memoriam tab).
 - rumbles_history.txt: the Royal Rumbles before 2023, for the Royal Rumbles tab only.
 - aew/: every Dynamite, Collision and Rampage, a file per show per year.
 - rumbles.txt: every Royal Rumble entrant, with times and eliminations (the source only has the last two).
@@ -375,8 +375,8 @@ def main():
         for arr in re.findall(r"\b[wl]:\[([^\]]*)\]", txt): live.update(re.findall(r'"([^"]+)"', arr))
         i, j = txt.find("const MEETS"), txt.find("const HOF")
         if i >= 0 and j > i: met.update(re.findall(r'\{n:"([^"]+)"', txt[i:j]))
-    died = json.load(open(os.path.join(HERE, "people.json"), encoding="utf-8"))["died"]
-    json.dump({"built": __import__("datetime").date.today().isoformat(), "events": events, "titles": titles, "rumbles": rumbles, "past": past_rumbles(), "died": died, "live": sorted({LIVE_NAMES.get(n) or RENAMES.get(n, n) for n in live}), "met": sorted(met)},
+    people = json.load(open(os.path.join(HERE, "people.json"), encoding="utf-8"))
+    json.dump({"built": __import__("datetime").date.today().isoformat(), "events": events, "titles": titles, "rumbles": rumbles, "past": past_rumbles(), "died": people["died"], "seenLive": people["seen_live"], "live": sorted({LIVE_NAMES.get(n) or RENAMES.get(n, n) for n in live}), "met": sorted(met)},
               open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     c = collections.Counter(e["show"] for e in events)
     print(len(events), "events,", sum(len(e["matches"]) for e in events), "matches", dict(c))
