@@ -545,7 +545,7 @@ function renderWrestler(s){
 }
 
 /* ---------- in memoriam ---------- */
-// Only people on these shows or seen live. Entrants of Rumbles before 2023 stay on the Royal Rumbles tab.
+// People on these shows, seen live, or in a Royal Rumble before 2023 (those count nowhere else but the Royal Rumbles tab).
 const longDate = d => `${+d.slice(8,10)} ${MONL[+d.slice(5,7)-1]} ${d.slice(0,4)}`;
 function renderMemoriam(){
   const newest = (a,b) => b.date.localeCompare(a.date);
@@ -558,11 +558,20 @@ function renderMemoriam(){
       [aka(p).length ? `Also ${esc(aka(p).join(", "))}` : "", `${plural(p.a.length, "match").replace("matchs", "matches")} watched, ${plural(p.w, "win")}`].filter(Boolean).join(" · "),
       `<h3 style="margin:0 0 4px">Last match watched</h3><span class="res ${x.res}">${x.res === "W" ? "WON" : x.res === "L" ? "LOST" : "NC"}</span> ${mates.length ? `<span class="how">with</span> ${pnames(mates, m)} ` : ""}<span class="how">vs</span> ${vs}<br><small>${evLink(x.e)} · ${fd(x.e.date)}</small>`);
   });
+  // every Rumble someone was in before 2023, by the name they go by here
+  const past = {}; D.past.forEach(r => r.rows.forEach(x => { if (x.out !== "X") (past[rrWho(r, x.n)] ||= []).push({r, x}); }));
+  const rumbled = n => { const a = past[n], won = a.filter(o => o.x.out === "W").map(o => o.r.date.slice(0,4)), best = Math.max(...a.map(o => o.x.t));
+    return `<h3 style="margin:0 0 4px">👑 ${plural(a.length, "Royal Rumble")}</h3>${a.map(o => `<a class="lk" href="#rumble-${rrSlug(o.r)}">${o.r.date.slice(0,4)}</a>`).join(", ")}<br><small>${won.length ? `Won in ${and(won)} · ` : ""}${a.length > 1 ? "Longest" : "Lasted"} ${mmss(best)}</small>`; };
+  const seenIds = (D.seenLive || []).map(g => g.id);
+  const old = Object.keys(DIED).filter(n => !P[n] && past[n] && !seenIds.includes(n) && DIED[n].memoriam !== false).map(n => ({n, ...DIED[n]})).sort(newest).map(g => {
+    const also = [...new Set([...(g.aka ? [g.aka] : []), ...past[g.n].map(o => o.x.n).filter(n => n !== g.n)])];
+    return card(g.n, esc(g.n), g, also.length ? `Also ${esc(also.join(", "))}` : "", rumbled(g.n)); });
   const live = (D.seenLive || []).slice().sort(newest).map(g => card(g.n, esc(g.n), g, g.aka ? `Also ${esc(g.aka)}` : "",
-    `<h3 style="margin:0 0 4px">🎟️ Seen live</h3>${g.seen.map(([d, t]) => `<div>${esc(t)}<br><small>${fd(d)}</small></div>`).join("")}`));
+    `<h3 style="margin:0 0 4px">🎟️ Seen live</h3>${g.seen.map(([d, t]) => `<div>${esc(t)}<br><small>${fd(d)}</small></div>`).join("")}${past[g.id] ? `<div style="margin-top:10px">${rumbled(g.id)}</div>` : ""}`));
   $("#t-memoriam").innerHTML = `<h2 style="margin-top:14px">In Memoriam</h2><p class="sub">Remembering the wrestlers I've watched who are no longer with us.</p>
     <h2>From the shows</h2><div class="mems">${watched.join("")}</div>
-    ${live.length ? `<h2>Seen live</h2><p class="how">From my <a class="lk" href="/wrestling/">Live Events</a>.</p><div class="mems">${live.join("")}</div>` : ""}`;
+    ${live.length ? `<h2>Seen live</h2><p class="how">From my <a class="lk" href="/wrestling/">Live Events</a>.</p><div class="mems">${live.join("")}</div>` : ""}
+    ${old.length ? `<h2>Royal Rumble entrants</h2><p class="how">${old.length} more from the <a class="lk" href="#rumbles">Royal Rumbles</a> of 1988 to 2022.</p><div class="mems">${old.join("")}</div>` : ""}`;
 }
 
 /* ---------- one show ---------- */

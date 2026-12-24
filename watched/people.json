@@ -1,5 +1,5 @@
 {
- "_readme": "Wrestlers who have died, shown with a dagger on the Wrestling Watched pages. Only add someone once the death and date are confirmed by a reliable source. Names must match data.json. Entries without a note are entrants in Royal Rumbles before 2023, who only appear on the Royal Rumbles tab.",
+ "_readme": "Wrestlers who have died, shown with a dagger on the Wrestling Watched pages. Only add someone once the death and date are confirmed by a reliable source. Names must match data.json. Entries without a note are entrants in Royal Rumbles before 2023, who only appear on the Royal Rumbles and In Memoriam tabs. aka = a better known name. \"memoriam\": false keeps someone off the In Memoriam tab.",
  "died": {
   "Bray Wyatt": {"date": "2023-08-24", "age": 36, "note": "Windham Rotunda died of a heart attack at home in Florida.", "src": "https://www.cbsnews.com/news/bray-wyatt-dies-age-26-wwe-superstar-real-name-windham-rotunda"},
   "Bronson Reed": {"date": "2026-11-27", "age": 38, "note": "Jermaine Haley died three weeks after being hurt at Crown Jewel. A medical examiner ruled the cause was a blunt impact injury.", "src": "https://sports.yahoo.com/wrestling/article/wwe-star-bronson-reed-died-from-blunt-impact-injury-to-torso-medical-examiner-rules-215303639.html"},
@@ -14,9 +14,9 @@
   "Big John Studd": {"date": "1995-03-20", "age": 47, "src": "https://www.thesmackdownhotel.com/wrestlers/big-john-studd"},
   "Bushwhacker Butch": {"date": "2023-04-02", "age": 78, "src": "https://www.thesmackdownhotel.com/wrestlers/bushwhacker-butch"},
   "Butch Reed": {"date": "2021-02-05", "age": 66, "src": "https://www.thesmackdownhotel.com/wrestlers/butch-reed"},
-  "Chris Benoit": {"date": "2007-06-24", "age": 40, "src": "https://www.thesmackdownhotel.com/wrestlers/chris-benoit"},
+  "Chris Benoit": {"memoriam": false, "date": "2007-06-24", "age": 40, "src": "https://www.thesmackdownhotel.com/wrestlers/chris-benoit"},
   "Chyna": {"date": "2016-04-20", "age": 46, "src": "https://www.thesmackdownhotel.com/wrestlers/chyna"},
-  "Col. Mustafa": {"date": "2023-06-07", "age": 81, "src": "https://www.thesmackdownhotel.com/wrestlers/the-iron-sheik"},
+  "Col. Mustafa": {"aka": "The Iron Sheik", "date": "2023-06-07", "age": 81, "src": "https://www.thesmackdownhotel.com/wrestlers/the-iron-sheik"},
   "Crash Holly": {"date": "2003-11-06", "age": 32, "src": "https://www.thesmackdownhotel.com/wrestlers/crash-holly"},
   "Crush": {"date": "2007-08-13", "age": 43, "src": "https://www.thesmackdownhotel.com/wrestlers/crush-brian-adams"},
   "Dick Murdoch": {"date": "1996-06-15", "age": 49, "src": "https://www.thesmackdownhotel.com/wrestlers/dick-murdoch"},
@@ -49,11 +49,11 @@
   "Ron Bass": {"date": "2017-03-07", "age": 68, "src": "https://www.wwe.com/article/outlaw-ron-bass-passes-away"},
   "Rosey": {"date": "2017-04-17", "age": 47, "src": "https://www.thesmackdownhotel.com/wrestlers/rosey"},
   "Sabu": {"date": "2025-05-11", "age": 61, "src": "https://www.thesmackdownhotel.com/wrestlers/sabu"},
-  "Sid Justice": {"date": "2024-08-26", "age": 63, "src": "https://www.thesmackdownhotel.com/wrestlers/sid-vicious-sycho-sid"},
+  "Sid Justice": {"aka": "Sid Vicious, Sycho Sid", "date": "2024-08-26", "age": 63, "src": "https://www.thesmackdownhotel.com/wrestlers/sid-vicious-sycho-sid"},
   "Terry Funk": {"date": "2023-08-23", "age": 79, "src": "https://www.thesmackdownhotel.com/wrestlers/terry-funk"},
   "Test": {"date": "2009-03-13", "age": 33, "src": "https://www.thesmackdownhotel.com/wrestlers/test"},
   "The British Bulldog": {"date": "2002-05-18", "age": 39, "src": "https://www.thesmackdownhotel.com/wrestlers/the-british-bulldog"},
-  "The Texas Tornado": {"date": "1993-02-18", "age": 33, "src": "https://www.thesmackdownhotel.com/wrestlers/kerry-von-erich"},
+  "The Texas Tornado": {"aka": "Kerry Von Erich", "date": "1993-02-18", "age": 33, "src": "https://www.thesmackdownhotel.com/wrestlers/kerry-von-erich"},
   "Ultimate Warrior": {"date": "2014-04-08", "age": 54, "src": "https://www.thesmackdownhotel.com/wrestlers/the-ultimate-warrior"},
   "Umaga": {"date": "2009-12-04", "age": 36, "src": "https://www.thesmackdownhotel.com/wrestlers/umaga"},
   "Vader": {"date": "2018-06-18", "age": 63, "src": "https://www.thesmackdownhotel.com/wrestlers/vader"},
@@ -62,13 +62,13 @@
   "Yokozuna": {"date": "2000-10-23", "age": 34, "src": "https://www.thesmackdownhotel.com/wrestlers/yokozuna"},
   "Timothy Well": {"date": "2017-01-09", "age": 55, "src": "https://en.wikipedia.org/wiki/Timothy_Well"}
  },
- "_seen_live": "Wrestlers from the Live Events page (/wrestling/) who have died, for the In Memoriam tab only. They aren't on any show in data.json. seen = what Carl saw, in the order it happened.",
+ "_seen_live": "Wrestlers from the Live Events page (/wrestling/) who have died, for the In Memoriam tab only. They aren't on any show in data.json. id = their name under died, if they are there too. seen = what Carl saw, in the order it happened.",
  "seen_live": [
   {"n": "Scott Hall", "aka": "Razor Ramon", "date": "2022-03-14", "age": 63, "note": "One half of The Outsiders with Kevin Nash, and a founder of the nWo.", "seen": [["2019-04-27", "Q&A with Kevin Nash at For The Love Of Wrestling, Liverpool"]], "src": "https://www.thesmackdownhotel.com/roster/dead-wrestlers"},
   {"n": "Shad", "aka": "Shad Gaspard", "date": "2020-05-17", "age": 39, "note": "Caught in a rip current while swimming with his son at Venice Beach, he told lifeguards to save his son first.", "seen": [["2008-11-10", "Six-man tag with JTG and Tommy Dreamer, Raw and ECW taping, Manchester"]], "src": "https://www.wwe.com/article/shad-gaspard-passes-away"},
   {"n": "Ashley", "aka": "Ashley Massaro", "date": "2019-05-16", "age": 39, "note": "Winner of the 2005 WWE Diva Search.", "seen": [["2005-11-19", "Won with Maria, Raw at the Coventry SkyDome"]], "src": "https://wwe.com/article/ashley-massaro-passes-away"},
-  {"n": "Brian Christopher", "aka": "Grand Master Sexay", "date": "2018-07-29", "age": 46, "note": "One half of Too Cool with Scotty 2 Hotty.", "seen": [["2001-12-01", "Beat Disco Inferno, WWA at the NEC Arena, Birmingham"]], "src": "https://www.thesmackdownhotel.com/wrestlers/grand-master-sexay-brian-christopher"},
-  {"n": "Viscera", "aka": "Mabel, Big Daddy V", "date": "2014-02-18", "age": 43, "note": "Nelson Frazier Jr., who won the 1995 King of the Ring as Mabel.", "seen": [["2005-11-19", "Teamed with Val Venis, Raw at the Coventry SkyDome"]], "src": "https://www.thesmackdownhotel.com/wrestlers/viscera-mabel-big-daddy-v"},
+  {"n": "Brian Christopher", "aka": "Grand Master Sexay", "id": "Grand Master Sexay", "date": "2018-07-29", "age": 46, "note": "One half of Too Cool with Scotty 2 Hotty.", "seen": [["2001-12-01", "Beat Disco Inferno, WWA at the NEC Arena, Birmingham"]], "src": "https://www.thesmackdownhotel.com/wrestlers/grand-master-sexay-brian-christopher"},
+  {"n": "Viscera", "aka": "Mabel, Big Daddy V", "id": "Viscera", "date": "2014-02-18", "age": 43, "note": "Nelson Frazier Jr., who won the 1995 King of the Ring as Mabel.", "seen": [["2005-11-19", "Teamed with Val Venis, Raw at the Coventry SkyDome"]], "src": "https://www.thesmackdownhotel.com/wrestlers/viscera-mabel-big-daddy-v"},
   {"n": "Luna Vachon", "aka": "", "date": "2010-08-27", "age": 48, "note": "Gertrude Vachon, from the Vachon wrestling family.", "seen": [["2001-12-01", "Black Wedding match with Gangrel, WWA at the NEC Arena, Birmingham"]], "src": "https://www.foxnews.com/sports/ex-wwe-star-luna-vachon-dies-at-48"},
   {"n": "Lance Cade", "aka": "", "date": "2010-08-13", "age": 29, "note": "Lance McNaught, a three-time World Tag Team Champion with Trevor Murdoch.", "seen": [["2005-11-19", "Won with Trevor Murdoch, Raw at the Coventry SkyDome"]], "src": "https://www.wwe.com/inside/news/lancecadepasses"}
  ]
