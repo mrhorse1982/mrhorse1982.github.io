@@ -563,7 +563,7 @@ function renderMemoriam(){
   const rumbled = n => { const a = past[n], won = a.filter(o => o.x.out === "W").map(o => o.r.date.slice(0,4)), best = Math.max(...a.map(o => o.x.t));
     return `<h3 style="margin:0 0 4px">👑 ${plural(a.length, "Royal Rumble")}</h3>${a.map(o => `<a class="lk" href="#rumble-${rrSlug(o.r)}">${o.r.date.slice(0,4)}</a>`).join(", ")}<br><small>${won.length ? `Won in ${and(won)} · ` : ""}${a.length > 1 ? "Longest" : "Lasted"} ${mmss(best)}</small>`; };
   const seenIds = (D.seenLive || []).map(g => g.id);
-  const old = Object.keys(DIED).filter(n => !P[n] && past[n] && !seenIds.includes(n) && DIED[n].memoriam !== false).map(n => ({n, ...DIED[n]})).sort(newest).map(g => {
+  const old = Object.keys(DIED).filter(n => !P[n] && past[n] && !seenIds.includes(n)).map(n => ({n, ...DIED[n]})).sort(newest).map(g => {
     const also = [...new Set([...(g.aka ? [g.aka] : []), ...past[g.n].map(o => o.x.n).filter(n => n !== g.n)])];
     return card(g.n, esc(g.n), g, also.length ? `Also ${esc(also.join(", "))}` : "", rumbled(g.n)); });
   const live = (D.seenLive || []).slice().sort(newest).map(g => card(g.n, esc(g.n), g, g.aka ? `Also ${esc(g.aka)}` : "",

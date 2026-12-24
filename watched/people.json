@@ -1,5 +1,5 @@
 {
- "_readme": "Wrestlers who have died, shown with a dagger on the Wrestling Watched pages. Only add someone once the death and date are confirmed by a reliable source. Names must match data.json. Entries without a note are entrants in Royal Rumbles before 2023, who only appear on the Royal Rumbles and In Memoriam tabs. aka = a better known name. \"memoriam\": false keeps someone off the In Memoriam tab.",
+ "_readme": "Wrestlers who have died, shown with a dagger on the Wrestling Watched pages. Only add someone once the death and date are confirmed by a reliable source. Names must match data.json. Entries without a note are entrants in Royal Rumbles before 2023, who only appear on the Royal Rumbles and In Memoriam tabs. aka = a better known name.",
  "died": {
   "Bray Wyatt": {"date": "2023-08-24", "age": 36, "note": "Windham Rotunda died of a heart attack at home in Florida.", "src": "https://www.cbsnews.com/news/bray-wyatt-dies-age-26-wwe-superstar-real-name-windham-rotunda"},
   "Bronson Reed": {"date": "2026-11-27", "age": 38, "note": "Jermaine Haley died three weeks after being hurt at Crown Jewel. A medical examiner ruled the cause was a blunt impact injury.", "src": "https://sports.yahoo.com/wrestling/article/wwe-star-bronson-reed-died-from-blunt-impact-injury-to-torso-medical-examiner-rules-215303639.html"},
@@ -14,7 +14,7 @@
   "Big John Studd": {"date": "1995-03-20", "age": 47, "src": "https://www.thesmackdownhotel.com/wrestlers/big-john-studd"},
   "Bushwhacker Butch": {"date": "2023-04-02", "age": 78, "src": "https://www.thesmackdownhotel.com/wrestlers/bushwhacker-butch"},
   "Butch Reed": {"date": "2021-02-05", "age": 66, "src": "https://www.thesmackdownhotel.com/wrestlers/butch-reed"},
-  "Chris Benoit": {"memoriam": false, "date": "2007-06-24", "age": 40, "src": "https://www.thesmackdownhotel.com/wrestlers/chris-benoit"},
+  "Chris Benoit": {"date": "2007-06-24", "age": 40, "src": "https://www.thesmackdownhotel.com/wrestlers/chris-benoit"},
   "Chyna": {"date": "2016-04-20", "age": 46, "src": "https://www.thesmackdownhotel.com/wrestlers/chyna"},
   "Col. Mustafa": {"aka": "The Iron Sheik", "date": "2023-06-07", "age": 81, "src": "https://www.thesmackdownhotel.com/wrestlers/the-iron-sheik"},
   "Crash Holly": {"date": "2003-11-06", "age": 32, "src": "https://www.thesmackdownhotel.com/wrestlers/crash-holly"},
