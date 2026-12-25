@@ -108,6 +108,7 @@ CORRECTIONS = {
     ("2021-11-05", "SmackDown"): [(None, 0, "M | Naomi | Shayna Baszler | PIN")],
     ("2021-11-08", "Raw"): [(None, 7, "M | Drake Maverick | Byron Saxton | PIN | - | WWE 24/7 Championship | CHANGE")],
     ("2022-02-21", "Raw"): [("Damian Priest defeats Cedric Alexander", 3, "M | Damian Priest | Shelton Benjamin | PIN")],
+    ("2022-08-29", "Raw"): [("Bayley defeats Aliyah", 0, None)],  # happened a week earlier
     ("2023-05-29", "Raw"): [("Finn Bálor defeats Shinsuke Nakamura", 0, None)],  # happened a week earlier
     ("2023-11-13", "Raw"): [(None, 5, "M | The Miz | Ivar | PIN")],
     ("2024-08-12", "Raw"): [(None, 1, "M | Odyssey Jones | Vincent Winey | PIN")],
@@ -117,6 +118,7 @@ CORRECTIONS = {
     ("2025-04-04", "SmackDown"): [(None, 1, "M | LA Knight | Tama Tonga | PIN")],
     ("2026-01-31", "WWE PLE"): [("Motor City Machine Guns", 1, "M | Alex Shelley & Chris Sabin & Shinsuke Nakamura | Kofi Kingston & Xavier Woods & Grayson Waller | def | Six-man tag team match | - | - | 11:15")],
     ("2026-04-18", "WWE PLE"): [("The Usos (Jey Uso and Jimmy Uso) and LA Knight", 0, "M | Jey Uso & Jimmy Uso & LA Knight | Logan Paul & Austin Theory & IShowSpeed | PIN | Six-man tag team match | - | - | 7:10")],
+    ("2026-06-05", "SmackDown"): [("Chelsea Green defeats Nia Jax", 0, None)],  # Jax was only at ringside that night
 }
 
 def clean(txt):
