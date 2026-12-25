@@ -1,4 +1,4 @@
-# Royal Rumbles from before the watched shows start in January 2023, shown on the Royal Rumbles tab only
+# Royal Rumbles from before the watched shows start in January 2023, shown on the Royal Rumbles tab and wrestler pages, never counted as matches watched
 # One block per match: date | men or women | venue | city. Rows are laid out as in rumbles.txt; a reason in place of who threw them out starts with =. A 7th column gives the name their totals go under when it differs.
 # Source: Wikipedia's Royal Rumble pages, order and eliminations checked against thesmackdownhotel.com
 

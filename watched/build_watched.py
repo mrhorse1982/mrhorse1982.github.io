@@ -9,7 +9,7 @@ Sources
   folder, a list of events in the same compact format as data.json (see EXTRA FORMAT below).
 
 - people.json: wrestlers who have died (dagger, dates and the In Memoriam tab).
-- rumbles_history.txt: the Royal Rumbles before 2023, for the Royal Rumbles tab only.
+- rumbles_history.txt: the Royal Rumbles before 2023, for the Royal Rumbles tab and wrestler pages. Never counted as matches watched.
 - aew/: every Dynamite, Collision and Rampage, a file per show per year.
 - rumbles.txt: every Royal Rumble entrant, with times and eliminations (the source only has the last two).
 - finishes.txt: how a match was won (pinfall, submission...), for results that don't say.
@@ -50,7 +50,10 @@ RENAMES = {
 }
 AMERICANO = "El Grande Americano"
 AMERICANO_SWAP = "2025-06-30"  # Chad Gable was injured and Ludwig Kaiser took over the mask on this Raw
-LIVE_NAMES = {"Nick Nemeth": "Dolph Ziggler"}  # names on the Live Events page
+# names on the Live Events page that differ from the person's page here
+LIVE_NAMES = {"Nick Nemeth": "Dolph Ziggler", "John Morrison": "Johnny TV", "Johnny Nitro": "Johnny TV", "Jack Swagger": "Jake Hager", "Rhino": "Rhyno",
+              "Christian": "Christian Cage", "JBL": "John Layfield", "D-Lo Brown": "D'Lo Brown", "Brian Christopher": "Grand Master Sexay",
+              "Brian Kendrick": "The Brian Kendrick", "Gregory Helms": "The Hurricane", "Maria": "Maria Kanellis"}
 # Source teams that are split or joined wrongly: (date, first winner) -> teams, winners first
 TEAM_FIXES = {
     ("2023-01-16", "Bobby Lashley"): (1, [["Bobby Lashley"], ["Seth Rollins"], ["Finn Bálor"], ["Baron Corbin"], ["The Miz"], ["Dolph Ziggler"]]),
@@ -157,7 +160,7 @@ def read_rumbles(name):
     return out
 
 def past_rumbles():
-    """The Royal Rumbles from before 2023. They stay out of the events, so no record, title or wrestler page counts them.
+    """The Royal Rumbles from before 2023. They stay out of the events, so no match record or title counts them. The page lists them on each entrant's page.
     Each keeps the names used that night, with "id" pointing at the one name that person's totals go under (the last column in the file)."""
     out = read_rumbles("rumbles_history.txt")
     for r in out:
@@ -376,7 +379,7 @@ def main():
         i, j = txt.find("const MEETS"), txt.find("const HOF")
         if i >= 0 and j > i: met.update(re.findall(r'\{n:"([^"]+)"', txt[i:j]))
     people = json.load(open(os.path.join(HERE, "people.json"), encoding="utf-8"))
-    json.dump({"built": __import__("datetime").date.today().isoformat(), "events": events, "titles": titles, "rumbles": rumbles, "past": past_rumbles(), "died": people["died"], "seenLive": people["seen_live"], "live": sorted({LIVE_NAMES.get(n) or RENAMES.get(n, n) for n in live}), "met": sorted(met)},
+    json.dump({"built": __import__("datetime").date.today().isoformat(), "events": events, "titles": titles, "rumbles": rumbles, "past": past_rumbles(), "died": people["died"], "seenLive": people["seen_live"], "live": sorted({LIVE_NAMES.get(n) or RENAMES.get(n, n) for n in live}), "met": sorted({LIVE_NAMES.get(n, n) for n in met})},
               open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     c = collections.Counter(e["show"] for e in events)
     print(len(events), "events,", sum(len(e["matches"]) for e in events), "matches", dict(c))
