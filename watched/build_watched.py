@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build watched/data.json for the Wrestling Watched page.
+"""Build watched/data.json for the Wrestling Watched section, and the page for each wrestler, title, event, Royal Rumble and show.
 
 Sources
 - WWE Raw, SmackDown and premium live events: the MIT-licensed
@@ -16,12 +16,16 @@ Sources
 - title_247.txt: every WWE 24/7 Championship reign.
 - titles.json: hand-kept title history (see its _readme) used for the title pages.
 
+Files the pages share: site.js draws every page from data.json, site.css is the look. index.html is the main page with the tabs.
+The folders wrestlers/, titles/, events/, rumbles/ and shows/ are written by this script (PAGE below), so don't edit them by hand,
+and commit them along with data.json: a new show or wrestler has no page until its folder is there.
+
 Usage: python3 build_watched.py [/path/to/wrestling-dashboard]
 Without a path, the WWE shows already in data.json are reused, which is all that is needed
 after adding files to results/. Any "CHECK" lines printed mean a champion walked into a match
 who isn't the champion in the title history: a change was missed, or a result is wrong.
 """
-import json, re, sys, glob, os, collections, unicodedata
+import json, re, sys, glob, os, collections, datetime, html, shutil, unicodedata
 from import_results import parse_aew, parse_match
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -454,6 +458,93 @@ def build_titles(events):
         out.append({k: d[k] for k in ("id", "co", "name", "about", "tag", "trophy", "guest", "retired") if k in d} | {"reigns": reigns})
     return out
 
+# opponents the source doesn't name, so no page for them
+NOBODY = re.compile(r"^((Local|Two local|Three local|Four local) competitors?$|Three ninjas$|an unnamed|nine unnamed|20 Plaintiffs|The Devil's masked)")
+
+def slug(name):
+    """The name as it appears in a page's address."""
+    s = "".join(c for c in unicodedata.normalize("NFKD", name) if not "\u0300" <= c <= "\u036f").lower()
+    return re.sub(r"[^a-z0-9]+", "-", re.sub(r"['’.]", "", s.replace("ø", "o"))).strip("-")
+
+def event_name(title):
+    """The event without its year, number or city, so every edition shares a page."""
+    n = title.split(":")[0]
+    if re.match(r"(WrestleMania )?Backlash", n): return "Backlash"
+    if n.startswith("WrestleMania"): return "WrestleMania"
+    if n.endswith("Extreme Rules"): return "Extreme Rules"
+    if n.startswith("Clash "): return "Clash (Castle, Paris, Italy)"
+    return n
+
+def label_nights(events):
+    """Tell the nights of a two-night PLE apart, and note which event each PLE is an edition of."""
+    same = collections.defaultdict(list)
+    for e in events:
+        same[e["show"], e["title"]].append(e)
+        e.pop("label", None)
+        if e["show"] == "WWE PLE": e["group"] = event_name(e["title"])
+    day = lambda e: datetime.date.fromisoformat(e["date"]).toordinal()
+    for group in same.values():
+        for e in group:
+            nights = [x for x in group if abs(day(x) - day(e)) < 3]
+            if len(nights) > 1: e["label"] = f"{e['title']} — Night {nights.index(e) + 1}"
+
+def addresses(names):
+    """{name: address}, with a CHECK line if two names would share a page."""
+    out, taken = {}, {}
+    for n in sorted(names):
+        out[n] = slug(n)
+        if out[n] in taken: print("CHECK two names share a page:", n, "and", taken[out[n]])
+        taken[out[n]] = n
+    return out
+
+PAGE = """<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{name} · Wrestling Watched</title>
+{head}
+<link rel="stylesheet" href="../../site.css"><link rel="preload" href="../../data.json" as="fetch" crossorigin>
+</head>
+<body data-page="{kind}" data-id="{id}">
+<div class="wrap">
+  <a class="back" href="../../">← Wrestling Watched</a>
+  {tabs}
+  <main id="page"><h1 class="ttl">{name}</h1><div class="loading">Loading…</div></main>
+
+  {footer}
+</div>
+{home}
+
+<script src="../../site.js"></script>
+</body>
+</html>
+"""
+
+def write_pages(data):
+    """One small page per wrestler, title, event, Rumble and show. The tabs, icons, footer and home link are copied from index.html."""
+    main_page = open(os.path.join(HERE, "index.html"), encoding="utf-8").read()
+    part = lambda pattern: re.search(pattern, main_page, re.S).group(0)
+    head, footer = part(r'<link rel="icon".*?<meta name="theme-color"[^>]*>'), part(r"<footer>.*?</footer>")
+    home, tabs = part(r'<div class="home-link".*?</div>'), part(r'<nav class="tabs".*?</nav>').replace('href="#', 'href="../../#')
+    pages = {
+        "wrestlers": ("wrestler", [(i, n, "wrestlers") for n, i in data["people"].items()]),
+        "titles": ("title", [(t["id"], t["name"], "titles") for t in data["titles"]]),
+        "events": ("event", [(i, n, "ples") for n, i in data["groups"].items()]),
+        "rumbles": ("rumble", [(f"{r['date'][:4]}-{r['who']}", f"{'Men' if r['who'] == 'men' else 'Women'}'s Royal Rumble {r['date'][:4]}", "rumbles") for r in data["past"] + data["rumbles"]]),
+        "shows": ("show", [(e["id"], e.get("label", e["title"]), "ples" if e["show"] == "WWE PLE" else "shows") for e in data["events"]]),
+    }
+    for folder, (kind, items) in pages.items():
+        top = os.path.join(HERE, folder)
+        os.makedirs(top, exist_ok=True)
+        for old in set(os.listdir(top)) - {i for i, _, _ in items}: shutil.rmtree(os.path.join(top, old))
+        for i, name, tab in items:
+            text = PAGE.format(name=html.escape(name, quote=False), kind=kind, id=html.escape(i), head=head, footer=footer, home=home,
+                               tabs=tabs.replace(f'data-t="{tab}"', f'data-t="{tab}" class="on"'))
+            os.makedirs(os.path.join(top, i), exist_ok=True)
+            with open(os.path.join(top, i, "index.html"), "w", encoding="utf-8") as f: f.write(text)
+    print("pages:", ", ".join(f"{len(items)} {folder}" for folder, (_, items) in pages.items()))
+
 def main():
     path = os.path.join(HERE, "data.json")
     if len(sys.argv) > 1:
@@ -493,8 +584,14 @@ def main():
         i, j = txt.find("const MEETS"), txt.find("const HOF")
         if i >= 0 and j > i: met.update(re.findall(r'\{n:"([^"]+)"', txt[i:j]))
     people = json.load(open(os.path.join(HERE, "people.json"), encoding="utf-8"))
-    json.dump({"built": __import__("datetime").date.today().isoformat(), "events": events, "titles": titles, "rumbles": rumbles, "past": past_rumbles(), "died": people["died"], "seenLive": people["seen_live"], "live": sorted({LIVE_NAMES.get(n) or RENAMES.get(n, n) for n in live}), "met": sorted({LIVE_NAMES.get(n, n) for n in met})},
-              open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    label_nights(events)
+    past = past_rumbles()
+    names = {n for e in events for m in e["matches"] for t in m["teams"] for n in t["n"] if not NOBODY.match(n)}
+    names |= {r.get("id", {}).get(x["n"], x["n"]) for r in past + rumbles for x in r["rows"]}
+    data = {"built": datetime.date.today().isoformat(), "events": events, "titles": titles, "rumbles": rumbles, "past": past,
+            "people": addresses(names), "groups": addresses({e["group"] for e in events if "group" in e}), "died": people["died"], "seenLive": people["seen_live"], "live": sorted({LIVE_NAMES.get(n) or RENAMES.get(n, n) for n in live}), "met": sorted({LIVE_NAMES.get(n, n) for n in met})}
+    json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    write_pages(data)
     c = collections.Counter(e["show"] for e in events)
     print(len(events), "events,", sum(len(e["matches"]) for e in events), "matches", dict(c))
 
