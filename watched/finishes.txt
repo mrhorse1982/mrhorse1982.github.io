@@ -1,21 +1,25 @@
 # How matches were won, for results whose own source doesn't say. Read by build_watched.py.
-# From the results pages of Smark Out Moment and WrestleView, which agree on 99% of the WWE matches both cover and 96% of the AEW ones. AEW matches they disagree on are left out.
+# From the results pages of Smark Out Moment and WrestleView, which agree on 99% of the WWE matches both cover and 96% of the AEW ones. Where they disagree, the written match report on WrestleView decides.
 # date | show | first winner > first loser | how it was won
 # A row for a match recorded as a no contest makes it a win for the first name.
 2019-10-04 | SmackDown | Becky Lynch > Bayley | Submission
 2019-10-04 | SmackDown | Braun Strowman > AJ Styles | Pinfall
 2019-10-04 | SmackDown | Brock Lesnar > Kofi Kingston | Pinfall
 2019-10-04 | SmackDown | Roman Reigns > Erick Rowan | Pinfall
+2019-10-04 | SmackDown | Kevin Owens > Shane McMahon | Took down the briefcase
 2019-10-06 | WWE PLE | Becky Lynch > Mercedes Moné | Submission
 2019-10-06 | WWE PLE | Bryan Danielson > Erick Rowan | Pinfall
 2019-10-06 | WWE PLE | Chad Gable > Baron Corbin | Pinfall
 2019-10-06 | WWE PLE | Charlotte Flair > Bayley | Submission
 2019-10-06 | WWE PLE | Randy Orton > Mustafa Ali | Pinfall
+2019-10-06 | WWE PLE | Asuka > Alexa Bliss | Pinfall
 2019-10-07 | Raw | AJ Styles > Gran Metalik | Pinfall
 2019-10-07 | Raw | Aleister Black > Samir Singh | Submission
 2019-10-07 | Raw | Asuka > Becky Lynch | Pinfall
 2019-10-07 | Raw | Erik > Dolph Ziggler | Pinfall
 2019-10-07 | Raw | Ricochet > Apollo Crews | Pinfall
+2019-10-07 | Raw | Natalya > Lacey Evans | Couldn't beat the count of ten
+2019-10-09 | Dynamite | Marq Quen > Matt Jackson | Pinfall
 2019-10-11 | SmackDown | Baron Corbin > Chad Gable | Pinfall
 2019-10-11 | SmackDown | Bayley > Charlotte Flair | Pinfall
 2019-10-11 | SmackDown | Big E > AJ Styles | Pinfall
@@ -26,6 +30,9 @@
 2019-10-14 | Raw | Buddy Matthews > Cedric Alexander | Pinfall
 2019-10-14 | Raw | Erik > Dolph Ziggler | Pinfall
 2019-10-14 | Raw | Ricochet > Shelton Benjamin | Pinfall
+2019-10-16 | Dynamite | Frankie Kazarian > Chuck Taylor | Pinfall
+2019-10-16 | Dynamite | Penta > Jack Perry | Pinfall
+2019-10-16 | Dynamite | Riho > Dr. Britt Baker D.M.D. | Pinfall
 2019-10-18 | SmackDown | Braun Strowman > Drew Gulak | Pinfall
 2019-10-18 | SmackDown | Bryan Danielson > Baron Corbin | Pinfall
 2019-10-18 | SmackDown | Chad Gable > Curtis Axel | Submission
@@ -37,6 +44,9 @@
 2019-10-21 | Raw | Drew McIntyre > Ricochet | Pinfall
 2019-10-21 | Raw | Erik > Curt Hawkins | Pinfall
 2019-10-21 | Raw | Seth Rollins > Berto | Pinfall
+2019-10-23 | Dynamite | Frankie Kazarian > Evil Uno | Pinfall
+2019-10-23 | Dynamite | Matt Jackson > Chuck Taylor | Pinfall
+2019-10-23 | Dynamite | Penta > Marq Quen | Pinfall
 2019-10-25 | SmackDown | Dolph Ziggler > Big E | Pinfall
 2019-10-25 | SmackDown | Lacey Evans > Camron Connors | Pinfall
 2019-10-25 | SmackDown | Mustafa Ali > Claudio Castagnoli | Pinfall
@@ -49,9 +59,14 @@
 2019-10-28 | Raw | Charlotte Flair > Jessie McKay | Submission
 2019-10-28 | Raw | Erik > Bryant | Pinfall
 2019-10-28 | Raw | Seth Rollins > Erick Rowan | Pinfall
+2019-10-30 | Dynamite | Frankie Kazarian > Penta | Pinfall
 2019-10-31 | WWE PLE | Brock Lesnar > Cain Velasquez | Submission
 2019-10-31 | WWE PLE | Mansoor > Claudio Castagnoli | Pinfall
 2019-10-31 | WWE PLE | Natalya > Lacey Evans | Submission
+2019-10-31 | WWE PLE | AJ Styles > Berto | Pinfall
+2019-10-31 | WWE PLE | Bray Wyatt > Seth Rollins | Pinfall
+2019-10-31 | WWE PLE | Karl Anderson > Curt Hawkins | Pinfall
+2019-10-31 | WWE PLE | Mustafa Ali > Bobby Lashley | Pinfall
 2019-11-01 | SmackDown | Adam Cole > Bryan Danielson | Pinfall
 2019-11-01 | SmackDown | Bayley > Nikki Cross | Pinfall
 2019-11-01 | SmackDown | Rhea Ripley > Mandy Rose | Submission
@@ -60,6 +75,8 @@
 2019-11-04 | Raw | Andrade > Carolina | Pinfall
 2019-11-04 | Raw | Buddy Matthews > Cedric Alexander | Pinfall
 2019-11-04 | Raw | Charlotte Flair > Asuka | Submission
+2019-11-04 | Raw | Erik > Bobby Wayward | Pinfall
+2019-11-06 | Dynamite | Isiah Kassidy > Evil Uno | Pinfall
 2019-11-08 | SmackDown | Baron Corbin > Roman Reigns | Pinfall
 2019-11-08 | SmackDown | Big E > Cash Wheeler | Pinfall
 2019-11-08 | SmackDown | Carmella > Mandy Rose | Pinfall
@@ -71,6 +88,8 @@
 2019-11-11 | Raw | Drew McIntyre > Hunico | Pinfall
 2019-11-11 | Raw | Erick Rowan > Soner Dursun | Pinfall
 2019-11-11 | Raw | Erik > Flash Morgan Webster | Pinfall
+2019-11-11 | Raw | Kevin Owens > Alexander Wolfe | Pinfall
+2019-11-13 | Dynamite | Evil Uno > Jack Perry | Pinfall
 2019-11-15 | SmackDown | Carmella > Dakota Kai | Pinfall
 2019-11-15 | SmackDown | Mustafa Ali > Dolph Ziggler | Pinfall
 2019-11-15 | SmackDown | Otis > Kevin Tibbs | Pinfall
@@ -79,22 +98,31 @@
 2019-11-18 | Raw | Berto > Karl Anderson | Pinfall
 2019-11-18 | Raw | Buddy Matthews > Akira Tozawa | Pinfall
 2019-11-18 | Raw | Erick Rowan > Alex Malcom | Pinfall
+2019-11-18 | Raw | Bobby Lashley > No Way Jose | Referee's stoppage
+2019-11-20 | Dynamite | Isiah Kassidy > Mike Santana | Pinfall
 2019-11-22 | SmackDown | Dolph Ziggler > Mustafa Ali | Pinfall
 2019-11-22 | SmackDown | Rhea Ripley > Charlotte Flair | Pinfall
+2019-11-22 | SmackDown | Adam Cole > Otis | Pinfall
 2019-11-24 | WWE PLE | Adam Cole > Pete Dunne | Pinfall
 2019-11-24 | WWE PLE | Bray Wyatt > Bryan Danielson | Pinfall
 2019-11-24 | WWE PLE | Brock Lesnar > Rey Mysterio | Pinfall
 2019-11-24 | WWE PLE | Roderick Strong > AJ Styles | Pinfall
 2019-11-24 | WWE PLE | Shayna Baszler > Bayley | Submission
+2019-11-24 | WWE PLE | Rhea Ripley > Charlotte Flair | Pinfall
+2019-11-24 | WWE PLE | Roman Reigns > Seth Rollins | Pinfall
 2019-11-25 | Raw | Akam > Curt Hawkins | Pinfall
 2019-11-25 | Raw | Andrade > Akira Tozawa | Pinfall
 2019-11-25 | Raw | Asuka > Charlotte Flair | Pinfall
 2019-11-25 | Raw | Buddy Matthews > Matt Hardy | Pinfall
 2019-11-25 | Raw | Erick Rowan > Kyle Roberts | Pinfall
 2019-11-25 | Raw | Rey Mysterio > AJ Styles | Pinfall
+2019-11-25 | Raw | Rey Mysterio > Drew McIntyre | Pinfall
+2019-11-27 | Dynamite | Chris Jericho > Scorpio Sky | Submission
+2019-11-27 | Dynamite | Chuck Taylor > Penta | Pinfall
 2019-11-29 | SmackDown | Big E > Claudio Castagnoli | Pinfall
 2019-11-29 | SmackDown | Mustafa Ali > Drew Gulak | Pinfall
 2019-11-29 | SmackDown | Roman Reigns > Robert Roode | Pinfall
+2019-11-29 | SmackDown | Nikki Cross > Sonya Deville | Pinfall
 2019-12-02 | Raw | AJ Styles > Berto | Pinfall
 2019-12-02 | Raw | Aleister Black > Tony Nese | Pinfall
 2019-12-02 | Raw | Andrade > Eric Young | Pinfall
@@ -105,12 +133,14 @@
 2019-12-06 | SmackDown | Alexa Bliss > Mandy Rose | Pinfall
 2019-12-06 | SmackDown | Lacey Evans > Haley Jones | Pinfall
 2019-12-06 | SmackDown | Roman Reigns > Dolph Ziggler | Pinfall
+2019-12-06 | SmackDown | Cash Wheeler > Otis | Pinfall
 2019-12-09 | Raw | Aleister Black > Akira Tozawa | Pinfall
 2019-12-09 | Raw | Berto > Andrade | Pinfall
 2019-12-09 | Raw | Buddy Matthews > Matt Cardona | Pinfall
 2019-12-09 | Raw | Drew McIntyre > Matt Hardy | Pinfall
 2019-12-09 | Raw | Erik > Angelo Dawkins | Pinfall
 2019-12-09 | Raw | Rey Mysterio > AJ Styles | Pinfall
+2019-12-11 | Dynamite | Matt Jackson > Mike Santana | Pinfall
 2019-12-13 | SmackDown | Alexa Bliss > Mandy Rose | Pinfall
 2019-12-13 | SmackDown | Bayley > Dana Brooke | Pinfall
 2019-12-13 | SmackDown | Cash Wheeler > Mustafa Ali | Pinfall
@@ -118,6 +148,11 @@
 2019-12-15 | WWE PLE | Aleister Black > Buddy Matthews | Pinfall
 2019-12-15 | WWE PLE | Baron Corbin > Roman Reigns | Pinfall
 2019-12-15 | WWE PLE | Bray Wyatt > The Miz | Pinfall
+2019-12-15 | WWE PLE | Asuka > Becky Lynch | Took down the belts
+2019-12-15 | WWE PLE | Big E > Cash Wheeler | Took down the belts
+2019-12-15 | WWE PLE | Bobby Lashley > Rusev | Put through a table
+2019-12-18 | Dynamite | Awesome Kong > an unnamed wrestler | Pinfall
+2019-12-18 | Dynamite | Frankie Kazarian > Matt Jackson | Pinfall
 2019-12-20 | SmackDown | Bayley > Dana Brooke | Pinfall
 2019-12-20 | SmackDown | Big E > Claudio Castagnoli | Pinfall
 2019-12-20 | SmackDown | Bryan Danielson > Dolph Ziggler | Submission
@@ -128,6 +163,8 @@
 2019-12-23 | Raw | Drew McIntyre > Matt Cardona | Pinfall
 2019-12-23 | Raw | Kevin Owens > Mojo Rawley | Pinfall
 2019-12-23 | Raw | Ricochet > Tony Nese | Pinfall
+2019-12-23 | Raw | Bobby Lashley > Cedric Alexander | Pinfall
+2019-12-23 | Raw | Rusev > No Way Jose | Pinfall
 2019-12-27 | SmackDown | Bayley > Dana Brooke | Submission
 2019-12-27 | SmackDown | Braun Strowman > Claudio Castagnoli | Pinfall
 2019-12-27 | SmackDown | Bryan Danielson > Baron Corbin | Submission
@@ -138,12 +175,19 @@
 2019-12-30 | Raw | Charlotte Flair > Natalya | Submission
 2019-12-30 | Raw | Drew McIntyre > Curt Hawkins | Pinfall
 2019-12-30 | Raw | Erick Rowan > Kip Stevens | Pinfall
+2020-01-01 | Dynamite | Riho > Nyla Rose | Pinfall
+2020-01-03 | SmackDown | Braun Strowman > Claudio Castagnoli | Pinfall
+2020-01-03 | SmackDown | Chad Gable > Cash Wheeler | Submission
+2020-01-03 | SmackDown | Kofi Kingston > The Miz | Pinfall
+2020-01-03 | SmackDown | Lacey Evans > Bayley | Pinfall
+2020-01-03 | SmackDown | Otis > Drew Gulak | Pinfall
 2020-01-06 | Raw | AJ Styles > Akira Tozawa | Pinfall
 2020-01-06 | Raw | Aleister Black > Shelton Benjamin | Pinfall
 2020-01-06 | Raw | Andrade > Rey Mysterio | Pinfall
 2020-01-06 | Raw | Drew McIntyre > No Way Jose | Pinfall
 2020-01-06 | Raw | Erick Rowan > Fuego Del Sol | Pinfall
 2020-01-06 | Raw | Erik > Luke Gallows | Pinfall
+2020-01-08 | Dynamite | Luchasaurus > Chuck Taylor | Pinfall
 2020-01-10 | SmackDown | Braun Strowman > Shinsuke Nakamura | Pinfall
 2020-01-10 | SmackDown | Mandy Rose > Alexa Bliss | Pinfall
 2020-01-10 | SmackDown | The Miz > Kofi Kingston | Pinfall
@@ -154,15 +198,24 @@
 2020-01-13 | Raw | Erick Rowan > Local competitor | Pinfall
 2020-01-13 | Raw | Erik > Samir Singh | Pinfall
 2020-01-13 | Raw | Ricochet > Mojo Rawley | Pinfall
+2020-01-13 | Raw | Mojo Rawley > R-Truth | Pinfall
+2020-01-13 | Raw | Seth Rollins > Kevin Owens | Referee's stoppage
+2020-01-15 | Dynamite | Kenny Omega > Matt Jackson | Pinfall
 2020-01-17 | SmackDown | Alexa Bliss > Sonya Deville | Pinfall
 2020-01-17 | SmackDown | Jimmy Uso > Dax Harwood | Pinfall
 2020-01-17 | SmackDown | Johnny TV > Big E | Pinfall
 2020-01-17 | SmackDown | Lacey Evans > Bayley | Pinfall
+2020-01-17 | SmackDown | Roman Reigns > Robert Roode | Put through a table
 2020-01-20 | Raw | Aleister Black > Local competitor | Pinfall
 2020-01-20 | Raw | Becky Lynch > Kairi Sane | Submission
 2020-01-20 | Raw | Bobby Lashley > Rusev | Pinfall
 2020-01-20 | Raw | Erick Rowan > Matt Hardy | Pinfall
 2020-01-20 | Raw | Seth Rollins > Erik | Pinfall
+2020-01-20 | Raw | Andrade > Rey Mysterio | Took down the belt
+2020-01-22 | Dynamite | Chris Jericho > Luchasaurus | Pinfall
+2020-01-22 | Dynamite | Jon Moxley > PAC | Pinfall
+2020-01-22 | Dynamite | Kenny Omega > Frankie Kazarian | Pinfall
+2020-01-22 | Dynamite | MJF > Joey Janela | Pinfall
 2020-01-24 | SmackDown | Braun Strowman > Shinsuke Nakamura | Pinfall
 2020-01-24 | SmackDown | Johnny TV > Kofi Kingston | Pinfall
 2020-01-24 | SmackDown | Roman Reigns > Baron Corbin | Pinfall
@@ -173,14 +226,21 @@
 2020-01-27 | Raw | Mojo Rawley > No Way Jose | Pinfall
 2020-01-27 | Raw | Rey Mysterio > MVP | Pinfall
 2020-01-27 | Raw | Seth Rollins > Kevin Owens | Pinfall
+2020-01-27 | Raw | Mojo Rawley > R-Truth | Pinfall
+2020-01-27 | Raw | R-Truth > Mojo Rawley | Pinfall
+2020-01-29 | Dynamite | Frankie Kazarian > Jack Evans | Pinfall
 2020-01-31 | SmackDown | Alexa Bliss > Mandy Rose | Pinfall
 2020-01-31 | SmackDown | Braun Strowman > Shinsuke Nakamura | Pinfall
 2020-01-31 | SmackDown | Roman Reigns > Baron Corbin | Pinfall
 2020-01-31 | SmackDown | Sheamus > Chad Gable | Pinfall
+2020-01-31 | SmackDown | The Miz > Otis | Pinfall
 2020-02-03 | Raw | Aleister Black > Eric Young | Pinfall
 2020-02-03 | Raw | Asuka > Natalya | Submission
 2020-02-03 | Raw | Drew McIntyre > Mojo Rawley | Pinfall
 2020-02-03 | Raw | Liv Morgan > Lana | Pinfall
+2020-02-03 | Raw | Buddy Matthews > Kevin Owens | Pinfall
+2020-02-03 | Raw | Ricochet > Seth Rollins | Pinfall
+2020-02-05 | Dynamite | Frankie Kazarian > Chuck Taylor | Pinfall
 2020-02-07 | SmackDown | Bryan Danielson > Heath Slater | Submission
 2020-02-07 | SmackDown | Carmella > Alexa Bliss | Pinfall
 2020-02-07 | SmackDown | Elias > Claudio Castagnoli | Pinfall
@@ -193,6 +253,8 @@
 2020-02-10 | Raw | Rhea Ripley > Valhalla | Pinfall
 2020-02-10 | Raw | Ricochet > Bobby Lashley | Pinfall
 2020-02-10 | Raw | Seth Rollins > Kevin Owens | Pinfall
+2020-02-10 | Raw | Madcap Moss > Mojo Rawley | Pinfall
+2020-02-12 | Dynamite | Nyla Rose > Riho | Pinfall
 2020-02-14 | SmackDown | Bayley > Carmella | Pinfall
 2020-02-14 | SmackDown | Roman Reigns > The Miz | Pinfall
 2020-02-14 | SmackDown | Sheamus > Chad Gable | Pinfall
@@ -211,6 +273,7 @@
 2020-02-24 | Raw | Randy Orton > Kevin Owens | Pinfall
 2020-02-24 | Raw | Ricochet > Luke Gallows | Pinfall
 2020-02-24 | Raw | Seth Rollins > Montez Ford | Pinfall
+2020-02-26 | Dynamite | Kenny Omega > PAC | Pinfall
 2020-02-27 | WWE PLE | Angel > Berto | Pinfall
 2020-02-27 | WWE PLE | Bayley > Naomi | Pinfall
 2020-02-27 | WWE PLE | Brock Lesnar > Ricochet | Pinfall
@@ -219,6 +282,7 @@
 2020-02-27 | WWE PLE | Roman Reigns > Baron Corbin | Pinfall
 2020-02-27 | WWE PLE | Seth Rollins > Angelo Dawkins | Pinfall
 2020-02-27 | WWE PLE | The Miz > Big E | Pinfall
+2020-02-27 | WWE PLE | Luke Gallows > Erik | Pinfall
 2020-02-28 | SmackDown | Bryan Danielson > Curtis Axel | Submission
 2020-02-28 | SmackDown | Jimmy Uso > The Miz | Pinfall
 2020-02-28 | SmackDown | Naomi > Bayley | Pinfall
@@ -232,6 +296,9 @@
 2020-03-02 | Raw | Shayna Baszler > Kairi Sane | Submission
 2020-03-06 | SmackDown | Mandy Rose > Carmella | Pinfall
 2020-03-06 | SmackDown | Sheamus > Apollo Crews | Pinfall
+2020-03-06 | SmackDown | Dolph Ziggler > Kofi Kingston | Pinfall
+2020-03-08 | WWE PLE | Shayna Baszler > Natalya | Submission
+2020-03-08 | WWE PLE | The Miz > Big E | Pinfall
 2020-03-09 | Raw | Asuka > Natalya | Pinfall
 2020-03-09 | Raw | Bobby Lashley > Matt Cardona | Pinfall
 2020-03-09 | Raw | Drew McIntyre > Erick Rowan | Pinfall
@@ -242,6 +309,8 @@
 2020-03-13 | SmackDown | Bryan Danielson > Claudio Castagnoli | Pinfall
 2020-03-13 | SmackDown | Jeff Hardy > Baron Corbin | Pinfall
 2020-03-16 | Raw | Rey Mysterio > Andrade | Pinfall
+2020-03-18 | Dynamite | Jake Hager > Cody Rhodes | Pinfall
+2020-03-18 | Dynamite | Penta > Chuck Taylor | Pinfall
 2020-03-20 | SmackDown | Bryan Danielson > Shinsuke Nakamura | Pinfall
 2020-03-23 | Raw | Aleister Black > Leon Ruffin | Pinfall
 2020-03-23 | Raw | Andrade > Ricochet | Pinfall
@@ -251,6 +320,12 @@
 2020-03-30 | Raw | Aleister Black > Jason Cade | Pinfall
 2020-03-30 | Raw | Asuka > Kayden Carter | Submission
 2020-03-30 | Raw | Kevin Owens > Seth Rollins | Pinfall
+2020-04-03 | SmackDown | Tamina > Lacey Evans | Pinfall
+2020-04-04 | WWE PLE | Johnny TV > Jimmy Uso | Took down the belts
+2020-04-04 | WWE PLE | The Undertaker > AJ Styles | Buried alive
+2020-04-05 | WWE PLE | Adam Copeland > Randy Orton | Couldn't beat the count of ten
+2020-04-05 | WWE PLE | Bayley > Mercedes Moné | Pinfall
+2020-04-05 | WWE PLE | Bray Wyatt > John Cena | Pinfall
 2020-04-06 | Raw | Aleister Black > Apollo Crews | Pinfall
 2020-04-06 | Raw | Angelo Dawkins > Angel | Pinfall
 2020-04-06 | Raw | Asuka > Liv Morgan | Submission
@@ -262,6 +337,8 @@
 2020-04-10 | SmackDown | Dolph Ziggler > Tucker | Pinfall
 2020-04-10 | SmackDown | Sheamus > Von Wagner | Pinfall
 2020-04-10 | SmackDown | Wesley Blake > Gran Metalik | Pinfall
+2020-04-10 | SmackDown | Alexa Bliss > Asuka | Pinfall
+2020-04-10 | SmackDown | Braun Strowman > Shinsuke Nakamura | Pinfall
 2020-04-13 | Raw | Aleister Black > Oney Lorcan | Pinfall
 2020-04-13 | Raw | Angel > Ashante Adonis | Pinfall
 2020-04-13 | Raw | Asuka > Ruby Soho | Submission
@@ -307,12 +384,15 @@
 2020-05-08 | SmackDown | Sonya Deville > Mandy Rose | Pinfall
 2020-05-08 | SmackDown | Tamina > Bayley | Pinfall
 2020-05-08 | SmackDown | The Miz > Kofi Kingston | Pinfall
+2020-05-10 | WWE PLE | Asuka > Carmella | Took down the briefcase
+2020-05-10 | WWE PLE | Otis > AJ Styles | Took down the briefcase
 2020-05-11 | Raw | Angel > Akira Tozawa | Pinfall
 2020-05-11 | Raw | Bobby Lashley > Berto | Submission
 2020-05-11 | Raw | Drew McIntyre > Andrade | Pinfall
 2020-05-11 | Raw | Jessie McKay > Alexa Bliss | Pinfall
 2020-05-11 | Raw | R-Truth > MVP | Pinfall
 2020-05-11 | Raw | Shayna Baszler > Natalya | Pinfall
+2020-05-13 | Dynamite | Chuck Taylor > Luchasaurus | Pinfall
 2020-05-15 | SmackDown | Braun Strowman > The Miz | Pinfall
 2020-05-15 | SmackDown | Bryan Danielson > Drew Gulak | Submission
 2020-05-15 | SmackDown | Dana Brooke > Naomi | Pinfall
@@ -335,11 +415,13 @@
 2020-05-29 | SmackDown | Bryan Danielson > Sheamus | Pinfall
 2020-05-29 | SmackDown | Chad Gable > Claudio Castagnoli | Pinfall
 2020-05-29 | SmackDown | Mercedes Moné > Alexa Bliss | Pinfall
+2020-05-29 | SmackDown | Sheamus > Baron Corbin | Last eliminated Jey Uso
 2020-06-01 | Raw | Aleister Black > Seth Rollins | Pinfall
 2020-06-01 | Raw | Apollo Crews > Andrade | Pinfall
 2020-06-01 | Raw | Drew McIntyre > MVP | Pinfall
 2020-06-01 | Raw | Jessie McKay > Nikki Cross | Pinfall
 2020-06-01 | Raw | Nia Jax > Kairi Sane | Pinfall
+2020-06-01 | Raw | R-Truth > Rob Gronkowski | Pinfall
 2020-06-05 | SmackDown | Bayley > Alexa Bliss | Pinfall
 2020-06-05 | SmackDown | Drew Gulak > AJ Styles | Pinfall
 2020-06-05 | SmackDown | Kofi Kingston > Shinsuke Nakamura | Pinfall
@@ -359,6 +441,8 @@
 2020-06-15 | Raw | Jessie McKay > Natalya | Pinfall
 2020-06-15 | Raw | Kevin Owens > Angel | Pinfall
 2020-06-15 | Raw | Randy Orton > Christian Cage | Pinfall
+2020-06-17 | Dynamite | Chuck Taylor > Chris Jericho | Pinfall
+2020-06-17 | Dynamite | Matt Jackson > Kip Sabian | Pinfall
 2020-06-19 | SmackDown | Chad Gable > Mojo Rawley | Pinfall
 2020-06-19 | SmackDown | Kofi Kingston > Gran Metalik | Pinfall
 2020-06-19 | SmackDown | Matt Riddle > AJ Styles | Pinfall
@@ -369,6 +453,10 @@
 2020-06-22 | Raw | Asuka > Charlotte Flair | Submission
 2020-06-22 | Raw | Bayley > Jessie McKay | Submission
 2020-06-22 | Raw | Natalya > Liv Morgan | Submission
+2020-06-24 | Dynamite | Cash Wheeler > Christopher Daniels | Pinfall
+2020-06-26 | SmackDown | Jeff Hardy > Baron Corbin | Pinfall
+2020-06-26 | SmackDown | Kofi Kingston > The Miz | Pinfall
+2020-06-26 | SmackDown | Nikki Cross > Alexa Bliss | Pinfall
 2020-06-29 | Raw | Andrade > Erik | Pinfall
 2020-06-29 | Raw | Big Show > Andrade | Pinfall
 2020-06-29 | Raw | Bobby Lashley > Ricochet | Submission
@@ -377,6 +465,7 @@
 2020-06-29 | Raw | MVP > Apollo Crews | Pinfall
 2020-06-29 | Raw | R-Truth > Akira Tozawa | Pinfall
 2020-06-29 | Raw | Seth Rollins > Aleister Black | Pinfall
+2020-07-01 | Dynamite | Kenny Omega > Chuck Taylor | Pinfall
 2020-07-03 | SmackDown | AJ Styles > Drew Gulak | Pinfall
 2020-07-03 | SmackDown | Matt Riddle > Johnny TV | Pinfall
 2020-07-03 | SmackDown | Shinsuke Nakamura > Kofi Kingston | Pinfall
@@ -387,6 +476,7 @@
 2020-07-06 | Raw | Kairi Sane > Mercedes Moné | DQ
 2020-07-06 | Raw | Randy Orton > Big Show | Pinfall
 2020-07-06 | Raw | Rey Mysterio > Seth Rollins | Pinfall
+2020-07-08 | Dynamite | Colt Cabana > Christopher Daniels | Pinfall
 2020-07-10 | SmackDown | Bayley > Alexa Bliss | Pinfall
 2020-07-10 | SmackDown | Jeff Hardy > The Miz | Pinfall
 2020-07-13 | Raw | Andrade > Erik | Pinfall
@@ -395,11 +485,15 @@
 2020-07-13 | Raw | Kevin Owens > Seth Rollins | Pinfall
 2020-07-13 | Raw | Randy Orton > R-Truth | Pinfall
 2020-07-13 | Raw | Ruby Soho > Jessie McKay | Pinfall
+2020-07-15 | Dynamite | Cash Wheeler > Penta | Pinfall
+2020-07-15 | Dynamite | Kenny Omega > Luchasaurus | Pinfall
 2020-07-17 | SmackDown | AJ Styles > Matt Riddle | Pinfall
 2020-07-17 | SmackDown | Bayley > Asuka | Pinfall
 2020-07-17 | SmackDown | Braun Strowman > Johnny TV | Pinfall
 2020-07-17 | SmackDown | Claudio Castagnoli > Big E | Pinfall
 2020-07-17 | SmackDown | Lacey Evans > Naomi | Pinfall
+2020-07-19 | WWE PLE | Claudio Castagnoli > Big E | Put through a table
+2020-07-19 | WWE PLE | Seth Rollins > Rey Mysterio | Referee's stoppage
 2020-07-20 | Raw | Angelo Dawkins > Andrade | Pinfall
 2020-07-20 | Raw | Kairi Sane > Bayley | Pinfall
 2020-07-20 | Raw | Mustafa Ali > MVP | Pinfall
@@ -415,6 +509,7 @@
 2020-07-27 | Raw | Bobby Lashley > Mustafa Ali | Submission
 2020-07-27 | Raw | Buddy Matthews > Berto | Pinfall
 2020-07-27 | Raw | Drew McIntyre > Dolph Ziggler | Pinfall
+2020-07-29 | Dynamite | Luchasaurus > Chris Jericho | Pinfall
 2020-07-31 | SmackDown | AJ Styles > Gran Metalik | Submission
 2020-07-31 | SmackDown | Baron Corbin > Drew Gulak | Pinfall
 2020-07-31 | SmackDown | Bayley > Nikki Cross | Pinfall
@@ -424,6 +519,7 @@
 2020-08-03 | Raw | Angel > Angelo Dawkins | Pinfall
 2020-08-03 | Raw | Apollo Crews > MVP | Pinfall
 2020-08-03 | Raw | Ruby Soho > Jessie McKay | Pinfall
+2020-08-03 | Raw | Erik > Local competitor | Knockout
 2020-08-07 | SmackDown | Claudio Castagnoli > Lince Dorado | Pinfall
 2020-08-07 | SmackDown | Sheamus > Baron Corbin | Pinfall
 2020-08-10 | Raw | Angelo Dawkins > Andrade | Pinfall
@@ -434,8 +530,13 @@
 2020-08-10 | Raw | R-Truth > Akira Tozawa | Pinfall
 2020-08-10 | Raw | Randy Orton > Kevin Owens | Pinfall
 2020-08-10 | Raw | Shelton Benjamin > Apollo Crews | Pinfall
+2020-08-10 | Raw | Arturo Ruas > Local competitor | Knockout
+2020-08-10 | Raw | Madcap Moss > Local competitor | Knockout
+2020-08-10 | Raw | Shayna Baszler > Three local competitors | Submission
 2020-08-14 | SmackDown | Gran Metalik > Shinsuke Nakamura | Pinfall
 2020-08-14 | SmackDown | Sheamus > Chad Gable | Pinfall
+2020-08-14 | SmackDown | Asuka > Shayna Baszler | Last eliminated Shayna Baszler
+2020-08-14 | SmackDown | Big E > Johnny TV | Submission
 2020-08-17 | Raw | Angel > Ivar | Pinfall
 2020-08-17 | Raw | Apollo Crews > Shelton Benjamin | Pinfall
 2020-08-17 | Raw | Asuka > Bayley | Submission
@@ -446,20 +547,27 @@
 2020-08-17 | Raw | Montez Ford > Andrade | Pinfall
 2020-08-17 | Raw | Shelton Benjamin > Cedric Alexander | Pinfall
 2020-08-17 | Raw | Shelton Benjamin > R-Truth | Pinfall
+2020-08-17 | Raw | Dolph Ziggler > Erik | Submission
+2020-08-17 | Raw | Marina Shafir > Local competitor | Submission
 2020-08-21 | SmackDown | Big E > Sheamus | Pinfall
 2020-08-21 | SmackDown | Jeff Hardy > AJ Styles | Pinfall
 2020-08-21 | SmackDown | Mercedes Moné > Naomi | Submission
 2020-08-21 | SmackDown | Naomi > Bayley | Pinfall
 2020-08-21 | SmackDown | Shinsuke Nakamura > Gran Metalik | Pinfall
+2020-08-22 | Dynamite | Cash Wheeler > Marq Quen | Pinfall
+2020-08-22 | Dynamite | Kenny Omega > Alex Reynolds | Pinfall
 2020-08-24 | Raw | Akira Tozawa > Shelton Benjamin | Pinfall
 2020-08-24 | Raw | Asuka > Mercedes Moné | Submission
 2020-08-24 | Raw | Montez Ford > Angel | Pinfall
 2020-08-24 | Raw | Ruby Soho > Jessie McKay | Pinfall
+2020-08-24 | Raw | Bobby Lashley > Cedric Alexander | Submission
+2020-08-27 | Dynamite | Sammy Guevara > Matt Hardy | Put through a table
 2020-08-28 | SmackDown | Big E > Sheamus | Pinfall
 2020-08-28 | SmackDown | Braun Strowman > Drew Gulak | Pinfall
 2020-08-28 | SmackDown | Claudio Castagnoli > Samuray Del Sol | Pinfall
 2020-08-28 | SmackDown | Jeff Hardy > Shinsuke Nakamura | Pinfall
 2020-08-28 | SmackDown | Matt Riddle > Chad Gable | Pinfall
+2020-08-30 | WWE PLE | Ruby Soho > Jessie McKay | Pinfall
 2020-08-31 | Raw | Cedric Alexander > MVP | Pinfall
 2020-08-31 | Raw | Keith Lee > Dolph Ziggler | Pinfall
 2020-08-31 | Raw | Mickie James > Lana | Pinfall
@@ -468,6 +576,9 @@
 2020-08-31 | Raw | Randy Orton > Seth Rollins | Pinfall
 2020-08-31 | Raw | Ruby Soho > Jessie McKay | Pinfall
 2020-08-31 | Raw | Seth Rollins > Dominik Mysterio | Pinfall
+2020-08-31 | Raw | Madcap Moss > Titus O'Neil | Knockout
+2020-08-31 | Raw | Titus O'Neil > Two local competitors | Knockout
+2020-09-02 | Dynamite | Nick Jackson > Christopher Daniels | Pinfall
 2020-09-04 | SmackDown | Jey Uso > Baron Corbin | Pinfall
 2020-09-04 | SmackDown | Otis > The Miz | Pinfall
 2020-09-04 | SmackDown | Shayna Baszler > Bayley | Pinfall
@@ -477,6 +588,8 @@
 2020-09-07 | Raw | MVP > Apollo Crews | Pinfall
 2020-09-07 | Raw | MVP > Erik | Pinfall
 2020-09-07 | Raw | Ruby Soho > Shayna Baszler | Pinfall
+2020-09-07 | Raw | Asuka > Natalya | Submission
+2020-09-09 | Dynamite | Luchasaurus > Penta | Pinfall
 2020-09-11 | SmackDown | Gran Metalik > Shinsuke Nakamura | Pinfall
 2020-09-11 | SmackDown | Nikki Cross > Alexa Bliss | Pinfall
 2020-09-11 | SmackDown | Otis > Johnny TV | Pinfall
@@ -487,6 +600,9 @@
 2020-09-14 | Raw | Kevin Owens > Aleister Black | Pinfall
 2020-09-14 | Raw | Ruby Soho > Natalya | Pinfall
 2020-09-14 | Raw | Seth Rollins > Dominik Mysterio | Pinfall
+2020-09-14 | Raw | Braun Strowman > Madcap Moss | Knockout
+2020-09-14 | Raw | Dolph Ziggler > Local competitor | Submission
+2020-09-16 | Dynamite | Cash Wheeler > Luchasaurus | Pinfall
 2020-09-18 | SmackDown | AJ Styles > Sami Zayn | Pinfall
 2020-09-18 | SmackDown | Claudio Castagnoli > Gran Metalik | Pinfall
 2020-09-18 | SmackDown | Nikki Cross > Lacey Evans | Pinfall
@@ -496,9 +612,15 @@
 2020-09-21 | Raw | Asuka > Cassie Lee | DQ
 2020-09-21 | Raw | Nia Jax > Natalya | Submission
 2020-09-21 | Raw | Zelina Vega > Mickie James | Pinfall
+2020-09-21 | Raw | Braun Strowman > Commander Azeez | Knockout
+2020-09-21 | Raw | Dolph Ziggler > Arturo Ruas | Submission
+2020-09-21 | Raw | Madcap Moss > Erik | Knockout
 2020-09-25 | SmackDown | Baron Corbin > Matt Riddle | Pinfall
 2020-09-25 | SmackDown | Sami Zayn > AJ Styles | Pinfall
 2020-09-25 | SmackDown | Shinsuke Nakamura > Gran Metalik | Pinfall
+2020-09-27 | WWE PLE | Drew McIntyre > Randy Orton | Shut in the ambulance
+2020-09-27 | WWE PLE | Roman Reigns > Jey Uso | Jimmy Uso threw in the towel
+2020-09-27 | WWE PLE | Sami Zayn > Jeff Hardy | Took down the belt
 2020-09-28 | Raw | Asuka > Zelina Vega | Submission
 2020-09-28 | Raw | Buddy Matthews > Dominik Mysterio | Pinfall
 2020-09-28 | Raw | Drew Gulak > Akira Tozawa | Pinfall
@@ -506,6 +628,10 @@
 2020-09-28 | Raw | Keith Lee > Andrade | Pinfall
 2020-09-28 | Raw | Mandy Rose > Natalya | Pinfall
 2020-09-28 | Raw | Mustafa Ali > MVP | Pinfall
+2020-09-28 | Raw | Akira Tozawa > R-Truth | Pinfall
+2020-09-28 | Raw | R-Truth > Drew Gulak | Pinfall
+2020-09-28 | Raw | R-Truth > Drew Gulak | Pinfall
+2020-09-30 | Dynamite | Cash Wheeler > Frankie Kazarian | Pinfall
 2020-10-02 | SmackDown | Jey Uso > AJ Styles | Pinfall
 2020-10-02 | SmackDown | Matt Riddle > Baron Corbin | Pinfall
 2020-10-02 | SmackDown | Otis > Johnny TV | Pinfall
@@ -527,6 +653,8 @@
 2020-10-12 | Raw | Kevin Owens > Aleister Black | Pinfall
 2020-10-12 | Raw | Kofi Kingston > Dolph Ziggler | Pinfall
 2020-10-12 | Raw | Mandy Rose > Natalya | Pinfall
+2020-10-12 | Raw | Lana > Natalya | Last eliminated Natalya
+2020-10-14 | Dynamite | Cash Wheeler > Chuck Taylor | Pinfall
 2020-10-16 | SmackDown | Big E > Sheamus | Pinfall
 2020-10-16 | SmackDown | Lars Sullivan > Jeff Hardy | Pinfall
 2020-10-16 | SmackDown | Roman Reigns > Braun Strowman | Submission
@@ -541,6 +669,7 @@
 2020-10-23 | SmackDown | Bryan Danielson > Claudio Castagnoli | Pinfall
 2020-10-23 | SmackDown | Lars Sullivan > Chad Gable | Pinfall
 2020-10-23 | SmackDown | Seth Rollins > Buddy Matthews | Pinfall
+2020-10-25 | WWE PLE | Roman Reigns > Jey Uso | Jey Uso said "I quit"
 2020-10-26 | Raw | AJ Styles > Jeff Hardy | Pinfall
 2020-10-26 | Raw | Drew McIntyre > The Miz | Pinfall
 2020-10-26 | Raw | Gran Metalik > Akira Tozawa | Pinfall
@@ -572,6 +701,9 @@
 2020-11-09 | Raw | Matt Riddle > Jeff Hardy | Pinfall
 2020-11-09 | Raw | R-Truth > Drew Gulak | Pinfall
 2020-11-09 | Raw | Shayna Baszler > Lana | Submission
+2020-11-09 | Raw | Erik > Akira Tozawa | Pinfall
+2020-11-09 | Raw | Mustafa Ali > Ricochet | Knockout
+2020-11-09 | Raw | R-Truth > Lince Dorado | Pinfall
 2020-11-13 | SmackDown | Drew McIntyre > Jey Uso | Pinfall
 2020-11-13 | SmackDown | Liv Morgan > Natalya | Pinfall
 2020-11-13 | SmackDown | Otis > Dolph Ziggler | Pinfall
@@ -585,11 +717,14 @@
 2020-11-20 | SmackDown | Buddy Matthews > Seth Rollins | Pinfall
 2020-11-20 | SmackDown | Kofi Kingston > Sami Zayn | Pinfall
 2020-11-20 | SmackDown | Natalya > Tamina | Submission
+2020-11-22 | WWE PLE | AJ Styles > Kevin Owens | Pinfall
+2020-11-22 | WWE PLE | Nia Jax > Bianca Belair | Count-out
 2020-11-23 | Raw | AJ Styles > Randy Orton | Pinfall
 2020-11-23 | Raw | Alexa Bliss > Nikki Cross | Pinfall
 2020-11-23 | Raw | Asuka > Shayna Baszler | Pinfall
 2020-11-23 | Raw | Kofi Kingston > Shelton Benjamin | Pinfall
 2020-11-23 | Raw | Matt Riddle > Sheamus | Pinfall
+2020-11-25 | Dynamite | Jack Evans > Darius Martin | Submission
 2020-11-27 | SmackDown | Bianca Belair > Natalya | Pinfall
 2020-11-27 | SmackDown | Buddy Matthews > Baron Corbin | Pinfall
 2020-11-27 | SmackDown | Dolph Ziggler > Angelo Dawkins | Pinfall
@@ -608,6 +743,8 @@
 2020-12-07 | Raw | Cedric Alexander > Kofi Kingston | Pinfall
 2020-12-07 | Raw | Kofi Kingston > Shelton Benjamin | Pinfall
 2020-12-07 | Raw | Ricochet > Shane Thorne | Pinfall
+2020-12-09 | Dynamite | Cash Wheeler > Brian Pillman Jr. | Pinfall
+2020-12-09 | Dynamite | Matt Jackson > Jack Evans | Pinfall
 2020-12-11 | SmackDown | Claudio Castagnoli > Otis | Pinfall
 2020-12-11 | SmackDown | Dolph Ziggler > Montez Ford | Pinfall
 2020-12-11 | SmackDown | Ruby Soho > Jessie McKay | Pinfall
@@ -617,10 +754,15 @@
 2020-12-14 | Raw | Mason Madden > Ricochet | Pinfall
 2020-12-14 | Raw | Matt Riddle > MVP | Pinfall
 2020-12-14 | Raw | The Miz > Keith Lee | Pinfall
+2020-12-16 | Dynamite | Anthony Bowens > Christopher Daniels | Pinfall
+2020-12-16 | Dynamite | Chris Jericho > Chuck Taylor | Pinfall
 2020-12-18 | SmackDown | Angelo Dawkins > Dolph Ziggler | Pinfall
 2020-12-18 | SmackDown | Bayley > Bianca Belair | Pinfall
 2020-12-18 | SmackDown | Otis > Shinsuke Nakamura | Pinfall
 2020-12-18 | SmackDown | Ruby Soho > Jessie McKay | Pinfall
+2020-12-20 | WWE PLE | Drew McIntyre > AJ Styles | Took down the belt
+2020-12-20 | WWE PLE | Randy Orton > Bray Wyatt | Set on fire
+2020-12-20 | WWE PLE | Roman Reigns > Kevin Owens | Took down the belt
 2020-12-21 | Raw | Angel > Drew Gulak | Pinfall
 2020-12-21 | Raw | Asuka > Lacey Evans | Submission
 2020-12-21 | Raw | Dijak > Ricochet | Pinfall
@@ -628,11 +770,21 @@
 2020-12-21 | Raw | Jaxson Ryker > Gran Metalik | Pinfall
 2020-12-21 | Raw | MVP > Jeff Hardy | Submission
 2020-12-21 | Raw | Shayna Baszler > Mandy Rose | Submission
+2020-12-23 | Dynamite | Chris Jericho > Dante Martin | Pinfall
+2020-12-23 | Dynamite | Dustin Rhodes > Evil Uno | Pinfall
+2020-12-23 | Dynamite | Hikaru Shida > Alex Gracia | Pinfall
+2020-12-23 | Dynamite | Luchasaurus > Colt Cabana | Pinfall
+2020-12-23 | Dynamite | Matt Jackson > Anthony Bowens | Pinfall
+2020-12-23 | Dynamite | PAC > The Butcher | Pinfall
+2020-12-25 | SmackDown | Asuka > Mercedes Moné | Pinfall
+2020-12-25 | SmackDown | Bryan Danielson > Jey Uso | Pinfall
+2020-12-25 | SmackDown | Roman Reigns > Kevin Owens | Escaped the cage
 2020-12-28 | Raw | AJ Styles > Elias | Pinfall
 2020-12-28 | Raw | Gran Metalik > The Miz | Pinfall
 2020-12-28 | Raw | Keith Lee > Sheamus | Pinfall
 2020-12-28 | Raw | MVP > Kofi Kingston | Submission
 2020-12-28 | Raw | Shayna Baszler > Dana Brooke | Submission
+2020-12-28 | Raw | Mustafa Ali > Ricochet | Referee's stoppage
 2021-01-01 | SmackDown | Bayley > Mercedes Moné | Pinfall
 2021-01-01 | SmackDown | Big E > Sami Zayn | Pinfall
 2021-01-01 | SmackDown | Bryan Danielson > Claudio Castagnoli | Submission
@@ -647,6 +799,7 @@
 2021-01-04 | Raw | Matt Riddle > Bobby Lashley | Pinfall
 2021-01-04 | Raw | R-Truth > Angel | Pinfall
 2021-01-04 | Raw | Randy Orton > Jeff Hardy | Pinfall
+2021-01-06 | Dynamite | Matt Jackson > Jack Evans | Pinfall
 2021-01-08 | SmackDown | Adam Pearce > Rey Mysterio | Pinfall
 2021-01-08 | SmackDown | Big E > Apollo Crews | Pinfall
 2021-01-08 | SmackDown | Dolph Ziggler > Angelo Dawkins | Pinfall
@@ -659,6 +812,7 @@
 2021-01-11 | Raw | Keith Lee > The Miz | Pinfall
 2021-01-11 | Raw | Lacey Evans > Charlotte Flair | Pinfall
 2021-01-11 | Raw | Shayna Baszler > Mandy Rose | Submission
+2021-01-13 | Dynamite | Dax Harwood > Jack Perry | Pinfall
 2021-01-15 | SmackDown | Apollo Crews > Sami Zayn | Pinfall
 2021-01-15 | SmackDown | Baron Corbin > Rey Mysterio | Pinfall
 2021-01-15 | SmackDown | Claudio Castagnoli > Bryan Danielson | Pinfall
@@ -682,6 +836,7 @@
 2021-01-25 | Raw | Xavier Woods > Shane Thorne | Pinfall
 2021-01-29 | SmackDown | Baron Corbin > Dominik Mysterio | Pinfall
 2021-01-29 | SmackDown | Bianca Belair > Bayley | Pinfall
+2021-01-31 | WWE PLE | Roman Reigns > Kevin Owens | Couldn't beat the count of ten
 2021-02-01 | Raw | Adam Copeland > Randy Orton | Pinfall
 2021-02-01 | Raw | Alexa Bliss > Nikki Cross | Pinfall
 2021-02-01 | Raw | Damian Priest > The Miz | Pinfall
@@ -700,6 +855,7 @@
 2021-02-08 | Raw | Kofi Kingston > Dijak | Pinfall
 2021-02-08 | Raw | Naomi > Shayna Baszler | Pinfall
 2021-02-08 | Raw | Randy Orton > Drew McIntyre | DQ
+2021-02-08 | Raw | Lana > Nia Jax | Put through a table
 2021-02-12 | SmackDown | Angelo Dawkins > Otis | Pinfall
 2021-02-12 | SmackDown | Bayley > Liv Morgan | Pinfall
 2021-02-12 | SmackDown | Bryan Danielson > Dolph Ziggler | Submission
@@ -708,6 +864,7 @@
 2021-02-15 | Raw | Kofi Kingston > The Miz | Pinfall
 2021-02-15 | Raw | Matt Riddle > MVP | Pinfall
 2021-02-15 | Raw | Shayna Baszler > Lana | Submission
+2021-02-15 | Raw | Akira Tozawa > R-Truth | Pinfall
 2021-02-19 | SmackDown | Bryan Danielson > Sami Zayn | Submission
 2021-02-19 | SmackDown | Mercedes Moné > Bayley | Pinfall
 2021-02-19 | SmackDown | Natalya > Ruby Soho | Pinfall
@@ -789,6 +946,7 @@
 2021-04-05 | Raw | Shayna Baszler > Asuka | Pinfall
 2021-04-05 | Raw | Xavier Woods > AJ Styles | Pinfall
 2021-04-09 | SmackDown | Dolph Ziggler > Angelo Dawkins | Pinfall
+2021-04-09 | SmackDown | Jey Uso > Shinsuke Nakamura | Last eliminated Shinsuke Nakamura
 2021-04-12 | Raw | Bobby Lashley > Matt Riddle | Submission
 2021-04-12 | Raw | Drew McIntyre > Randy Orton | Pinfall
 2021-04-12 | Raw | Erik > Shelton Benjamin | Pinfall
@@ -811,6 +969,7 @@
 2021-04-26 | Raw | Damian Priest > The Miz | Pinfall
 2021-04-26 | Raw | Randy Orton > Shelton Benjamin | Pinfall
 2021-04-26 | Raw | Rhea Ripley > Asuka | Pinfall
+2021-04-26 | Raw | Braun Strowman > Drew McIntyre | Pinfall
 2021-04-30 | SmackDown | Bianca Belair > Bayley | Pinfall
 2021-04-30 | SmackDown | Natalya > Shayna Baszler | Pinfall
 2021-04-30 | SmackDown | Roman Reigns > Bryan Danielson | Submission
@@ -821,6 +980,8 @@
 2021-05-03 | Raw | Damian Priest > Johnny TV | Pinfall
 2021-05-03 | Raw | Gran Metalik > Shelton Benjamin | Pinfall
 2021-05-03 | Raw | Randy Orton > Elias | Pinfall
+2021-05-03 | Raw | Shayna Baszler > Naomi | Pinfall
+2021-05-05 | Dynamite | Christopher Daniels > Luchasaurus | Pinfall
 2021-05-07 | SmackDown | Apollo Crews > Big E | Pinfall
 2021-05-07 | SmackDown | Carmella > Ruby Soho | Submission
 2021-05-07 | SmackDown | Claudio Castagnoli > Seth Rollins | Pinfall
@@ -831,6 +992,7 @@
 2021-05-10 | Raw | Randy Orton > AJ Styles | Pinfall
 2021-05-10 | Raw | Rhea Ripley > Asuka | Pinfall
 2021-05-10 | Raw | Shelton Benjamin > Cedric Alexander | Pinfall
+2021-05-12 | Dynamite | Matt Jackson > Christopher Daniels | Pinfall
 2021-05-14 | SmackDown | Baron Corbin > Shinsuke Nakamura | Pinfall
 2021-05-14 | SmackDown | Natalya > Shayna Baszler | Pinfall
 2021-05-14 | SmackDown | Rey Mysterio > Dolph Ziggler | Pinfall
@@ -842,6 +1004,7 @@
 2021-05-17 | Raw | Kofi Kingston > Randy Orton | Pinfall
 2021-05-17 | Raw | Natalya > Shayna Baszler | Pinfall
 2021-05-17 | Raw | Sheamus > Ricochet | Pinfall
+2021-05-19 | Dynamite | Matt Jackson > Brian Pillman Jr. | Submission
 2021-05-21 | SmackDown | Apollo Crews > Big E | Pinfall
 2021-05-21 | SmackDown | Bayley > Bianca Belair | Submission
 2021-05-21 | SmackDown | Dominik Mysterio > Robert Roode | Pinfall
@@ -852,6 +1015,7 @@
 2021-05-24 | Raw | Matt Riddle > Xavier Woods | Pinfall
 2021-05-24 | Raw | Natalya > Shayna Baszler | Pinfall
 2021-05-24 | Raw | Sheamus > Berto | Pinfall
+2021-05-24 | Raw | Nikki Cross > Rhea Ripley | Lasted the two minutes
 2021-05-28 | SmackDown | Bianca Belair > Carmella | Pinfall
 2021-05-28 | SmackDown | Dominik Mysterio > Dolph Ziggler | Pinfall
 2021-05-28 | SmackDown | Jimmy Uso > Angelo Dawkins | Pinfall
@@ -866,6 +1030,7 @@
 2021-05-31 | Raw | Randy Orton > Xavier Woods | Pinfall
 2021-05-31 | Raw | Reggie > Shayna Baszler | Pinfall
 2021-05-31 | Raw | Ricochet > Sheamus | Pinfall
+2021-05-31 | Raw | Nikki Cross > Charlotte Flair | Lasted the two minutes
 2021-06-04 | SmackDown | Apollo Crews > Kevin Owens | Pinfall
 2021-06-04 | SmackDown | Baron Corbin > Shinsuke Nakamura | Pinfall
 2021-06-04 | SmackDown | Carmella > Liv Morgan | Submission
@@ -874,6 +1039,7 @@
 2021-06-07 | Raw | Jeff Hardy > Cedric Alexander | Pinfall
 2021-06-07 | Raw | Kofi Kingston > Matt Riddle | Pinfall
 2021-06-07 | Raw | Mansoor > Drew Gulak | Pinfall
+2021-06-07 | Raw | Erik > Randy Orton | Last eliminated Randy Orton and Riddle
 2021-06-11 | SmackDown | Kevin Owens > Sami Zayn | Pinfall
 2021-06-11 | SmackDown | Liv Morgan > Carmella | Pinfall
 2021-06-11 | SmackDown | Shinsuke Nakamura > Baron Corbin | Pinfall
@@ -901,15 +1067,18 @@
 2021-06-28 | Raw | Eva Marie > Asuka | Pinfall
 2021-06-28 | Raw | Jaxson Ryker > Elias | Pinfall
 2021-06-28 | Raw | Nikki Cross > Shayna Baszler | Pinfall
+2021-06-28 | Raw | Matt Riddle > Jeff Hardy | Last eliminated Damian Priest
 2021-07-02 | SmackDown | Big E > Apollo Crews | Pinfall
 2021-07-02 | SmackDown | Liv Morgan > Zelina Vega | Pinfall
 2021-07-02 | SmackDown | Otis > Angelo Dawkins | Pinfall
+2021-07-02 | SmackDown | Kevin Owens > Sami Zayn | Couldn't beat the count of ten
 2021-07-05 | Raw | Gran Metalik > Dijak | Pinfall
 2021-07-05 | Raw | Jaxson Ryker > Elias | Pinfall
 2021-07-05 | Raw | Kofi Kingston > Bobby Lashley | Pinfall
 2021-07-05 | Raw | Matt Riddle > AJ Styles | Pinfall
 2021-07-05 | Raw | Mustafa Ali > Mansoor | Pinfall
 2021-07-05 | Raw | Shayna Baszler > Alexa Bliss | Pinfall
+2021-07-07 | Dynamite | Cody Rhodes > QT Marshall | Touched all four corners
 2021-07-09 | SmackDown | Seth Rollins > Claudio Castagnoli | Pinfall
 2021-07-09 | SmackDown | Shinsuke Nakamura > Baron Corbin | Pinfall
 2021-07-09 | SmackDown | Shotzi > Natalya | Pinfall
@@ -920,10 +1089,13 @@
 2021-07-12 | Raw | Ricochet > Johnny TV | Pinfall
 2021-07-12 | Raw | Sheamus > Berto | Pinfall
 2021-07-12 | Raw | Xavier Woods > Bobby Lashley | Pinfall
+2021-07-14 | Dynamite | Darby Allin > Ethan Page | Shut in the coffin
 2021-07-16 | SmackDown | Bianca Belair > Carmella | Pinfall
 2021-07-16 | SmackDown | Roman Reigns > Adam Copeland | Pinfall
 2021-07-16 | SmackDown | Seth Rollins > Kevin Owens | Pinfall
 2021-07-16 | SmackDown | Shotzi > Natalya | Pinfall
+2021-07-18 | WWE PLE | Big E > Drew McIntyre | Took down the briefcase
+2021-07-18 | WWE PLE | Nikki Cross > Alexa Bliss | Took down the briefcase
 2021-07-19 | Raw | Bobby Lashley > Keith Lee | Pinfall
 2021-07-19 | Raw | Jaxson Ryker > Elias | Pinfall
 2021-07-19 | Raw | Jeff Hardy > Karrion Kross | Pinfall
@@ -932,6 +1104,7 @@
 2021-07-19 | Raw | Nikki Cross > Charlotte Flair | Pinfall
 2021-07-19 | Raw | Reggie > Akira Tozawa | Pinfall
 2021-07-19 | Raw | Sheamus > Berto | Pinfall
+2021-07-21 | Dynamite | Lance Archer > Jon Moxley | Referee's stoppage
 2021-07-23 | SmackDown | Angelo Dawkins > Chad Gable | Pinfall
 2021-07-23 | SmackDown | Bianca Belair > Carmella | Pinfall
 2021-07-23 | SmackDown | Finn Bálor > Sami Zayn | Pinfall
@@ -975,6 +1148,7 @@
 2021-08-13 | SmackDown | Kevin Owens > Baron Corbin | Pinfall
 2021-08-13 | SmackDown | Rey Mysterio > Dolph Ziggler | Pinfall
 2021-08-13 | SmackDown | Shinsuke Nakamura > Apollo Crews | Pinfall
+2021-08-13 | Rampage | Christian Cage > Kenny Omega | Pinfall
 2021-08-16 | Raw | AJ Styles > Matt Riddle | Pinfall
 2021-08-16 | Raw | Charlotte Flair > Nikki Cross | Pinfall
 2021-08-16 | Raw | Damian Priest > The Miz | Pinfall
@@ -982,6 +1156,7 @@
 2021-08-16 | Raw | Karrion Kross > Jeff Hardy | Submission
 2021-08-16 | Raw | Mansoor > Mason Madden | Pinfall
 2021-08-16 | Raw | Rhea Ripley > Nikki Cross | Pinfall
+2021-08-18 | Dynamite | Matt Jackson > Luchasaurus | Pinfall
 2021-08-20 | SmackDown | Bianca Belair > Carmella | Pinfall
 2021-08-20 | SmackDown | Bianca Belair > Zelina Vega | Pinfall
 2021-08-20 | SmackDown | Jey Uso > Rey Mysterio | Pinfall
@@ -992,8 +1167,12 @@
 2021-08-23 | Raw | Matt Riddle > AJ Styles | Pinfall
 2021-08-23 | Raw | Rhea Ripley > Shayna Baszler | Pinfall
 2021-08-23 | Raw | Xavier Woods > The Miz | Pinfall
+2021-08-23 | Raw | Karrion Kross > Ricochet | Pinfall
+2021-08-25 | Dynamite | Penta > Brian Pillman Jr. | Pinfall
 2021-08-27 | SmackDown | Sami Zayn > Dominik Mysterio | Pinfall
 2021-08-27 | SmackDown | Shinsuke Nakamura > Dolph Ziggler | Pinfall
+2021-08-27 | Rampage | Penta > Luchasaurus | Pinfall
+2021-08-27 | SmackDown | Bianca Belair > Liv Morgan | Pinfall
 2021-08-30 | Raw | AJ Styles > Xavier Woods | Submission
 2021-08-30 | Raw | Damian Priest > Drew McIntyre | Pinfall
 2021-08-30 | Raw | Erik > Jinder Mahal | Pinfall
@@ -1010,6 +1189,7 @@
 2021-09-06 | Raw | Reggie > Akira Tozawa | Pinfall
 2021-09-06 | Raw | Rhea Ripley > Natalya | Pinfall
 2021-09-06 | Raw | Sheamus > Drew McIntyre | Pinfall
+2021-09-06 | Raw | Karrion Kross > Johnny TV | Referee's stoppage
 2021-09-10 | SmackDown | Big E > Sami Zayn | Pinfall
 2021-09-10 | SmackDown | Seth Rollins > Adam Copeland | Pinfall
 2021-09-13 | Raw | AJ Styles > Kofi Kingston | Pinfall
@@ -1029,6 +1209,7 @@
 2021-09-20 | Raw | Piper Niven > Eva Marie | Pinfall
 2021-09-20 | Raw | Randy Orton > AJ Styles | Pinfall
 2021-09-20 | Raw | Rhea Ripley > Natalya | Pinfall
+2021-09-20 | Raw | Roman Reigns > Big E | Pinfall
 2021-09-20 | Raw | Roman Reigns > Big E | Pinfall
 2021-09-24 | SmackDown | Nikki Cross > Natalya | Pinfall
 2021-09-24 | SmackDown | Roman Reigns > Montez Ford | Submission
@@ -1067,6 +1248,7 @@
 2021-10-15 | SmackDown | Mercedes Moné > Becky Lynch | Pinfall
 2021-10-15 | SmackDown | Sonya Deville > Naomi | Pinfall
 2021-10-15 | SmackDown | Zelina Vega > Carmella | Pinfall
+2021-10-16 | Dynamite | Adam Cole > Evil Uno | Pinfall
 2021-10-18 | Raw | Austin Theory > Jeff Hardy | Pinfall
 2021-10-18 | Raw | Big E > Dolph Ziggler | Pinfall
 2021-10-18 | Raw | Finn Bálor > Mason Madden | Pinfall
@@ -1083,6 +1265,8 @@
 2021-10-25 | Raw | Keith Lee > Cedric Alexander | Pinfall
 2021-10-25 | Raw | Randy Orton > Dolph Ziggler | Pinfall
 2021-10-25 | Raw | Zelina Vega > Piper Niven | Pinfall
+2021-10-25 | Raw | Seth Rollins > Rey Mysterio | Took down the contract
+2021-10-27 | Dynamite | Evil Uno > Kenny Omega | Pinfall
 2021-10-29 | SmackDown | Baron Corbin > Shinsuke Nakamura | Pinfall
 2021-10-29 | SmackDown | Charlotte Flair > Shotzi | Pinfall
 2021-10-29 | SmackDown | Drew McIntyre > Mustafa Ali | Submission
@@ -1103,6 +1287,11 @@
 2021-11-08 | Raw | Big E > Chad Gable | Pinfall
 2021-11-08 | Raw | Bobby Lashley > Dominik Mysterio | Submission
 2021-11-08 | Raw | Liv Morgan > Bianca Belair | Pinfall
+2021-11-08 | Raw | Akira Tozawa > Drake Maverick | Pinfall
+2021-11-08 | Raw | Byron Saxton > Corey Graves | Pinfall
+2021-11-08 | Raw | Corey Graves > Akira Tozawa | Pinfall
+2021-11-08 | Raw | Drake Maverick > Reggie | Pinfall
+2021-11-08 | Raw | Reggie > Drake Maverick | Pinfall
 2021-11-12 | SmackDown | Angel > Shinsuke Nakamura | Pinfall
 2021-11-12 | SmackDown | Jeff Hardy > Sami Zayn | Pinfall
 2021-11-12 | SmackDown | Mercedes Moné > Shayna Baszler | Pinfall
@@ -1119,6 +1308,8 @@
 2021-11-19 | SmackDown | Shayna Baszler > Naomi | Pinfall
 2021-11-19 | SmackDown | Sheamus > Claudio Castagnoli | Pinfall
 2021-11-19 | SmackDown | Shinsuke Nakamura > Angel | Pinfall
+2021-11-21 | WWE PLE | Bianca Belair > Mercedes Moné | Pinfall
+2021-11-21 | WWE PLE | Seth Rollins > Drew McIntyre | Pinfall
 2021-11-22 | Raw | Bianca Belair > Tamina | Pinfall
 2021-11-22 | Raw | Big E > Austin Theory | Pinfall
 2021-11-22 | Raw | Bobby Lashley > Rey Mysterio | Submission
@@ -1131,11 +1322,13 @@
 2021-11-26 | SmackDown | Claudio Castagnoli > Ridge Holland | Pinfall
 2021-11-26 | SmackDown | Drew McIntyre > Baron Corbin | Pinfall
 2021-11-26 | SmackDown | Mercedes Moné > Shayna Baszler | Pinfall
+2021-11-26 | SmackDown | Sami Zayn > Jeff Hardy | Last eliminated Jeff Hardy
 2021-11-29 | Raw | Angelo Dawkins > Chad Gable | Pinfall
 2021-11-29 | Raw | Damian Priest > Apollo Crews | Pinfall
 2021-11-29 | Raw | Randy Orton > Dolph Ziggler | Pinfall
 2021-11-29 | Raw | Rey Mysterio > Shelton Benjamin | Pinfall
 2021-11-29 | Raw | Seth Rollins > Finn Bálor | Pinfall
+2021-11-29 | Raw | Liv Morgan > Becky Lynch | Pinfall
 2021-12-03 | SmackDown | Angel > Erik | Pinfall
 2021-12-03 | SmackDown | Mercedes Moné > Shayna Baszler | Pinfall
 2021-12-03 | SmackDown | Roman Reigns > Sami Zayn | Submission
@@ -1145,9 +1338,12 @@
 2021-12-06 | Raw | Finn Bálor > Dijak | Pinfall
 2021-12-06 | Raw | Rey Mysterio > Chad Gable | Pinfall
 2021-12-06 | Raw | Zelina Vega > Nikki Cross | Pinfall
+2021-12-06 | Raw | Big E > Kevin Owens | Escaped the cage
+2021-12-08 | Dynamite | Jack Perry > Max Caster | Submission
 2021-12-10 | SmackDown | Drew McIntyre > Sheamus | Pinfall
 2021-12-10 | SmackDown | Shinsuke Nakamura > Angel | Pinfall
 2021-12-10 | SmackDown | Xavier Woods > Randy Orton | Pinfall
+2021-12-10 | Rampage | Penta > Dax Harwood | Pinfall
 2021-12-13 | Raw | Bianca Belair > Piper Niven | Pinfall
 2021-12-13 | Raw | Bobby Lashley > Big E | Pinfall
 2021-12-13 | Raw | Bobby Lashley > Kevin Owens | Submission
@@ -1167,6 +1363,7 @@
 2021-12-20 | Raw | Rey Mysterio > AJ Styles | Pinfall
 2021-12-20 | Raw | Rhea Ripley > Zelina Vega | Pinfall
 2021-12-24 | SmackDown | Xavier Woods > Jimmy Uso | Pinfall
+2021-12-24 | SmackDown | Charlotte Flair > Toni Storm | Pinfall
 2021-12-27 | Raw | AJ Styles > Apollo Crews | Pinfall
 2021-12-27 | Raw | Angelo Dawkins > Rey Mysterio | Pinfall
 2021-12-27 | Raw | Kevin Owens > Cedric Alexander | Pinfall
@@ -1207,6 +1404,8 @@
 2022-01-24 | Raw | Randy Orton > Chad Gable | Pinfall
 2022-01-24 | Raw | Rey Mysterio > Angelo Dawkins | Pinfall
 2022-01-24 | Raw | Rhea Ripley > Carmella | Submission
+2022-01-26 | Dynamite | Chris Jericho > Daniel Garcia | Pinfall
+2022-01-26 | Dynamite | Sammy Guevara > Cody Rhodes | Took down the belts
 2022-01-28 | SmackDown | Big E > Baron Corbin | Pinfall
 2022-01-28 | SmackDown | Naomi > Sonya Deville | Pinfall
 2022-01-28 | SmackDown | Sheamus > Claudio Castagnoli | Pinfall
@@ -1231,6 +1430,7 @@
 2022-02-07 | Raw | Matt Riddle > Seth Rollins | DQ
 2022-02-07 | Raw | Piper Niven > Liv Morgan | Pinfall
 2022-02-07 | Raw | Seth Rollins > Randy Orton | Pinfall
+2022-02-09 | Dynamite | Adam Page > Lance Archer | Referee's stoppage
 2022-02-11 | SmackDown | Angel > Big E | Pinfall
 2022-02-11 | SmackDown | Baron Corbin > Claudio Castagnoli | Pinfall
 2022-02-11 | SmackDown | Charlotte Flair > Naomi | Pinfall
@@ -1243,6 +1443,10 @@
 2022-02-14 | Raw | Reggie > Dana Brooke | Pinfall
 2022-02-14 | Raw | Seth Rollins > Randy Orton | Pinfall
 2022-02-18 | SmackDown | Ricochet > Sheamus | Pinfall
+2022-02-18 | Rampage | Jay White > Trent Beretta | Pinfall
+2022-02-18 | Rampage | Royce Keys > Dante Martin | Pinfall
+2022-02-18 | Rampage | Serena Deeb > Angelica Risk | Submission
+2022-02-18 | SmackDown | Sami Zayn > Shinsuke Nakamura | Pinfall
 2022-02-19 | WWE PLE | Bianca Belair > Alexa Bliss | Pinfall
 2022-02-19 | WWE PLE | Brock Lesnar > Bobby Lashley | Pinfall
 2022-02-21 | Raw | Bianca Belair > Piper Niven | Pinfall
@@ -1263,6 +1467,7 @@
 2022-02-28 | Raw | Seth Rollins > Chad Gable | Pinfall
 2022-02-28 | Raw | Shelton Benjamin > Rey Mysterio | Pinfall
 2022-02-28 | Raw | Tommaso Ciampa > Robert Roode | Pinfall
+2022-03-02 | Dynamite | Wardlow > Cezar Bononi | Pinfall
 2022-03-04 | SmackDown | Drew McIntyre > Jinder Mahal | Pinfall
 2022-03-04 | SmackDown | Jimmy Uso > Erik | Pinfall
 2022-03-04 | SmackDown | Naomi > Carmella | Pinfall
@@ -1273,9 +1478,11 @@
 2022-03-07 | Raw | Randy Orton > Chad Gable | Pinfall
 2022-03-07 | Raw | Rhea Ripley > Carmella | Pinfall
 2022-03-07 | Raw | Tommaso Ciampa > Dolph Ziggler | Pinfall
+2022-03-09 | Dynamite | Jack Perry > Max Caster | Pinfall
 2022-03-11 | SmackDown | Mercedes Moné > Shayna Baszler | Pinfall
 2022-03-11 | SmackDown | Ricochet > Sami Zayn | Pinfall
 2022-03-11 | SmackDown | Sheamus > Big E | Pinfall
+2022-03-11 | SmackDown | Rick Boogs > Jey Uso | Pinfall
 2022-03-14 | Raw | Bianca Belair > Piper Niven | Pinfall
 2022-03-14 | Raw | Damian Priest > Finn Bálor | Pinfall
 2022-03-14 | Raw | Kevin Owens > Seth Rollins | Pinfall
@@ -1285,44 +1492,67 @@
 2022-03-18 | SmackDown | Drew McIntyre > Baron Corbin | Pinfall
 2022-03-18 | SmackDown | Ridge Holland > Kofi Kingston | Pinfall
 2022-03-18 | SmackDown | Shinsuke Nakamura > Angel | Pinfall
+2022-03-18 | Rampage | Red Velvet > Leyla Hirsch | Pinfall
 2022-03-21 | Raw | Dana Brooke > Tamina | Pinfall
 2022-03-21 | Raw | Finn Bálor > Austin Theory | Pinfall
 2022-03-21 | Raw | Natalya > Rhea Ripley | Pinfall
 2022-03-21 | Raw | Omos > Apollo Crews | Pinfall
 2022-03-21 | Raw | Randy Orton > Chad Gable | Pinfall
 2022-03-21 | Raw | Rey Mysterio > Dolph Ziggler | Pinfall
+2022-03-23 | Dynamite | Chris Jericho > Alex Reynolds | Submission
 2022-03-25 | SmackDown | Angel > Ricochet | Pinfall
 2022-03-25 | SmackDown | Berto > Ricochet | Count-out
 2022-03-25 | SmackDown | Mercedes Moné > Zelina Vega | Submission
 2022-03-25 | SmackDown | Shinsuke Nakamura > Jimmy Uso | Pinfall
 2022-03-25 | SmackDown | Xavier Woods > Ridge Holland | Pinfall
+2022-03-25 | Rampage | Dustin Rhodes > Lance Archer | Pinfall
+2022-03-25 | Rampage | Nyla Rose > Madi Wrenkowski | Pinfall
+2022-03-25 | Rampage | Ricky Saints > Swerve Strickland | Pinfall
 2022-03-28 | Raw | Austin Theory > Ricochet | Pinfall
 2022-03-28 | Raw | Drew McIntyre > Baron Corbin | Pinfall
 2022-03-28 | Raw | Mercedes Moné > Carmella | Pinfall
 2022-03-28 | Raw | Rey Mysterio > The Miz | Pinfall
 2022-04-01 | SmackDown | Austin Theory > Finn Bálor | Pinfall
 2022-04-01 | SmackDown | Mercedes Moné > Carmella | Pinfall
+2022-04-01 | Rampage | Aleister Black > Evil Uno | Pinfall
+2022-04-01 | Rampage | Jamie Hayter > Skye Blue | Pinfall
+2022-04-01 | Rampage | Keith Lee > Royce Keys | Pinfall
+2022-04-01 | SmackDown | Madcap Moss > Finn Bálor | Last eliminated Finn Bálor
+2022-04-01 | SmackDown | Ricochet > Angel | Pinfall
 2022-04-04 | Raw | Angelo Dawkins > Chad Gable | Pinfall
 2022-04-04 | Raw | Austin Theory > Finn Bálor | Pinfall
 2022-04-04 | Raw | Bron Breakker > Dolph Ziggler | Pinfall
 2022-04-04 | Raw | Mercedes Moné > Rhea Ripley | Pinfall
 2022-04-04 | Raw | The Miz > Rey Mysterio | Pinfall
+2022-04-06 | Dynamite | Dax Harwood > Matt Jackson | Pinfall
+2022-04-06 | Dynamite | Matt Hardy > The Butcher | Put through a table
 2022-04-08 | SmackDown | Gunther > Joe Alonzo | Pinfall
 2022-04-08 | SmackDown | Liv Morgan > Mercedes Moné | Pinfall
 2022-04-08 | SmackDown | Xavier Woods > Pete Dunne | Pinfall
+2022-04-08 | Rampage | Bryan Danielson > Trent Beretta | Submission
+2022-04-08 | Rampage | Red Velvet > Willow Nightingale | Pinfall
+2022-04-08 | Rampage | Swerve Strickland > QT Marshall | Pinfall
 2022-04-11 | Raw | Bianca Belair > Zelina Vega | Pinfall
 2022-04-11 | Raw | Cody Rhodes > The Miz | Pinfall
 2022-04-11 | Raw | Jimmy Uso > Angelo Dawkins | Pinfall
 2022-04-11 | Raw | Naomi > Liv Morgan | Pinfall
 2022-04-11 | Raw | Randy Orton > Chad Gable | Pinfall
 2022-04-11 | Raw | Veer Mahaan > Dominik Mysterio | Submission
+2022-04-13 | Dynamite | Jack Perry > Bobby Fish | Pinfall
 2022-04-15 | SmackDown | Madcap Moss > Berto | Pinfall
 2022-04-15 | SmackDown | Matt Riddle > Jimmy Uso | Pinfall
 2022-04-15 | SmackDown | Rhea Ripley > Naomi | Pinfall
 2022-04-15 | SmackDown | Ricochet > Jinder Mahal | Pinfall
+2022-04-15 | Rampage | Adam Page > Adam Cole | Couldn't beat the count of ten
 2022-04-18 | Raw | Angelo Dawkins > Randy Orton | Pinfall
 2022-04-18 | Raw | Austin Theory > Finn Bálor | Pinfall
 2022-04-18 | Raw | Mercedes Moné > Rhea Ripley | Pinfall
+2022-04-18 | Raw | Akira Tozawa > Tamina | Pinfall
+2022-04-18 | Raw | Dana Brooke > Akira Tozawa | Pinfall
+2022-04-18 | Raw | Reggie > Dana Brooke | Pinfall
+2022-04-18 | Raw | Tamina > Reggie | Pinfall
+2022-04-18 | Raw | Veer Mahaan > Jeff Brooks | Submission
+2022-04-20 | Dynamite | Darby Allin > Andrade | Shut in the coffin
 2022-04-22 | SmackDown | Gunther > Teddy Goodz | Pinfall
 2022-04-22 | SmackDown | Madcap Moss > Angel | Pinfall
 2022-04-22 | SmackDown | Matt Riddle > Jey Uso | Pinfall
@@ -1332,6 +1562,15 @@
 2022-04-25 | Raw | Damian Priest > Finn Bálor | Pinfall
 2022-04-25 | Raw | Mustafa Ali > The Miz | Pinfall
 2022-04-25 | Raw | Randy Orton > Jimmy Uso | Pinfall
+2022-04-25 | Raw | Veer Mahaan > Sam Smothers | Submission
+2022-04-27 | Dynamite | Scorpio Sky > Sammy Guevara | Took down the belt
+2022-04-29 | SmackDown | Drew McIntyre > Sami Zayn | Pinfall
+2022-04-29 | SmackDown | Naomi > Shayna Baszler | Pinfall
+2022-04-29 | SmackDown | Raquel Rodriguez > Cat Cardoza | Pinfall
+2022-04-29 | SmackDown | Ricochet > Shanky | Pinfall
+2022-04-29 | SmackDown | Ronda Rousey > Shotzi | Submission
+2022-04-29 | SmackDown | Sheamus > Kofi Kingston | Pinfall
+2022-04-29 | SmackDown | Xavier Woods > Ridge Holland | Pinfall
 2022-05-02 | Raw | AJ Styles > Damian Priest | Pinfall
 2022-05-02 | Raw | Austin Theory > Mustafa Ali | Pinfall
 2022-05-02 | Raw | Bianca Belair > Becky Lynch | Pinfall
@@ -1341,6 +1580,8 @@
 2022-05-02 | Raw | Veer Mahaan > Burt Hansen | Submission
 2022-05-06 | SmackDown | Gunther > Drew Gulak | Pinfall
 2022-05-06 | SmackDown | Shayna Baszler > Mercedes Moné | Pinfall
+2022-05-06 | SmackDown | Sheamus > Kofi Kingston | Put through a table
+2022-05-08 | WWE PLE | Ronda Rousey > Charlotte Flair | Charlotte Flair said "I quit"
 2022-05-09 | Raw | Alexa Bliss > Sonya Deville | Pinfall
 2022-05-09 | Raw | Bianca Belair > Asuka | DQ
 2022-05-09 | Raw | Mercedes Moné > Piper Niven | Pinfall
@@ -1351,17 +1592,22 @@
 2022-05-13 | SmackDown | Matt Riddle > Sami Zayn | Pinfall
 2022-05-13 | SmackDown | Mercedes Moné > Shayna Baszler | Pinfall
 2022-05-13 | SmackDown | Ronda Rousey > Raquel Rodriguez | Pinfall
+2022-05-13 | SmackDown | Pete Dunne > Kofi Kingston | Pinfall
 2022-05-16 | Raw | AJ Styles > Angel | Pinfall
 2022-05-16 | Raw | Alexa Bliss > Sonya Deville | Pinfall
 2022-05-16 | Raw | Asuka > Becky Lynch | Pinfall
 2022-05-16 | Raw | Elias > Chad Gable | Pinfall
 2022-05-16 | Raw | Matt Riddle > Jimmy Uso | Pinfall
 2022-05-16 | Raw | Veer Mahaan > Mustafa Ali | Submission
+2022-05-16 | Raw | Bobby Lashley > Omos | Escaped the cage
 2022-05-20 | SmackDown | Gunther > Drew Gulak | Pinfall
 2022-05-20 | SmackDown | Jimmy Uso > Randy Orton | Pinfall
 2022-05-20 | SmackDown | Raquel Rodriguez > Shotzi | Pinfall
 2022-05-20 | SmackDown | Shinsuke Nakamura > Sami Zayn | Pinfall
 2022-05-20 | SmackDown | Xavier Woods > Pete Dunne | Pinfall
+2022-05-20 | Rampage | Aleister Black > Evil Uno | Pinfall
+2022-05-20 | Rampage | Jon Moxley > Dante Martin | Pinfall
+2022-05-20 | Rampage | Shawn Spears > Big Damo | Pinfall
 2022-05-23 | Raw | Alexa Bliss > Nikki Cross | Pinfall
 2022-05-23 | Raw | Becky Lynch > Asuka | Pinfall
 2022-05-23 | Raw | Damian Priest > AJ Styles | Pinfall
@@ -1376,6 +1622,8 @@
 2022-05-30 | Raw | Bianca Belair > Asuka | Pinfall
 2022-05-30 | Raw | Elias > Kevin Owens | Pinfall
 2022-05-30 | Raw | Liv Morgan > Rhea Ripley | Pinfall
+2022-05-30 | Raw | Akira Tozawa > Tamina | Pinfall
+2022-05-30 | Raw | Tamina > Dana Brooke | Pinfall
 2022-06-03 | SmackDown | Jimmy Uso > Matt Riddle | Pinfall
 2022-06-03 | SmackDown | Jinder Mahal > Berto | Pinfall
 2022-06-03 | SmackDown | Natalya > Shayna Baszler | Pinfall
@@ -1385,9 +1633,13 @@
 2022-06-06 | Raw | Matt Riddle > The Miz | Pinfall
 2022-06-06 | Raw | Omos > Cedric Alexander | Pinfall
 2022-06-06 | Raw | Rhea Ripley > Alexa Bliss | Pinfall
+2022-06-06 | Raw | Dana Brooke > Akira Tozawa | Pinfall
+2022-06-08 | Dynamite | Jon Moxley > Kyle O'Reilly | Pinfall
 2022-06-10 | SmackDown | Gunther > Ricochet | Pinfall
 2022-06-10 | SmackDown | Lacey Evans > Xia Li | Pinfall
 2022-06-10 | SmackDown | Ronda Rousey > Shotzi | Submission
+2022-06-10 | Rampage | Eddie Kingston > Jake Hager | Pinfall
+2022-06-10 | SmackDown | Matt Riddle > Sami Zayn | Pinfall
 2022-06-13 | Raw | Alexa Bliss > Piper Niven | Pinfall
 2022-06-13 | Raw | Chad Gable > Mustafa Ali | Pinfall
 2022-06-13 | Raw | Jimmy Uso > Montez Ford | Pinfall
@@ -1395,6 +1647,7 @@
 2022-06-13 | Raw | Matt Riddle > Tommaso Ciampa | Pinfall
 2022-06-13 | Raw | Seth Rollins > AJ Styles | Pinfall
 2022-06-13 | Raw | Veer Mahaan > Rey Mysterio | Submission
+2022-06-15 | Dynamite | Matt Jackson > Jack Perry | Took down the belts
 2022-06-17 | SmackDown | Kofi Kingston > Jinder Mahal | Pinfall
 2022-06-17 | SmackDown | Madcap Moss > Baron Corbin | Pinfall
 2022-06-17 | SmackDown | Raquel Rodriguez > Shayna Baszler | Pinfall
@@ -1413,13 +1666,18 @@
 2022-06-27 | Raw | Bobby Lashley > Chad Gable | Submission
 2022-06-27 | Raw | Liv Morgan > Alexa Bliss | Pinfall
 2022-06-27 | Raw | Montez Ford > Jey Uso | Pinfall
+2022-06-27 | Raw | Matt Riddle > AJ Styles | Last eliminated The Miz
 2022-07-01 | SmackDown | Asuka > Raquel Rodriguez | Pinfall
 2022-07-01 | SmackDown | Madcap Moss > The Miz | Pinfall
+2022-07-01 | SmackDown | Baron Corbin > Seth Rollins | Last eliminated Drew McIntyre and Sheamus
+2022-07-02 | WWE PLE | Austin Theory > Drew McIntyre | Took down the briefcase
+2022-07-02 | WWE PLE | Liv Morgan > Alexa Bliss | Took down the briefcase
 2022-07-04 | Raw | AJ Styles > The Miz | Pinfall
 2022-07-04 | Raw | Becky Lynch > Asuka | Pinfall
 2022-07-04 | Raw | Bianca Belair > Carmella | Pinfall
 2022-07-04 | Raw | Bobby Lashley > Austin Theory | Pinfall
 2022-07-04 | Raw | Seth Rollins > Elias | Pinfall
+2022-07-04 | Raw | Gunther > R-Truth | Pinfall
 2022-07-08 | SmackDown | Drew McIntyre > Pete Dunne | Pinfall
 2022-07-08 | SmackDown | Erik > Jinder Mahal | Pinfall
 2022-07-08 | SmackDown | Jimmy Uso > Angel | Pinfall
@@ -1429,6 +1687,7 @@
 2022-07-11 | Raw | Bobby Lashley > Seth Rollins | Pinfall
 2022-07-11 | Raw | Finn Bálor > Rey Mysterio | Pinfall
 2022-07-11 | Raw | Jimmy Uso > Angelo Dawkins | Pinfall
+2022-07-13 | Dynamite | Keith Lee > Matt Jackson | Pinfall
 2022-07-15 | SmackDown | Angelo Dawkins > Jimmy Uso | Pinfall
 2022-07-15 | SmackDown | Drew McIntyre > Ridge Holland | Pinfall
 2022-07-15 | SmackDown | Liv Morgan > Natalya | Pinfall
@@ -1440,15 +1699,18 @@
 2022-07-18 | Raw | Seth Rollins > Elias | Pinfall
 2022-07-22 | SmackDown | Ludwig Kaiser > Shinsuke Nakamura | Pinfall
 2022-07-22 | SmackDown | Raquel Rodriguez > Sonya Deville | Pinfall
+2022-07-22 | Rampage | Dr. Britt Baker D.M.D. > Skye Blue | Submission
 2022-07-25 | Raw | AJ Styles > Chad Gable | Pinfall
 2022-07-25 | Raw | Alexa Bliss > Piper Niven | Pinfall
 2022-07-25 | Raw | Bobby Lashley > Austin Theory | Submission
 2022-07-25 | Raw | Rey Mysterio > Finn Bálor | Pinfall
 2022-07-25 | Raw | Roman Reigns > Matt Riddle | Pinfall
+2022-07-27 | Dynamite | HOOK > Ricky Saints | Submission
 2022-07-29 | SmackDown | Drew McIntyre > Sheamus | Pinfall
 2022-07-29 | SmackDown | Erik > Kofi Kingston | Pinfall
 2022-07-29 | SmackDown | Liv Morgan > Natalya | Submission
 2022-07-29 | SmackDown | Shotzi > Aliyah | Pinfall
+2022-07-30 | WWE PLE | Roman Reigns > Brock Lesnar | Couldn't beat the count of ten
 2022-08-01 | Raw | AJ Styles > The Miz | Pinfall
 2022-08-01 | Raw | Jimmy Uso > Rey Mysterio | Pinfall
 2022-08-01 | Raw | Seth Rollins > Montez Ford | Pinfall
@@ -1458,6 +1720,7 @@
 2022-08-05 | SmackDown | Kofi Kingston > Erik | Pinfall
 2022-08-05 | SmackDown | Ricochet > Baron Corbin | Pinfall
 2022-08-05 | SmackDown | Shinsuke Nakamura > Ludwig Kaiser | Pinfall
+2022-08-05 | SmackDown | Shayna Baszler > Natalya | Pinfall
 2022-08-08 | Raw | AJ Styles > The Miz | Pinfall
 2022-08-08 | Raw | Bobby Lashley > Tommaso Ciampa | Submission
 2022-08-08 | Raw | Dakota Kai > Dana Brooke | Pinfall
@@ -1465,6 +1728,10 @@
 2022-08-08 | Raw | Finn Bálor > Rey Mysterio | Pinfall
 2022-08-08 | Raw | Omos > Andrea Guercio | Pinfall
 2022-08-08 | Raw | Seth Rollins > Angelo Dawkins | Pinfall
+2022-08-10 | Dynamite | Darby Allin > Brody King | Shut in the coffin
+2022-08-10 | Dynamite | Jade Cargill > Madison Rayne | Pinfall
+2022-08-10 | Dynamite | Jon Moxley > Chris Jericho | Submission
+2022-08-10 | Dynamite | Luchasaurus > Anthony Henry | Pinfall
 2022-08-12 | SmackDown | Drew McIntyre > Jimmy Uso | Pinfall
 2022-08-12 | SmackDown | Gunther > Shinsuke Nakamura | Pinfall
 2022-08-12 | SmackDown | Raquel Rodriguez > Shotzi | Pinfall
@@ -1475,29 +1742,48 @@
 2022-08-15 | Raw | Dakota Kai > Dana Brooke | Pinfall
 2022-08-15 | Raw | The Miz > Mustafa Ali | Pinfall
 2022-08-15 | Raw | Veer Mahaan > Beaux Keller | Submission
+2022-08-17 | Dynamite | Bryan Danielson > Daniel Garcia | Submission
 2022-08-19 | SmackDown | Liv Morgan > Shotzi | Pinfall
 2022-08-19 | SmackDown | Sheamus > Sami Zayn | Pinfall
+2022-08-19 | SmackDown | Gigi Dolin > Natalya | Pinfall
 2022-08-22 | Raw | Adam Copeland > Damian Priest | Pinfall
 2022-08-22 | Raw | Bayley > Aliyah | Pinfall
 2022-08-22 | Raw | Dakota Kai > Alexa Bliss | Pinfall
 2022-08-22 | Raw | Finn Bálor > Dolph Ziggler | Pinfall
 2022-08-22 | Raw | Kevin Owens > Chad Gable | Pinfall
+2022-08-24 | Dynamite | Will Ospreay > PAC | Pinfall
 2022-08-26 | SmackDown | Drew McIntyre > Sami Zayn | Pinfall
 2022-08-26 | SmackDown | Natalya > Piper Niven | Pinfall
 2022-08-26 | SmackDown | Raquel Rodriguez > Natalya | Pinfall
 2022-08-26 | SmackDown | Ricochet > Baron Corbin | Pinfall
+2022-08-26 | Rampage | Alex Reynolds > Aleister Black | Pinfall
+2022-08-26 | Rampage | Claudio Castagnoli > Dustin Rhodes | Pinfall
+2022-08-26 | Rampage | Royce Keys > Ashton Day | Pinfall
+2022-08-26 | Rampage | Sammy Guevara > Ortiz | Pinfall
+2022-08-26 | Rampage | Wardlow > Ryan Nemeth | Pinfall
 2022-08-29 | Raw | Angelo Dawkins > Chad Gable | Pinfall
 2022-08-29 | Raw | Bianca Belair > Three local competitors | Submission
 2022-08-29 | Raw | Bobby Lashley > The Miz | Submission
 2022-08-29 | Raw | Finn Bálor > AJ Styles | Pinfall
 2022-08-29 | Raw | Kevin Owens > Jey Uso | Pinfall
 2022-08-29 | Raw | Raquel Rodriguez > Dakota Kai | Pinfall
+2022-08-31 | Dynamite | Kenny Omega > Will Ospreay | Pinfall
+2022-09-02 | SmackDown | Erik > Kofi Kingston | Pinfall
+2022-09-02 | SmackDown | Karrion Kross > Drew Gulak | Submission
+2022-09-02 | SmackDown | Pete Dunne > Ludwig Kaiser | Pinfall
+2022-09-02 | SmackDown | Shinsuke Nakamura > Baron Corbin | Pinfall
+2022-09-02 | SmackDown | Top Dolla > Mason Madden | Pinfall
 2022-09-05 | Raw | Bobby Lashley > The Miz | Pinfall
 2022-09-05 | Raw | Damian Priest > Rey Mysterio | Pinfall
 2022-09-05 | Raw | Kevin Owens > Austin Theory | Pinfall
 2022-09-05 | Raw | Raquel Rodriguez > Piper Niven | Pinfall
 2022-09-09 | SmackDown | Angelo Dawkins > Angel | Pinfall
 2022-09-09 | SmackDown | Gunther > Sheamus | Pinfall
+2022-09-09 | Rampage | Claudio Castagnoli > Dax Harwood | Submission
+2022-09-09 | Rampage | Sammy Guevara > Darby Allin | Pinfall
+2022-09-09 | Rampage | Serena Deeb > Madison Rayne | Submission
+2022-09-09 | SmackDown | Raquel Rodriguez > Gigi Dolin | Pinfall
+2022-09-09 | SmackDown | Ronda Rousey > Sonya Deville | Submission
 2022-09-12 | Raw | Bianca Belair > Sonya Deville | Pinfall
 2022-09-12 | Raw | Dakota Kai > Raquel Rodriguez | Pinfall
 2022-09-12 | Raw | Finn Bálor > Matt Riddle | Pinfall
@@ -1507,27 +1793,36 @@
 2022-09-16 | SmackDown | Pete Dunne > Kofi Kingston | Pinfall
 2022-09-16 | SmackDown | Ricochet > Sami Zayn | Pinfall
 2022-09-16 | SmackDown | Solo Sikoa > Madcap Moss | Pinfall
+2022-09-16 | Rampage | Samoa Joe > Josh Woods | Pinfall
 2022-09-19 | Raw | Bayley > Alexa Bliss | Pinfall
 2022-09-19 | Raw | Bobby Lashley > Seth Rollins | Pinfall
 2022-09-19 | Raw | Finn Bálor > Rey Mysterio | Pinfall
 2022-09-19 | Raw | Kevin Owens > Austin Theory | Pinfall
 2022-09-19 | Raw | Pete Dunne > Angelo Dawkins | Pinfall
+2022-09-21 | Dynamite | Jon Moxley > Bryan Danielson | Submission
+2022-09-21 | Dynamite | Toni Storm > Serena Deeb | Pinfall
 2022-09-23 | SmackDown | Braun Strowman > Otis | Pinfall
 2022-09-23 | SmackDown | Jimmy Uso > Pete Dunne | Pinfall
 2022-09-23 | SmackDown | Kofi Kingston > Mason Madden | Pinfall
 2022-09-23 | SmackDown | Liv Morgan > Lacey Evans | Pinfall
 2022-09-23 | SmackDown | Raquel Rodriguez > Dakota Kai | Pinfall
+2022-09-23 | Rampage | Jack Perry > Rey Fenix | Pinfall
+2022-09-23 | Rampage | Sammy Guevara > Eddie Kingston | Decision reversed
 2022-09-26 | Raw | Bianca Belair > IYO SKY | Pinfall
 2022-09-26 | Raw | Candice LeRae > Nikki Cross | Pinfall
 2022-09-26 | Raw | Kevin Owens > Chad Gable | Pinfall
 2022-09-26 | Raw | Matt Riddle > Damian Priest | Pinfall
 2022-09-26 | Raw | Omos > Two local competitors | Pinfall
 2022-09-26 | Raw | Sami Zayn > AJ Styles | Pinfall
+2022-09-26 | Raw | Seth Rollins > Rey Mysterio | Referee's stoppage
+2022-09-28 | Dynamite | Chris Jericho > Bandido | Submission
 2022-09-30 | SmackDown | Bayley > Shotzi | Pinfall
 2022-09-30 | SmackDown | Drew McIntyre > Austin Theory | Pinfall
 2022-09-30 | SmackDown | Ronda Rousey > Natalya | Submission
 2022-09-30 | SmackDown | Sami Zayn > Ricochet | Pinfall
 2022-09-30 | SmackDown | Top Dolla > Angel | Pinfall
+2022-09-30 | Rampage | Max Caster > Isiah Kassidy | Pinfall
+2022-09-30 | Rampage | Rush > John Silver | Pinfall
 2022-10-03 | Raw | Braun Strowman > Chad Gable | Pinfall
 2022-10-03 | Raw | Dakota Kai > Candice LeRae | Pinfall
 2022-10-03 | Raw | Finn Bálor > AJ Styles | Pinfall
@@ -1538,6 +1833,8 @@
 2022-10-07 | SmackDown | Gunther > Sheamus | Pinfall
 2022-10-07 | SmackDown | Raquel Rodriguez > Sonya Deville | Pinfall
 2022-10-07 | SmackDown | Solo Sikoa > Ricochet | Pinfall
+2022-10-08 | WWE PLE | Bianca Belair > Bayley | Took down the belt
+2022-10-08 | WWE PLE | Finn Bálor > Adam Copeland | Edge said "I quit"
 2022-10-10 | Raw | Candice LeRae > Bayley | Pinfall
 2022-10-10 | Raw | Johnny Gargano > Austin Theory | Pinfall
 2022-10-10 | Raw | Matt Riddle > Sami Zayn | Pinfall
@@ -1549,6 +1846,8 @@
 2022-10-14 | SmackDown | LA Knight > Mansoor | Pinfall
 2022-10-14 | SmackDown | Rey Mysterio > Sheamus | Pinfall
 2022-10-14 | SmackDown | Sami Zayn > Kofi Kingston | Pinfall
+2022-10-14 | Rampage | Ethan Page > Isiah Kassidy | Pinfall
+2022-10-14 | SmackDown | Braun Strowman > James Maverick | Pinfall
 2022-10-17 | Raw | Baron Corbin > Dolph Ziggler | Pinfall
 2022-10-17 | Raw | Dakota Kai > Bianca Belair | Pinfall
 2022-10-17 | Raw | Dominik Mysterio > AJ Styles | Pinfall
@@ -1557,22 +1856,30 @@
 2022-10-21 | SmackDown | Dakota Kai > Shotzi | Pinfall
 2022-10-21 | SmackDown | Rey Mysterio > Ludwig Kaiser | Pinfall
 2022-10-21 | SmackDown | Solo Sikoa > Sheamus | Pinfall
+2022-10-21 | Rampage | Max Caster > Tony Nese | Pinfall
 2022-10-24 | Raw | Austin Theory > Mustafa Ali | Pinfall
 2022-10-24 | Raw | Baron Corbin > Johnny Gargano | Pinfall
 2022-10-24 | Raw | Bayley > Bianca Belair | Pinfall
 2022-10-24 | Raw | Elias > Chad Gable | Pinfall
 2022-10-24 | Raw | Finn Bálor > Karl Anderson | Pinfall
 2022-10-24 | Raw | R-Truth > The Miz | Pinfall
+2022-10-24 | Raw | Omos > Four local competitors | Pinfall
 2022-10-28 | SmackDown | Karrion Kross > Madcap Moss | Pinfall
 2022-10-28 | SmackDown | Kofi Kingston > Mason Madden | Pinfall
 2022-10-28 | SmackDown | Ronda Rousey > Emma | Submission
 2022-10-28 | SmackDown | Shinsuke Nakamura > Santos Escobar | Pinfall
+2022-10-28 | SmackDown | Pete Dunne > Solo Sikoa | Pinfall
 2022-10-31 | Raw | Alexa Bliss > Dakota Kai | Pinfall
 2022-10-31 | Raw | Bianca Belair > Nikki Cross | Pinfall
 2022-10-31 | Raw | Karl Anderson > Damian Priest | Pinfall
 2022-10-31 | Raw | Matt Riddle > Otis | Pinfall
 2022-10-31 | Raw | Mustafa Ali > The Miz | Pinfall
 2022-10-31 | Raw | Seth Rollins > Austin Theory | Pinfall
+2022-11-04 | SmackDown | Gunther > Rey Mysterio | Pinfall
+2022-11-04 | SmackDown | LA Knight > Ricochet | Pinfall
+2022-11-04 | SmackDown | Liv Morgan > Sonya Deville | Pinfall
+2022-11-04 | SmackDown | Shayna Baszler > Natalya | Submission
+2022-11-05 | WWE PLE | Bianca Belair > Bayley | Couldn't beat the count of ten
 2022-11-07 | Raw | Austin Theory > Shelton Benjamin | Pinfall
 2022-11-07 | Raw | Baron Corbin > Cedric Alexander | Pinfall
 2022-11-07 | Raw | Jimmy Uso > Matt Riddle | Pinfall
@@ -1580,14 +1887,19 @@
 2022-11-07 | Raw | Otis > Elias | Pinfall
 2022-11-07 | Raw | Seth Rollins > Austin Theory | Pinfall
 2022-11-07 | Raw | The Miz > Johnny Gargano | Pinfall
+2022-11-09 | Dynamite | Bryan Danielson > Sammy Guevara | Submission
 2022-11-11 | SmackDown | Braun Strowman > Jinder Mahal | Pinfall
 2022-11-11 | SmackDown | Santos Escobar > Shinsuke Nakamura | Pinfall
+2022-11-11 | Rampage | Orange Cassidy > Lee Johnson | Pinfall
+2022-11-11 | SmackDown | Jimmy Uso > Kofi Kingston | Pinfall
+2022-11-11 | SmackDown | Shotzi > Liv Morgan | Pinfall
 2022-11-14 | Raw | Baron Corbin > Akira Tozawa | Pinfall
 2022-11-14 | Raw | Chad Gable > Matt Riddle | Pinfall
 2022-11-14 | Raw | Dominik Mysterio > Shelton Benjamin | Pinfall
 2022-11-14 | Raw | IYO SKY > Dana Brooke | Pinfall
 2022-11-14 | Raw | Michin > Tamina | Pinfall
 2022-11-14 | Raw | Seth Rollins > Finn Bálor | Pinfall
+2022-11-14 | Raw | Bobby Lashley > Mustafa Ali | Referee's stoppage
 2022-11-18 | SmackDown | Karrion Kross > Madcap Moss | Submission
 2022-11-18 | SmackDown | Kofi Kingston > Gunther | Pinfall
 2022-11-18 | SmackDown | Pete Dunne > Sami Zayn | Pinfall
@@ -1599,26 +1911,33 @@
 2022-11-21 | Raw | Omos > Johnny Gargano | Pinfall
 2022-11-21 | Raw | Rhea Ripley > Asuka | Pinfall
 2022-11-21 | Raw | Sheamus > Finn Bálor | Pinfall
+2022-11-23 | Dynamite | PAC > Kenny Omega | Pinfall
 2022-11-25 | SmackDown | Erik > Top Dolla | Pinfall
 2022-11-25 | SmackDown | Ricochet > Braun Strowman | Pinfall
 2022-11-25 | SmackDown | Ronda Rousey > Shotzi | Submission
 2022-11-25 | SmackDown | Santos Escobar > Pete Dunne | Pinfall
+2022-11-25 | SmackDown | Drew McIntyre > Jimmy Uso | Pinfall
 2022-11-28 | Raw | Angelo Dawkins > Chad Gable | Pinfall
 2022-11-28 | Raw | Candice LeRae > Dakota Kai | Pinfall
 2022-11-28 | Raw | Dexter Lumis > The Miz | Submission
 2022-11-28 | Raw | Finn Bálor > AJ Styles | Pinfall
 2022-11-28 | Raw | Kevin Owens > Jey Uso | Pinfall
+2022-11-30 | Dynamite | Kenny Omega > PAC | Pinfall
 2022-12-02 | SmackDown | Gunther > Kofi Kingston | Pinfall
 2022-12-02 | SmackDown | Ricochet > Santos Escobar | Pinfall
 2022-12-02 | SmackDown | Sami Zayn > Sheamus | Pinfall
+2022-12-02 | SmackDown | Shayna Baszler > Emma | Submission
 2022-12-05 | Raw | AJ Styles > Baron Corbin | Pinfall
 2022-12-05 | Raw | Alexa Bliss > Becky Lynch | Pinfall
 2022-12-05 | Raw | Bayley > Rhea Ripley | Pinfall
 2022-12-05 | Raw | Dominik Mysterio > Akira Tozawa | Pinfall
 2022-12-05 | Raw | Jimmy Uso > Matt Riddle | Pinfall
+2022-12-07 | Dynamite | Max Caster > Cash Wheeler | Pinfall
+2022-12-07 | Dynamite | Samoa Joe > Darby Allin | Submission
 2022-12-09 | SmackDown | Jimmy Uso > Sheamus | Pinfall
 2022-12-09 | SmackDown | Liv Morgan > Ronda Rousey | Pinfall
 2022-12-09 | SmackDown | Ricochet > Gunther | Pinfall
+2022-12-09 | Rampage | Hikaru Shida > The Bunny | Pinfall
 2022-12-12 | Raw | AJ Styles > Chad Gable | Pinfall
 2022-12-12 | Raw | Alexa Bliss > Bayley | Pinfall
 2022-12-12 | Raw | Finn Bálor > Angelo Dawkins | Pinfall
@@ -1626,17 +1945,26 @@
 2022-12-12 | Raw | Rhea Ripley > Asuka | Pinfall
 2022-12-12 | Raw | Seth Rollins > Bobby Lashley | Pinfall
 2022-12-12 | Raw | Solo Sikoa > Elias | Pinfall
+2022-12-14 | Dynamite | PAC > Kenny Omega | Submission
 2022-12-16 | SmackDown | Dakota Kai > Liv Morgan | Pinfall
 2022-12-16 | SmackDown | Gunther > Ricochet | Pinfall
 2022-12-16 | SmackDown | Top Dolla > Erik | Pinfall
+2022-12-16 | Rampage | Orange Cassidy > Kip Sabian | Pinfall
 2022-12-19 | Raw | Angelo Dawkins > Finn Bálor | Pinfall
 2022-12-19 | Raw | Bayley > Becky Lynch | Pinfall
 2022-12-19 | Raw | Kevin Owens > Jimmy Uso | Pinfall
 2022-12-19 | Raw | Luke Gallows > Chad Gable | Pinfall
 2022-12-19 | Raw | Rhea Ripley > Akira Tozawa | Pinfall
 2022-12-19 | Raw | Sami Zayn > AJ Styles | Pinfall
+2022-12-19 | Raw | The Miz > Dexter Lumis | Took down the bag of money
+2022-12-21 | Dynamite | Austin Gunn > Cash Wheeler | Pinfall
+2022-12-21 | Dynamite | Kenny Omega > PAC | Pinfall
 2022-12-23 | SmackDown | Braun Strowman > Ludwig Kaiser | Pinfall
 2022-12-23 | SmackDown | Rey Mysterio > Angel | Pinfall
+2022-12-23 | SmackDown | Jimmy Uso > Top Dolla | Pinfall
+2022-12-23 | SmackDown | Raquel Rodriguez > Xia Li | Pinfall
+2022-12-28 | Dynamite | HOOK > Baylum Lynx | Submission
+2022-12-28 | Dynamite | Kenny Omega > PAC | Pinfall
 2022-12-30 | SmackDown | Charlotte Flair > Ronda Rousey | Pinfall
 2022-12-30 | SmackDown | John Cena > Roman Reigns | Pinfall
 2022-12-30 | SmackDown | Ronda Rousey > Raquel Rodriguez | Submission
@@ -1659,6 +1987,7 @@
 2023-01-13 | SmackDown | Gunther > Braun Strowman | Pinfall
 2023-01-13 | SmackDown | Raquel Rodriguez > Liv Morgan | Pinfall
 2023-01-13 | SmackDown | Tegan Nox > Xia Li | Pinfall
+2023-01-13 | Rampage | Darby Allin > Juice Robinson | Pinfall
 2023-01-16 | Raw | Angelo Dawkins > Shelton Benjamin | Pinfall
 2023-01-16 | Raw | Bobby Lashley > Seth Rollins | Pinfall
 2023-01-16 | Raw | Bronson Reed > Akira Tozawa | Pinfall
@@ -1671,6 +2000,9 @@
 2023-01-20 | SmackDown | LA Knight > Brent Jones | Pinfall
 2023-01-20 | SmackDown | Ludwig Kaiser > Pete Dunne | Pinfall
 2023-01-20 | SmackDown | Top Dolla > Angel | Pinfall
+2023-01-20 | Rampage | Action Andretti > Daniel Garcia | Pinfall
+2023-01-20 | Rampage | Brian Cage > Willie Mack | Pinfall
+2023-01-20 | Rampage | Jack Perry > Ethan Page | Pinfall
 2023-01-23 | Raw | Austin Theory > Bobby Lashley | Pinfall
 2023-01-23 | Raw | Bianca Belair > Sonya Deville | Pinfall
 2023-01-23 | Raw | Jey Uso > Damian Priest | Pinfall
@@ -1679,6 +2011,10 @@
 2023-01-27 | SmackDown | Lacey Evans > Jazmin Allura | Submission
 2023-01-27 | SmackDown | Ludwig Kaiser > Joaquin Wilde | Pinfall
 2023-01-27 | SmackDown | Rey Mysterio > Karrion Kross | Pinfall
+2023-01-27 | Rampage | Adam Page > Wheeler Yuta | Pinfall
+2023-01-27 | Rampage | Jamie Hayter > Emi Sakura | Pinfall
+2023-01-27 | Rampage | Jay Lethal > Chuck Taylor | Pinfall
+2023-01-27 | Rampage | Royce Keys > Tony Mud | Pinfall
 2023-01-30 | Raw | Bronson Reed > Dolph Ziggler | Pinfall
 2023-01-30 | Raw | Cody Rhodes > Finn Bálor | Pinfall
 2023-01-30 | Raw | IYO SKY > Candice LeRae | Pinfall
@@ -1689,6 +2025,9 @@
 2023-02-03 | SmackDown | Charlotte Flair > Sonya Deville | Submission
 2023-02-03 | SmackDown | Erik > Pete Dunne | Pinfall
 2023-02-03 | SmackDown | Natalya > Shayna Baszler | Submission
+2023-02-03 | Rampage | Kenny Omega > Ethan Page | Pinfall
+2023-02-03 | Rampage | Rush > Christopher Daniels | Pinfall
+2023-02-03 | Rampage | Saraya > Robyn Renegade | Pinfall
 2023-02-06 | Raw | Asuka > Chelsea Green | Submission
 2023-02-06 | Raw | Becky Lynch > Bayley | Pinfall
 2023-02-06 | Raw | Carmella > Michin | Pinfall
@@ -1701,6 +2040,10 @@
 2023-02-10 | SmackDown | Lacey Evans > Carmen Harress | Submission
 2023-02-10 | SmackDown | Liv Morgan > Sonya Deville | Pinfall
 2023-02-10 | SmackDown | Madcap Moss > Rey Mysterio | Pinfall
+2023-02-10 | Rampage | Jack Perry > Ryan Nemeth | Pinfall
+2023-02-10 | Rampage | Jon Moxley > The Butcher | Pinfall
+2023-02-10 | Rampage | Orange Cassidy > Lee Moriarty | Pinfall
+2023-02-10 | Rampage | Ruby Soho > Marina Shafir | Pinfall
 2023-02-13 | Raw | Asuka > Liv Morgan | Submission
 2023-02-13 | Raw | Bianca Belair > Becky Lynch | Pinfall
 2023-02-13 | Raw | Bronson Reed > Mustafa Ali | Pinfall
@@ -1723,6 +2066,9 @@
 2023-02-24 | SmackDown | Karrion Kross > Rey Mysterio | Submission
 2023-02-24 | SmackDown | Kofi Kingston > LA Knight | Pinfall
 2023-02-24 | SmackDown | Shayna Baszler > Natalya | Submission
+2023-02-24 | Rampage | Lance Archer > Bryce Saturn | Pinfall
+2023-02-24 | Rampage | Sammy Guevara > Action Andretti | Pinfall
+2023-02-24 | Rampage | Toni Storm > Willow Nightingale | Pinfall
 2023-02-27 | Raw | Asuka > Carmella | Submission
 2023-02-27 | Raw | Becky Lynch > Dakota Kai | Pinfall
 2023-02-27 | Raw | Bobby Lashley > Elias | Submission
@@ -1730,6 +2076,7 @@
 2023-02-27 | Raw | Cody Rhodes > Chad Gable | Pinfall
 2023-02-27 | Raw | Jimmy Uso > Angelo Dawkins | Pinfall
 2023-02-27 | Raw | Johnny Gargano > Otis | Pinfall
+2023-03-01 | Dynamite | Royce Keys > Sammy Guevara | Took down the ring
 2023-03-03 | SmackDown | Dominik Mysterio > Santos Escobar | Pinfall
 2023-03-03 | SmackDown | Rhea Ripley > Liv Morgan | Submission
 2023-03-03 | SmackDown | Shayna Baszler > Tegan Nox | Submission
@@ -1744,6 +2091,8 @@
 2023-03-10 | SmackDown | Drew McIntyre > Karrion Kross | Pinfall
 2023-03-10 | SmackDown | Erik > Braun Strowman | Pinfall
 2023-03-10 | SmackDown | Finn Bálor > Santos Escobar | Pinfall
+2023-03-10 | Rampage | Max Caster > Jack Cartwheel | Pinfall
+2023-03-10 | Rampage | Riho > Nyla Rose | Pinfall
 2023-03-13 | Raw | Austin Theory > Angelo Dawkins | Pinfall
 2023-03-13 | Raw | Bianca Belair > Chelsea Green | Pinfall
 2023-03-13 | Raw | Bronson Reed > Elias | Pinfall
@@ -1760,6 +2109,7 @@
 2023-03-20 | Raw | Omos > Mustafa Ali | Pinfall
 2023-03-20 | Raw | Rhea Ripley > Bayley | Pinfall
 2023-03-20 | Raw | Ricochet > Chad Gable | Pinfall
+2023-03-22 | Dynamite | Austin Gunn > Dante Martin | Pinfall
 2023-03-24 | SmackDown | Cody Rhodes > Ludwig Kaiser | Pinfall
 2023-03-24 | SmackDown | Gunther > Pete Dunne | Pinfall
 2023-03-24 | SmackDown | LA Knight > Rey Mysterio | Pinfall
@@ -1789,10 +2139,12 @@
 2023-04-10 | Raw | Jimmy Uso > Chad Gable | Pinfall
 2023-04-10 | Raw | Liv Morgan > Becky Lynch | Pinfall
 2023-04-10 | Raw | Solo Sikoa > Kevin Owens | Pinfall
+2023-04-12 | Dynamite | Orange Cassidy > Buddy Matthews | Pinfall
 2023-04-14 | SmackDown | Damian Priest > Santos Escobar | Pinfall
 2023-04-14 | SmackDown | Shinsuke Nakamura > Madcap Moss | Pinfall
 2023-04-14 | SmackDown | Solo Sikoa > Matt Riddle | Pinfall
 2023-04-14 | SmackDown | Xavier Woods > LA Knight | Pinfall
+2023-04-14 | Rampage | Mark Davis > Chuck Taylor | Pinfall
 2023-04-17 | Raw | Bianca Belair > Dakota Kai | Pinfall
 2023-04-17 | Raw | Kevin Owens > Finn Bálor | Pinfall
 2023-04-17 | Raw | Seth Rollins > The Miz | Pinfall
@@ -1803,6 +2155,8 @@
 2023-04-21 | SmackDown | Gunther > Xavier Woods | Submission
 2023-04-21 | SmackDown | Liv Morgan > Sonya Deville | Pinfall
 2023-04-21 | SmackDown | Solo Sikoa > Matt Riddle | Pinfall
+2023-04-22 | Rampage | Cash Wheeler > Tony Nese | Pinfall
+2023-04-22 | Rampage | El Hijo del Vikingo > Dralístico | Pinfall
 2023-04-24 | Raw | Angelo Dawkins > Shelton Benjamin | Pinfall
 2023-04-24 | Raw | Bianca Belair > Bayley | Pinfall
 2023-04-24 | Raw | Cody Rhodes > Finn Bálor | Pinfall
@@ -1834,6 +2188,7 @@
 2023-05-12 | SmackDown | Bobby Lashley > Austin Theory | Pinfall
 2023-05-12 | SmackDown | Cameron Grimes > Baron Corbin | Pinfall
 2023-05-12 | SmackDown | Liv Morgan > Bayley | Pinfall
+2023-05-13 | Rampage | Toni Storm > Allysin Kay | Pinfall
 2023-05-15 | Raw | Dominik Mysterio > Xavier Woods | Pinfall
 2023-05-15 | Raw | Finn Bálor > Kevin Owens | Pinfall
 2023-05-15 | Raw | Mustafa Ali > Matt Riddle | Last eliminated Bronson Reed & Ricochet
@@ -1867,16 +2222,25 @@
 2023-06-02 | SmackDown | LA Knight > Montez Ford | Pinfall
 2023-06-02 | SmackDown | Luke Gallows > Top Dolla | Pinfall
 2023-06-02 | SmackDown | Zelina Vega > Lacey Evans | Pinfall
+2023-06-02 | Rampage | El Hijo del Vikingo > Dralístico | Pinfall
+2023-06-02 | Rampage | Katsuyori Shibata > Lee Moriarty | Pinfall
+2023-06-02 | Rampage | Willow Nightingale > Emi Sakura | Pinfall
+2023-06-02 | Rampage | Zack Sabre Jr. > Action Andretti | Submission
 2023-06-05 | Raw | Becky Lynch > Sonya Deville | Pinfall
 2023-06-05 | Raw | Gunther > Kevin Owens | Pinfall
 2023-06-05 | Raw | Ronda Rousey > Katana Chance | Submission
 2023-06-05 | Raw | Seth Rollins > Damian Priest | Pinfall
 2023-06-05 | Raw | Zoey Stark > Natalya | Pinfall
+2023-06-07 | Dynamite | Jon Moxley > Rocky Romero | Submission
 2023-06-09 | SmackDown | Austin Theory > Jey Uso | Pinfall
 2023-06-09 | SmackDown | Bayley > Michin | Pinfall
 2023-06-09 | SmackDown | IYO SKY > Shotzi | Pinfall
 2023-06-09 | SmackDown | Pete Dunne > Baron Corbin | Pinfall
 2023-06-09 | SmackDown | Santos Escobar > Mustafa Ali | Pinfall
+2023-06-09 | Rampage | Max Caster > Angélico | Pinfall
+2023-06-09 | Rampage | Penta > Ethan Page | Pinfall
+2023-06-09 | Rampage | Royce Keys > Caleb Crush | Pinfall
+2023-06-09 | Rampage | Skye Blue > Dr. Britt Baker D.M.D. | Pinfall
 2023-06-12 | Raw | Becky Lynch > Chelsea Green | Submission
 2023-06-12 | Raw | Chad Gable > Erik | Pinfall
 2023-06-12 | Raw | Cody Rhodes > The Miz | Pinfall
@@ -1887,6 +2251,7 @@
 2023-06-16 | SmackDown | Kit Wilson > Sheamus | Pinfall
 2023-06-16 | SmackDown | Santos Escobar > LA Knight | Pinfall
 2023-06-16 | SmackDown | Zelina Vega > IYO SKY | Pinfall
+2023-06-16 | Rampage | Will Ospreay > Rocky Romero | Pinfall
 2023-06-19 | Raw | Bronson Reed > Shinsuke Nakamura | Pinfall
 2023-06-19 | Raw | Cody Rhodes > Finn Bálor | Pinfall
 2023-06-19 | Raw | Erik > Chad Gable | Pinfall
@@ -1894,6 +2259,7 @@
 2023-06-19 | Raw | Matt Riddle > Ludwig Kaiser | Pinfall
 2023-06-19 | Raw | Tommaso Ciampa > The Miz | Pinfall
 2023-06-19 | Raw | Veer Mahaan > Shelton Benjamin | Pinfall
+2023-06-21 | Dynamite | Chris Jericho > AR Fox | Submission
 2023-06-23 | SmackDown | Charlotte Flair > Lacey Evans | Submission
 2023-06-23 | SmackDown | Kit Wilson > Angelo Dawkins | Pinfall
 2023-06-23 | SmackDown | LA Knight > Rey Mysterio | Pinfall
@@ -1919,6 +2285,7 @@
 2023-07-07 | SmackDown | AJ Styles > Karrion Kross | Pinfall
 2023-07-07 | SmackDown | Austin Theory > Sheamus | Pinfall
 2023-07-07 | SmackDown | Edge > Grayson Waller | Pinfall
+2023-07-08 | Collision | Jay White > Dax Harwood | Pinfall
 2023-07-10 | Raw | Drew McIntyre > Ludwig Kaiser | Pinfall
 2023-07-10 | Raw | Finn Bálor > Seth Rollins | Pinfall
 2023-07-10 | Raw | Shayna Baszler > Emma | Submission
@@ -1942,10 +2309,12 @@
 2023-07-24 | Raw | Damian Priest > Apollo Crews | Pinfall
 2023-07-24 | Raw | Dominik Mysterio > Sami Zayn | Pinfall
 2023-07-24 | Raw | Drew McIntyre > Ludwig Kaiser | Pinfall
+2023-07-26 | Dynamite | Orange Cassidy > AR Fox | Pinfall
 2023-07-28 | SmackDown | Charlotte Flair > Sonya Deville | Pinfall
 2023-07-28 | SmackDown | Jey Uso > Grayson Waller | Pinfall
 2023-07-28 | SmackDown | Karrion Kross > Karl Anderson | Pinfall
 2023-07-28 | SmackDown | LA Knight > Ashante Adonis | Pinfall
+2023-07-29 | Collision | Andrade > Buddy Matthews | Took down the mask
 2023-07-31 | Raw | Gunther > Chad Gable | Pinfall
 2023-07-31 | Raw | Ludwig Kaiser > Matt Riddle | Pinfall
 2023-07-31 | Raw | Maxxine Dupri > Valhalla | Pinfall
@@ -1961,15 +2330,19 @@
 2023-08-07 | Raw | Seth Rollins > Finn Bálor | Pinfall
 2023-08-07 | Raw | Shayna Baszler > Zoey Stark | Pinfall
 2023-08-07 | Raw | Shinsuke Nakamura > Bronson Reed | Pinfall
+2023-08-09 | Dynamite | Jon Moxley > Penta | Pinfall
+2023-08-09 | Dynamite | Matt Jackson > Matt Hardy | Pinfall
 2023-08-11 | SmackDown | AJ Styles > Karrion Kross | Pinfall
 2023-08-11 | SmackDown | LA Knight > Top Dolla | Pinfall
 2023-08-11 | SmackDown | Rey Mysterio > Austin Theory | Pinfall
+2023-08-12 | Collision | Max Caster > Bear Bronson | Pinfall
 2023-08-14 | Raw | Chad Gable > Giovanni Vinci | Pinfall
 2023-08-14 | Raw | Cody Rhodes > Finn Bálor | Pinfall
 2023-08-14 | Raw | Drew McIntyre > Erik | Pinfall
 2023-08-14 | Raw | Gunther > Otis | Pinfall
 2023-08-14 | Raw | Rhea Ripley > Indi Hartwell | Pinfall
 2023-08-14 | Raw | Sami Zayn > JD McDonagh | Pinfall
+2023-08-16 | Dynamite | Matt Jackson > Austin Gunn | Pinfall
 2023-08-18 | SmackDown | Angelo Dawkins > Luke Gallows | Pinfall
 2023-08-18 | SmackDown | Austin Theory > LA Knight | Pinfall
 2023-08-18 | SmackDown | Charlotte Flair > Bayley | Pinfall
@@ -1979,6 +2352,7 @@
 2023-08-21 | Raw | Cody Rhodes > Finn Bálor | Pinfall
 2023-08-21 | Raw | Kofi Kingston > Drew McIntyre | Pinfall
 2023-08-21 | Raw | Rhea Ripley > Candice LeRae | Submission
+2023-08-23 | Dynamite | Mark Davis > Matt Hardy | Pinfall
 2023-08-25 | SmackDown | Angelo Dawkins > Pete Dunne | Pinfall
 2023-08-25 | SmackDown | IYO SKY > Zelina Vega | Pinfall
 2023-08-25 | SmackDown | LA Knight > Finn Bálor | Pinfall
@@ -1995,6 +2369,7 @@
 2023-09-04 | Raw | Gunther > Chad Gable | Pinfall
 2023-09-04 | Raw | JD McDonagh > Sami Zayn | Pinfall
 2023-09-04 | Raw | Raquel Rodriguez > Chelsea Green | Pinfall
+2023-09-06 | Dynamite | Chris Jericho > Mark Davis | Pinfall
 2023-09-08 | SmackDown | AJ Styles > Jimmy Uso | Pinfall
 2023-09-08 | SmackDown | Charlotte Flair > Bayley | Pinfall
 2023-09-08 | SmackDown | Finn Bálor > Pete Dunne | Pinfall
@@ -2029,6 +2404,9 @@
 2023-09-29 | SmackDown | Charlotte Flair > Bayley | Pinfall
 2023-09-29 | SmackDown | Jimmy Uso > Karl Anderson | Pinfall
 2023-09-29 | SmackDown | Rey Mysterio > Santos Escobar | Pinfall
+2023-09-30 | Collision | Mark Davis > Cash Wheeler | Pinfall
+2023-09-30 | Collision | Matt Taven > Chuck Taylor | Pinfall
+2023-09-30 | Collision | Vincent > Travis Williams | Pinfall
 2023-10-02 | Raw | Bronson Reed > Cedric Alexander | Pinfall
 2023-10-02 | Raw | Drew McIntyre > The Miz | Pinfall
 2023-10-02 | Raw | Ludwig Kaiser > Chad Gable | Pinfall
@@ -2038,6 +2416,8 @@
 2023-10-06 | SmackDown | Charlotte Flair > Bayley | Pinfall
 2023-10-06 | SmackDown | Dragon Lee > Austin Theory | Pinfall
 2023-10-07 | WWE PLE | Seth Rollins > Shinsuke Nakamura | Couldn't beat the count of ten
+2023-10-07 | Collision | Max Caster > Bear Boulder | Pinfall
+2023-10-07 | Collision | Ricky Saints > Dax Harwood | Pinfall
 2023-10-09 | Raw | Becky Lynch > Tegan Nox | Submission
 2023-10-09 | Raw | Bronson Reed > Chad Gable | Pinfall
 2023-10-09 | Raw | Cody Rhodes > Kevin Owens | Pinfall
@@ -2048,6 +2428,9 @@
 2023-10-13 | SmackDown | Cody Rhodes > Austin Theory | Pinfall
 2023-10-13 | SmackDown | Kit Wilson > Pete Dunne | Pinfall
 2023-10-13 | SmackDown | LA Knight > Solo Sikoa | Pinfall
+2023-10-14 | Collision | Christian Cage > Bryan Danielson | Pinfall
+2023-10-14 | Collision | Kris Statlander > Skye Blue | Pinfall
+2023-10-14 | Collision | Samoa Joe > Willie Mack | Pinfall
 2023-10-16 | Raw | Finn Bálor > Cody Rhodes | Pinfall
 2023-10-16 | Raw | Gunther > Bronson Reed | Pinfall
 2023-10-16 | Raw | Ludwig Kaiser > Johnny Gargano | Pinfall
@@ -2068,6 +2451,7 @@
 2023-10-27 | SmackDown | Dragon Lee > Cedric Alexander | Pinfall
 2023-10-27 | SmackDown | LA Knight > Jimmy Uso | Pinfall
 2023-10-27 | SmackDown | Shotzi > Chelsea Green | Pinfall
+2023-10-28 | Collision | Austin Gunn > Brandon | Pinfall
 2023-10-30 | Raw | Brutus Creed > Chad Gable | Pinfall
 2023-10-30 | Raw | Chelsea Green > Natalya | Pinfall
 2023-10-30 | Raw | Dominik Mysterio > Ricochet | Pinfall
@@ -2083,6 +2467,7 @@
 2023-11-06 | Raw | Shinsuke Nakamura > Akira Tozawa | Pinfall
 2023-11-06 | Raw | The Miz > Bronson Reed | Pinfall
 2023-11-06 | Raw | Zoey Stark > Nia Jax | Last eliminated Shayna Baszler
+2023-11-08 | Dynamite | MJF > Daniel Garcia | Submission
 2023-11-10 | SmackDown | Bobby Lashley > Carlito | Pinfall
 2023-11-10 | SmackDown | Dragon Lee > Cedric Alexander | Pinfall
 2023-11-10 | SmackDown | LA Knight > Grayson Waller | Pinfall
@@ -2104,6 +2489,7 @@
 2023-11-24 | SmackDown | Finn Bálor > Angelo Dawkins | Pinfall
 2023-11-24 | SmackDown | Kevin Owens > Austin Theory | Pinfall
 2023-11-24 | SmackDown | Kit Wilson > Pete Dunne | Pinfall
+2023-11-25 | Collision | Dax Harwood > Vincent | Pinfall
 2023-11-27 | Raw | Brutus Creed > Johnny Gargano | Pinfall
 2023-11-27 | Raw | Chelsea Green > Natalya | Pinfall
 2023-11-27 | Raw | Nia Jax > Zoey Stark | Pinfall
@@ -2131,6 +2517,7 @@
 2023-12-15 | SmackDown | Carmelo Hayes > Grayson Waller | Pinfall
 2023-12-15 | SmackDown | Kevin Owens > Austin Theory | Pinfall
 2023-12-15 | SmackDown | Randy Orton > Jimmy Uso | Pinfall
+2023-12-15 | Rampage | Anna Jay > Red Velvet | Submission
 2023-12-18 | Raw | Finn Bálor > Brutus Creed | Pinfall
 2023-12-18 | Raw | Gunther > The Miz | Pinfall
 2023-12-18 | Raw | Ivar > Akira Tozawa | Pinfall
@@ -2154,15 +2541,21 @@
 2024-01-08 | Raw | Katana Chance > Chelsea Green | Pinfall
 2024-01-08 | Raw | The Miz > JD McDonagh | Pinfall
 2024-01-08 | Raw | Tommaso Ciampa > Finn Bálor | Pinfall
+2024-01-10 | Dynamite | Thunder Rosa > Saraya | Submission
 2024-01-12 | SmackDown | Angel > Joaquin Wilde | Pinfall
 2024-01-12 | SmackDown | Bianca Belair > Bayley | Pinfall
 2024-01-12 | SmackDown | Randy Orton > Jimmy Uso | Pinfall
+2024-01-13 | Collision | Adam Copeland > Lee Moriarty | Submission
+2024-01-13 | Collision | Deonna Purrazzo > Red Velvet | Submission
+2024-01-13 | Collision | HOOK > Kevin Matthews | Submission
 2024-01-15 | Raw | Akira Tozawa > Ivar | Pinfall
 2024-01-15 | Raw | Candice LeRae > Chelsea Green | Pinfall
 2024-01-15 | Raw | Finn Bálor > The Miz | Pinfall
 2024-01-15 | Raw | Seth Rollins > Jinder Mahal | Pinfall
 2024-01-15 | Raw | Shayna Baszler > Natalya | Submission
 2024-01-15 | Raw | Tommaso Ciampa > Dominik Mysterio | Pinfall
+2024-01-17 | Dynamite | Isiah Kassidy > Dante Martin | Pinfall
+2024-01-17 | Dynamite | Jay White > Brian Cage | Pinfall
 2024-01-19 | SmackDown | Katana Chance > Alba Fyre | Pinfall
 2024-01-19 | SmackDown | Pete Dunne > Kit Wilson | Pinfall
 2024-01-19 | SmackDown | Randy Orton > Solo Sikoa | Pinfall
@@ -2172,9 +2565,13 @@
 2024-01-22 | Raw | Ivar > Chad Gable | Pinfall
 2024-01-22 | Raw | Ivy Nile > Valhalla | Pinfall
 2024-01-22 | Raw | Shayna Baszler > Candice LeRae | Pinfall
+2024-01-24 | Dynamite | Max Caster > Brian Cage | Pinfall
 2024-01-26 | SmackDown | Asuka > Katana Chance | Pinfall
 2024-01-26 | SmackDown | Austin Theory > Carmelo Hayes | Pinfall
 2024-01-26 | SmackDown | Santos Escobar > Carlito | Pinfall
+2024-01-27 | Collision | Cash Wheeler > Aleister Black | Escaped the cage
+2024-01-27 | Collision | Jon Moxley > Shane Taylor | Submission
+2024-01-27 | Collision | Serena Deeb > Robyn Renegade | Submission
 2024-01-29 | Raw | Asuka > Natalya | Pinfall
 2024-01-29 | Raw | Drew McIntyre > Sami Zayn | Pinfall
 2024-01-29 | Raw | Finn Bálor > Tommaso Ciampa | Pinfall
@@ -2194,6 +2591,8 @@
 2024-02-09 | SmackDown | Drew McIntyre > AJ Styles | Pinfall
 2024-02-09 | SmackDown | Pete Dunne > Tommaso Ciampa | Pinfall
 2024-02-09 | SmackDown | Randy Orton > Sami Zayn | Pinfall
+2024-02-10 | Collision | Daniel Garcia > Shane Taylor | Submission
+2024-02-10 | Collision | Jon Moxley > Esfinge | Submission
 2024-02-12 | Raw | Bobby Lashley > Bronson Reed | Pinfall
 2024-02-12 | Raw | JD McDonagh > R-Truth | Pinfall
 2024-02-12 | Raw | Jey Uso > Gunther | Pinfall
@@ -2221,6 +2620,7 @@
 2024-02-26 | Raw | Raquel Rodriguez > Chelsea Green | Pinfall
 2024-02-26 | Raw | Sami Zayn > Shinsuke Nakamura | Pinfall
 2024-02-26 | Raw | Shayna Baszler > Candice LeRae | Submission
+2024-02-28 | Dynamite | Chris Jericho > Atlantis Jr. | Submission
 2024-03-01 | SmackDown | Bron Breakker > Xyon Quinn | Pinfall
 2024-03-01 | SmackDown | Carlito > Santos Escobar | Pinfall
 2024-03-01 | SmackDown | Randy Orton > Austin Theory | Pinfall
@@ -2234,6 +2634,8 @@
 2024-03-08 | SmackDown | Dragon Lee > Angel | Pinfall
 2024-03-08 | SmackDown | Randy Orton > Austin Theory | Pinfall
 2024-03-08 | SmackDown | Tiffany Stratton > Michin | Pinfall
+2024-03-09 | Collision | Chris Jericho > Titán | Submission
+2024-03-09 | Collision | Místico > Angélico | Submission
 2024-03-11 | Raw | Asuka > Shayna Baszler | Pinfall
 2024-03-11 | Raw | Becky Lynch > Liv Morgan | Pinfall
 2024-03-11 | Raw | Candice LeRae > Ivy Nile | Pinfall
@@ -2249,6 +2651,8 @@
 2024-03-18 | Raw | Ricochet > Dominik Mysterio | Pinfall
 2024-03-18 | Raw | The Miz > Veer Mahaan | Pinfall
 2024-03-18 | Raw | Tommaso Ciampa > Brutus Creed | Pinfall
+2024-03-20 | Dynamite | Adam Copeland > Christian Cage | Christian Cage said "I quit"
+2024-03-20 | Rampage | Katsuyori Shibata > Kevin Matthews | Pinfall
 2024-03-22 | SmackDown | Austin Theory > Luke Gallows | Pinfall
 2024-03-22 | SmackDown | IYO SKY > Naomi | Pinfall
 2024-03-22 | SmackDown | Montez Ford > Akam | Pinfall
@@ -2262,6 +2666,8 @@
 2024-03-29 | SmackDown | Bianca Belair > Dakota Kai | Pinfall
 2024-03-29 | SmackDown | Kit Wilson > Randy Orton | Pinfall
 2024-03-29 | SmackDown | Pete Dunne > Angel | Pinfall
+2024-03-30 | Collision | Bryan Danielson > Lance Archer | Submission
+2024-03-30 | Collision | Cash Wheeler > Shawn Dean | Pinfall
 2024-04-01 | Raw | Asuka > Shayna Baszler | Pinfall
 2024-04-01 | Raw | Finn Bálor > Kofi Kingston | Pinfall
 2024-04-01 | Raw | Ivy Nile > Candice LeRae | Pinfall
@@ -2269,6 +2675,7 @@
 2024-04-05 | SmackDown | Bronson Reed > Omos | Last eliminated Ivar
 2024-04-05 | SmackDown | Elektra Lopez > Zelina Vega | Pinfall
 2024-04-05 | SmackDown | Pete Dunne > Austin Theory | Pinfall
+2024-04-06 | Collision | Cash Wheeler > Dante Martin | Pinfall
 2024-04-08 | Raw | Ilja Dragunov > Shinsuke Nakamura | Pinfall
 2024-04-08 | Raw | Jade Cargill > Chelsea Green | Pinfall
 2024-04-08 | Raw | Jey Uso > Drew McIntyre | Pinfall
@@ -2290,11 +2697,15 @@
 2024-04-19 | SmackDown | AJ Styles > LA Knight | Pinfall
 2024-04-19 | SmackDown | Angelo Dawkins > Akam | Pinfall
 2024-04-19 | SmackDown | Santos Escobar > Carlito | Pinfall
+2024-04-20 | Collision | Austin Gunn > Max Caster | Pinfall
+2024-04-20 | Collision | Bryan Danielson > Konosuke Takeshita | Submission
+2024-04-20 | Collision | Royce Keys > CJ Esparza | Submission
 2024-04-22 | Raw | Andrade > Santos Escobar | Pinfall
 2024-04-22 | Raw | Becky Lynch > Liv Morgan | Last eliminated Liv Morgan
 2024-04-22 | Raw | Kofi Kingston > Ludwig Kaiser | Pinfall
 2024-04-22 | Raw | Sheamus > Shinsuke Nakamura | Pinfall
 2024-04-22 | Raw | The Miz > Tommaso Ciampa | Pinfall
+2024-04-24 | Dynamite | Will Ospreay > Jay White | Pinfall
 2024-04-26 | SmackDown | Bron Breakker > Cedric Alexander | Pinfall
 2024-04-26 | SmackDown | Cody Rhodes > Carmelo Hayes | Pinfall
 2024-04-26 | SmackDown | Rey Mysterio > Angel | Pinfall
@@ -2303,6 +2714,9 @@
 2024-04-29 | Raw | Jey Uso > Damian Priest | Pinfall
 2024-04-29 | Raw | Liv Morgan > Nia Jax | Pinfall
 2024-04-29 | Raw | The Miz > Otis | Pinfall
+2024-05-01 | Rampage | Jay White > Dante Martin | Pinfall
+2024-05-01 | Rampage | Kyle O'Reilly > Rocky Romero | Pinfall
+2024-05-01 | Rampage | Willow Nightingale > Skye Blue | Pinfall
 2024-05-03 | SmackDown | Akam > Pete Dunne | Pinfall
 2024-05-03 | SmackDown | Austin Theory > Angelo Dawkins | Pinfall
 2024-05-03 | SmackDown | Bayley > Asuka | Pinfall
@@ -2331,6 +2745,7 @@
 2024-05-17 | SmackDown | Randy Orton > Carmelo Hayes | Pinfall
 2024-05-17 | SmackDown | Tama Tonga > LA Knight | Pinfall
 2024-05-17 | SmackDown | Tommaso Ciampa > Angel | Pinfall
+2024-05-18 | Rampage | Deonna Purrazzo > Robyn Renegade | Submission
 2024-05-20 | Raw | Bron Breakker > Kale Dixon | Referee's stoppage
 2024-05-20 | Raw | Chad Gable > Sami Zayn | Pinfall
 2024-05-20 | Raw | Gunther > Jey Uso | Referee's stoppage
@@ -2341,6 +2756,7 @@
 2024-05-24 | SmackDown | LA Knight > Austin Theory | Pinfall
 2024-05-24 | SmackDown | Nia Jax > Bianca Belair | Pinfall
 2024-05-24 | SmackDown | Randy Orton > Tama Tonga | Pinfall
+2024-05-25 | Collision | Penta > Austin Gunn | Pinfall
 2024-05-27 | Raw | Akam > Brutus Creed | Pinfall
 2024-05-27 | Raw | Braun Strowman > JD McDonagh | Pinfall
 2024-05-27 | Raw | Bronson Reed > Otis | Pinfall
@@ -2359,6 +2775,8 @@
 2024-06-03 | Raw | Finn Bálor > Dragon Lee | Pinfall
 2024-06-03 | Raw | Kiana James > Natalya | Pinfall
 2024-06-03 | Raw | Ludwig Kaiser > Sheamus | Pinfall
+2024-06-05 | Dynamite | Bryan Danielson > Volador Jr. | Pinfall
+2024-06-05 | Dynamite | Mark Briscoe > Brian Cage | Pinfall
 2024-06-07 | SmackDown | Bianca Belair > Candice LeRae | Pinfall
 2024-06-07 | SmackDown | Grayson Waller > Johnny Gargano | Pinfall
 2024-06-07 | SmackDown | LA Knight > Carmelo Hayes | Pinfall
@@ -2369,11 +2787,14 @@
 2024-06-10 | Raw | Sami Zayn > Otis | Pinfall
 2024-06-10 | Raw | Shayna Baszler > Alba Fyre | Referee's stoppage
 2024-06-10 | Raw | The Miz > Akam | Pinfall
+2024-06-12 | Dynamite | Daniel Garcia > Nick Comoroto | Pinfall
+2024-06-12 | Dynamite | Samoa Joe > Tony Nese | Submission
 2024-06-14 | SmackDown | Naomi > Chelsea Green | Pinfall
 2024-06-14 | SmackDown | Nia Jax > Michin | Pinfall
 2024-06-14 | SmackDown | Santos Escobar > Apollo Crews | Pinfall
 2024-06-14 | SmackDown | Solo Sikoa > Kevin Owens | Pinfall
 2024-06-15 | WWE PLE | Cody Rhodes > AJ Styles | AJ Styles said "I quit"
+2024-06-15 | Collision | Kyle O'Reilly > Anthony Henry | Submission
 2024-06-17 | Raw | Braun Strowman > Chad Gable | Pinfall
 2024-06-17 | Raw | Carlito > Dragon Lee | Pinfall
 2024-06-17 | Raw | IYO SKY > Zelina Vega | Pinfall
@@ -2406,6 +2827,7 @@
 2024-07-08 | Raw | Finn Bálor > Braun Strowman | Pinfall
 2024-07-08 | Raw | IYO SKY > Lyra Valkyria | Pinfall
 2024-07-08 | Raw | Jey Uso > Chad Gable | Pinfall
+2024-07-10 | Dynamite | PAC > Claudio Castagnoli | Submission
 2024-07-12 | SmackDown | Angel > Baron Corbin | Pinfall
 2024-07-12 | SmackDown | Naomi > Blair Davenport | Pinfall
 2024-07-12 | SmackDown | Nia Jax > Michin | Pinfall
@@ -2419,6 +2841,8 @@
 2024-07-19 | SmackDown | Bianca Belair > Chelsea Green | Pinfall
 2024-07-19 | SmackDown | Cody Rhodes > Austin Theory | Pinfall
 2024-07-19 | SmackDown | Michin > Tiffany Stratton | Pinfall
+2024-07-19 | Rampage | Orange Cassidy > Roderick Strong | Pinfall
+2024-07-20 | Collision | Christian Cage > Juice Robinson | Pinfall
 2024-07-22 | Raw | Bron Breakker > Ilja Dragunov | Referee's stoppage
 2024-07-22 | Raw | Karrion Kross > Xavier Woods | Pinfall
 2024-07-22 | Raw | Sami Zayn > Finn Bálor | Pinfall
@@ -2427,6 +2851,7 @@
 2024-07-26 | SmackDown | Jacob Fatu > Baron Corbin | Pinfall
 2024-07-26 | SmackDown | LA Knight > Santos Escobar | Pinfall
 2024-07-26 | SmackDown | Nia Jax > Bayley | Pinfall
+2024-07-27 | Collision | Dax Harwood > Mansoor | Pinfall
 2024-07-29 | Raw | Bronson Reed > Sheamus | Pinfall
 2024-07-29 | Raw | Brutus Creed > Otis | Pinfall
 2024-07-29 | Raw | Gunther > Finn Bálor | Referee's stoppage
@@ -2445,6 +2870,7 @@
 2024-08-09 | SmackDown | Jade Cargill > Alba Fyre | Pinfall
 2024-08-09 | SmackDown | Santos Escobar > Andrade | Pinfall
 2024-08-09 | SmackDown | Tommaso Ciampa > Kit Wilson | Pinfall
+2024-08-10 | Collision | Dax Harwood > Truth Magnum | Pinfall
 2024-08-12 | Raw | Bron Breakker > Sami Zayn | Pinfall
 2024-08-12 | Raw | Bronson Reed > The Miz | Pinfall
 2024-08-12 | Raw | Brutus Creed > Otis | Pinfall
@@ -2481,14 +2907,19 @@
 2024-09-06 | SmackDown | Chelsea Green > Michin | Pinfall
 2024-09-06 | SmackDown | Kevin Owens > Austin Theory | Pinfall
 2024-09-06 | SmackDown | Solo Sikoa > Tommaso Ciampa | Pinfall
+2024-09-06 | Collision | Truth Magnum > Davey Bang | Pinfall
+2024-09-06 | Collision | Zack Gibson > Bear Boulder | Pinfall
 2024-09-09 | Raw | Bianca Belair > Alba Fyre | Pinfall
 2024-09-09 | Raw | Dominik Mysterio > Dragon Lee | Pinfall
 2024-09-09 | Raw | Jey Uso > Braun Strowman | Pinfall
 2024-09-09 | Raw | Natalya > Sonya Deville | Submission
+2024-09-11 | Dynamite | Chris Jericho > Bear Boulder | Pinfall
 2024-09-13 | SmackDown | Andrade > Carmelo Hayes | Pinfall
 2024-09-13 | SmackDown | Cody Rhodes > Solo Sikoa | Pinfall
 2024-09-13 | SmackDown | Michin > Piper Niven | Pinfall
 2024-09-13 | SmackDown | Randy Orton > Austin Theory | Pinfall
+2024-09-14 | Collision | Dax Harwood > Zack Gibson | Submission
+2024-09-14 | Collision | Juice Robinson > Brian Cage | Pinfall
 2024-09-16 | Raw | Damian Priest > Dominik Mysterio | Pinfall
 2024-09-16 | Raw | Finn Bálor > Kofi Kingston | Pinfall
 2024-09-16 | Raw | IYO SKY > Bianca Belair | Pinfall
@@ -2497,6 +2928,7 @@
 2024-09-20 | SmackDown | Apollo Crews > Giovanni Vinci | Pinfall
 2024-09-20 | SmackDown | Bayley > Nia Jax | Pinfall
 2024-09-20 | SmackDown | LA Knight > Andrade | Pinfall
+2024-09-21 | Collision | Serena Deeb > Queen Aminata | Pinfall
 2024-09-23 | Raw | Brutus Creed > Kofi Kingston | Pinfall
 2024-09-23 | Raw | Dragon Lee > Carlito | Pinfall
 2024-09-23 | Raw | IYO SKY > Alba Fyre | Pinfall
@@ -2506,6 +2938,8 @@
 2024-09-27 | SmackDown | Carmelo Hayes > Andrade | Pinfall
 2024-09-27 | SmackDown | Michin > Piper Niven | Pinfall
 2024-09-27 | SmackDown | Solo Sikoa > Randy Orton | Pinfall
+2024-09-28 | Collision | Adam Page > Jeff Jarrett | Pinfall
+2024-09-28 | Collision | Jack Perry > Minoru Suzuki | Count-out
 2024-09-30 | Raw | Akam > The Miz | Pinfall
 2024-09-30 | Raw | Braun Strowman > Bronson Reed | Couldn't beat the count of ten
 2024-09-30 | Raw | Chad Gable > Kofi Kingston | Pinfall
@@ -2515,6 +2949,7 @@
 2024-10-04 | SmackDown | Michin > Chelsea Green | Shut in the dumpster
 2024-10-04 | SmackDown | Naomi > Tiffany Stratton | Pinfall
 2024-10-04 | SmackDown | Tama Tonga > Tommaso Ciampa | Took down the belts
+2024-10-05 | Collision | Truth Magnum > Zack Gibson | Pinfall
 2024-10-07 | Raw | Jey Uso > Xavier Woods | Pinfall
 2024-10-07 | Raw | Natalya > Sonya Deville | Pinfall
 2024-10-07 | Raw | Sheamus > Pete Dunne | Pinfall
@@ -2526,6 +2961,7 @@
 2024-10-14 | Raw | Bron Breakker > Kofi Kingston | Pinfall
 2024-10-14 | Raw | Erik > Otis | Pinfall
 2024-10-14 | Raw | R-Truth > The Miz | Pinfall
+2024-10-16 | Dynamite | Dax Harwood > Big Cass | Pinfall
 2024-10-18 | SmackDown | Alex Shelley > Austin Theory | Pinfall
 2024-10-18 | SmackDown | Lash Legend > Piper Niven | Pinfall
 2024-10-18 | SmackDown | Nia Jax > Bayley | Pinfall
@@ -2533,9 +2969,12 @@
 2024-10-21 | Raw | Bron Breakker > Jey Uso | Pinfall
 2024-10-21 | Raw | Kofi Kingston > Akam | Pinfall
 2024-10-21 | Raw | Rey Mysterio > Brutus Creed | Pinfall
+2024-10-23 | Dynamite | Chris Jericho > Mark Briscoe | Took down the belt
 2024-10-25 | SmackDown | Alex Shelley > Tama Tonga | Pinfall
 2024-10-25 | SmackDown | Alex Shelley > Tommaso Ciampa | Pinfall
 2024-10-25 | SmackDown | Naomi > Candice LeRae | Pinfall
+2024-10-26 | Collision | Dax Harwood > Rush | Pinfall
+2024-10-26 | Collision | Truth Magnum > Mansoor | Pinfall
 2024-10-28 | Raw | Dominik Mysterio > Damian Priest | Pinfall
 2024-10-28 | Raw | Erik > Rey Mysterio | Pinfall
 2024-10-28 | Raw | Ivy Nile > Zelina Vega | Pinfall
@@ -2553,6 +2992,11 @@
 2024-11-08 | SmackDown | Bayley > Candice LeRae | Pinfall
 2024-11-08 | SmackDown | Bianca Belair > Nia Jax | Pinfall
 2024-11-08 | SmackDown | Tommaso Ciampa > Kit Wilson | Pinfall
+2024-11-09 | Collision | Jack Perry > Action Andretti | Pinfall
+2024-11-09 | Collision | Kris Statlander > Ashley Fox | Pinfall
+2024-11-09 | Collision | PAC > Mark Briscoe | Pinfall
+2024-11-09 | Collision | Roderick Strong > The Beast Mortos | Pinfall
+2024-11-09 | Collision | Truth Magnum > Dante Martin | Pinfall
 2024-11-11 | Raw | Bianca Belair > Liv Morgan | Pinfall
 2024-11-11 | Raw | Damian Priest > Ludwig Kaiser | Pinfall
 2024-11-11 | Raw | IYO SKY > Sonya Deville | Pinfall
@@ -2560,6 +3004,8 @@
 2024-11-15 | SmackDown | Bayley > Candice LeRae | Pinfall
 2024-11-15 | SmackDown | LA Knight > Berto | Pinfall
 2024-11-15 | SmackDown | Nia Jax > Naomi | Pinfall
+2024-11-16 | Collision | Blake Monroe > Anna Jay | Pinfall
+2024-11-16 | Collision | Max Caster > Rush | Pinfall
 2024-11-18 | Raw | Bronson Reed > Seth Rollins | Pinfall
 2024-11-18 | Raw | Erik > Dominik Mysterio | Pinfall
 2024-11-18 | Raw | Rey Mysterio > Chad Gable | Pinfall
@@ -2574,6 +3020,7 @@
 2024-11-29 | SmackDown | Jacob Fatu > Jey Uso | Pinfall
 2024-11-29 | SmackDown | Michin > Piper Niven | Pinfall
 2024-11-29 | SmackDown | Shinsuke Nakamura > Andrade | Pinfall
+2024-11-30 | Collision | Truth Magnum > Bear Boulder | Pinfall
 2024-12-02 | Raw | Dakota Kai > Shayna Baszler | Pinfall
 2024-12-02 | Raw | Gunther > Dominik Mysterio | Pinfall
 2024-12-02 | Raw | Liv Morgan > IYO SKY | Pinfall
@@ -2606,6 +3053,8 @@
 2024-12-30 | Raw | Dakota Kai > Zoey Stark | Pinfall
 2024-12-30 | Raw | Damian Priest > Finn Bálor | Pinfall
 2024-12-30 | Raw | Lyra Valkyria > IYO SKY | Pinfall
+2025-01-01 | Dynamite | Adam Copeland > Jon Moxley | Pinfall
+2025-01-01 | Dynamite | Bobby Lashley > Max Caster | Submission
 2025-01-03 | SmackDown | Michin > Piper Niven | Pinfall
 2025-01-03 | SmackDown | Nia Jax > Naomi | Pinfall
 2025-01-03 | SmackDown | Shinsuke Nakamura > Andrade | Pinfall
@@ -2630,11 +3079,13 @@
 2025-01-17 | SmackDown | Kevin Owens > Rey Mysterio | Pinfall
 2025-01-17 | SmackDown | Piper Niven > B-Fab | Pinfall
 2025-01-17 | SmackDown | Tiffany Stratton > Bayley | Pinfall
+2025-01-18 | Collision | Adam Cole > Lee Moriarty | Pinfall
 2025-01-20 | Raw | IYO SKY > Shayna Baszler | Pinfall
 2025-01-20 | Raw | Nia Jax > Bayley | Pinfall
 2025-01-20 | Raw | Penta > Pete Dunne | Pinfall
 2025-01-20 | Raw | Rey Mysterio > Kofi Kingston | Pinfall
 2025-01-20 | Raw | Seth Rollins > Drew McIntyre | Pinfall
+2025-01-22 | Dynamite | Bobby Lashley > Isiah Kassidy | Pinfall
 2025-01-24 | SmackDown | Alex Shelley > Kit Wilson | Pinfall
 2025-01-24 | SmackDown | Apollo Crews > Johnny Gargano | Pinfall
 2025-01-24 | SmackDown | Damian Priest > Carmelo Hayes | Pinfall
@@ -2642,6 +3093,9 @@
 2025-01-24 | SmackDown | LA Knight > Tama Tonga | Pinfall
 2025-01-24 | SmackDown | Liv Morgan > Rhea Ripley | Pinfall
 2025-01-24 | SmackDown | Michin > Chelsea Green | Pinfall
+2025-01-25 | Collision | Adam Cole > Daniel Garcia | Pinfall
+2025-01-25 | Collision | Brody King > Bishop Kaun | Pinfall
+2025-01-25 | Collision | Konosuke Takeshita > Katsuyori Shibata | Pinfall
 2025-01-27 | Raw | Drew McIntyre > Sami Zayn | Pinfall
 2025-01-27 | Raw | Erik > Dominik Mysterio | Pinfall
 2025-01-27 | Raw | Liv Morgan > Bianca Belair | Pinfall
@@ -2651,6 +3105,8 @@
 2025-01-31 | SmackDown | Damian Priest > Jacob Fatu | Pinfall
 2025-01-31 | SmackDown | Jimmy Uso > Carmelo Hayes | Pinfall
 2025-01-31 | SmackDown | Naomi > Liv Morgan | Pinfall
+2025-02-01 | Collision | Chris Jericho > Truth Magnum | Pinfall
+2025-02-01 | Collision | The Beast Mortos > Adam Priest | Pinfall
 2025-02-03 | Raw | CM Punk > Sami Zayn | Pinfall
 2025-02-03 | Raw | Kofi Kingston > Rey Mysterio | Pinfall
 2025-02-03 | Raw | Penta > Ludwig Kaiser | Pinfall
@@ -2660,9 +3116,12 @@
 2025-02-07 | SmackDown | Cody Rhodes > Jacob Fatu | Pinfall
 2025-02-07 | SmackDown | Drew McIntyre > LA Knight | Pinfall
 2025-02-07 | SmackDown | Kit Wilson > Tommaso Ciampa | Pinfall
+2025-02-08 | Collision | Adam Cole > Daniel Garcia | Pinfall
 2025-02-10 | Raw | Bayley > Lyra Valkyria | Pinfall
 2025-02-10 | Raw | IYO SKY > Liv Morgan | Pinfall
 2025-02-10 | Raw | Logan Paul > Rey Mysterio | Pinfall
+2025-02-12 | Dynamite | Bobby Lashley > Austin Gunn | Pinfall
+2025-02-12 | Dynamite | Claudio Castagnoli > Adam Cole | Pinfall
 2025-02-14 | SmackDown | Alex Shelley > Angel | Pinfall
 2025-02-14 | SmackDown | Carmelo Hayes > R-Truth | Pinfall
 2025-02-14 | SmackDown | Damian Priest > Braun Strowman | Pinfall
@@ -2677,6 +3136,7 @@
 2025-02-21 | SmackDown | Jimmy Uso > Drew McIntyre | Pinfall
 2025-02-21 | SmackDown | The Miz > LA Knight | Pinfall
 2025-02-21 | SmackDown | Tiffany Stratton > Candice LeRae | Pinfall
+2025-02-22 | Collision | PAC > Daniel Garcia | Submission
 2025-02-24 | Raw | Gunther > Akira Tozawa | Referee's stoppage
 2025-02-24 | Raw | Kofi Kingston > Joaquin Wilde | Pinfall
 2025-02-24 | Raw | Liv Morgan > Bianca Belair | Pinfall
@@ -2688,6 +3148,7 @@
 2025-02-28 | SmackDown | Liv Morgan > Bianca Belair | Pinfall
 2025-03-01 | WWE PLE | Bianca Belair > Alexa Bliss | Pinfall
 2025-03-01 | WWE PLE | John Cena > CM Punk | Referee's stoppage
+2025-03-01 | Collision | Roderick Strong > Dax Harwood | Pinfall
 2025-03-03 | Raw | Erik > Brutus Creed | Pinfall
 2025-03-03 | Raw | Gunther > Otis | Pinfall
 2025-03-03 | Raw | IYO SKY > Rhea Ripley | Pinfall
@@ -2697,6 +3158,10 @@
 2025-03-07 | SmackDown | Kit Wilson > Alex Shelley | Pinfall
 2025-03-07 | SmackDown | LA Knight > Shinsuke Nakamura | Pinfall
 2025-03-07 | SmackDown | Tiffany Stratton > Piper Niven | Pinfall
+2025-03-08 | Collision | Daniel Garcia > Lee Moriarty | Pinfall
+2025-03-08 | Collision | Roderick Strong > Shawn Dean | Pinfall
+2025-03-08 | Collision | Samoa Joe > Jack Banning | Pinfall
+2025-03-08 | Collision | Truth Magnum > Tony Nese | Pinfall
 2025-03-10 | Raw | Jey Uso > Grayson Waller | Pinfall
 2025-03-10 | Raw | Kofi Kingston > Rey Mysterio | Pinfall
 2025-03-10 | Raw | Raquel Rodriguez > Bayley | Pinfall
@@ -2706,6 +3171,7 @@
 2025-03-14 | SmackDown | Gunther > Axiom | Pinfall
 2025-03-14 | SmackDown | Jimmy Uso > Solo Sikoa | Pinfall
 2025-03-14 | SmackDown | Randy Orton > Carmelo Hayes | Pinfall
+2025-03-15 | Collision | Mark Davis > Mark Briscoe | Pinfall
 2025-03-17 | Raw | Bron Breakker > Finn Bálor | Pinfall
 2025-03-17 | Raw | Dakota Kai > Ivy Nile | Pinfall
 2025-03-17 | Raw | Jey Uso > Austin Theory | Pinfall
@@ -2715,6 +3181,7 @@
 2025-03-21 | SmackDown | Damian Priest > Drew McIntyre | Pinfall
 2025-03-21 | SmackDown | Liv Morgan > Jade Cargill | Pinfall
 2025-03-21 | SmackDown | Piper Niven > Zelina Vega | Pinfall
+2025-03-23 | Collision | PAC > AR Fox | Pinfall
 2025-03-24 | Raw | Chad Gable > Dragon Lee | Submission
 2025-03-24 | Raw | Jimmy Uso > Austin Theory | Pinfall
 2025-03-24 | Raw | Lyra Valkyria > Raquel Rodriguez | Pinfall
@@ -2729,18 +3196,28 @@
 2025-04-04 | SmackDown | Jacob Fatu > Braun Strowman | Couldn't beat the count of ten
 2025-04-04 | SmackDown | Naomi > B-Fab | Pinfall
 2025-04-04 | SmackDown | Rey Fenix > Nathan Frazer | Pinfall
+2025-04-05 | Collision | Athena > Mercedes Moné | Submission
+2025-04-05 | Collision | Dante Martin > Action Andretti | Pinfall
+2025-04-05 | Collision | Konosuke Takeshita > Royce Keys | Pinfall
+2025-04-05 | Collision | Mark Briscoe > Max Caster | Pinfall
+2025-04-05 | Collision | Mike Bailey > Dralístico | Pinfall
+2025-04-05 | Collision | PAC > Cash Wheeler | Pinfall
 2025-04-07 | Raw | Chad Gable > Dragon Lee | Pinfall
 2025-04-07 | Raw | Erik > Kofi Kingston | DQ
 2025-04-07 | Raw | Lyra Valkyria > Bayley | Pinfall
 2025-04-07 | Raw | Penta > Dominik Mysterio | Pinfall
+2025-04-09 | Dynamite | Samoa Joe > Claudio Castagnoli | Submission
 2025-04-11 | SmackDown | Bayley > Shayna Baszler | Pinfall
 2025-04-11 | SmackDown | Randy Orton > Solo Sikoa | Pinfall
 2025-04-11 | SmackDown | Rey Fenix > Berto | Pinfall
 2025-04-11 | SmackDown | Tiffany Stratton > Roxanne Perez | Pinfall
+2025-04-12 | Collision | Dax Harwood > Angelo Parker | Pinfall
 2025-04-14 | Raw | AJ Styles > Karrion Kross | Pinfall
 2025-04-14 | Raw | Bayley > Liv Morgan | Pinfall
 2025-04-14 | Raw | Finn Bálor > Penta | DQ
 2025-04-14 | Raw | Rey Mysterio > Julius Creed | Pinfall
+2025-04-16 | Dynamite | Bobby Lashley > Bishop Kaun | Pinfall
+2025-04-17 | Collision | Adam Cole > Claudio Castagnoli | Pinfall
 2025-04-18 | SmackDown | Carmelo Hayes > Andrade | Last eliminated Andrade
 2025-04-18 | SmackDown | LA Knight > Solo Sikoa | Pinfall
 2025-04-18 | SmackDown | Rey Mysterio > Chad Gable | Pinfall
@@ -2758,6 +3235,8 @@
 2025-05-02 | SmackDown | Rey Fenix > Santos Escobar | Pinfall
 2025-05-02 | SmackDown | Tiffany Stratton > Nia Jax | Pinfall
 2025-05-02 | SmackDown | Zelina Vega > Piper Niven | Pinfall
+2025-05-03 | Collision | Bishop Kaun > Ray Jaz | Pinfall
+2025-05-03 | Collision | Toni Storm > Lady Frost | Submission
 2025-05-05 | Raw | IYO SKY > Roxanne Perez | Pinfall
 2025-05-05 | Raw | Penta > JD McDonagh | Pinfall
 2025-05-05 | Raw | Rusev > Otis | Submission
@@ -2772,15 +3251,20 @@
 2025-05-12 | Raw | Brutus Creed > Erik | Pinfall
 2025-05-12 | Raw | IYO SKY > Roxanne Perez | Pinfall
 2025-05-12 | Raw | Penta > Chad Gable | Pinfall
+2025-05-14 | Dynamite | Bobby Lashley > Dante Martin | Submission
 2025-05-16 | SmackDown | Alexa Bliss > Chelsea Green | Pinfall
 2025-05-16 | SmackDown | JC Mateo > LA Knight | Pinfall
 2025-05-16 | SmackDown | Nathan Frazer > Tommaso Ciampa | Pinfall
 2025-05-16 | SmackDown | Solo Sikoa > Jimmy Uso | Pinfall
 2025-05-16 | SmackDown | Tiffany Stratton > Nia Jax | Pinfall
+2025-05-17 | Collision | Mike Bailey > Blake Christian | Pinfall
 2025-05-19 | Raw | Finn Bálor > AJ Styles | Pinfall
 2025-05-19 | Raw | Rhea Ripley > Kairi Sane | Pinfall
 2025-05-19 | Raw | Roxanne Perez > Becky Lynch | Pinfall
 2025-05-19 | Raw | Sheamus > Grayson Waller | Pinfall
+2025-05-21 | Dynamite | Swerve Strickland > Jon Moxley | Submission
+2025-05-22 | Collision | Mercedes Moné > Reyna Isis | Submission
+2025-05-22 | Collision | Mike Bailey > Rush | Pinfall
 2025-05-23 | SmackDown | Giulia > Charlotte Flair | Pinfall
 2025-05-23 | SmackDown | Jacob Fatu > Jimmy Uso | Pinfall
 2025-05-23 | SmackDown | LA Knight > Aleister Black | Pinfall
@@ -2791,6 +3275,8 @@
 2025-05-26 | Raw | Penta > Chad Gable | Pinfall
 2025-05-26 | Raw | Rusev > Akira Tozawa | Submission
 2025-05-26 | Raw | Seth Rollins > Sami Zayn | Pinfall
+2025-05-28 | Dynamite | Jon Moxley > Mark Briscoe | Submission
+2025-05-28 | Dynamite | Samoa Joe > Preston Vance | Pinfall
 2025-05-30 | SmackDown | Andrade > Jacob Fatu | Pinfall
 2025-05-30 | SmackDown | Angel > Rey Fenix | Pinfall
 2025-05-30 | SmackDown | JC Mateo > R-Truth | Pinfall
@@ -2800,6 +3286,7 @@
 2025-06-02 | Raw | Finn Bálor > Erik | Pinfall
 2025-06-02 | Raw | Kairi Sane > Raquel Rodriguez | Pinfall
 2025-06-02 | Raw | Stephanie Vaquer > Liv Morgan | Pinfall
+2025-06-04 | Collision | Dax Harwood > Atlantis Jr. | Pinfall
 2025-06-06 | SmackDown | Jimmy Uso > Solo Sikoa | Pinfall
 2025-06-06 | SmackDown | Penta > Brutus Creed | Pinfall
 2025-06-06 | SmackDown | Rhea Ripley > Naomi | Pinfall
@@ -2820,9 +3307,12 @@
 2025-06-20 | SmackDown | Asuka > Alexa Bliss | Pinfall
 2025-06-20 | SmackDown | Charlotte Flair > Chelsea Green | Submission
 2025-06-20 | SmackDown | Randy Orton > Sami Zayn | Pinfall
+2025-06-21 | Collision | Jon Moxley > AR Fox | Submission
 2025-06-23 | Raw | Bron Breakker > Penta | Pinfall
 2025-06-23 | Raw | Cody Rhodes > Jey Uso | Pinfall
 2025-06-23 | Raw | Jade Cargill > Roxanne Perez | Pinfall
+2025-06-26 | Collision | Adam Cole > Josh Alexander | Pinfall
+2025-06-26 | Collision | Kyle Fletcher > Kyle O'Reilly | Pinfall
 2025-06-27 | SmackDown | Andrade > Tommaso Ciampa | Pinfall
 2025-06-27 | SmackDown | Giulia > Zelina Vega | Pinfall
 2025-06-27 | SmackDown | JC Mateo > Jimmy Uso | Pinfall
@@ -2834,10 +3324,12 @@
 2025-07-04 | SmackDown | Charlotte Flair > Piper Niven | Pinfall
 2025-07-04 | SmackDown | Jacob Fatu > Solo Sikoa | Pinfall
 2025-07-04 | SmackDown | Uncle Howdy > Montez Ford | Pinfall
+2025-07-05 | Collision | Dax Harwood > Truth Magnum | Pinfall
 2025-07-07 | Raw | Bron Breakker > Sami Zayn | Pinfall
 2025-07-07 | Raw | Kairi Sane > Roxanne Perez | Pinfall
 2025-07-07 | Raw | Ludwig Kaiser > Dragon Lee | Pinfall
 2025-07-07 | Raw | Seth Rollins > Penta | Pinfall
+2025-07-10 | Collision | Místico > The Beast Mortos | Submission
 2025-07-11 | SmackDown | Alexa Bliss > Roxanne Perez | Pinfall
 2025-07-11 | SmackDown | Dexter Lumis > Angelo Dawkins | Pinfall
 2025-07-11 | SmackDown | LA Knight > Solo Sikoa | Pinfall
@@ -2849,10 +3341,12 @@
 2025-07-18 | SmackDown | Andrade > Tommaso Ciampa | Pinfall
 2025-07-18 | SmackDown | Charlotte Flair > Raquel Rodriguez | Pinfall
 2025-07-18 | SmackDown | Stephanie Vaquer > Alba Fyre | Pinfall
+2025-07-19 | Collision | Bishop Kaun > Austin Gunn | Pinfall
 2025-07-21 | Raw | Joaquin Wilde > Kofi Kingston | Pinfall
 2025-07-21 | Raw | Karrion Kross > Sami Zayn | Pinfall
 2025-07-21 | Raw | Raquel Rodriguez > Bayley | Pinfall
 2025-07-21 | Raw | Sheamus > Rusev | Pinfall
+2025-07-23 | Dynamite | Dax Harwood > Mike Bailey | Pinfall
 2025-07-25 | SmackDown | Jacob Fatu > The Miz | Pinfall
 2025-07-25 | SmackDown | Jade Cargill > Chelsea Green | Pinfall
 2025-07-25 | SmackDown | Roxanne Perez > Alexa Bliss | Pinfall
@@ -2860,6 +3354,8 @@
 2025-07-28 | Raw | Finn Bálor > Joaquin Wilde | Pinfall
 2025-07-28 | Raw | Rhea Ripley > Naomi | Pinfall
 2025-07-28 | Raw | Sheamus > Grayson Waller | Pinfall
+2025-07-30 | Dynamite | Matt Jackson > Truth Magnum | Pinfall
+2025-07-31 | Collision | Kris Statlander > Lena Kross | Submission
 2025-08-01 | SmackDown | Angel > Mr. Iguana | Pinfall
 2025-08-01 | SmackDown | Giulia > Zelina Vega | Pinfall
 2025-08-01 | SmackDown | Talla Tonga > Jimmy Uso | Pinfall
@@ -2869,9 +3365,11 @@
 2025-08-08 | SmackDown | Charlotte Flair > Chelsea Green | Submission
 2025-08-08 | SmackDown | Sami Zayn > Solo Sikoa | Pinfall
 2025-08-08 | SmackDown | Talla Tonga > Alex Shelley | Pinfall
+2025-08-09 | Collision | Hechicero > AR Fox | Submission
 2025-08-11 | Raw | Becky Lynch > Maxxine Dupri | Submission
 2025-08-11 | Raw | Dominik Mysterio > AJ Styles | Pinfall
 2025-08-11 | Raw | Roxanne Perez > IYO SKY | Pinfall
+2025-08-13 | Dynamite | Samoa Joe > Rush | Submission
 2025-08-15 | SmackDown | Alexa Bliss > Piper Niven | Pinfall
 2025-08-15 | SmackDown | Angelo Dawkins > Tommaso Ciampa | Pinfall
 2025-08-15 | SmackDown | Sami Zayn > Solo Sikoa | Pinfall
@@ -2885,6 +3383,8 @@
 2025-08-22 | SmackDown | Piper Niven > Charlotte Flair | Pinfall
 2025-08-22 | SmackDown | The Miz > Alex Shelley | Pinfall
 2025-08-22 | SmackDown | Tiffany Stratton > Becky Lynch | Pinfall
+2025-08-23 | Collision | Bishop Kaun > Zack Gibson | Pinfall
+2025-08-23 | Collision | Matt Jackson > Kyle O'Reilly | Pinfall
 2025-08-25 | Raw | AJ Styles > Finn Bálor | Pinfall
 2025-08-25 | Raw | Bron Breakker > LA Knight | Pinfall
 2025-08-25 | Raw | Dragon Lee > JD McDonagh | Pinfall
@@ -2906,13 +3406,17 @@
 2025-09-08 | Raw | Bronson Reed > LA Knight | Pinfall
 2025-09-08 | Raw | Raquel Rodriguez > Lyra Valkyria | Pinfall
 2025-09-08 | Raw | Rusev > Penta | Pinfall
+2025-09-10 | Dynamite | Jon Moxley > Brody King | Pinfall
 2025-09-12 | SmackDown | Drew McIntyre > Randy Orton | Pinfall
 2025-09-12 | SmackDown | Sami Zayn > Rey Fenix | Pinfall
+2025-09-13 | Collision | Dax Harwood > Tommy Billington | Pinfall
+2025-09-13 | Collision | Kazuchika Okada > Michael Oku | Pinfall
 2025-09-15 | Raw | Bron Breakker > LA Knight | Pinfall
 2025-09-15 | Raw | Ludwig Kaiser > Dragon Lee | Submission
 2025-09-15 | Raw | Lyra Valkyria > Roxanne Perez | Pinfall
 2025-09-15 | Raw | Penta > Kofi Kingston | Pinfall
 2025-09-15 | Raw | Stephanie Vaquer > Kairi Sane | Pinfall
+2025-09-17 | Dynamite | Matt Jackson > Juice Robinson | Pinfall
 2025-09-19 | SmackDown | Alexa Bliss > Chelsea Green | Pinfall
 2025-09-19 | SmackDown | Bron Breakker > Nathan Frazer | Pinfall
 2025-09-19 | SmackDown | Sami Zayn > Carmelo Hayes | Pinfall
@@ -2921,25 +3425,33 @@
 2025-09-22 | Raw | Penta > Kofi Kingston | Pinfall
 2025-09-22 | Raw | Rhea Ripley > Asuka | Pinfall
 2025-09-22 | Raw | Rusev > JD McDonagh | Submission
+2025-09-24 | Dynamite | Brody King > Bishop Kaun | Pinfall
 2025-09-26 | SmackDown | Angelo Dawkins > The Miz | Pinfall
 2025-09-26 | SmackDown | Giulia > Michin | Pinfall
 2025-09-26 | SmackDown | Sami Zayn > Je'Von Evans | Pinfall
 2025-09-26 | SmackDown | Tiffany Stratton > Jade Cargill | Pinfall
+2025-09-27 | Collision | Jon Moxley > Kyle O'Reilly | Pinfall
+2025-09-27 | Collision | Kyle Fletcher > Komander | Pinfall
 2025-09-29 | Raw | AJ Styles > Tyler Bate | Pinfall
 2025-09-29 | Raw | Dominik Mysterio > Rusev | Pinfall
 2025-09-29 | Raw | Jey Uso > Bron Breakker | Pinfall
 2025-09-29 | Raw | LA Knight > Kofi Kingston | Pinfall
 2025-09-29 | Raw | Raquel Rodriguez > Bayley | Pinfall
+2025-10-01 | Dynamite | Bishop Kaun > Blake Christian | Pinfall
 2025-10-03 | SmackDown | Bron Breakker > Cody Rhodes | Pinfall
 2025-10-03 | SmackDown | Rey Fenix > Angel | Pinfall
 2025-10-03 | SmackDown | Sami Zayn > Aleister Black | Pinfall
 2025-10-03 | SmackDown | Sol Ruca > Chelsea Green | Pinfall
+2025-10-04 | Collision | Kyle O'Reilly > Hechicero | Submission
 2025-10-06 | Raw | AJ Styles > Dominik Mysterio | Pinfall
 2025-10-06 | Raw | CM Punk > Jey Uso | Pinfall
 2025-10-06 | Raw | Kairi Sane > IYO SKY | Pinfall
 2025-10-06 | Raw | Roxanne Perez > Lyra Valkyria | Pinfall
 2025-10-10 | SmackDown | Aleister Black > Damian Priest | Couldn't beat the count of ten
 2025-10-10 | SmackDown | Tiffany Stratton > Giulia | Pinfall
+2025-10-11 | Collision | Rush > Johnny TV | Pinfall
+2025-10-11 | Collision | Tay Melo > Dream Girl Ellie | Pinfall
+2025-10-11 | Collision | Thekla > Kris Statlander | Pinfall
 2025-10-13 | Raw | Bayley > Raquel Rodriguez | Pinfall
 2025-10-13 | Raw | Bronson Reed > Jimmy Uso | Pinfall
 2025-10-13 | Raw | CM Punk > Jey Uso | Pinfall
@@ -2956,10 +3468,15 @@
 2025-10-24 | SmackDown | Ilja Dragunov > Aleister Black | Pinfall
 2025-10-24 | SmackDown | Tama Tonga > Shinsuke Nakamura | Pinfall
 2025-10-24 | SmackDown | Tiffany Stratton > Kiana James | Pinfall
+2025-10-25 | Collision | Ace Austin > Bryan Keith | Pinfall
+2025-10-25 | Collision | Ace Austin > Bryan Keith | Pinfall
+2025-10-25 | Collision | Jack Perry > Dax Harwood | Pinfall
 2025-10-27 | Raw | Alexa Bliss > Bayley | Pinfall
 2025-10-27 | Raw | Bron Breakker > LA Knight | Pinfall
 2025-10-27 | Raw | JD McDonagh > Sheamus | Pinfall
 2025-10-27 | Raw | Roxanne Perez > Nikki Bella | Pinfall
+2025-10-29 | Dynamite | Darby Allin > Wheeler Yuta | Pinfall
+2025-10-29 | Dynamite | Dax Harwood > Matt Jackson | Pinfall
 2025-10-31 | SmackDown | Alexa Bliss > Nia Jax | Pinfall
 2025-10-31 | SmackDown | Carmelo Hayes > Kit Wilson | Pinfall
 2025-10-31 | SmackDown | Ilja Dragunov > Nathan Frazer | Pinfall
@@ -2972,25 +3489,35 @@
 2025-11-07 | SmackDown | Ilja Dragunov > Johnny Gargano | Pinfall
 2025-11-07 | SmackDown | Nia Jax > Charlotte Flair | Pinfall
 2025-11-07 | SmackDown | Talla Tonga > Rey Fenix | Pinfall
+2025-11-08 | Collision | Juice Robinson > Dax Harwood | Pinfall
+2025-11-08 | Collision | Tay Melo > Maya World | Pinfall
 2025-11-10 | Raw | Asuka > Alexa Bliss | Pinfall
 2025-11-10 | Raw | John Cena > Dominik Mysterio | Pinfall
 2025-11-10 | Raw | Rusev > Damian Priest | Pinfall
 2025-11-10 | Raw | Sheamus > Shinsuke Nakamura | Pinfall
 2025-11-10 | Raw | Stephanie Vaquer > Raquel Rodriguez | Pinfall
+2025-11-12 | Dynamite | Mercedes Moné > Kris Statlander | Toni Storm surrendered
 2025-11-14 | SmackDown | Ilja Dragunov > Axiom | Pinfall
 2025-11-14 | SmackDown | Jade Cargill > B-Fab | Pinfall
 2025-11-14 | SmackDown | Jey Uso > The Miz | Pinfall
 2025-11-14 | SmackDown | LA Knight > Matt Cardona | Pinfall
+2025-11-15 | Collision | Mark Briscoe > Mark Davis | Pinfall
+2025-11-15 | Collision | PAC > Jay Lethal | Submission
 2025-11-17 | Raw | Gunther > Je'Von Evans | Submission
 2025-11-17 | Raw | John Cena > Dominik Mysterio | Pinfall
 2025-11-17 | Raw | Maxxine Dupri > Becky Lynch | Pinfall
 2025-11-17 | Raw | Solo Sikoa > Dolph Ziggler | Pinfall
+2025-11-19 | Dynamite | Josh Alexander > Scorpio Sky | Submission
 2025-11-21 | SmackDown | Ilja Dragunov > JD McDonagh | Pinfall
 2025-11-21 | SmackDown | Penta > Finn Bálor | Pinfall
 2025-11-21 | SmackDown | Tommaso Ciampa > Nathan Frazer | Pinfall
 2025-11-24 | Raw | Drew McIntyre > Jey Uso | Pinfall
 2025-11-24 | Raw | Gunther > Carmelo Hayes | Pinfall
 2025-11-24 | Raw | Rey Mysterio > JD McDonagh | Pinfall
+2025-11-27 | Collision | Dalton Castle > Johnny TV | Pinfall
+2025-11-27 | Collision | Eddie Kingston > Katsuyori Shibata | Pinfall
+2025-11-27 | Collision | Konosuke Takeshita > Roderick Strong | Pinfall
+2025-11-27 | Collision | Thekla > Tay Melo | Pinfall
 2025-11-28 | SmackDown | Charlotte Flair > Asuka | Pinfall
 2025-11-28 | SmackDown | Jey Uso > Rusev | Pinfall
 2025-11-28 | SmackDown | LA Knight > The Miz | Pinfall
@@ -3013,8 +3540,11 @@
 2025-12-15 | Raw | Jey Uso > Kofi Kingston | Pinfall
 2025-12-15 | Raw | Logan Paul > Rey Mysterio | Pinfall
 2025-12-15 | Raw | Maxxine Dupri > Ivy Nile | Submission
+2025-12-17 | Collision | Dax Harwood > Juice Robinson | Submission
+2025-12-17 | Dynamite | Kenny Omega > Kazuchika Okada | Pinfall
 2025-12-19 | SmackDown | Ilja Dragunov > Tommaso Ciampa | Pinfall
 2025-12-19 | SmackDown | Nia Jax > Asuka | Pinfall
+2025-12-20 | Collision | Alex Windsor > Mercedes Moné | Pinfall
 2025-12-22 | Raw | Asuka > Rhea Ripley | Pinfall
 2025-12-22 | Raw | Bayley > Roxanne Perez | Pinfall
 2025-12-22 | Raw | Bronson Reed > CM Punk | Pinfall
@@ -3031,6 +3561,7 @@
 2026-01-02 | SmackDown | Damian Priest > Aleister Black | Shut in the ambulance
 2026-01-02 | SmackDown | Giulia > Chelsea Green | Pinfall
 2026-01-02 | SmackDown | Matt Cardona > Kit Wilson | Pinfall
+2026-01-03 | Collision | Darby Allin > Wheeler Yuta | Submission
 2026-01-05 | Raw | Becky Lynch > Maxxine Dupri | Pinfall
 2026-01-05 | Raw | CM Punk > Bron Breakker | Pinfall
 2026-01-05 | Raw | Liv Morgan > Lyra Valkyria | Pinfall
@@ -3041,9 +3572,13 @@
 2026-01-09 | SmackDown | Jordynne Grace > Alba Fyre | Pinfall
 2026-01-09 | SmackDown | Solo Sikoa > Uncle Howdy | Pinfall
 2026-01-09 | SmackDown | Trick Williams > Rey Fenix | Pinfall
+2026-01-10 | Collision | Mark Briscoe > Hechicero | Pinfall
+2026-01-10 | Collision | PAC > Scorpio Sky | Submission
+2026-01-10 | Collision | Ricochet > Mike Bailey | Pinfall
 2026-01-12 | Raw | Gunther > AJ Styles | Pinfall
 2026-01-12 | Raw | Je'Von Evans > Tyler Bate | Pinfall
 2026-01-12 | Raw | Liv Morgan > Asuka | Pinfall
+2026-01-14 | Dynamite | Jake Doyle > Matt Jackson | Pinfall
 2026-01-16 | SmackDown | Alexa Bliss > Giulia | Pinfall
 2026-01-16 | SmackDown | Carmelo Hayes > Leon Slater | Pinfall
 2026-01-16 | SmackDown | Damian Priest > Solo Sikoa | Pinfall
@@ -3054,11 +3589,14 @@
 2026-01-19 | Raw | Becky Lynch > Maxxine Dupri | Pinfall
 2026-01-19 | Raw | CM Punk > Finn Bálor | Pinfall
 2026-01-19 | Raw | Rey Mysterio > Bronson Reed | Pinfall
+2026-01-21 | Dynamite | Jon Moxley > Hechicero | Referee's stoppage
 2026-01-23 | SmackDown | Carmelo Hayes > Ilja Dragunov | Pinfall
 2026-01-23 | SmackDown | Giulia > Alexa Bliss | Pinfall
 2026-01-23 | SmackDown | Jade Cargill > Chelsea Green | Pinfall
 2026-01-23 | SmackDown | Nathan Frazer > Johnny Gargano | Pinfall
 2026-01-23 | SmackDown | Solo Sikoa > Dexter Lumis | Pinfall
+2026-01-24 | Collision | Claudio Castagnoli > Roderick Strong | Pinfall
+2026-01-24 | Collision | Kyle Fletcher > Billy Gunn | Pinfall
 2026-01-26 | Raw | Austin Theory > Rey Mysterio | Pinfall
 2026-01-26 | Raw | Otis > Kofi Kingston | Pinfall
 2026-01-26 | Raw | Stephanie Vaquer > Liv Morgan | Pinfall
@@ -3066,6 +3604,8 @@
 2026-01-30 | SmackDown | Axiom > Johnny Gargano | Pinfall
 2026-01-30 | SmackDown | Carmelo Hayes > Rey Fenix | Pinfall
 2026-01-30 | SmackDown | Ilja Dragunov > The Miz | Pinfall
+2026-01-31 | Collision | Dezmond Xavier > Lio Rush | Pinfall
+2026-01-31 | Collision | Willow Nightingale > Julia Hart | Pinfall
 2026-02-02 | Raw | Je'Von Evans > Ludwig Kaiser | Pinfall
 2026-02-02 | Raw | Stephanie Vaquer > Raquel Rodriguez | Pinfall
 2026-02-06 | SmackDown | Carmelo Hayes > The Miz | Pinfall
@@ -3075,10 +3615,13 @@
 2026-02-06 | SmackDown | Rhea Ripley > Giulia | Pinfall
 2026-02-06 | SmackDown | Tama Tonga > Shinsuke Nakamura | Pinfall
 2026-02-06 | SmackDown | Tiffany Stratton > Chelsea Green | Pinfall
+2026-02-07 | Collision | Matt Jackson > Bishop Kaun | Pinfall
 2026-02-09 | Raw | Je'Von Evans > Tyler Bate | Pinfall
 2026-02-09 | Raw | Jey Uso > Otis | Pinfall
 2026-02-09 | Raw | LA Knight > Penta | Pinfall
 2026-02-09 | Raw | Rhea Ripley > Lyra Valkyria | Pinfall
+2026-02-11 | Dynamite | Jon Moxley > Konosuke Takeshita | Pinfall
+2026-02-11 | Dynamite | Matt Jackson > Dezmond Xavier | Pinfall
 2026-02-13 | SmackDown | Alexa Bliss > Giulia | Pinfall
 2026-02-13 | SmackDown | Cody Rhodes > Jacob Fatu | Pinfall
 2026-02-13 | SmackDown | Jade Cargill > Jordynne Grace | Pinfall
@@ -3088,12 +3631,20 @@
 2026-02-16 | Raw | Bronson Reed > Jey Uso | Pinfall
 2026-02-16 | Raw | Je'Von Evans > Gunther | Pinfall
 2026-02-16 | Raw | Penta > Ludwig Kaiser | Pinfall
+2026-02-18 | Dynamite | Orange Cassidy > Gabe Kidd | Pinfall
 2026-02-20 | SmackDown | Aleister Black > Randy Orton | Pinfall
 2026-02-20 | SmackDown | Kiana James > Charlotte Flair | Pinfall
 2026-02-20 | SmackDown | Oba Femi > Kit Wilson | Pinfall
 2026-02-20 | SmackDown | Tama Tonga > Ilja Dragunov | Pinfall
 2026-02-20 | SmackDown | Tiffany Stratton > Alba Fyre | Pinfall
 2026-02-20 | SmackDown | Trick Williams > Damian Priest | Pinfall
+2026-02-21 | Collision | Adam Page > Ricochet | Pinfall
+2026-02-21 | Collision | Claudio Castagnoli > Josh Alexander | Pinfall
+2026-02-21 | Collision | Dezmond Xavier > Dax Harwood | Pinfall
+2026-02-21 | Collision | Konosuke Takeshita > Jon Moxley | Pinfall
+2026-02-21 | Collision | Matt Jackson > Blake Christian | Pinfall
+2026-02-21 | Collision | Megan Bayne > B3CCA | Pinfall
+2026-02-21 | Collision | Thunder Rosa > Julia Hart | Pinfall
 2026-02-23 | Raw | Je'Von Evans > Kofi Kingston | Pinfall
 2026-02-23 | Raw | Jey Uso > Bronson Reed | Pinfall
 2026-02-23 | Raw | Raquel Rodriguez > IYO SKY | Pinfall
@@ -3106,14 +3657,19 @@
 2026-02-27 | SmackDown | Uncle Howdy > Solo Sikoa | Pinfall
 2026-02-28 | WWE PLE | Randy Orton > LA Knight | Pinfall
 2026-02-28 | WWE PLE | Rhea Ripley > Tiffany Stratton | Pinfall
+2026-02-28 | Collision | Claudio Castagnoli > Josh Alexander | Pinfall
+2026-02-28 | Collision | Jamie Hayter > Gypsy Mac | Pinfall
 2026-03-02 | Raw | Chad Gable > Tyler Bate | Pinfall
 2026-03-02 | Raw | Gunther > Dragon Lee | Submission
 2026-03-02 | Raw | Penta > Dominik Mysterio | Pinfall
+2026-03-04 | Dynamite | Jamie Hayter > Cassie Lee | Pinfall
+2026-03-04 | Dynamite | MJF > Kevin Knight | Pinfall
 2026-03-06 | SmackDown | Alexa Bliss > Giulia | Pinfall
 2026-03-06 | SmackDown | Carmelo Hayes > El Hijo de Dr. Wagner Jr. | Pinfall
 2026-03-06 | SmackDown | Cody Rhodes > Drew McIntyre | Pinfall
 2026-03-06 | SmackDown | Damian Priest > Alex Shelley | Pinfall
 2026-03-06 | SmackDown | Oba Femi > Johnny Gargano | Pinfall
+2026-03-07 | Collision | Dax Harwood > Dezmond Xavier | Pinfall
 2026-03-09 | Raw | Bayley > IYO SKY | Pinfall
 2026-03-09 | Raw | Oba Femi > Rusev | Pinfall
 2026-03-09 | Raw | Penta > Ludwig Kaiser | Pinfall
@@ -3122,23 +3678,37 @@
 2026-03-13 | SmackDown | Tiffany Stratton > Kiana James | Pinfall
 2026-03-13 | SmackDown | Trick Williams > Jacob Fatu | Pinfall
 2026-03-13 | SmackDown | Uncle Howdy > Solo Sikoa | Pinfall
+2026-03-14 | Collision | Kevin Knight > El Clon | Pinfall
+2026-03-14 | Collision | Thekla > Viva Van | Pinfall
 2026-03-16 | Raw | AJ Lee > Bayley | Submission
 2026-03-16 | Raw | Ludwig Kaiser > Chad Gable | Pinfall
 2026-03-16 | Raw | Natalya > Maxxine Dupri | Submission
 2026-03-16 | Raw | Penta > Dragon Lee | Pinfall
 2026-03-16 | Raw | Stephanie Vaquer > Raquel Rodriguez | Pinfall
+2026-03-18 | Dynamite | Darby Allin > Gabe Kidd | Shut in the coffin
+2026-03-18 | Dynamite | Jon Moxley > Juice Robinson | Pinfall
 2026-03-20 | SmackDown | Aleister Black > Sami Zayn | Pinfall
 2026-03-20 | SmackDown | Alex Shelley > Nathan Frazer | Pinfall
 2026-03-20 | SmackDown | Carmelo Hayes > Ilja Dragunov | Pinfall
 2026-03-20 | SmackDown | Damian Priest > Tama Tonga | Pinfall
+2026-03-21 | Collision | Claudio Castagnoli > Komander | Pinfall
+2026-03-21 | Collision | Jamie Hayter > Julia Hart | Pinfall
+2026-03-21 | Collision | Kyle Fletcher > Robbie Eagles | Pinfall
+2026-03-21 | Collision | Rush > Alpha Zo | Pinfall
+2026-03-22 | Collision | Megan Bayne > Alex Gracia | Pinfall
+2026-03-22 | Collision | Místico > Konosuke Takeshita | Submission
 2026-03-23 | Raw | Bayley > Asuka | Pinfall
 2026-03-23 | Raw | Je'Von Evans > Grayson Waller | Pinfall
 2026-03-23 | Raw | Penta > Dominik Mysterio | Pinfall
+2026-03-25 | Dynamite | David Finlay > Orange Cassidy | Pinfall
+2026-03-25 | Dynamite | Jon Moxley > Dante Martin | Pinfall
 2026-03-27 | SmackDown | Giulia > Tiffany Stratton | Pinfall
 2026-03-27 | SmackDown | Jelly Roll > Kit Wilson | Pinfall
 2026-03-27 | SmackDown | Nikki Bella > Alexa Bliss | Pinfall
 2026-03-27 | SmackDown | Randy Orton > Matt Cardona | Pinfall
 2026-03-27 | SmackDown | Sami Zayn > Carmelo Hayes | Pinfall
+2026-03-28 | Collision | Jon Moxley > Isiah Kassidy | Pinfall
+2026-03-28 | Collision | Megan Bayne > Willow Nightingale | Pinfall
 2026-03-30 | Raw | Logan Paul > Jey Uso | Pinfall
 2026-03-30 | Raw | Penta > Kofi Kingston | Pinfall
 2026-03-30 | Raw | Raquel Rodriguez > IYO SKY | Pinfall
@@ -3152,16 +3722,23 @@
 2026-04-06 | Raw | Bayley > Lash Legend | Pinfall
 2026-04-06 | Raw | Penta > Ludwig Kaiser | Pinfall
 2026-04-06 | Raw | Rhea Ripley > Michin | Pinfall
+2026-04-08 | Dynamite | Will Ospreay > Jon Moxley | Pinfall
 2026-04-10 | SmackDown | Alexa Bliss > Bayley | Pinfall
 2026-04-10 | SmackDown | Danhausen > Kit Wilson | Pinfall
 2026-04-10 | SmackDown | Jacob Fatu > Tama Tonga | Pinfall
 2026-04-10 | SmackDown | Jade Cargill > IYO SKY | Pinfall
 2026-04-10 | SmackDown | Royce Keys > Berto | Pinfall
 2026-04-10 | SmackDown | Trick Williams > Matt Cardona | Pinfall
+2026-04-11 | Collision | Bobby Lashley > Andy Anderson | Pinfall
+2026-04-11 | Collision | David Finlay > Místico | Pinfall
+2026-04-11 | Collision | Jamie Hayter > Thekla | Pinfall
+2026-04-11 | Collision | Matt Jackson > Hechicero | Pinfall
 2026-04-13 | Raw | Je'Von Evans > Rusev | Pinfall
 2026-04-13 | Raw | Kairi Sane > IYO SKY | Pinfall
 2026-04-13 | Raw | LA Knight > Solo Sikoa | Pinfall
 2026-04-13 | Raw | Lyra Valkyria > Charlotte Flair | Pinfall
+2026-04-16 | Collision | Matt Jackson > Zachary Wentz | Pinfall
+2026-04-16 | Collision | Orange Cassidy > Jay Lethal | Submission
 2026-04-17 | SmackDown | Damian Priest > Kofi Kingston | Pinfall
 2026-04-17 | SmackDown | Royce Keys > Ilja Dragunov | Last eliminated Talla Tonga
 2026-04-17 | SmackDown | Solo Sikoa > Uncle Howdy | Pinfall
@@ -3175,6 +3752,9 @@
 2026-04-24 | SmackDown | Danhausen > The Miz | Pinfall
 2026-04-24 | SmackDown | Jacob Fatu > Solo Sikoa | Pinfall
 2026-04-24 | SmackDown | Tiffany Stratton > Giulia | Pinfall
+2026-04-25 | Collision | Claudio Castagnoli > Matt Jackson | Pinfall
+2026-04-25 | Collision | Orange Cassidy > Andrade | Pinfall
+2026-04-25 | Collision | Ricochet > Chris Jericho | Pinfall
 2026-04-27 | Raw | Becky Lynch > IYO SKY | Pinfall
 2026-04-27 | Raw | Oba Femi > Grayson Waller | Pinfall
 2026-04-27 | Raw | Penta > Rusev | Pinfall
@@ -3185,15 +3765,18 @@
 2026-05-01 | SmackDown | Jacy Jayne > Charlotte Flair | Pinfall
 2026-05-01 | SmackDown | Paige > Nia Jax | Pinfall
 2026-05-01 | SmackDown | Royce Keys > Angel | Pinfall
+2026-05-02 | Collision | Skye Blue > Nixi XS | Submission
 2026-05-04 | Raw | Chad Gable > Ludwig Kaiser | Pinfall
 2026-05-04 | Raw | Ethan Page > Penta | Pinfall
 2026-05-04 | Raw | JD McDonagh > Finn Bálor | Pinfall
 2026-05-04 | Raw | Oba Femi > Otis | Pinfall
+2026-05-06 | Collision | Matt Jackson > Claudio Castagnoli | Pinfall
 2026-05-08 | SmackDown | Jacy Jayne > Rhea Ripley | Pinfall
 2026-05-08 | SmackDown | Ricky Saints > Matt Cardona | Pinfall
 2026-05-08 | SmackDown | Royce Keys > Tama Tonga | Pinfall
 2026-05-08 | SmackDown | Talla Tonga > Damian Priest | Pinfall
 2026-05-08 | SmackDown | Tiffany Stratton > Kiana James | Pinfall
+2026-05-09 | Collision | Megan Bayne > Ruthie Slay | Pinfall
 2026-05-11 | Raw | Angelo Dawkins > Bron Breakker | Pinfall
 2026-05-11 | Raw | Dominik Mysterio > Chad Gable | Pinfall
 2026-05-11 | Raw | IYO SKY > Sol Ruca | Pinfall
@@ -3205,9 +3788,14 @@
 2026-05-15 | SmackDown | Gunther > Royce Keys | Pinfall
 2026-05-15 | SmackDown | Paige > Giulia | Pinfall
 2026-05-15 | SmackDown | Trick Williams > The Miz | Pinfall
+2026-05-16 | Collision | Megan Bayne > Allie Katch | Pinfall
+2026-05-16 | Collision | Orange Cassidy > Lee Moriarty | Pinfall
+2026-05-16 | Collision | Samoa Joe > Jay Lethal | Submission
 2026-05-18 | Raw | Finn Bálor > JD McDonagh | Pinfall
 2026-05-18 | Raw | Ludwig Kaiser > Chad Gable | Pinfall
 2026-05-18 | Raw | Seth Rollins > Austin Theory | Pinfall
+2026-05-18 | Raw | Paige > Raquel Rodriguez | Pinfall
+2026-05-20 | Collision | Dax Harwood > Orange Cassidy | Pinfall
 2026-05-22 | SmackDown | Cody Rhodes > Sami Zayn | Pinfall
 2026-05-22 | SmackDown | Rhea Ripley > Fallon Henley | Pinfall
 2026-05-22 | SmackDown | Solo Sikoa > Damian Priest | Pinfall
@@ -3223,6 +3811,9 @@
 2026-05-29 | SmackDown | Jade Cargill > Alexa Bliss | Pinfall
 2026-05-29 | SmackDown | Sami Zayn > Matt Cardona | Pinfall
 2026-05-29 | SmackDown | Tama Tonga > Damian Priest | Pinfall
+2026-05-30 | Collision | David Finlay > Austin Gunn | Pinfall
+2026-05-30 | Collision | Jon Moxley > Shawn Dean | Pinfall
+2026-05-30 | Collision | Orange Cassidy > Lance Archer | Pinfall
 2026-06-01 | Raw | IYO SKY > Roxanne Perez | Pinfall
 2026-06-01 | Raw | Oba Femi > Penta | Pinfall
 2026-06-01 | Raw | Rey Mysterio > Rusev | Pinfall
@@ -3246,6 +3837,7 @@
 2026-06-15 | Raw | Charlotte Flair > Roxanne Perez | Submission
 2026-06-15 | Raw | IYO SKY > Raquel Rodriguez | Pinfall
 2026-06-15 | Raw | Oba Femi > Dominik Mysterio | Pinfall
+2026-06-17 | Dynamite | Brody King > Jon Moxley | Pinfall
 2026-06-19 | SmackDown | Damian Priest > Tama Tonga | Pinfall
 2026-06-19 | SmackDown | Jey Uso > Je'Von Evans | Pinfall
 2026-06-19 | SmackDown | Liv Morgan > Charlotte Flair | Submission
@@ -3254,6 +3846,7 @@
 2026-06-22 | Raw | Ethan Page > Dragon Lee | Pinfall
 2026-06-22 | Raw | LA Knight > Jimmy Uso | Pinfall
 2026-06-22 | Raw | Paige > Bayley | Pinfall
+2026-06-24 | Dynamite | Matt Jackson > Mikey Nicholls | Pinfall
 2026-06-26 | SmackDown | Giulia > Kiana James | Pinfall
 2026-06-26 | SmackDown | Jade Cargill > Chelsea Green | Pinfall
 2026-06-26 | SmackDown | Matt Cardona > Angel | Pinfall
@@ -3278,6 +3871,7 @@
 2026-07-10 | SmackDown | Jimmy Uso > Royce Keys | Pinfall
 2026-07-13 | Raw | Chad Gable > Dominik Mysterio | Pinfall
 2026-07-13 | Raw | IYO SKY > Roxanne Perez | Pinfall
+2026-07-15 | Dynamite | Darby Allin > Brian Cage | Pinfall
 2026-07-17 | SmackDown | Erik > Axiom | Pinfall
 2026-07-17 | SmackDown | Finn Bálor > Talla Tonga | Pinfall
 2026-07-17 | SmackDown | Tiffany Stratton > Jacy Jayne | Pinfall
@@ -3293,6 +3887,7 @@
 2026-07-27 | Raw | Ethan Page > Rey Mysterio | Pinfall
 2026-07-27 | Raw | Je'Von Evans > Rusev | Pinfall
 2026-07-27 | Raw | Raquel Rodriguez > Sol Ruca | Pinfall
+2026-07-29 | Dynamite | Jon Moxley > Komander | Submission
 2026-07-31 | SmackDown | Lash Legend > Giulia | Pinfall
 2026-07-31 | SmackDown | Michin > Tiffany Stratton | Pinfall
 2026-07-31 | SmackDown | Rey Fenix > JD McDonagh | Pinfall
@@ -3314,30 +3909,39 @@
 2026-08-03 | Raw | Je'Von Evans > Ethan Page | Pinfall
 2026-08-07 | SmackDown | Baron Corbin > Trick Williams | Pinfall
 2026-08-07 | SmackDown | Charlotte Flair > Jade Cargill | Pinfall
+2026-08-07 | SmackDown | Fallon Henley > Chelsea Green | Pinfall
 2026-08-10 | Raw | Austin Theory > Akira Tozawa | Pinfall
 2026-08-10 | Raw | Dragon Lee > Dominik Mysterio | Pinfall
 2026-08-10 | Raw | Jey Uso > Solo Sikoa | Pinfall
 2026-08-10 | Raw | Penta > Laredo Kid | Pinfall
 2026-08-10 | Raw | Sol Ruca > Raquel Rodriguez | Pinfall
+2026-08-12 | Dynamite | Jon Moxley > Jack Perry | Submission
+2026-08-12 | Dynamite | MJF > Mike Bailey | Submission
 2026-08-14 | SmackDown | Baron Corbin > Carmelo Hayes | Pinfall
 2026-08-14 | SmackDown | Gunther > Matt Cardona | Submission
 2026-08-14 | SmackDown | Jacy Jayne > Tiffany Stratton | Pinfall
 2026-08-14 | SmackDown | Tama Tonga > Damian Priest | Pinfall
+2026-08-15 | Collision | Megan Bayne > Rachelle Riveter | Pinfall
 2026-08-17 | Raw | Chad Gable > Rey Mysterio | Pinfall
 2026-08-17 | Raw | Dragon Lee > El Hijo de Dr. Wagner Jr. | Pinfall
 2026-08-17 | Raw | Je'Von Evans > JD McDonagh | Pinfall
 2026-08-17 | Raw | Rey Fenix > El Fiscal | Pinfall
 2026-08-17 | Raw | Sol Ruca > Lyra Valkyria | Pinfall
+2026-08-19 | Dynamite | Jon Moxley > Jay White | Pinfall
+2026-08-19 | Dynamite | Nigel McGuinness > Hechicero | Submission
 2026-08-21 | SmackDown | CM Punk > Kevin Owens | Pinfall
 2026-08-21 | SmackDown | Lash Legend > Tiffany Stratton | Pinfall
 2026-08-21 | SmackDown | Tama Tonga > Damian Priest | Pinfall
+2026-08-22 | Collision | Bobby Lashley > Ryan O'Neill | Submission
 2026-08-24 | Raw | Big Cass > Je'Von Evans | Pinfall
 2026-08-24 | Raw | Penta > La Parka | Pinfall
 2026-08-24 | Raw | Rey Fenix > Dragon Lee | Pinfall
 2026-08-24 | Raw | Stephanie Vaquer > Roxanne Perez | Pinfall
+2026-08-26 | Dynamite | Nigel McGuinness > Kyle O'Reilly | Submission
 2026-08-28 | SmackDown | Jacy Jayne > Paige | Pinfall
 2026-08-28 | SmackDown | Nia Jax > Tiffany Stratton | Pinfall
 2026-08-28 | SmackDown | Tatum Paxley > Michin | Pinfall
+2026-08-29 | Collision | David Finlay > Ronan King | Pinfall
 2026-08-31 | Raw | Dominik Mysterio > Je'Von Evans | Pinfall
 2026-08-31 | Raw | Dragon Lee > Ethan Page | Pinfall
 2026-08-31 | Raw | Penta > Rey Fenix | Pinfall
@@ -3346,10 +3950,13 @@
 2026-09-04 | SmackDown | Charlotte Flair > Fallon Henley | Pinfall
 2026-09-04 | SmackDown | Nia Jax > Tiffany Stratton | Pinfall
 2026-09-04 | SmackDown | Shinsuke Nakamura > The Miz | Pinfall
+2026-09-05 | Collision | Chris Sabin > Blake Christian | Pinfall
+2026-09-05 | Collision | Matt Jackson > Brian Cage | Pinfall
 2026-09-07 | Raw | Bron Breakker > Rey Mysterio | Pinfall
 2026-09-07 | Raw | Joe Hendry > JD McDonagh | Pinfall
 2026-09-07 | Raw | Liv Morgan > Stephanie Vaquer | Pinfall
 2026-09-07 | Raw | Sol Ruca > Lyra Valkyria | Pinfall
+2026-09-09 | Dynamite | Kyle Fletcher > Matt Jackson | Put through a table
 2026-09-11 | SmackDown | Chelsea Green > Nia Jax | Pinfall
 2026-09-11 | SmackDown | Erik > Damian Priest | Pinfall
 2026-09-11 | SmackDown | Nikki Bella > Paige | Pinfall
@@ -3369,10 +3976,13 @@
 2026-09-25 | SmackDown | Jacy Jayne > Tiffany Stratton | Pinfall
 2026-09-25 | SmackDown | Lash Legend > Charlotte Flair | Pinfall
 2026-09-25 | SmackDown | Trick Williams > Baron Corbin | Pinfall
+2026-09-26 | Collision | Jack Perry > Katsuyori Shibata | Pinfall
 2026-09-28 | Raw | Dragon Lee > Big Cass | Pinfall
 2026-09-28 | Raw | IYO SKY > Lyra Valkyria | Pinfall
 2026-09-28 | Raw | Lola Vice > Roxanne Perez | Pinfall
 2026-09-28 | Raw | Penta > Dominik Mysterio | Pinfall
+2026-09-30 | Dynamite | Claudio Castagnoli > Josh Alexander | Pinfall
+2026-09-30 | Dynamite | Kenny Omega > Kyle Fletcher | Pinfall
 2026-10-02 | SmackDown | Blake Monroe > Giulia | Pinfall
 2026-10-02 | SmackDown | Kevin Owens > Johnny Gargano | Pinfall
 2026-10-02 | SmackDown | Ricky Saints > Rey Fenix | Pinfall
@@ -3389,6 +3999,7 @@
 2026-10-10 | WWE PLE | Penta > CM Punk | Took down the briefcase
 2026-10-10 | WWE PLE | Roman Reigns > LA Knight | Pinfall
 2026-10-10 | WWE PLE | Tiffany Stratton > Jacy Jayne | Took down the briefcase
+2026-10-10 | Collision | Claudio Castagnoli > Orange Cassidy | Pinfall
 2026-10-12 | Raw | Chad Gable > Rey Fenix | Submission
 2026-10-12 | Raw | Rey Mysterio > Big Cass | Pinfall
 2026-10-12 | Raw | Roxanne Perez > Chelsea Green | Pinfall
@@ -3408,12 +4019,17 @@
 2026-10-26 | Raw | Ethan Page > Chad Gable | Pinfall
 2026-10-26 | Raw | IYO SKY > Raquel Rodriguez | Pinfall
 2026-10-26 | Raw | Sami Zayn > Je'Von Evans | Pinfall
+2026-10-28 | Dynamite | Alex Shelley > Dax Harwood | Pinfall
+2026-10-28 | Dynamite | Jay White > Jon Moxley | Pinfall
 2026-10-30 | SmackDown | Chelsea Green > Nikki Bella | Pinfall
 2026-10-30 | SmackDown | Jade Cargill > Tatum Paxley | Pinfall
 2026-10-30 | SmackDown | Rey Fenix > Ricky Saints | Pinfall
 2026-10-30 | SmackDown | Sami Zayn > Trick Williams | Pinfall
+2026-10-31 | Collision | Juice Robinson > Orange Cassidy | Pinfall
+2026-10-31 | Collision | Konosuke Takeshita > Adam Priest | Pinfall
 2026-11-02 | Raw | Bron Breakker > Penta | Pinfall
 2026-11-02 | Raw | Ethan Page > Chad Gable | Pinfall
+2026-11-04 | Dynamite | Kyle Fletcher > Will Ospreay | Adam Copeland surrendered
 2026-11-06 | SmackDown | Damian Priest > Nathan Frazer | Referee's stoppage
 2026-11-06 | SmackDown | Kevin Owens > CM Punk | Pinfall
 2026-11-06 | SmackDown | Shinsuke Nakamura > Tama Tonga | Pinfall
@@ -3422,6 +4038,8 @@
 2026-11-07 | WWE PLE | Penta > Bron Breakker | Pinfall
 2026-11-07 | WWE PLE | Roman Reigns > Sami Zayn | Pinfall
 2026-11-07 | WWE PLE | Tiffany Stratton > Chelsea Green | Pinfall
+2026-11-07 | Collision | Dax Harwood > Alex Shelley | Pinfall
+2026-11-07 | Collision | Jon Moxley > Shane Taylor | Pinfall
 2026-11-09 | Raw | Bayley > Michin | Pinfall
 2026-11-09 | Raw | IYO SKY > Roxanne Perez | Pinfall
 2026-11-09 | Raw | Rey Fenix > Chad Gable | Pinfall
@@ -3435,15 +4053,22 @@
 2026-11-20 | SmackDown | Jade Cargill > Charlotte Flair | Pinfall
 2026-11-20 | SmackDown | Kevin Owens > Gunther | Pinfall
 2026-11-20 | SmackDown | Rey Fenix > Kit Wilson | Pinfall
+2026-11-21 | Collision | Claudio Castagnoli > Shane Taylor | Pinfall
+2026-11-21 | Collision | Jay White > Ricochet | Submission
+2026-11-21 | Collision | Megan Bayne > Viva Van | Pinfall
 2026-11-23 | Raw | Ethan Page > Rey Fenix | Pinfall
 2026-11-23 | Raw | Rey Mysterio > Dominik Mysterio | Pinfall
 2026-11-23 | Raw | Sol Ruca > Lyra Valkyria | Pinfall
 2026-11-23 | Raw | Stephanie Vaquer > Fallon Henley | Pinfall
+2026-11-26 | Collision | Julia Hart > Anna Jay | Pinfall
+2026-11-26 | Collision | Swerve Strickland > Josh Alexander | Pinfall
 2026-11-27 | SmackDown | Alexa Bliss > Michin | Pinfall
 2026-11-27 | SmackDown | Chelsea Green > Blake Monroe | Pinfall
+2026-11-27 | SmackDown | Sami Zayn > Kevin Owens | Pinfall
 2026-11-28 | WWE PLE | Charlotte Flair > Jade Cargill | Pinfall
 2026-11-28 | WWE PLE | Liv Morgan > Becky Lynch | Pinfall
 2026-11-28 | WWE PLE | Rey Mysterio > Cody Rhodes | Pinfall
+2026-11-28 | WWE PLE | Roman Reigns > Royce Keys | Pinfall
 2026-11-30 | Raw | Bronco Nima > Otis | Pinfall
 2026-11-30 | Raw | Chad Gable > Big Cass | Pinfall
 2026-11-30 | Raw | IYO SKY > Sol Ruca | Pinfall
@@ -3464,9 +4089,13 @@
 2026-12-12 | WWE PLE | Finn Bálor > Gunther | Pinfall
 2026-12-12 | WWE PLE | Sami Zayn > Kevin Owens | Pinfall
 2026-12-12 | WWE PLE | Tiffany Stratton > Chelsea Green | Pinfall
+2026-12-12 | Collision | Kris Statlander > Athena | Pinfall
+2026-12-12 | Collision | Místico > Dezmond Xavier | Pinfall
+2026-12-12 | Collision | Swerve Strickland > The Beast Mortos | Pinfall
 2026-12-14 | Raw | Bayley > Stephanie Vaquer | Pinfall
 2026-12-14 | Raw | Carmelo Hayes > Pete Dunne | Pinfall
 2026-12-14 | Raw | LA Knight > JD McDonagh | Pinfall
+2026-12-16 | Collision | Swerve Strickland > Mark Davis | Pinfall
 2026-12-18 | SmackDown | Charlotte Flair > Nia Jax | Pinfall
 2026-12-18 | SmackDown | Chelsea Green > Blake Monroe | Pinfall
 2026-12-18 | SmackDown | Damian Priest > Trick Williams | Pinfall
