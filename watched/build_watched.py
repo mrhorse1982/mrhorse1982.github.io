@@ -115,6 +115,8 @@ CORRECTIONS = {
     ("2024-09-09", "Raw"): [("American Made", 0, "M | Erick Rowan & Dexter Lumis & Joe Gacy & Nikki Cross | Chad Gable & Brutus Creed & Julius Creed & Ivy Nile | PIN | Street Fight"),
                             ("Finn Bálor defeats Rey Mysterio via DQ", 4, "M | Rey Mysterio | Finn Bálor | DQ")],
     ("2025-04-04", "SmackDown"): [(None, 1, "M | LA Knight | Tama Tonga | PIN")],
+    ("2026-01-31", "WWE PLE"): [("Motor City Machine Guns", 1, "M | Alex Shelley & Chris Sabin & Shinsuke Nakamura | Kofi Kingston & Xavier Woods & Grayson Waller | def | Six-man tag team match | - | - | 11:15")],
+    ("2026-04-18", "WWE PLE"): [("The Usos (Jey Uso and Jimmy Uso) and LA Knight", 0, "M | Jey Uso & Jimmy Uso & LA Knight | Logan Paul & Austin Theory & IShowSpeed | PIN | Six-man tag team match | - | - | 7:10")],
 }
 
 def clean(txt):
