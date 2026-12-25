@@ -9,10 +9,11 @@ Sources
   folder, a list of events in the same compact format as data.json (see EXTRA FORMAT below).
 
 - people.json: wrestlers who have died (dagger, dates and the In Memoriam tab).
-- rumbles_history.txt: the Royal Rumbles before 2023, for the Royal Rumbles tab and wrestler pages. Never counted as matches watched.
+- rumbles_history.txt: the Royal Rumbles from before the watched shows start, for the Royal Rumbles tab and wrestler pages. Never counted as matches watched.
 - aew/: every Dynamite, Collision and Rampage, a file per show per year.
 - rumbles.txt: every Royal Rumble entrant, with times and eliminations (the source only has the last two).
 - finishes.txt: how a match was won (pinfall, submission...), for results that don't say.
+- title_247.txt: every WWE 24/7 Championship reign.
 - titles.json: hand-kept title history (see its _readme) used for the title pages.
 
 Usage: python3 build_watched.py [/path/to/wrestling-dashboard]
@@ -24,11 +25,14 @@ import json, re, sys, glob, os, collections, unicodedata
 from import_results import parse_aew, parse_match
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-START = "2023-01-01"
-NXT_PLE = re.compile(r"^(NXT\b|Vengeance Day|Stand & Deliver|Battleground|Heatwave|No Mercy|Halloween Havoc|Deadline|The Great American Bash)")
+START = "2019-10-02"  # the first AEW Dynamite
+NXT_PLE = re.compile(r"^(NXT\b|Vengeance Day|Stand & Deliver|Battleground|Heatwave|No Mercy|Halloween Havoc|Deadline|The Great American Bash|Worlds Collide)")
+SPECIALS = {"Starrcade", "Tribute To The Troops"}  # not pay-per-views, left out like Saturday Night's Main Event
 MAIN_ROSTER_ALWAYS = {"Evolution"}
 ALIASES = {"Rollins": "Seth Rollins", "#DIY Tommaso Ciampa": "Tommaso Ciampa", "Veer": "Veer Mahaan", "Brutus": "Brutus Creed",
-           "Bravo": "Bravo Americano", "Alan": "Akam"}
+           "Bravo": "Bravo Americano", "Alan": "Akam",
+           "Rey": "Rey Mysterio", "Shotzi Blackeart": "Shotzi Blackheart", "ma.cé": "ma.çé", "Ali": "Mustafa Ali", "Ciampa": "Tommaso Ciampa", "a local competitor": "Local competitor",
+           "2 local competitors": "Two local competitors", "3 local competitors": "Three local competitors", "4 local competitors": "Four local competitors", "3 ninjas": "Three ninjas"}
 # One page per person: name used on the night -> the wrestler's page. The match keeps the name used.
 RENAMES = {
     "Butch": "Pete Dunne", "Rayo Americano": "Pete Dunne", "Bravo Americano": "Tyler Bate",
@@ -47,6 +51,18 @@ RENAMES = {
     "Matt Lee": "Matt Menard", "Jeff Parker": "Angelo Parker", "Allie": "The Bunny", "Johnny Elite": "Johnny TV", "Santana": "Mike Santana",
     "Billy": "Billy Gunn", "Daddy Ass": "Billy Gunn", "MT Nakazawa": "Michael Nakazawa", "Bulk Bronson": "Bear Bronson", "Stokely": "Stokely Hathaway",
     "Pineapple Pete": "Suge D", "Paul Wight": "Big Show", "Black Taurus": "The Beast Mortos",
+    # WWE names from before 2023
+    "Riddle": "Matt Riddle", "Cesaro": "Claudio Castagnoli", "Daniel Bryan": "Bryan Danielson", "King Corbin": "Baron Corbin", "Happy Corbin": "Baron Corbin",
+    "Sasha Banks": "Mercedes Moné", "John Morrison": "Johnny TV", "Angel Garza": "Angel", "Humberto Carrillo": "Berto", "Nikki A.S.H.": "Nikki Cross",
+    "Doudrop": "Piper Niven", "Ruby Riott": "Ruby Soho", "Murphy": "Buddy Matthews", "Buddy Murphy": "Buddy Matthews", "Peyton Royce": "Cassie Lee",
+    "Billie Kay": "Jessie McKay", "T-BAR": "Dijak", "MACE": "Mason Madden", "Shorty G": "Chad Gable", "Shorty Gable": "Chad Gable", "Queen Zelina": "Zelina Vega",
+    "Theory": "Austin Theory", "Ezekiel": "Elias", "Dash Wilder": "Cash Wheeler", "Scott Dawson": "Dax Harwood", "The Fiend": "Bray Wyatt",
+    "King Woods": "Xavier Woods", "King Nakamura": "Shinsuke Nakamura", "Kalisto": "Samuray Del Sol", "Reginald": "Reggie", "WALTER": "Gunther",
+    "Dabba-Kato": "Commander Azeez", "Luke Harper": "Mr. Brodie Lee", "Io Shirai": "IYO SKY", "Shotzi Blackheart": "Shotzi", "El Gran Gordo": "Otis",
+    "Isaiah Scott": "Swerve Strickland", "Marcel Barthel": "Ludwig Kaiser", "Fabian Aichner": "Giovanni Vinci", "Reckoning": "Michin", "Slapjack": "Shane Thorne",
+    "Sarah Logan": "Valhalla", "Bo Dallas": "Uncle Howdy", "Christian": "Christian Cage", "Steve Austin": "Stone Cold Steve Austin", "Sin Cara": "Hunico",
+    "KJ Orso": "Fuego Del Sol", "Leon Ruff": "Leon Ruffin", "Tehuti Miles": "Ashante Adonis", "Cal Bloom": "Von Wagner", "Daniel Vidot": "Xyon Quinn",
+    "Chase Parker": "Angelo Parker", "Matt Martel": "Matt Menard", "Ember Moon": "Athena", "Santina Marella": "Santino Marella", "Hurricane Helms": "The Hurricane",
 }
 AMERICANO = "El Grande Americano"
 AMERICANO_SWAP = "2025-06-30"  # Chad Gable was injured and Ludwig Kaiser took over the mask on this Raw
@@ -56,6 +72,18 @@ LIVE_NAMES = {"Nick Nemeth": "Dolph Ziggler", "John Morrison": "Johnny TV", "Joh
               "Brian Kendrick": "The Brian Kendrick", "Gregory Helms": "The Hurricane", "Maria": "Maria Kanellis"}
 # Source teams that are split or joined wrongly: (date, first winner) -> teams, winners first
 TEAM_FIXES = {
+    ("2019-10-31", "Karl Anderson"): (1, [["Karl Anderson", "Luke Gallows"], ["Curt Hawkins", "Matt Cardona"], ["Dolph Ziggler", "Robert Roode"], ["Otis", "Tucker"], ["Uncle Howdy", "Curtis Axel"],
+        ["Gran Metalik", "Lince Dorado"], ["Big E", "Kofi Kingston"], ["Cash Wheeler", "Dax Harwood"], ["Erik", "Ivar"]]),
+    ("2019-11-24", "Bianca Belair"): (1, [["Rhea Ripley", "Bianca Belair", "Candice LeRae", "IYO SKY", "Toni Storm"], ["Charlotte Flair", "Asuka", "Kairi Sane", "Natalya", "Valhalla"],
+        ["Mercedes Moné", "Carmella", "Dana Brooke", "Lacey Evans", "Nikki Cross"]]),
+    ("2019-11-24", "Braun Strowman"): (1, [["Roman Reigns", "Braun Strowman", "Baron Corbin", "Mustafa Ali", "Chad Gable"], ["Seth Rollins", "Drew McIntyre", "Kevin Owens", "Randy Orton", "Ricochet"],
+        ["Tommaso Ciampa", "Damian Priest", "Keith Lee", "Matt Riddle", "Gunther"]]),
+    ("2020-03-08", "The Miz"): (1, [["The Miz", "Johnny TV"], ["Big E", "Kofi Kingston"], ["Jey Uso", "Jimmy Uso"], ["Otis", "Tucker"], ["Gran Metalik", "Lince Dorado"], ["Dolph Ziggler", "Robert Roode"]]),
+    ("2020-12-20", "Chad Gable"): (1, [["Big E", "Bryan Danielson", "Chad Gable", "Otis"], ["Baron Corbin", "Sami Zayn", "Claudio Castagnoli", "Shinsuke Nakamura"]]),
+    ("2021-04-05", "Shayna Baszler"): (1, [["Shayna Baszler", "Nia Jax"], ["Asuka", "Rhea Ripley"]]),
+    ("2021-05-21", "Apollo Crews"): (1, [["Apollo Crews"], ["Big E"], ["Kevin Owens"], ["Sami Zayn"]]),
+    ("2021-09-10", "Big E"): (1, [["Big E", "Shinsuke Nakamura", "Rick Boogs", "Rey Mysterio", "Dominik Mysterio"], ["Sami Zayn", "Apollo Crews", "Otis", "Dolph Ziggler", "Robert Roode"]]),
+    ("2022-06-20", "Bobby Lashley"): (1, [["Bobby Lashley"], ["Chad Gable", "Otis", "Austin Theory"]]),
     ("2023-01-16", "Bobby Lashley"): (1, [["Bobby Lashley"], ["Seth Rollins"], ["Finn Bálor"], ["Baron Corbin"], ["The Miz"], ["Dolph Ziggler"]]),
     ("2023-03-10", "Drew McIntyre"): (2, [["Drew McIntyre"], ["Sheamus"], ["Karrion Kross"], ["LA Knight"], ["Xavier Woods"]]),
     # 20 women: https://nodq.com/?p=77875
@@ -72,6 +100,14 @@ TEAM_FIXES = {
 # Results the WWE source has wrong or left out, each checked against two results sites.
 # (date, show): [(start of the wrong match's text or None to add one, position, corrected match or None to drop it)]
 CORRECTIONS = {
+    ("2020-02-17", "Raw"): [("Murphy & AOP", 3, "M | Kevin Owens & Erik & Ivar | Murphy & Akam & Rezar | DQ")],
+    ("2020-03-06", "SmackDown"): [("Naomi & Lacey Evans", 0, "M | Bayley & Sasha Banks | Naomi & Lacey Evans | PIN")],
+    ("2020-08-10", "Raw"): [(None, 0, "M | Seth Rollins | Humberto Carrillo | PIN")],
+    ("2021-01-25", "Raw"): [("Charlotte Flair vs. Shayna Baszler", 0, "M | Charlotte Flair | Shayna Baszler | DQ"), (None, 1, "M | Charlotte Flair & Mandy Rose & Dana Brooke | Shayna Baszler & Nia Jax & Lacey Evans | CO")],
+    ("2021-05-10", "Raw"): [("Bobby Lashley defeats Drew McIntyre via DQ", 9, "M | Drew McIntyre | Bobby Lashley | DQ")],
+    ("2021-11-05", "SmackDown"): [(None, 0, "M | Naomi | Shayna Baszler | PIN")],
+    ("2021-11-08", "Raw"): [(None, 7, "M | Drake Maverick | Byron Saxton | PIN | - | WWE 24/7 Championship | CHANGE")],
+    ("2022-02-21", "Raw"): [("Damian Priest defeats Cedric Alexander", 3, "M | Damian Priest | Shelton Benjamin | PIN")],
     ("2023-05-29", "Raw"): [("Finn Bálor defeats Shinsuke Nakamura", 0, None)],  # happened a week earlier
     ("2023-11-13", "Raw"): [(None, 5, "M | The Miz | Ivar | PIN")],
     ("2024-08-12", "Raw"): [(None, 1, "M | Odyssey Jones | Vincent Winey | PIN")],
@@ -94,6 +130,30 @@ def base_name(n):
     n = re.sub(r"\s*\((wrestler|professional wrestler)\)$", "", n).strip()
     return ALIASES.get(n, n)
 
+# Backstage contests the dataset lists as matches
+NOT_MATCHES = re.compile(r"^(Dark\b|(Basketball|Golf|Bowling) Game|Axe Throwing|Decathlon|Arm Wrestling|Ultimate Athlete Obstacle)")
+BOTH = {"WWE Championship / WWE Universal Championship": "Undisputed WWE Universal Championship",
+        "WWE Raw Tag Team Championship vs. WWE SmackDown Tag Team Championship Unification Match": "Undisputed WWE Tag Team Championship"}
+
+def tidy_labels(kind, title):
+    """One wording for match types and titles. The dataset's 2019 shows say "WWE RAW Tag Team Title Match", later ones "WWE Raw Tag Team Championship"."""
+    title = BOTH.get(title, re.sub(r"Tean\b", "Team", title))
+    if re.search(r"Qualifying", title) and not kind:
+        return title, ""
+    if re.search(r"\bTitle\b", title) and not title.startswith('"'):
+        title = title.replace("RAW", "Raw").replace("WWE NXT", "NXT").replace("Title", "Championship")
+        kind = kind.replace("RAW", "Raw").replace("WWE NXT", "NXT")
+        if "#1 Contendership" in kind:
+            m = re.match(r"(.+?) Title #1 Contendership ?(.*)", kind)
+            return f"#1 Contender ({m[1]} Championship) {m[2]}".strip(), ""
+        kind = re.sub(r"^.*? Title ", "", kind)
+    kind = re.sub(r"^Non Title (RAW vs)", r"\1", kind)
+    if kind == "The Rock": kind = "Singles match"  # a bad link in the source: Seth Rollins v Cesaro
+    if re.fullmatch(r"(Non Title )?((Singles|(Six|Eight|Ten) Man Tag Team|Six Pack Tag|Tag Team|Mixed Tag Team) )?Match", kind, re.I): kind = ""
+    title = re.sub(r": Winners?$", "", title).replace("WWE RAW", "WWE Raw").replace("he gest a", "he gets a").replace("match af Fastlane", "match at Fastlane")
+    # results sites put the winner's label on a battle royal
+    return re.sub(r": Winners?$", "", kind.replace("Conteder", "Contender").replace("Winner ears", "Winner earns")), title
+
 def load_wwe(src):
     html = open(os.path.join(src, "index.html"), encoding="utf-8").read()
     dec = json.JSONDecoder(); events = {}
@@ -109,22 +169,33 @@ def load_wwe(src):
     for e in events.values():
         d = e.get("air_date") or ""
         if d < START or e["show_type"] not in ("Raw", "SmackDown", "PPV"): continue
+        # filed under the night it was taped. The show that did air on 16 December is in results/
+        late = d == "2019-12-16" and e["show_type"] == "Raw"
+        if late: d = "2019-12-23"
         if e["show_type"] == "PPV":
             nm = e.get("ppv_name") or e.get("title") or ""
+            nm = re.sub(r"^WWE (.*) \d{4}$", r"\1", nm).replace("Hell In A Cell", "Hell in a Cell")
+            if nm in SPECIALS: continue
             if NXT_PLE.match(nm) and nm not in MAIN_ROSTER_ALWAYS: continue
             show, title = "WWE PLE", nm
         else:
             show = "Raw" if e["show_type"] == "Raw" else "SmackDown"
-            title = f"{show} #{e['episode_number']}" if e.get("episode_number") else show
+            title = f"{show} #{e['episode_number'] + late}" if e.get("episode_number") else show
         ms = []
         for m in sorted(matches.get(str(e["id"]), []), key=lambda x: x.get("match_order") or 0):
+            kind, belt = clean(m.get("match_type")), clean(m.get("title_at_stake"))
+            if d < "2023":  # the later shows are already worded one way
+                if NOT_MATCHES.match(kind): continue
+                kind, belt = tidy_labels(kind, belt)
             teams = []
             for t in m.get("teams") or []:
                 ppl = [base_name(p) for p in (t.get("participants") or []) if p]
                 if not ppl: continue
                 teams.append({"n": ppl, "w": bool(t.get("was_winner")), "c": bool(t.get("was_champion_entering")),
                               "tn": clean(t.get("team_name")) if len(ppl) > 1 else ""})
-            ms.append({"type": clean(m.get("match_type")), "title": clean(m.get("title_at_stake")),
+            if "7-Way" in belt and len(teams) == 2:  # the six losers come as one team, champion first
+                teams[1:] = [{"n": [p], "w": False, "c": i == 0, "tn": ""} for i, p in enumerate(teams[1]["n"])]
+            ms.append({"type": kind, "title": belt,
                        "nc": m.get("result_method") != "defeated", "dur": m.get("duration_seconds"),
                        "desc": clean(m.get("raw_description")), "teams": teams})
         out.append({"id": f"wwe{e['id']}", "date": d, "show": show, "title": title,
@@ -141,7 +212,7 @@ def unify_names(events):
     for e in events:
         for m in e["matches"]:
             for t in m["teams"]:
-                t["n"] = [best[key(p)] for p in t["n"]]
+                t["n"] = [p if p in RENAMES else best[key(p)] for p in t["n"]]  # MACE and ma.çé are two names, not two spellings
 
 def secs(t):
     return sum(int(x) * 60 ** i for i, x in enumerate(reversed(t.split(":"))))
@@ -160,7 +231,7 @@ def read_rumbles(name):
     return out
 
 def past_rumbles():
-    """The Royal Rumbles from before 2023. They stay out of the events, so no match record or title counts them. The page lists them on each entrant's page.
+    """The Royal Rumbles from before the watched shows start. They stay out of the events, so no match record or title counts them. The page lists them on each entrant's page.
     Each keeps the names used that night, with "id" pointing at the one name that person's totals go under (the last column in the file)."""
     out = read_rumbles("rumbles_history.txt")
     for r in out:
@@ -173,7 +244,7 @@ def add_rumbles(events):
     for i, r in enumerate(out):
         winner = next(x["n"] for x in r["rows"] if x["out"] == "W")
         ev, m = next((e, m) for e in events if e["date"] == r["date"] for m in e["matches"]
-                     if m["type"].lower() == "royal rumble match" and m["teams"][0]["n"] == [winner])
+                     if m["type"].lower() == "royal rumble match" and winner in (m["teams"][0]["n"][0], m.get("as", {}).get(m["teams"][0]["n"][0])))
         r["ev"], m["rr"] = ev["id"], i
         m.pop("as", None)
         order = sorted((x for x in r["rows"] if x["out"] != "X"), key=lambda x: -99 if x["out"] == "W" else -x["out"])
@@ -250,9 +321,11 @@ def add_finishes(events):
             date, show, names, how = [x.strip() for x in line.split(" | ")]
             rows[(date, show, *names.split(" > "))] = how
     for e in events:
+        # pairs who also had a match with a winner that night, so a row is about that one and not their no contest
+        won = {frozenset((t["n"][0], u["n"][0])) for m in e["matches"] if not m["nc"] for t in m["teams"] if t["w"] for u in m["teams"] if not u["w"]}
         for m in e["matches"]:
             if len(m["teams"]) < 2: continue
-            if m["nc"]:
+            if m["nc"] and frozenset((m["teams"][0]["n"][0], m["teams"][1]["n"][0])) not in won:
                 for a, b in (m["teams"][:2], m["teams"][1::-1]):
                     if (e["date"], e["show"], a["n"][0], b["n"][0]) in rows: a["w"], m["nc"] = True, False
             win, lose = [t for t in m["teams"] if t["w"]], [t for t in m["teams"] if not t["w"]]
@@ -276,6 +349,36 @@ def belts_for(title, titles):
                 best = len(name)
     return ids
 
+def fixed_history(d, events):
+    """Reigns for a title that mostly changed hands outside matches, from its own file. Matches on the shows are linked to the reign they began."""
+    reigns = []
+    for line in open(os.path.join(HERE, d["history"]), encoding="utf-8"):
+        if not line.strip() or line.startswith("#"): continue
+        date, who, where = [x.strip() for x in line.split(" | ")]
+        beat = reigns[-1]["champs"] if reigns else []
+        if reigns: reigns[-1]["to"] = date
+        reigns.append({"champs": [who], "from": date, "def": 0, "segs": [{"n": [who], "from": date, "def": 0}], "where": where, "beat": beat})
+    reigns[-1]["to"] = d["retired"]
+    used = set()
+    for e in events:
+        for m in e["matches"]:
+            if d["id"] not in m["belts"]: continue
+            win = next((t for t in m["teams"] if t["w"]), None)
+            champ = next((t for t in m["teams"] if t["c"]), None)
+            if m["nc"]: m["out"] = "nc"
+            elif win is champ and win: m["out"] = "ret"
+            elif m.get("dq"): m["out"] = "retdq"
+            else:
+                m["out"] = "new"
+                r = next((i for i, r in enumerate(reigns) if i not in used and r["from"] == e["date"] and r["champs"][0] in win["n"]), None)
+                if r is None: print("CHECK", e["date"], e["show"], d["name"], "no such reign in", d["history"], win["n"]); continue
+                used.add(r); reigns[r]["ev"] = e["id"]
+                continue
+            held = [r for r in reigns if r["from"] <= e["date"] <= r["to"] and champ and r["champs"][0] in champ["n"]]
+            if held: held[-1]["def"] += 1; held[-1]["segs"][-1]["def"] += 1
+            else: print("CHECK", e["date"], e["show"], d["name"], "defended by", champ and champ["n"], "who wasn't champion in", d["history"])
+    return reigns
+
 def build_titles(events):
     """Mark every title match with its outcome and work out each title's reigns."""
     conf = json.load(open(os.path.join(HERE, "titles.json"), encoding="utf-8"))
@@ -287,6 +390,9 @@ def build_titles(events):
                 m["dq"] = True
     out = []
     for d in defs:
+        if d.get("history"):
+            out.append({k: d[k] for k in ("id", "name", "about", "retired") if k in d} | {"reigns": fixed_history(d, events)})
+            continue
         reigns = []
         def new(champs, date, **kw):
             if reigns and not reigns[-1].get("to"): reigns[-1]["to"] = date
@@ -307,6 +413,8 @@ def build_titles(events):
                 off_show(todo.pop(0))
             for k, m in enumerate(e["matches"]):
                 if d["id"] not in m["belts"]: continue
+                if e["date"] >= d.get("retired", "9"):
+                    m["belts"].remove(d["id"]); continue
                 cur = reigns[-1]["champs"] if reigns else []
                 win = [t for t in m["teams"] if t["w"]]
                 split = conf["split"].get(e["date"], {}).get(d["id"]) if len(win) > 1 else None
@@ -321,23 +429,25 @@ def build_titles(events):
                     side = marked[0]
                     if d.get("guest"): new(side["n"], e["date"], ev=e["id"], seenAs=True)
                     else: print("CHECK", e["date"], e["show"], d["name"], "champion in match:", side["n"], "title history says:", cur or "vacant")
-                elif cur and not side and not m["title"].startswith("Interim"):
+                elif cur and not side and not m["title"].startswith("Interim") and e["date"] not in d.get("notes", {}):
                     print("CHECK", e["date"], e["show"], d["name"], "no champion in match; title history says:", cur)
                 for t in m["teams"]: t["c"] = t is side or (len(m["belts"]) > 1 and t["c"])
+                was = m["out"]  # the other title in a match for two
                 if m["nc"]: m["out"] = "nc"
-                elif win and win[0] is side: m["out"] = "ret"
-                elif m.get("dq"): m["out"] = "retdq"
+                elif win and win[0] is side: m["out"] = was or "ret"
+                elif m.get("dq") and e["date"] not in d.get("dqcounts", []): m["out"] = was or "retdq"
                 else:
                     beat = side["n"] if side else [p for t in m["teams"] if not t["w"] for p in t["n"]] if len(m["teams"]) == 2 else []
-                    new(win[0]["n"], e["date"], ev=e["id"], beat=beat, note=d.get("notes", {}).get(e["date"], ""))
+                    new(d.get("crowned", {}).get(e["date"], win[0]["n"]), e["date"], ev=e["id"], beat=beat, note=d.get("notes", {}).get(e["date"], ""))
                     m["out"] = "new"; continue
                 if reigns and reigns[-1]["champs"]:
                     reigns[-1]["def"] += 1; reigns[-1]["segs"][-1]["def"] += 1
         while todo: off_show(todo.pop(0))
+        if d.get("retired"): reigns[-1]["to"] = d["retired"]
         # a vacancy ends when the next reign starts
         for a, b in zip(reigns, reigns[1:]):
             if not a.get("to"): a["to"] = b["from"]
-        out.append({k: d[k] for k in ("id", "co", "name", "about", "tag", "trophy", "guest") if k in d} | {"reigns": reigns})
+        out.append({k: d[k] for k in ("id", "co", "name", "about", "tag", "trophy", "guest", "retired") if k in d} | {"reigns": reigns})
     return out
 
 def main():

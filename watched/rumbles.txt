@@ -2,6 +2,198 @@
 # entry number | wrestler (name used that night) | order out, W = winner, X = never got in | thrown out by, joined with ; | time in the match | eliminations
 # Source: Wikipedia's Royal Rumble pages, which use WWE's figures.
 
+== 2020-01-26 | women
+1|Alexa Bliss|15|Bianca Belair|26:34|3
+2|Bianca Belair|16|Charlotte Flair|33:20|8
+3|Mighty Molly|3|Bianca Belair|10:21|0
+4|Nikki Cross|5|Bianca Belair|15:08|0
+5|Lana|1|Liv Morgan|2:29|1
+6|Mercedes Martinez|4|Mandy Rose;Sonya Deville|8:14|0
+7|Liv Morgan|2|Lana|0:44|1
+8|Mandy Rose|6|Bianca Belair|8:49|1
+9|Candice LeRae|8|Bianca Belair|9:01|0
+10|Sonya Deville|7|Bianca Belair|5:31|1
+11|Kairi Sane|9|Alexa Bliss|5:22|0
+12|Mia Yim|11|Alexa Bliss|6:30|0
+13|Dana Brooke|14|Bianca Belair|5:26|0
+14|Tamina|10|Bianca Belair|0:39|0
+15|Dakota Kai|12|Chelsea Green|1:32|0
+16|Chelsea Green|13|Alexa Bliss|0:12|1
+17|Charlotte Flair|W||27:19|4
+18|Naomi|26|Shayna Baszler|22:01|0
+19|Beth Phoenix|28|Shayna Baszler|23:05|1
+20|Toni Storm|25|Shayna Baszler|18:40|0
+21|Kelly Kelly|18|Charlotte Flair|2:29|0
+22|Sarah Logan|17|Charlotte Flair|0:28|0
+23|Natalya|27|Beth Phoenix|14:43|0
+24|Xia Li|20|Shayna Baszler|10:49|0
+25|Zelina Vega|22|Shayna Baszler|9:31|0
+26|Shotzi Blackheart|23|Shayna Baszler|7:57|0
+27|Carmella|24|Shayna Baszler|6:36|0
+28|Tegan Nox|21|Shayna Baszler|3:50|0
+29|Santina Marella|19|Santina Marella|1:01|1
+30|Shayna Baszler|29|Charlotte Flair|4:27|8
+
+== 2020-01-26 | men
+1|Brock Lesnar|14|Drew McIntyre|26:24|13
+2|Elias|1|Brock Lesnar|1:00|0
+3|Erick Rowan|2|Brock Lesnar|0:08|0
+4|Robert Roode|3|Brock Lesnar|0:41|0
+5|John Morrison|4|Brock Lesnar|0:09|0
+6|Kofi Kingston|7|Brock Lesnar|5:06|0
+7|Rey Mysterio|5|Brock Lesnar|2:54|0
+8|Big E|6|Brock Lesnar|0:53|0
+9|Cesaro|8|Brock Lesnar|0:18|0
+10|Shelton Benjamin|9|Brock Lesnar|0:37|0
+11|Shinsuke Nakamura|10|Brock Lesnar|0:20|0
+12|MVP|11|Brock Lesnar|0:24|0
+13|Keith Lee|12|Brock Lesnar;Braun Strowman|3:32|1
+14|Braun Strowman|13|Brock Lesnar;Keith Lee|1:50|1
+15|Ricochet|15|Drew McIntyre|3:09|0
+16|Drew McIntyre|W||34:11|6
+17|The Miz|16|Drew McIntyre|0:30|0
+18|AJ Styles|17|Edge|7:49|0
+19|Dolph Ziggler|22|Roman Reigns|12:20|0
+20|Karl Anderson|21|Randy Orton|9:46|0
+21|Edge|28|Roman Reigns|23:43|3
+22|King Corbin|19|Drew McIntyre|4:06|1
+23|Matt Riddle|18|King Corbin|0:41|0
+24|Luke Gallows|20|Edge|2:00|0
+25|Randy Orton|27|Edge|14:37|1
+26|Roman Reigns|29|Drew McIntyre|16:01|2
+27|Kevin Owens|24|Seth Rollins;Akam;Rezar|6:59|0
+28|Aleister Black|23|Seth Rollins|5:06|0
+29|Samoa Joe|25|Seth Rollins|4:25|0
+30|Seth Rollins|26|Drew McIntyre|4:01|3
+
+== 2021-01-31 | women
+1|Bayley|12|Bianca Belair|29:08|1
+2|Naomi|22|Nia Jax;Shayna Baszler|47:39|0
+3|Bianca Belair|W||56:49|4
+4|Billie Kay|3|Ruby Riott;Liv Morgan|8:11|1
+5|Shotzi Blackheart|1|Shayna Baszler|3:46|0
+6|Shayna Baszler|24|Nia Jax|41:46|6
+7|Toni Storm|4|Rhea Ripley|11:21|0
+8|Jillian Hall|2|Billie Kay|8:03|0
+9|Ruby Riott|7|Bayley|10:53|1
+10|Victoria|5|Shayna Baszler|7:15|0
+11|Peyton Royce|10|Charlotte Flair|13:40|1
+12|Santana Garrett|6|Rhea Ripley|4:32|0
+13|Liv Morgan|8|Peyton Royce|6:37|1
+14|Rhea Ripley|29|Bianca Belair|39:06|7
+15|Charlotte Flair|28|Rhea Ripley;Bianca Belair|33:47|1
+16|Dana Brooke|9|Rhea Ripley|2:58|0
+17|Torrie Wilson|11|Shayna Baszler|3:59|0
+18|Lacey Evans|20|Shayna Baszler|19:21|1
+19|Mickie James|14|Lacey Evans|7:20|0
+20|Nikki Cross|17|Carmella|7:37|0
+21|Alicia Fox|13|Mandy Rose|1:48|0
+22|Mandy Rose|16|Rhea Ripley|3:49|1
+23|Dakota Kai|15|Rhea Ripley|2:06|0
+24|Carmella|18|Carmella|0:47|1
+25|Tamina|23|Nia Jax;Shayna Baszler|8:31|0
+26|Lana|26|Natalya|9:58|1
+27|Alexa Bliss|19|Rhea Ripley|1:02|0
+28|Ember Moon|21|Nia Jax|1:51|0
+29|Nia Jax|25|Lana|2:44|4
+30|Natalya|27|Bianca Belair|2:00|1
+
+== 2021-01-31 | men
+1|Edge|W||1:00:02|3
+2|Randy Orton|29|Edge|1:00:02|0
+3|Sami Zayn|2|Big E|13:04|0
+4|Mustafa Ali|4|Big E|13:18|1
+5|Jeff Hardy|1|Dolph Ziggler|3:25|0
+6|Dolph Ziggler|9|Kane|20:30|1
+7|Shinsuke Nakamura|12|King Corbin|22:01|0
+8|Carlito|5|Elias|8:26|0
+9|Xavier Woods|3|Mustafa Ali|3:42|0
+10|Big E|19|Omos|29:45|4
+11|John Morrison|7|Damian Priest|8:14|0
+12|Ricochet|10|Kane|11:37|0
+13|Elias|6|Damian Priest|2:30|1
+14|Damian Priest|16|Bobby Lashley|15:34|4
+15|The Miz|8|Damian Priest|1:02|0
+16|Riddle|25|Seth Rollins|31:17|1
+17|Daniel Bryan|24|Seth Rollins|28:50|1
+18|Kane|11|Damian Priest|1:51|2
+19|King Corbin|14|Dominik Mysterio|3:34|2
+20|Otis|13|King Corbin|0:53|0
+21|Dominik Mysterio|15|Bobby Lashley|2:00|1
+22|Bobby Lashley|18|Big E;Christian;Daniel Bryan;Riddle|4:03|3
+23|Hurricane Helms|17|Big E;Bobby Lashley|0:30|0
+24|Christian|26|Seth Rollins|18:12|1
+25|AJ Styles|23|Braun Strowman|10:27|0
+26|Rey Mysterio|20|Omos|3:47|0
+27|Sheamus|22|Braun Strowman|5:56|0
+28|Cesaro|21|Braun Strowman|4:10|0
+29|Seth Rollins|28|Edge|8:48|3
+30|Braun Strowman|27|Edge|7:24|3
+
+== 2022-01-29 | women
+1|Sasha Banks|3|Queen Zelina|9:44|2
+2|Melina|1|Sasha Banks|0:53|0
+3|Tamina|5|Natalya|16:41|0
+4|Kelly Kelly|2|Sasha Banks|1:05|0
+5|Aliyah|10|Charlotte Flair|22:50|0
+6|Liv Morgan|17|Brie Bella|37:20|0
+7|Queen Zelina|9|Rhea Ripley|17:25|1
+8|Bianca Belair|28|Charlotte Flair|47:30|1
+9|Dana Brooke|4|Michelle McCool|2:12|0
+10|Michelle McCool|13|Mickie James|20:50|1
+11|Sonya Deville|7|Naomi|2:00|2
+12|Natalya|24|Bianca Belair|36:17|2
+13|Cameron|6|Sonya Deville|0:51|0
+14|Naomi|11|Sonya Deville|7:18|1
+15|Carmella|8|Rhea Ripley|0:50|0
+16|Rhea Ripley|26|Charlotte Flair|30:59|3
+17|Charlotte Flair|29|Ronda Rousey|31:23|5
+18|Ivory|12|Rhea Ripley|0:25|0
+19|Brie Bella|22|Ronda Rousey|19:21|3
+20|Mickie James|18|Lita|11:40|1
+21|Alicia Fox|15|Nikki Bella|6:30|0
+22|Nikki A.S.H.|20|Ronda Rousey|12:13|1
+23|Summer Rae|14|Natalya|0:52|0
+24|Nikki Bella|21|Brie Bella|8:40|2
+25|Sarah Logan|16|Brie Bella;Nikki Bella|0:43|0
+26|Lita|25|Charlotte Flair|10:21|1
+27|Mighty Molly|19|Nikki A.S.H.|0:20|0
+28|Ronda Rousey|W||10:16|4
+29|Shotzi|23|Ronda Rousey|2:56|0
+30|Shayna Baszler|27|Charlotte Flair|5:31|0
+
+== 2022-01-29 | men
+1|AJ Styles|14|Madcap Moss|29:06|6
+2|Shinsuke Nakamura|2|AJ Styles|5:51|0
+3|Austin Theory|11|AJ Styles|22:06|1
+4|Robert Roode|1|AJ Styles|0:54|0
+5|Ridge Holland|12|AJ Styles|19:11|1
+6|Montez Ford|6|Omos|9:10|0
+7|Damian Priest|7|Omos|11:04|0
+8|Sami Zayn|4|AJ Styles|3:17|1
+9|Johnny Knoxville|3|Sami Zayn|1:26|0
+10|Angelo Dawkins|5|Omos|2:15|0
+11|Omos|8|AJ Styles;Austin Theory;Chad Gable;Dominik Mysterio;Ricochet;Ridge Holland|4:24|3
+12|Ricochet|9|Happy Corbin|4:23|1
+13|Chad Gable|13|Rick Boogs|8:18|1
+14|Dominik Mysterio|10|Happy Corbin|3:44|1
+15|Happy Corbin|17|Drew McIntyre|10:47|3
+16|Dolph Ziggler|20|Bad Bunny|20:46|0
+17|Sheamus|19|Bad Bunny|17:55|0
+18|Rick Boogs|15|Happy Corbin|4:33|1
+19|Madcap Moss|16|Drew McIntyre|4:24|1
+20|Riddle|27|Brock Lesnar|19:46|2
+21|Drew McIntyre|29|Brock Lesnar|19:18|2
+22|Kevin Owens|22|Shane McMahon|11:13|1
+23|Rey Mysterio|21|Otis|9:05|0
+24|Kofi Kingston|18|Kevin Owens|0:21|0
+25|Otis|24|Riddle;Randy Orton|8:52|1
+26|Big E|23|Riddle;Randy Orton|6:37|0
+27|Bad Bunny|26|Brock Lesnar|7:41|2
+28|Shane McMahon|28|Brock Lesnar|5:38|1
+29|Randy Orton|25|Brock Lesnar|2:21|2
+30|Brock Lesnar|W||2:32|5
+
 == 2023-01-28 | men
 1|Gunther|28|Cody Rhodes|1:11:40|5
 2|Sheamus|20|Gunther|52:33|3

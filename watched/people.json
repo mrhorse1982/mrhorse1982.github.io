@@ -1,5 +1,5 @@
 {
- "_readme": "Wrestlers who have died, shown with a dagger on the Wrestling Watched pages. Only add someone once the death and date are confirmed by a reliable source. Names must match data.json. Entries without a note are entrants in Royal Rumbles before 2023, who have a page but no matches watched. aka = a better known name.",
+ "_readme": "Wrestlers who have died, shown with a dagger on the Wrestling Watched pages. Only add someone once the death and date are confirmed by a reliable source. Names must match data.json. Entries without a note are entrants in older Royal Rumbles, most of whom have a page but no matches watched. aka = a better known name.",
  "died": {
   "Bray Wyatt": {"date": "2023-08-24", "age": 36, "note": "Windham Rotunda died of a heart attack at home in Florida.", "src": "https://www.cbsnews.com/news/bray-wyatt-dies-age-26-wwe-superstar-real-name-windham-rotunda"},
   "Bronson Reed": {"date": "2026-11-27", "age": 38, "note": "Jermaine Haley died three weeks after being hurt at Crown Jewel. A medical examiner ruled the cause was a blunt impact injury.", "src": "https://sports.yahoo.com/wrestling/article/wwe-star-bronson-reed-died-from-blunt-impact-injury-to-torso-medical-examiner-rules-215303639.html"},

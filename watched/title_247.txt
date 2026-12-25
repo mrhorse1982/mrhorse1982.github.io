@@ -1,0 +1,153 @@
+# Every WWE 24/7 Championship reign from the champion going into October 2019 until it was retired. Read by build_watched.py.
+# It changed hands backstage, at house shows and online far more often than in matches, so the whole history is kept here.
+# date (as aired) | champion (the name on their page) | where
+# Source: Wikipedia, List of WWE 24/7 Champions, counting the reigns WWE recognises
+2019-09-23 | Carmella | Raw
+2019-10-04 | Marshmello | SmackDown's 20th Anniversary
+2019-10-04 | Carmella | SmackDown's 20th Anniversary
+2019-10-06 | Tamina | Hell in a Cell
+2019-10-06 | R-Truth | Hell in a Cell
+2019-10-21 | Sunil Singh | Raw
+2019-10-31 | R-Truth | Crown Jewel
+2019-10-31 | Samir Singh | Crown Jewel
+2019-11-18 | R-Truth | Raw
+2019-11-19 | Michael Giaccio | Away from the shows
+2019-11-19 | R-Truth | Away from the shows
+2019-12-02 | Kyle Busch | Raw
+2019-12-02 | R-Truth | Raw
+2019-12-22 | Akira Tozawa | Away from the shows
+2019-12-22 | Santa Claus | Away from the shows
+2019-12-22 | R-Truth | Away from the shows
+2019-12-26 | Samir Singh | WWE Live
+2019-12-26 | Sunil Singh | WWE Live
+2019-12-26 | R-Truth | WWE Live
+2019-12-27 | Samir Singh | WWE Live
+2019-12-27 | Mike Rome | WWE Live
+2019-12-27 | Sunil Singh | WWE Live
+2019-12-27 | R-Truth | WWE Live
+2019-12-28 | Samir Singh | WWE Live
+2019-12-28 | R-Truth | WWE Live
+2019-12-29 | Samir Singh | WWE Live
+2019-12-29 | Sunil Singh | WWE Live
+2019-12-29 | R-Truth | WWE Live
+2019-12-31 | Mojo Rawley | Fox's New Year's Eve with Steve Harvey
+2019-12-31 | R-Truth | Fox's New Year's Eve with Steve Harvey
+2020-01-13 | Mojo Rawley | Raw
+2020-01-17 | R-Truth | WWE Live
+2020-01-17 | Mojo Rawley | WWE Live
+2020-01-18 | R-Truth | WWE Live
+2020-01-18 | Mojo Rawley | WWE Live
+2020-01-19 | R-Truth | WWE Live
+2020-01-19 | Mojo Rawley | WWE Live
+2020-01-27 | R-Truth | Raw
+2020-01-27 | Mojo Rawley | Raw
+2020-02-10 | Madcap Moss | Raw
+2020-03-22 | R-Truth | Away from the shows
+2020-04-04 | Mojo Rawley | WrestleMania 36
+2020-04-05 | Rob Gronkowski | WrestleMania 36
+2020-06-01 | R-Truth | Away from the shows
+2020-06-22 | Akira Tozawa | Raw
+2020-06-29 | R-Truth | Raw
+2020-07-20 | Shelton Benjamin | Raw
+2020-08-03 | Akira Tozawa | Raw
+2020-08-10 | R-Truth | Raw
+2020-08-17 | Shelton Benjamin | Raw
+2020-08-17 | Cedric Alexander | Raw
+2020-08-17 | Shelton Benjamin | Raw
+2020-08-24 | Akira Tozawa | Raw
+2020-08-31 | R-Truth | Away from the shows
+2020-09-27 | Drew Gulak | Clash of Champions
+2020-09-27 | R-Truth | Clash of Champions
+2020-09-28 | Akira Tozawa | Raw
+2020-09-28 | Drew Gulak | Raw
+2020-09-28 | R-Truth | Raw
+2020-10-05 | Drew Gulak | Raw
+2020-10-05 | R-Truth | Raw
+2020-11-02 | Drew Gulak | Raw
+2020-11-09 | R-Truth | Raw
+2020-11-09 | Akira Tozawa | Raw
+2020-11-09 | Erik | Raw
+2020-11-09 | Drew Gulak | Raw
+2020-11-09 | Tucker | Raw
+2020-11-09 | Drew Gulak | Raw
+2020-11-09 | Tucker | Raw
+2020-11-09 | Gran Metalik | Raw
+2020-11-09 | Lince Dorado | Raw
+2020-11-09 | R-Truth | Raw
+2020-11-22 | The Gobbledy Gooker | Survivor Series
+2020-11-22 | Akira Tozawa | Survivor Series
+2020-11-22 | R-Truth | Survivor Series
+2020-12-31 | Angel | TikTok's New Year's Eve Party
+2021-01-04 | R-Truth | Raw
+2021-01-31 | Alicia Fox | Royal Rumble
+2021-01-31 | R-Truth | Royal Rumble
+2021-01-31 | Peter Rosenberg | Royal Rumble
+2021-02-01 | R-Truth | The Michael Kay Show
+2021-02-06 | Doug Flutie | 2021 Celebrity Flag Football Game
+2021-02-06 | R-Truth | 2021 Celebrity Flag Football Game
+2021-02-15 | Akira Tozawa | Raw
+2021-02-15 | Bad Bunny | Raw
+2021-03-15 | R-Truth | Raw
+2021-03-21 | Joseph Average | Fastlane
+2021-03-21 | R-Truth | Fastlane
+2021-05-17 | Akira Tozawa | Raw
+2021-06-28 | Drew Gulak | Raw
+2021-06-28 | R-Truth | Raw
+2021-06-28 | Akira Tozawa | Raw
+2021-07-19 | Reggie | Raw
+2021-11-08 | Drake Maverick | Raw
+2021-11-08 | Akira Tozawa | Raw
+2021-11-08 | Corey Graves | Raw
+2021-11-08 | Byron Saxton | Raw
+2021-11-08 | Drake Maverick | Raw
+2021-11-08 | Reggie | Raw
+2021-11-22 | Cedric Alexander | Raw
+2021-11-22 | Dana Brooke | Raw
+2022-02-14 | Reggie | Raw
+2022-02-21 | Dana Brooke | Raw
+2022-04-18 | Reggie | Raw
+2022-04-18 | Tamina | Raw
+2022-04-18 | Akira Tozawa | Raw
+2022-04-18 | Dana Brooke | Raw
+2022-05-02 | Nikki Cross | Raw
+2022-05-02 | Dana Brooke | Raw
+2022-05-30 | Tamina | Raw
+2022-05-30 | Akira Tozawa | Raw
+2022-06-06 | Dana Brooke | Raw
+2022-06-20 | Piper Niven | Main Event
+2022-06-20 | Akira Tozawa | Main Event
+2022-06-20 | R-Truth | Main Event
+2022-06-20 | Nikki Cross | Main Event
+2022-06-20 | Dana Brooke | Main Event
+2022-07-09 | Carmella | WWE Live
+2022-07-09 | Dana Brooke | WWE Live
+2022-07-10 | Carmella | WWE Live
+2022-07-10 | Dana Brooke | WWE Live
+2022-07-18 | Akira Tozawa | Raw
+2022-07-18 | Nikki Cross | Raw
+2022-07-18 | Alexa Bliss | Raw
+2022-07-18 | Piper Niven | Raw
+2022-07-18 | Tamina | Raw
+2022-07-18 | Dana Brooke | Raw
+2022-08-20 | Nikki Cross | WWE Live
+2022-08-20 | Tamina | WWE Live
+2022-08-20 | Dana Brooke | WWE Live
+2022-08-21 | Nikki Cross | WWE Live
+2022-08-21 | Shawn Bennett | WWE Live
+2022-08-21 | Tamina | WWE Live
+2022-08-21 | Dana Brooke | WWE Live
+2022-09-10 | Nikki Cross | WWE Live
+2022-09-10 | Eddie Orengo | WWE Live
+2022-09-10 | Tamina | WWE Live
+2022-09-10 | Dana Brooke | WWE Live
+2022-09-24 | Nikki Cross | WWE Live
+2022-09-24 | Daphanie LaShaunn | WWE Live
+2022-09-24 | Nikki Cross | WWE Live
+2022-09-24 | Dana Brooke | WWE Live
+2022-10-29 | Nikki Cross | WWE Live
+2022-10-29 | Tamina | WWE Live
+2022-10-29 | Dana Brooke | WWE Live
+2022-10-30 | Nikki Cross | WWE Live
+2022-10-30 | Tamina | WWE Live
+2022-10-30 | Dana Brooke | WWE Live
+2022-11-07 | Nikki Cross | Raw

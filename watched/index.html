@@ -138,7 +138,7 @@
   <section id="t-title"></section>
   <section id="t-show"></section>
 
-  <footer>AEW results, AEW title history and the older Royal Rumbles from <a href="https://www.thesmackdownhotel.com/" style="color:var(--muted)">The SmackDown Hotel</a>; WWE results to July 2026: <a href="https://github.com/warner-wvez/wrestling-dashboard" style="color:var(--muted)">wrestling-dashboard</a> (MIT licence); later shows from WWE.com and results sites; how matches were won from <a href="https://www.smarkoutmoment.com/" style="color:var(--muted)">Smark Out Moment</a> and <a href="https://www.wrestleview.com/" style="color:var(--muted)">WrestleView</a>; title history and Royal Rumble entrants from WWE.com and Wikipedia · mrhorse1982.github.io/watched</footer>
+  <footer>AEW results, AEW title history, WWE title checks and the older Royal Rumbles from <a href="https://www.thesmackdownhotel.com/" style="color:var(--muted)">The SmackDown Hotel</a>; WWE results from October 2019 to July 2026: <a href="https://github.com/warner-wvez/wrestling-dashboard" style="color:var(--muted)">wrestling-dashboard</a> (MIT licence); <a href="https://en.wikipedia.org/wiki/List_of_WWE_24/7_Champions" style="color:var(--muted)">24/7 Championship history</a> from Wikipedia; later shows from WWE.com and results sites; how matches were won from <a href="https://www.smarkoutmoment.com/" style="color:var(--muted)">Smark Out Moment</a> and <a href="https://www.wrestleview.com/" style="color:var(--muted)">WrestleView</a>; title history and Royal Rumble entrants from WWE.com and Wikipedia · mrhorse1982.github.io/watched</footer>
 </div>
 <div class="home-link" style="text-align:center;padding:28px 16px 40px;clear:both"><a href="/" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:#17161f;color:#ecebf0;border:1px solid #3a3746;text-decoration:none;font:600 15px/1.2 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;box-shadow:0 4px 14px #0003"><span aria-hidden="true">🏠</span> Back to Carl's Stats</a></div>
 
@@ -160,7 +160,7 @@ const initials = n => n.replace(/^The /,"").split(/[\s-]+/).map(x => x[0]).join(
 const progBar = (l, r, pct, col) => `<div class="prog"><div class="top"><span>${l}</span><span>${r}</span></div><div class="bar"><i data-w="${pct}" style="background:${col}"></i></div></div>`;
 const grow = root => setTimeout(() => root.querySelectorAll(".bar i").forEach(b => b.style.width = b.dataset.w + "%"), 60);
 const AEW = ["Dynamite","Collision","Rampage"], isAEW = e => AEW.includes(e.show);
-const NOBODY = /^(an unnamed|nine unnamed|20 Plaintiffs|The Devil's masked)/; // opponents the source doesn't name, so no page for them
+const NOBODY = /^((Local|Two local|Three local|Four local) competitors?$|Three ninjas$|an unnamed|nine unnamed|20 Plaintiffs|The Devil's masked)/; // opponents the source doesn't name, so no page for them
 let D, EV, P = {}, O = {}, RUM = {}, T = {}, SLUG = {}, EVID = {}, LAST, LIVE, MET, DIED;
 const slug = n => n.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[øå]/g, "o").replace(/['’.]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const and = a => a.length < 3 ? a.join(" & ") : a.slice(0,-1).join(", ") + " & " + a[a.length-1];
@@ -310,8 +310,9 @@ let pyf = "All", pgroup = "year";
 const PRIZE = {"Royal Rumble":/royal rumble match/i, "Elimination Chamber":/^elimination chamber match/i, "Money in the Bank":/money in the bank ladder match$/i};
 function pleName(e){ // the event without its year, number or city
   const n = e.title.split(":")[0];
+  if (/^(WrestleMania )?Backlash/.test(n)) return "Backlash";
   if (/^WrestleMania/.test(n)) return "WrestleMania";
-  if (/^Backlash/.test(n)) return "Backlash";
+  if (/Extreme Rules$/.test(n)) return "Extreme Rules";
   if (/^Clash /.test(n)) return "Clash (Castle, Paris, Italy)";
   return n;
 }
@@ -444,7 +445,7 @@ function renderTitles(){
     const cur = t.reigns[t.reigns.length-1], won = t.reigns.filter(r => r.champs.length);
     const line = t.guest ? `${plural(new Set(won.map(r => r.champs.join())).size, "champion")} seen` : t.trophy ? `${won.length} winners` : `${plural(won.length, "reign")} · ${plural(EV.reduce((a,e) => a + e.matches.filter(m => m.belts.includes(t.id)).length, 0), "match").replace("matchs","matches")} watched`;
     return `<a class="tcard" href="#title-${t.id}"><div class="pt">${esc(t.name)}</div><div class="cur">${cur.champs.length ? plain(cur.champs, wonIn(t, cur)) : "Vacant"}</div>
-      <div class="sm">${t.guest ? "Last champion seen" : t.trophy ? `Latest winner, ${cur.from.slice(0,4)}` : `Since ${fd(cur.from)}`} · ${line}</div></a>`;
+      <div class="sm">${t.guest ? "Last champion seen" : t.retired ? `Last champion, retired ${fd(t.retired)}` : t.trophy ? `Latest winner, ${cur.from.slice(0,4)}` : `Since ${fd(cur.from)}`} · ${line}</div></a>`;
   };
   const own = D.titles.filter(t => !t.guest && !t.co), aew = D.titles.filter(t => t.co), guest = D.titles.filter(t => t.guest);
   $("#tlist").innerHTML = `<p class="sub">${D.changes.length} title changes watched. Tap a title for its champions and full history.</p><h2>WWE</h2><div class="tcards">${own.map(card).join("")}</div>
@@ -483,15 +484,15 @@ function renderTitle(id){
     return `<div class="tl${e ? "" : " off"}"><div class="d">${r.seenAs ? "Seen " : ""}${fd(r.from)} · ${where}</div><div class="ch">${pnames(r.segs[0].n, wonIn(t, r))}</div>${how ? `<div>${how}</div>` : ""}
       ${full ? `<div class="how">${r.to ? `Held for ${dayTxt(reignDays(r))}` : `Champion for ${dayTxt(reignDays(r))} so far`} · ${plural(r.def, "defence")} watched</div>` : ""}
       ${r.note ? `<div class="how">${esc(r.note)}</div>` : ""}${r.segs.slice(1).map(s => `<div class="how">${fd(s.from)}: ${esc(s.note)}</div>`).join("")}
-      ${!e ? `<div class="how">${before ? `Already champion when ${t.co ? "Dynamite began in October 2019" : "these WWE shows start in January 2023"}.` : t.co ? "Didn't happen on Dynamite, Collision or Rampage." : "Didn't happen on a Raw, SmackDown or PLE."}</div>` : ""}</div>`;
+      ${!e && (before || t.id !== "247") ? `<div class="how">${before ? `Already champion when ${t.co ? "Dynamite began in October 2019" : "these WWE shows start in October 2019"}.` : t.co ? "Didn't happen on Dynamite, Collision or Rampage." : "Didn't happen in a match on Raw, SmackDown or a PLE."}</div>` : ""}</div>`;
   };
   el.innerHTML = `${backBtn("titles", "All titles")}<h2 style="margin:6px 0 6px;font-size:clamp(2.2rem,8vw,3.4rem);color:var(--gold)">${esc(t.name)}</h2>
     ${t.about ? `<p class="how" style="margin:0 0 14px">${esc(t.about)}</p>` : ""}
-    <div class="card" style="margin-bottom:12px"><h3 style="margin:0 0 4px">${t.guest ? "Last champion seen" : t.trophy ? "Latest winner" : "Champion now"}</h3><div style="font-size:1.35rem;font-weight:700">${cur.champs.length ? pnames(cur.champs, wonIn(t, cur)) : "Vacant"}</div>
-      ${t.guest ? "" : `<div class="how">Since ${fd(cur.from)}${full && cur.champs.length ? ` · ${dayTxt(reignDays(cur))} · ${plural(cur.def, "defence")} watched` : ""}</div>`}${cur.champs.length ? "" : `<div class="how">${esc(cur.note)}</div>`}</div>
+    <div class="card" style="margin-bottom:12px"><h3 style="margin:0 0 4px">${t.guest ? "Last champion seen" : t.retired ? "Last champion" : t.trophy ? "Latest winner" : "Champion now"}</h3><div style="font-size:1.35rem;font-weight:700">${cur.champs.length ? pnames(cur.champs, wonIn(t, cur)) : "Vacant"}</div>
+      ${t.guest ? "" : `<div class="how">${t.retired ? `${fd(cur.from)} to ${fd(t.retired)}, when the title was retired` : `Since ${fd(cur.from)}`}${full && cur.champs.length ? ` · ${dayTxt(reignDays(cur))} · ${plural(cur.def, "defence")} watched` : ""}</div>`}${cur.champs.length ? "" : `<div class="how">${esc(cur.note)}</div>`}</div>
     ${full ? `<div class="stats small">${stat(won.length, "reigns")}${stat(hs.length, "different champions", "var(--c5)")}${stat(ms.length, "title matches watched", "#5bb8ff")}${stat(reignDays(long).toLocaleString("en-GB"), `days, longest reign: ${plain(long.champs)}`)}${top.reigns > 1 ? stat(top.reigns, `most reigns: ${tops.length > 3 ? `${tops.length} wrestlers` : esc(and(tops.map(h => h.n[0])))}`, "var(--c)") : ""}</div>
     <h2>Champions</h2>${t.tag ? `<div class="pills" id="hpills"><button class="pill${hteams ? "" : " on"}" data-h="">Wrestlers</button><button class="pill${hteams ? " on" : ""}" data-h="1">Teams</button></div>` : ""}<div class="card" id="htable">${holderTable(t)}</div>
-    <p class="how">Days run to ${fd(LAST)} and count each reign in full${t.co ? "" : ", including any time before 2023"}. Defences are the ones on shows watched.</p>` : ""}
+    <p class="how">Days run to ${fd(t.retired || LAST)} and count each reign in full${t.co ? "" : ", including any time before October 2019"}. Defences are the ones on shows watched.</p>` : ""}
     <h2>${t.trophy ? "Winners" : t.guest ? "Champions seen" : "Timeline"}</h2><div class="card">${t.reigns.slice().reverse().map(entry).join("")}</div>
     <h2>Every title match watched</h2><div class="card" id="tms"></div>`;
   const hp = $("#hpills"); if (hp) hp.onclick = e => { const b = e.target.closest(".pill"); if (!b) return; hteams = !!b.dataset.h; hp.querySelectorAll(".pill").forEach(x => x.classList.toggle("on", x === b)); $("#htable").innerHTML = holderTable(t); };

@@ -1,5 +1,179 @@
 [
  {
+  "id": "x-raw-2019-12-16",
+  "date": "2019-12-16",
+  "show": "Raw",
+  "title": "Raw #1386",
+  "city": "Des Moines, Iowa",
+  "venue": "Wells Fargo Arena",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Luke Gallows & Karl Anderson defeats Erik & Ivar",
+    "teams": [
+     {
+      "n": [
+       "Luke Gallows",
+       "Karl Anderson"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Erik",
+       "Ivar"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "fin_src": "Pinfall"
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Erick Rowan defeats Dante Leon",
+    "teams": [
+     {
+      "n": [
+       "Erick Rowan"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Dante Leon"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "fin_src": "Pinfall"
+   },
+   {
+    "type": "#1 Contender (WWE United States Championship) Gauntlet Match",
+    "title": "",
+    "nc": true,
+    "dur": null,
+    "desc": "Humberto Carrillo vs. Andrade vs. Ricochet vs. Matt Hardy vs. Akira Tozawa vs. R-Truth ends in a No Contest",
+    "teams": [
+     {
+      "n": [
+       "Humberto Carrillo"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Andrade"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Ricochet"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Matt Hardy"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Akira Tozawa"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "R-Truth"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Asuka defeats Deonna Purrazzo",
+    "teams": [
+     {
+      "n": [
+       "Asuka"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Deonna Purrazzo"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "fin_src": "Submission"
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Randy Orton defeats AJ Styles",
+    "teams": [
+     {
+      "n": [
+       "Randy Orton"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "AJ Styles"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ],
+    "fin_src": "Pinfall"
+   }
+  ],
+  "src": "wwe.com / results sites"
+ },
+ {
   "id": "x-smackdown-2026-07-17",
   "date": "2026-07-17",
   "show": "SmackDown",
