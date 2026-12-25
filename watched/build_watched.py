@@ -319,7 +319,7 @@ def add_finishes(events):
     for line in open(os.path.join(HERE, "finishes.txt"), encoding="utf-8"):
         if line.strip() and not line.startswith("#"):
             date, show, names, how = [x.strip() for x in line.split(" | ")]
-            rows[(date, show, *names.split(" > "))] = how
+            rows.setdefault((date, show, *names.split(" > ")), []).append(how)  # the same two can meet twice in a night
     for e in events:
         # pairs who also had a match with a winner that night, so a row is about that one and not their no contest
         won = {frozenset((t["n"][0], u["n"][0])) for m in e["matches"] if not m["nc"] for t in m["teams"] if t["w"] for u in m["teams"] if not u["w"]}
@@ -333,8 +333,8 @@ def add_finishes(events):
             was = m.get("as", {})  # finishes.txt may use the name used that night
             a, b = win[0]["n"][0], lose[0]["n"][0]
             key = next((k for k in ((e["date"], e["show"], x, y) for x in (was.get(a, a), a) for y in (was.get(b, b), b)) if k in rows), None)
-            if key and (not finish(m) or m.get("fin_src") == rows[key]): m["fin_src"] = rows.pop(key)
-    for r in rows: print("CHECK finishes.txt: no match found for", *r)
+            if key and rows[key] and (not finish(m) or m.get("fin_src") == rows[key][0]): m["fin_src"] = rows[key].pop(0)
+    for r in (k for k in rows for _ in rows[k]): print("CHECK finishes.txt: no match found for", *r)
 
 def belts_for(title, titles):
     """Championship ids a match was for. Qualifiers, contender and tournament matches return []."""
