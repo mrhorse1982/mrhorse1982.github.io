@@ -50,8 +50,12 @@
   .ep .nm{font-weight:700;line-height:1.25}.ep .meta{color:var(--muted);font-size:.82rem}
   .ep .chev{color:var(--muted);transition:transform .2s}details.ep[open] .chev{transform:rotate(180deg)}
   .ep .body{padding:0 12px 12px}
-  .m{display:grid;grid-template-columns:22px 1fr;gap:8px;padding:8px 0;border-bottom:1px solid #ffffff0b}.m:last-child{border:0}
-  .m .n{color:var(--muted);font-size:.8rem;text-align:right;padding-top:2px}
+  .m{background:#ffffff08;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}.m:last-child{margin-bottom:0}.m.main{border-color:#ff8a3d66;background:#ff8a3d0d}
+  .mh{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:24px;color:var(--muted);font-size:.78rem;font-weight:600}.main .mh>span:first-child{color:var(--c)}
+  .len{flex:none;color:var(--text);background:#ffffff12;border-radius:99px;padding:2px 9px;font-size:.82rem;font-weight:700;font-variant-numeric:tabular-nums}
+  .m .st{margin:2px 0 6px;line-height:1.4}.sides{display:grid;gap:4px 18px}@media(min-width:720px){.sides.duo{grid-template-columns:1fr 1fr}}
+  .side{display:grid;grid-template-columns:38px 1fr;gap:8px;align-items:baseline;line-height:1.45}.side>b{font-size:.68rem;letter-spacing:.05em;color:var(--muted)}.side.won{font-weight:700}.side.won>b{color:var(--c5)}.side.many{font-size:.88rem}
+  .ch0{color:var(--gold);font-weight:600;font-size:.82rem}.mf{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.mf .fin,.mf .tag{margin:0}
   .st{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700}.st.t{color:var(--gold)}
   .w{font-weight:700}.how{color:var(--muted);font-size:.85rem}.mrow{padding:9px 0;border-bottom:1px solid var(--line)}.mrow:last-child{border:0}.mrow small{color:var(--muted)}.aka{display:block;font-size:.66rem;line-height:1.3;opacity:.8}
   .p{cursor:pointer;border-bottom:1px dotted #ffffff40}.p:hover{color:var(--c)}
@@ -138,7 +142,7 @@
   <section id="t-title"></section>
   <section id="t-show"></section>
 
-  <footer>AEW results, AEW title history, WWE title checks and the older Royal Rumbles from <a href="https://www.thesmackdownhotel.com/" style="color:var(--muted)">The SmackDown Hotel</a>; WWE results from October 2019 to July 2026: <a href="https://github.com/warner-wvez/wrestling-dashboard" style="color:var(--muted)">wrestling-dashboard</a> (MIT licence); <a href="https://en.wikipedia.org/wiki/List_of_WWE_24/7_Champions" style="color:var(--muted)">24/7 Championship history</a> from Wikipedia; later shows from WWE.com and results sites; how matches were won from <a href="https://www.smarkoutmoment.com/" style="color:var(--muted)">Smark Out Moment</a> and <a href="https://www.wrestleview.com/" style="color:var(--muted)">WrestleView</a>; title history and Royal Rumble entrants from WWE.com and Wikipedia · mrhorse1982.github.io/watched</footer>
+  <footer>AEW results, AEW title history, WWE title checks and the older Royal Rumbles from <a href="https://www.thesmackdownhotel.com/" style="color:var(--muted)">The SmackDown Hotel</a>; WWE results from October 2019 to July 2026: <a href="https://github.com/warner-wvez/wrestling-dashboard" style="color:var(--muted)">wrestling-dashboard</a> (MIT licence); <a href="https://en.wikipedia.org/wiki/List_of_WWE_24/7_Champions" style="color:var(--muted)">24/7 Championship history</a> from Wikipedia; later shows from WWE.com and results sites, with PLE match lengths from Wikipedia; how matches were won from <a href="https://www.smarkoutmoment.com/" style="color:var(--muted)">Smark Out Moment</a> and <a href="https://www.wrestleview.com/" style="color:var(--muted)">WrestleView</a>; title history and Royal Rumble entrants from WWE.com and Wikipedia · mrhorse1982.github.io/watched</footer>
 </div>
 <div class="home-link" style="text-align:center;padding:28px 16px 40px;clear:both"><a href="/" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:#17161f;color:#ecebf0;border:1px solid #3a3746;text-decoration:none;font:600 15px/1.2 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;box-shadow:0 4px 14px #0003"><span aria-hidden="true">🏠</span> Back to Carl's Stats</a></div>
 
@@ -226,27 +230,38 @@ function kind(m){
 const typeTxt = m => [m.type && !/^singles match$/i.test(m.type) ? m.type : "", kind(m)].filter(Boolean).join(" · ");
 const fin = m => m.fin && !m.nc ? `<span class="fin">${esc(m.fin)}</span>` : "";
 const teamTxt = (t, m) => t.n.length > 1 && t.tn && !t.n.includes(t.tn) && t.tn !== t.n.join(" & ") ? `${esc(t.tn)} (${pnames(t.n, m)})` : pnames(t.n, m);
-function matchRow(m, i){
-  let res;
-  if (!m.teams.length) res = esc(m.desc);
-  else if (m.rr != null) res = `${wonBy(m, pnames)}. <a class="lk" href="#rumble-${rrSlug(D.rumbles[m.rr])}">All ${m.teams.length} entrants</a>`;
-  else if (m.nc) res = `${m.teams.map(t => teamTxt(t, m)).join(" vs ")}<span class="fin">${esc(m.fin)}</span>`;
-  else { const w = m.teams.filter(t => t.w), l = m.teams.filter(t => !t.w);
-    res = `<span class="w">${w.map(t => teamTxt(t, m)).join(", ")}</span> <span class="how">def.</span> ${l.map(t => teamTxt(t, m)).join(", ")}${fin(m)}`; }
+// one match: which match it was and how long it went, what it was for, who won and lost, then how it ended
+function matchCard(m, head, main){
+  const side = (cls, word, html) => `<div class="side ${cls}"><b>${word}</b><div>${html}</div></div>`;
+  const team = t => teamTxt(t, m) + (t.c && m.belts.length ? ' <span class="ch0" title="Champion going in">(c)</span>' : "");
+  // tag teams get a line each, so it's clear who was with whom
+  const teams = ts => ts.map(team).join(ts.length < 7 && ts.some(t => t.n.length > 1) ? "<br>" : ", ");
+  const w = m.teams.filter(t => t.w), l = m.teams.filter(t => !t.w);
+  let sides, duo = true;
+  if (!m.teams.length) { sides = `<div>${esc(m.desc)}</div>`; duo = false; }
+  else if (m.rr != null) sides = side("won", "WON", pnames(w[0].n, m)) + side("", "LAST", `${pnames(l[0].n, m)} <span class="how">was the last one out.</span> <a class="lk" href="#rumble-${rrSlug(D.rumbles[m.rr])}">All ${m.teams.length} entrants</a>`);
+  else if (m.nc) { sides = m.teams.map((t, i) => side("", i ? "VS" : "", team(t))).join(""); duo = false; }
+  else sides = side("won", "WON", teams(w)) + side(l.length > 6 ? "many" : "", "LOST", teams(l));
   const tag = {new:`<span class="tag new">NEW CHAMP</span>`, ret:`<span class="tag">RETAINED</span>`, retdq:`<span class="tag">RETAINED (${m.fin === "DQ" ? "DQ" : "COUNT-OUT"})</span>`}[m.out] || "";
-  const st = [m.title, typeTxt(m)].filter(Boolean).join(" · ");
-  const dur = m.dur ? ` · ${Math.floor(m.dur/60)}:${String(m.dur%60).padStart(2,"0")}` : "";
-  return `<div class="m"><div class="n">${i+1}</div><div>${st || tag ? `<div class="st${m.belts.length ? " t" : ""}">${esc(st)}${tag}<span style="text-transform:none;font-weight:500">${dur}</span></div>` : dur ? `<div class="st">${dur.slice(3)}</div>` : ""}<div>${res}</div></div></div>`;
+  const st = [m.title, typeTxt(m)].filter(Boolean).join(" · "), end = (m.nc ? `<span class="fin">${esc(m.fin)}</span>` : m.rr != null ? "" : fin(m)) + tag;
+  return `<div class="m${main ? " main" : ""}"><div class="mh"><span>${head}</span>${m.dur ? `<span class="len" title="Match length">⏱ ${mmss(m.dur)}</span>` : ""}</div>${st ? `<div class="st${m.belts.length ? " t" : ""}">${esc(st)}</div>` : ""}<div class="sides${duo ? " duo" : ""}">${sides}</div>${end ? `<div class="mf">${end}</div>` : ""}</div>`;
+}
+const showCard = e => e.matches.map((m, i) => matchCard(m, m.main ? "Main event" : `Match ${i+1}`, m.main)).join("") || '<p class="how">No matches recorded.</p>';
+// time in the ring across a PLE, only when every match has a length
+function ringTime(e){
+  if (e.show !== "WWE PLE" || !e.matches.length || e.matches.some(m => !m.dur)) return "";
+  const t = Math.round(e.matches.reduce((a, m) => a + m.dur, 0) / 60);
+  return ` · ⏱ ${t >= 60 ? `${Math.floor(t/60)}h ` : ""}${t % 60}m in the ring`;
 }
 function epCard(e, open){
   const S = SHOWS[e.show] || {short:e.show.slice(0,3), col:["#555","#222"]};
   const main = e.matches[e.matches.length-1];
-  const mainTxt = main ? (main.rr != null ? wonBy(main, plain) : main.teams.length ? main.teams.map(t => plain(t.n, main)).join(" vs ") : esc(main.desc)) : "";
+  const mainTxt = main ? (main.rr != null ? wonBy(main, plain) : main.teams.length > 8 && main.type ? esc(main.type.replace(/: winner$/i, "")) : main.teams.length ? main.teams.map(t => plain(t.n, main)).join(" vs ") : esc(main.desc)) : "";
   const titles = e.matches.filter(m => m.belts.length).length;
   return `<details class="ep" data-i="${e.i}"${open ? " open" : ""}><summary><span class="sb" style="background:linear-gradient(150deg,${S.col[0]},${S.col[1]})"><b>${S.short}</b><small>${+e.date.slice(8,10)} ${MON[+e.date.slice(5,7)-1]}</small></span>
-    <span><div class="nm">${esc(e.label)}</div><div class="meta">${fd(e.date)}${e.city ? " · " + esc(e.city) : ""} · ${e.matches.length} matches${titles ? ` · 🏆 ${titles}` : ""}</div>${mainTxt ? `<div class="meta">Main event: ${mainTxt}</div>` : ""}</span><span class="chev">▾</span></summary><div class="body">${open ? e.matches.map(matchRow).join("") : ""}</div></details>`;
+    <span><div class="nm">${esc(e.label)}</div><div class="meta">${fd(e.date)}${e.city ? " · " + esc(e.city) : ""} · ${e.matches.length} matches${titles ? ` · 🏆 ${titles}` : ""}${ringTime(e)}</div>${mainTxt ? `<div class="meta">Main event: ${mainTxt}</div>` : ""}</span><span class="chev">▾</span></summary><div class="body">${open ? showCard(e) : ""}</div></details>`;
 }
-document.addEventListener("toggle", ev => { const d = ev.target; if (d.classList && d.classList.contains("ep") && d.open) { const b = d.querySelector(".body"); if (!b.innerHTML) b.innerHTML = EV[d.dataset.i].matches.map(matchRow).join("") || '<p class="how">No matches recorded.</p>'; } }, true);
+document.addEventListener("toggle", ev => { const d = ev.target; if (d.classList && d.classList.contains("ep") && d.open) { const b = d.querySelector(".body"); if (!b.innerHTML) b.innerHTML = showCard(EV[d.dataset.i]); } }, true);
 
 const span = d => { const a = d[0].slice(0,4), b = d[d.length-1].slice(0,4); return a === b ? a : `${a}–${b}`; };
 // every name someone has used here, Rumbles before the watched shows included: name -> the dates of those Rumbles
@@ -496,7 +511,7 @@ function renderTitle(id){
     <h2>${t.trophy ? "Winners" : t.guest ? "Champions seen" : "Timeline"}</h2><div class="card">${t.reigns.slice().reverse().map(entry).join("")}</div>
     <h2>Every title match watched</h2><div class="card" id="tms"></div>`;
   const hp = $("#hpills"); if (hp) hp.onclick = e => { const b = e.target.closest(".pill"); if (!b) return; hteams = !!b.dataset.h; hp.querySelectorAll(".pill").forEach(x => x.classList.toggle("on", x === b)); $("#htable").innerHTML = holderTable(t); };
-  pager($("#tms"), ms.reverse(), 20, ({e, m}, i) => `${matchRow(m, ms.length - 1 - i)}<div class="how" style="margin:-6px 0 6px 30px">${evLink(e)} · ${fd(e.date)}</div>`);
+  pager($("#tms"), ms.reverse(), 20, ({e, m}) => matchCard(m, `${evLink(e)} · ${fd(e.date)}`));
 }
 function pager(el, list, n, row){
   let k = n; const draw = () => { el.innerHTML = list.slice(0, k).map(row).join("") + (list.length > k ? `<button class="more">Show more (${list.length - k} left)</button>` : ""); const b = el.querySelector(".more"); if (b) b.onclick = () => { k += 60; draw(); }; };

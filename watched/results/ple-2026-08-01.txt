@@ -1,8 +1,8 @@
 TITLE: SummerSlam
 VENUE: U.S. Bank Stadium, Minneapolis, Minnesota
-M | Liv Morgan | IYO SKY | def | - | Women's World Championship | RETAIN
-M | LA Knight & Solo Sikoa & Royce Keys | Jey Uso & Jimmy Uso & Jacob Fatu | def | Six-Man Tag Team Match | - | -
-M | Gunther | Nick Aldis | def | - | - | -
-M | Jacy Jayne & Fallon Henley & Lainey Reid | Nikki Bella & Brie Bella & Paige | def | Six-Woman Tag Team Match | - | -
-M | CM Punk | Cody Rhodes | def | - | Undisputed WWE Championship | RETAIN
-M | Oba Femi | Brock Lesnar | def | Hell in a Cell Match | - | -
+M | Liv Morgan | IYO SKY | def | - | Women's World Championship | RETAIN | 13:35
+M | LA Knight & Solo Sikoa & Royce Keys | Jey Uso & Jimmy Uso & Jacob Fatu | def | Six-Man Tag Team Match | - | - | 11:00
+M | Gunther | Nick Aldis | def | - | - | - | 11:40
+M | Jacy Jayne & Fallon Henley & Lainey Reid | Nikki Bella & Brie Bella & Paige | def | Six-Woman Tag Team Match | - | - | 7:30
+M | CM Punk | Cody Rhodes | def | - | Undisputed WWE Championship | RETAIN | 30:10
+M | Oba Femi | Brock Lesnar | def | Hell in a Cell Match | - | - | 11:40

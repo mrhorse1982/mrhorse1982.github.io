@@ -822,7 +822,7 @@
     "type": "",
     "title": "Women's World Championship",
     "nc": false,
-    "dur": null,
+    "dur": 815,
     "desc": "Liv Morgan defeats IYO SKY",
     "teams": [
      {
@@ -847,7 +847,7 @@
     "type": "Six-Man Tag Team Match",
     "title": "",
     "nc": false,
-    "dur": null,
+    "dur": 660,
     "desc": "LA Knight & Solo Sikoa & Royce Keys defeats Jey Uso & Jimmy Uso & Jacob Fatu",
     "teams": [
      {
@@ -876,7 +876,7 @@
     "type": "",
     "title": "",
     "nc": false,
-    "dur": null,
+    "dur": 700,
     "desc": "Gunther defeats Nick Aldis",
     "teams": [
      {
@@ -901,7 +901,7 @@
     "type": "Six-Woman Tag Team Match",
     "title": "",
     "nc": false,
-    "dur": null,
+    "dur": 450,
     "desc": "Jacy Jayne & Fallon Henley & Lainey Reid defeats Nikki Bella & Brie Bella & Paige",
     "teams": [
      {
@@ -930,7 +930,7 @@
     "type": "",
     "title": "Undisputed WWE Championship",
     "nc": false,
-    "dur": null,
+    "dur": 1810,
     "desc": "CM Punk defeats Cody Rhodes",
     "teams": [
      {
@@ -955,7 +955,7 @@
     "type": "Hell in a Cell Match",
     "title": "",
     "nc": false,
-    "dur": null,
+    "dur": 700,
     "desc": "Oba Femi defeats Brock Lesnar",
     "teams": [
      {
@@ -3710,7 +3710,7 @@
     "type": "",
     "title": "World Heavyweight Championship",
     "nc": false,
-    "dur": null,
+    "dur": 1610,
     "desc": "Roman Reigns defeats LA Knight",
     "teams": [
      {
@@ -3735,7 +3735,7 @@
     "type": "Women's Money in the Bank Ladder Match",
     "title": "",
     "nc": false,
-    "dur": null,
+    "dur": 920,
     "desc": "Tiffany Stratton defeats Jacy Jayne, Lash Legend, Roxanne Perez, Sol Ruca, Lola Vice",
     "teams": [
      {
@@ -3792,7 +3792,7 @@
     "type": "",
     "title": "",
     "nc": false,
-    "dur": null,
+    "dur": 700,
     "desc": "Oba Femi defeats Bronson Reed",
     "teams": [
      {
@@ -3817,7 +3817,7 @@
     "type": "Triple Threat Match",
     "title": "Women's World Championship",
     "nc": false,
-    "dur": null,
+    "dur": 1015,
     "desc": "Liv Morgan defeats Stephanie Vaquer, Becky Lynch",
     "teams": [
      {
@@ -3850,7 +3850,7 @@
     "type": "Men's Money in the Bank Ladder Match",
     "title": "",
     "nc": false,
-    "dur": null,
+    "dur": 1925,
     "desc": "Penta defeats CM Punk, Kevin Owens, Trick Williams, Je'Von Evans, Bron Breakker",
     "teams": [
      {
@@ -4893,7 +4893,7 @@
     "type": "Last Man Standing Match",
     "title": "",
     "nc": false,
-    "dur": null,
+    "dur": 1640,
     "desc": "Cody Rhodes defeats Randy Orton",
     "teams": [
      {
@@ -4918,7 +4918,7 @@
     "type": "",
     "title": "World Tag Team Championship",
     "nc": false,
-    "dur": null,
+    "dur": 875,
     "desc": "Penta & Je'Von Evans defeats Bron Breakker & Austin Theory",
     "teams": [
      {
@@ -4945,7 +4945,7 @@
     "type": "Champion vs. Champion Match",
     "title": "WWE Women's Crown Jewel Championship",
     "nc": false,
-    "dur": null,
+    "dur": 975,
     "desc": "Chelsea Green defeats Liv Morgan",
     "teams": [
      {
@@ -4970,7 +4970,7 @@
     "type": "Money in the Bank Cash-in",
     "title": "WWE Women's Championship",
     "nc": false,
-    "dur": null,
+    "dur": 3,
     "desc": "Tiffany Stratton defeats Chelsea Green",
     "teams": [
      {
@@ -4995,7 +4995,7 @@
     "type": "Champion vs. Champion Match",
     "title": "WWE Crown Jewel Championship",
     "nc": false,
-    "dur": null,
+    "dur": 1450,
     "desc": "Roman Reigns defeats Sami Zayn",
     "teams": [
      {
@@ -5727,7 +5727,7 @@
     "type": "Women's WarGames Match",
     "title": "",
     "nc": false,
-    "dur": null,
+    "dur": 2095,
     "desc": "Charlotte Flair & Alexa Bliss & Tatum Paxley & Bayley & Stephanie Vaquer defeats Jade Cargill & Michin & Jacy Jayne & Fallon Henley & Lainey Reid",
     "teams": [
      {
@@ -5760,7 +5760,7 @@
     "type": "Traditional 5-on-5 Survivor Series Elimination Match",
     "title": "",
     "nc": false,
-    "dur": null,
+    "dur": 2400,
     "desc": "Rey Mysterio & Penta & El Grande Americano & Rey Fénix & Dragon Lee defeats Cody Rhodes & CM Punk & Je'Von Evans & LA Knight & Seth Rollins",
     "teams": [
      {
@@ -5793,7 +5793,7 @@
     "type": "",
     "title": "Women's World Championship",
     "nc": false,
-    "dur": null,
+    "dur": 690,
     "desc": "Liv Morgan defeats Becky Lynch",
     "teams": [
      {
@@ -5818,7 +5818,7 @@
     "type": "Men's WarGames Match",
     "title": "",
     "nc": false,
-    "dur": null,
+    "dur": 2130,
     "desc": "Roman Reigns & Jey Uso & Jimmy Uso & Solo Sikoa & Jacob Fatu defeats Royce Keys & Lucien Price & Bronco Nima & Carmelo Hayes & Cruz Montana",
     "teams": [
      {
@@ -6330,7 +6330,7 @@
     "type": "",
     "title": "Undisputed WWE Championship",
     "nc": false,
-    "dur": null,
+    "dur": 858,
     "desc": "Sami Zayn defeats Kevin Owens",
     "teams": [
      {
@@ -6355,7 +6355,7 @@
     "type": "",
     "title": "WWE Intercontinental Championship",
     "nc": false,
-    "dur": null,
+    "dur": 715,
     "desc": "Chad Gable defeats Ethan Page",
     "teams": [
      {
@@ -6380,7 +6380,7 @@
     "type": "Demon Rules Match",
     "title": "",
     "nc": false,
-    "dur": null,
+    "dur": 918,
     "desc": "Finn Bálor defeats Gunther",
     "teams": [
      {
@@ -6405,7 +6405,7 @@
     "type": "",
     "title": "WWE Women's Championship",
     "nc": false,
-    "dur": null,
+    "dur": 667,
     "desc": "Tiffany Stratton defeats Chelsea Green",
     "teams": [
      {
@@ -6430,7 +6430,7 @@
     "type": "Tag Team Match",
     "title": "",
     "nc": false,
-    "dur": null,
+    "dur": 1851,
     "desc": "Carmelo Hayes & Cruz Montana defeats Seth Rollins & CM Punk",
     "teams": [
      {

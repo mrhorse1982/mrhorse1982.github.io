@@ -1,7 +1,7 @@
 TITLE: Crown Jewel
 VENUE: ANB Arena, Riyadh, Saudi Arabia
-M | Cody Rhodes | Randy Orton | def | Last Man Standing Match | - | -
-M | Penta & Je'Von Evans | Bron Breakker & Austin Theory | def | - | World Tag Team Championship | CHANGE
-M | Chelsea Green | Liv Morgan | def | Champion vs. Champion Match | WWE Women's Crown Jewel Championship | NEWCJ
-M | Tiffany Stratton | Chelsea Green | def | Money in the Bank Cash-in | WWE Women's Championship | CHANGE
-M | Roman Reigns | Sami Zayn | def | Champion vs. Champion Match | WWE Crown Jewel Championship | NEWCJ
+M | Cody Rhodes | Randy Orton | def | Last Man Standing Match | - | - | 27:20
+M | Penta & Je'Von Evans | Bron Breakker & Austin Theory | def | - | World Tag Team Championship | CHANGE | 14:35
+M | Chelsea Green | Liv Morgan | def | Champion vs. Champion Match | WWE Women's Crown Jewel Championship | NEWCJ | 16:15
+M | Tiffany Stratton | Chelsea Green | def | Money in the Bank Cash-in | WWE Women's Championship | CHANGE | 0:03
+M | Roman Reigns | Sami Zayn | def | Champion vs. Champion Match | WWE Crown Jewel Championship | NEWCJ | 24:10

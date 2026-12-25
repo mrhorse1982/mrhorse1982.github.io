@@ -1,7 +1,7 @@
 TITLE: Money in the Bank
 VENUE: Smoothie King Center, New Orleans, Louisiana
-M | Roman Reigns | LA Knight | def | - | World Heavyweight Championship | RETAIN
-M | Tiffany Stratton | Jacy Jayne ; Lash Legend ; Roxanne Perez ; Sol Ruca ; Lola Vice | def | Women's Money in the Bank Ladder Match | - | -
-M | Oba Femi | Bronson Reed | def | - | - | -
-M | Liv Morgan | Stephanie Vaquer ; Becky Lynch | def | Triple Threat Match | Women's World Championship | CHANGE
-M | Penta | CM Punk ; Kevin Owens ; Trick Williams ; Je'Von Evans ; Bron Breakker | def | Men's Money in the Bank Ladder Match | - | -
+M | Roman Reigns | LA Knight | def | - | World Heavyweight Championship | RETAIN | 26:50
+M | Tiffany Stratton | Jacy Jayne ; Lash Legend ; Roxanne Perez ; Sol Ruca ; Lola Vice | def | Women's Money in the Bank Ladder Match | - | - | 15:20
+M | Oba Femi | Bronson Reed | def | - | - | - | 11:40
+M | Liv Morgan | Stephanie Vaquer ; Becky Lynch | def | Triple Threat Match | Women's World Championship | CHANGE | 16:55
+M | Penta | CM Punk ; Kevin Owens ; Trick Williams ; Je'Von Evans ; Bron Breakker | def | Men's Money in the Bank Ladder Match | - | - | 32:05
