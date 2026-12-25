@@ -108,6 +108,7 @@ CORRECTIONS = {
     ("2021-11-05", "SmackDown"): [(None, 0, "M | Naomi | Shayna Baszler | PIN")],
     ("2021-11-08", "Raw"): [(None, 7, "M | Drake Maverick | Byron Saxton | PIN | - | WWE 24/7 Championship | CHANGE")],
     ("2022-02-21", "Raw"): [("Damian Priest defeats Cedric Alexander", 3, "M | Damian Priest | Shelton Benjamin | PIN")],
+    ("2022-08-29", "Raw"): [("Bayley defeats Aliyah", 0, None)],  # happened a week earlier
     ("2023-05-29", "Raw"): [("Finn Bálor defeats Shinsuke Nakamura", 0, None)],  # happened a week earlier
     ("2023-11-13", "Raw"): [(None, 5, "M | The Miz | Ivar | PIN")],
     ("2024-08-12", "Raw"): [(None, 1, "M | Odyssey Jones | Vincent Winey | PIN")],
@@ -115,6 +116,7 @@ CORRECTIONS = {
     ("2024-09-09", "Raw"): [("American Made", 0, "M | Erick Rowan & Dexter Lumis & Joe Gacy & Nikki Cross | Chad Gable & Brutus Creed & Julius Creed & Ivy Nile | PIN | Street Fight"),
                             ("Finn Bálor defeats Rey Mysterio via DQ", 4, "M | Rey Mysterio | Finn Bálor | DQ")],
     ("2025-04-04", "SmackDown"): [(None, 1, "M | LA Knight | Tama Tonga | PIN")],
+    ("2026-06-05", "SmackDown"): [("Chelsea Green defeats Nia Jax", 0, None)],  # Jax was only at ringside that night
 }
 
 def clean(txt):

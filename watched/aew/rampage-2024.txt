@@ -22,7 +22,7 @@ M | Darby Allin | Jeff Hardy | def | - | - | -
 M | Jon Moxley | Lee Moriarty | REF | - | - | -
 M | Konosuke Takeshita | Christopher Daniels | def | - | - | -
 M | Anna Jay | Ruby Soho | def | - | - | -
-M | Kip Sabian | Komander ; El Hijo del Vikingo ; The Butcher | def | "Winner earns an AEW International Championship match on Collision" "Freshly Squeezed" 4-Way Match | - | -
+M | Komander | El Hijo del Vikingo ; Kip Sabian ; The Butcher | def | "Winner earns an AEW International Championship match on Collision" "Freshly Squeezed" 4-Way Match | - | -
 
 == 2024-02-02 | Rampage #130
 M | Dante Martin & Darius Martin | Isiah Kassidy & Marq Quen | def | - | - | -
@@ -43,7 +43,7 @@ M | Queen Aminata | Anna Jay | def | - | - | -
 M | Max Caster & Anthony Bowens & Billy Gunn & Jay White & Austin Gunn & Colten Gunn | Jay Lethal & Jeff Jarrett & Satnam Singh & Evil Uno & Alex Reynolds & John Silver | def | - | - | -
 
 == 2024-02-23 | Rampage #133
-M | Dante Martin & Darius Martin & Action Andretti | Penta El Zero Miedo & Komander & Bryan Keith ; Isiah Kassidy & Marq Quen & Matt Sydal | def | 3-Way Trios Match | - | -
+M | Penta El Zero Miedo & Komander & Bryan Keith | Dante Martin & Darius Martin & Action Andretti ; Isiah Kassidy & Marq Quen & Matt Sydal | def | 3-Way Trios Match | - | -
 M | Matt Jackson & Nick Jackson | Jonny Lyons & Cappuccino Jones | def | - | - | -
 M | Mariah May | Anna Jay | def | - | - | -
 M | Roderick Strong | Jake Hager | def | - | - | -
