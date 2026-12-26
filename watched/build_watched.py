@@ -497,6 +497,9 @@ def addresses(names):
         taken[out[n]] = n
     return out
 
+# pages listing the titles, next to the pages for each title; site.js (TGROUPS) says which titles go on each
+TITLE_GROUPS = {"all-wwe": "WWE Titles", "all-aew": "AEW Titles", "all-visiting": "Visiting Titles"}
+
 PAGE = """<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -534,15 +537,18 @@ def write_pages(data):
         "rumbles": ("rumble", [(f"{r['date'][:4]}-{r['who']}", f"{'Men' if r['who'] == 'men' else 'Women'}'s Royal Rumble {r['date'][:4]}", "rumbles") for r in data["past"] + data["rumbles"]]),
         "shows": ("show", [(e["id"], e.get("label", e["title"]), "ples" if e["show"] == "WWE PLE" else "shows") for e in data["events"]]),
     }
+    def write(folder, i, kind, name, tab):
+        text = PAGE.format(name=html.escape(name, quote=False), kind=kind, id=html.escape(i), head=head, footer=footer, home=home,
+                           tabs=tabs.replace(f'data-t="{tab}"', f'data-t="{tab}" class="on"'))
+        os.makedirs(os.path.join(HERE, folder, i), exist_ok=True)
+        with open(os.path.join(HERE, folder, i, "index.html"), "w", encoding="utf-8") as f: f.write(text)
     for folder, (kind, items) in pages.items():
         top = os.path.join(HERE, folder)
         os.makedirs(top, exist_ok=True)
-        for old in set(os.listdir(top)) - {i for i, _, _ in items}: shutil.rmtree(os.path.join(top, old))
+        for old in set(os.listdir(top)) - {i for i, _, _ in items} - (set(TITLE_GROUPS) if folder == "titles" else set()): shutil.rmtree(os.path.join(top, old))
         for i, name, tab in items:
-            text = PAGE.format(name=html.escape(name, quote=False), kind=kind, id=html.escape(i), head=head, footer=footer, home=home,
-                               tabs=tabs.replace(f'data-t="{tab}"', f'data-t="{tab}" class="on"'))
-            os.makedirs(os.path.join(top, i), exist_ok=True)
-            with open(os.path.join(top, i, "index.html"), "w", encoding="utf-8") as f: f.write(text)
+            write(folder, i, kind, name, tab)
+    for i, name in TITLE_GROUPS.items(): write("titles", i, "titles", name, "titles")
     print("pages:", ", ".join(f"{len(items)} {folder}" for folder, (_, items) in pages.items()))
 
 def main():

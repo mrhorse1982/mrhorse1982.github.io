@@ -43,8 +43,8 @@ function init(data){
   RR.forEach(r => r.rows.forEach(x => { const n = rrWho(r, x.n); (RUM[n] ||= []).push({r, x}); if (!P[n]) O[n] ||= {n, a:[], w:0, l:0, d:0, shows:{}, names:{}}; if (O[n]) (O[n].names[x.n] ||= []).push(r.date); }));
   D.titles.forEach(t => T[t.id] = t);
   LAST = EV[EV.length-1].date;
-  if (PAGE) { startPage(); return; }
   D.changes = EV.flatMap(e => e.matches.filter(m => m.out === "new").map(m => ({e, m})));
+  if (PAGE) { startPage(); return; }
   const from = EV[0].date, to = EV[EV.length-1].date;
   const shows = Object.keys(SHOWS).filter(s => EV.some(e => e.show === s)).map(s => s === "WWE PLE" ? "PLEs" : s);
   $("#cover").textContent = `${shows.join(" · ")} · ${fd(from)} to ${fd(to)}`;
@@ -292,17 +292,28 @@ const end = r => r.to || LAST;
 const wonIn = (t, r) => r.ev && EVID[r.ev].matches.find(m => m.belts.includes(t.id) && m.teams.some(x => r.segs[0].n.every(n => x.n.includes(n))));
 const reignDays = r => days(r.from, end(r));
 const backBtn = (tab, txt) => `<a class="backbtn" href="${BASE}#${tab}">← ${txt}</a>`;
+// the three pages the titles are split into; build_watched.py writes a page for each (TITLE_GROUPS)
+const TGROUPS = {
+  "all-wwe": {name:"WWE Titles", back:"WWE titles", tab:"WWE", has:t => !t.guest && !t.co, about:"Every championship on Raw, SmackDown and the PLEs."},
+  "all-aew": {name:"AEW Titles", back:"AEW titles", tab:"AEW", has:t => t.co, about:"Every championship on Dynamite, Collision and Rampage."},
+  "all-visiting": {name:"Visiting Titles", back:"Visiting titles", tab:"Visiting", has:t => t.guest, about:"Titles from NXT, ROH, New Japan and elsewhere that have been defended on these shows."},
+};
+const groupUrl = g => `${BASE}titles/${g}/`, groupOf = t => Object.keys(TGROUPS).find(g => TGROUPS[g].has(t));
+const groupSum = g => { const ts = D.titles.filter(TGROUPS[g].has), ids = new Set(ts.map(t => t.id)); return {ts, ch:D.changes.filter(c => c.m.belts.some(b => ids.has(b))).length}; };
 function renderTitles(){
+  $("#tlist").innerHTML = `<p class="sub">${D.changes.length} title changes watched. Pick a group to see its titles.</p><div class="tcards">${Object.entries(TGROUPS).map(([g, x]) => { const {ts, ch} = groupSum(g);
+    return `<a class="tcard" href="${groupUrl(g)}"><div class="pt">${x.name}</div><div class="cur">${plural(ts.length, "title")}${x.tab === "Visiting" ? "" : ` · ${plural(ch, "title change")}`}</div><div class="sm">${x.about}</div></a>`; }).join("")}</div>`;
+}
+function renderTitleGroup(id){
   const card = t => {
     const cur = t.reigns[t.reigns.length-1], won = t.reigns.filter(r => r.champs.length);
     const line = t.guest ? `${plural(new Set(won.map(r => r.champs.join())).size, "champion")} seen` : t.trophy ? `${won.length} winners` : `${plural(won.length, "reign")} · ${plural(EV.reduce((a,e) => a + e.matches.filter(m => m.belts.includes(t.id)).length, 0), "match").replace("matchs","matches")} watched`;
     return `<a class="tcard" href="${BASE}titles/${t.id}/"><div class="pt">${esc(t.name)}</div><div class="cur">${cur.champs.length ? plain(cur.champs, wonIn(t, cur)) : "Vacant"}</div>
       <div class="sm">${t.guest ? "Last champion seen" : t.retired ? `Last champion, retired ${fd(t.retired)}` : t.trophy ? `Latest winner, ${cur.from.slice(0,4)}` : `Since ${fd(cur.from)}`} · ${line}</div></a>`;
   };
-  const own = D.titles.filter(t => !t.guest && !t.co), aew = D.titles.filter(t => t.co), guest = D.titles.filter(t => t.guest);
-  $("#tlist").innerHTML = `<p class="sub">${D.changes.length} title changes watched. Tap a title for its champions and full history.</p><h2>WWE</h2><div class="tcards">${own.map(card).join("")}</div>
-    <h2>AEW</h2><div class="tcards">${aew.map(card).join("")}</div>
-    <h2>Visiting titles</h2><p class="how">Titles from NXT, ROH, New Japan and elsewhere that have been defended on these shows.</p><div class="tcards">${guest.map(card).join("")}</div>`;
+  const g = TGROUPS[id], {ts, ch} = groupSum(id);
+  $("#page").innerHTML = `${backBtn("titles", "All titles")}<h1 class="ttl">${g.name}</h1><p class="how" style="margin:0 0 14px">${g.about} ${plural(ts.length, "title")}${id === "all-visiting" ? "" : `, ${plural(ch, "title change")} watched`}. Tap one for its champions and full history.</p>
+    <div class="pills">${Object.entries(TGROUPS).map(([k, x]) => `<a class="pill${k === id ? " on" : ""}" href="${groupUrl(k)}">${x.tab}</a>`).join("")}</div><div class="tcards">${ts.map(card).join("")}</div>`;
 }
 function holders(t, teams){
   const H = {};
@@ -338,7 +349,7 @@ function renderTitle(id){
       ${r.note ? `<div class="how">${esc(r.note)}</div>` : ""}${r.segs.slice(1).map(s => `<div class="how">${fd(s.from)}: ${esc(s.note)}</div>`).join("")}
       ${!e && (before || t.id !== "247") ? `<div class="how">${before ? `Already champion when ${t.co ? "Dynamite began in October 2019" : "these WWE shows start in October 2019"}.` : t.co ? "Didn't happen on Dynamite, Collision or Rampage." : "Didn't happen in a match on Raw, SmackDown or a PLE."}</div>` : ""}</div>`;
   };
-  el.innerHTML = `${backBtn("titles", "All titles")}<h1 class="ttl">${esc(t.name)}</h1>
+  el.innerHTML = `<a class="backbtn" href="${groupUrl(groupOf(t))}">← ${TGROUPS[groupOf(t)].back}</a><h1 class="ttl">${esc(t.name)}</h1>
     ${t.about ? `<p class="how" style="margin:0 0 14px">${esc(t.about)}</p>` : ""}
     <div class="card" style="margin-bottom:12px"><h3 style="margin:0 0 4px">${t.guest ? "Last champion seen" : t.retired ? "Last champion" : t.trophy ? "Latest winner" : "Champion now"}</h3><div style="font-size:1.35rem;font-weight:700">${cur.champs.length ? pnames(cur.champs, wonIn(t, cur)) : "Vacant"}</div>
       ${t.guest ? "" : `<div class="how">${t.retired ? `${fd(cur.from)} to ${fd(t.retired)}, when the title was retired` : `Since ${fd(cur.from)}`}${full && cur.champs.length ? ` · ${dayTxt(reignDays(cur))} · ${plural(cur.def, "defence")} watched` : ""}</div>`}${cur.champs.length ? "" : `<div class="how">${esc(cur.note)}</div>`}</div>
@@ -497,7 +508,7 @@ addEventListener("pagehide", () => {
   try { sessionStorage.setItem(KEEP, JSON.stringify(s)); } catch {}
 });
 addEventListener("scroll", () => { if (here !== null) scrolls[here] = scrollY; }, {passive:true});
-const PAGES = {wrestler:["wrestlers", renderWrestler], title:["titles", renderTitle], show:["shows", renderShow], rumble:["rumbles", renderRumble], event:["events", renderEvent]};
+const PAGES = {wrestler:["wrestlers", renderWrestler], title:["titles", renderTitle], titles:["titles", renderTitleGroup], show:["shows", renderShow], rumble:["rumbles", renderRumble], event:["events", renderEvent]};
 function startPage(){
   PAGES[PAGE][1](document.body.dataset.id);
   grow($("#page")); tabInView();
