@@ -294,8 +294,8 @@ const reignDays = r => days(r.from, end(r));
 const backBtn = (tab, txt) => `<a class="backbtn" href="${BASE}#${tab}">← ${txt}</a>`;
 // the three pages the titles are split into; build_watched.py writes a page for each (TITLE_GROUPS)
 const TGROUPS = {
-  "all-wwe": {name:"WWE Titles", back:"WWE titles", tab:"WWE", has:t => !t.guest && !t.co, about:"Every championship on Raw, SmackDown and the PLEs."},
-  "all-aew": {name:"AEW Titles", back:"AEW titles", tab:"AEW", has:t => t.co, about:"Every championship on Dynamite, Collision and Rampage."},
+  "all-wwe": {name:"WWE Titles", back:"WWE titles", tab:"WWE", has:t => !t.guest && !t.co, about:"Every championship on Raw, SmackDown and the PLEs.", guests:"NXT and AAA titles."},
+  "all-aew": {name:"AEW Titles", back:"AEW titles", tab:"AEW", has:t => t.co, about:"Every championship on Dynamite, Collision and Rampage.", guests:"Titles from ROH, New Japan, CMLL and others."},
   "all-visiting": {name:"Visiting Titles", back:"Visiting titles", tab:"Visiting", has:t => t.guest, about:"Titles from NXT, ROH, New Japan and elsewhere that have been defended on these shows."},
 };
 const groupUrl = g => `${BASE}titles/${g}/`, groupOf = t => Object.keys(TGROUPS).find(g => TGROUPS[g].has(t));
@@ -311,9 +311,10 @@ function renderTitleGroup(id){
     return `<a class="tcard" href="${BASE}titles/${t.id}/"><div class="pt">${esc(t.name)}</div><div class="cur">${cur.champs.length ? plain(cur.champs, wonIn(t, cur)) : "Vacant"}</div>
       <div class="sm">${t.guest ? "Last champion seen" : t.retired ? `Last champion, retired ${fd(t.retired)}` : t.trophy ? `Latest winner, ${cur.from.slice(0,4)}` : `Since ${fd(cur.from)}`} · ${line}</div></a>`;
   };
-  const g = TGROUPS[id], {ts, ch} = groupSum(id);
+  const g = TGROUPS[id], {ts, ch} = groupSum(id), guests = D.titles.filter(t => t.guest && t.with === g.tab);
   $("#page").innerHTML = `${backBtn("titles", "All titles")}<h1 class="ttl">${g.name}</h1><p class="how" style="margin:0 0 14px">${g.about} ${plural(ts.length, "title")}${id === "all-visiting" ? "" : `, ${plural(ch, "title change")} watched`}. Tap one for its champions and full history.</p>
-    <div class="pills">${Object.entries(TGROUPS).map(([k, x]) => `<a class="pill${k === id ? " on" : ""}" href="${groupUrl(k)}">${x.tab}</a>`).join("")}</div><div class="tcards">${ts.map(card).join("")}</div>`;
+    <div class="pills">${Object.entries(TGROUPS).map(([k, x]) => `<a class="pill${k === id ? " on" : ""}" href="${groupUrl(k)}">${x.tab}</a>`).join("")}</div><div class="tcards">${ts.map(card).join("")}</div>
+    ${guests.length ? `<h2>Visiting titles</h2><p class="how">${g.guests} See <a class="lk" href="${groupUrl("all-visiting")}">every visiting title</a>.</p><div class="tcards">${guests.map(card).join("")}</div>` : ""}`;
 }
 function holders(t, teams){
   const H = {};

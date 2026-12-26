@@ -398,6 +398,7 @@ def build_titles(events):
                 m["dq"] = True
     out = []
     for d in defs:
+        if d.get("guest") and d.get("with") not in ("WWE", "AEW"): print("CHECK titles.json:", d["name"], "needs \"with\": WWE or AEW")
         if d.get("history"):
             out.append({k: d[k] for k in ("id", "name", "about", "retired") if k in d} | {"reigns": fixed_history(d, events)})
             continue
@@ -455,7 +456,7 @@ def build_titles(events):
         # a vacancy ends when the next reign starts
         for a, b in zip(reigns, reigns[1:]):
             if not a.get("to"): a["to"] = b["from"]
-        out.append({k: d[k] for k in ("id", "co", "name", "about", "tag", "trophy", "guest", "retired") if k in d} | {"reigns": reigns})
+        out.append({k: d[k] for k in ("id", "co", "name", "about", "tag", "trophy", "guest", "with", "retired") if k in d} | {"reigns": reigns})
     return out
 
 # opponents the source doesn't name, so no page for them
