@@ -543,7 +543,6 @@ PAGE = """<!DOCTYPE html>
 </head>
 <body data-page="{kind}" data-id="{id}">
 <div class="wrap">
-  <a class="back" href="../../">← Wrestling Watched</a>
   {tabs}
   <main id="page"><h1 class="ttl">{name}</h1><div class="loading">Loading…</div></main>
 
