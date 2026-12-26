@@ -53,6 +53,13 @@ M | Thunder Rosa | Penelope Ford | def | - | - | -
 M | Mariah May | Shay KarMichael | def | "Glamourous Exhibition Match" | - | -
 M | Kyle Fletcher | Mark Briscoe | def | - | - | -
 
+== 2025-02-15 | Collision: Grand Slam Australia
+M | Will Ospreay & Kenny Omega | Konosuke Takeshita & Kyle Fletcher | PIN | - | - | - | 21:20
+M | Mercedes Moné | Harley Cameron | PIN | - | AEW TBS Championship | RETAIN | 12:45
+M | Jon Moxley & Claudio Castagnoli | Adam Copeland & Jay White | REF | Brisbane Brawl | - | - | 14:40
+M | Kazuchika Okada | Buddy Matthews | PIN | - | AEW Continental Championship | RETAIN | 13:25
+M | Toni Storm | Mariah May | PIN | - | AEW Women's World Championship | CHANGE | 15:10
+
 == 2025-02-22 | Collision #81
 M | Hologram | The Beast Mortos | def | - | - | -
 M | Gabe Kidd | The Butcher | def | - | - | -
@@ -322,6 +329,12 @@ M | Mike Bailey & Kevin Knight | Killswitch & Kip Sabian | def | "Winners qualif
 M | Riho | Robyn Renegade | def | - | - | -
 M | Josh Alexander & Hechicero | Dante Martin & Darius Martin | def | "Winners qualify for AEW World Tag Team Championship 4-Way Ladder Match at All Out" | - | -
 
+== 2025-09-20 | Collision: Saturday Tailgate Brawl (All Out)
+M | Samoa Joe & Powerhouse Hobbs | Anthony Henry & JD Drake | SUB | - | - | - | 5:20
+M | Daniel Garcia | Katsuyori Shibata | PIN | - | - | - | 14:50
+M | Hologram & Kyle O'Reilly & Roderick Strong | Cole Karter & Griff Garrison & Preston Vance | PIN | Trios Match | - | - | 3:20
+M | Harley Cameron & Mina Shirakawa & Queen Aminata & Willow Nightingale | Megan Bayne & Penelope Ford & Julia Hart & Skye Blue | PIN | Tornado Tailgate Brawl | - | - | 11:30
+
 == 2025-09-27 | Collision #112
 M | Jon Moxley & Claudio Castagnoli & Daniel Garcia | Kyle O'Reilly & Roderick Strong & Matt Menard | def | Trios Match | - | -
 M | Wheeler Yuta & Marina Shafir | Rosario Grillo & Rachael Ellering | def | - | - | -
@@ -353,6 +366,12 @@ M | Dax Harwood & Cash Wheeler & Megan Bayne | Mike Bailey & Kevin Knight & Will
 M | Wheeler Yuta & Daniel Garcia | Kyle O'Reilly & Orange Cassidy | def | - | - | -
 M | Megan Bayne | Harley Cameron | def | - | - | -
 M | Brody King & Bandido & Mark Briscoe | Kyle Fletcher & Lance Archer & Rocky Romero | def | Trios Match | - | -
+
+== 2025-10-18 | Collision: Saturday Tailgate Brawl (WrestleDream)
+M | Claudio Castagnoli & Daniel Garcia & PAC & Wheeler Yuta | Roderick Strong & Kyle O'Reilly & Orange Cassidy & Tomohiro Ishii | PIN | - | - | - | 15:30
+M | Eddie Kingston & HOOK | Cole Karter & Griff Garrison | PIN | - | - | - | 3:00
+M | Harley Cameron & Willow Nightingale | Megan Bayne & Penelope Ford | PIN | - | - | - | 12:00
+M | Cash Wheeler & Dax Harwood | Mike Bailey & Kevin Knight | PIN | - | - | - | 13:00
 
 == 2025-10-25 | Collision #116
 M | PAC | Tomohiro Ishii | def | - | - | -
@@ -391,6 +410,12 @@ M | Bandido & Juice Robinson & Mike Bailey & Kevin Knight | Dax Harwood & Cash W
 M | Megan Bayne & Marina Shafir | Tay Melo & Anna Jay | def | AEW Women's World Tag Team Championship Tournament - Quarterfinal | - | -
 M | Kazuchika Okada | Máscara Dorada | def | "If Dorada wins, he gets a shot at AEW Unified Titles; if Okada wins, he gets a shot at CMLL World Trios Championship for Don Callis Family" Double Jeopardy Match | - | -
 M | Mercedes Moné | Red Velvet | def | vs. Interim ROH Women's World Television Championship Unification Match | ROH Women's World Television Championship | NEWCJ
+
+== 2025-11-22 | Collision: Saturday Tailgate Brawl (Full Gear)
+M | Austin Gunn & Juice Robinson | Max Caster & Anthony Bowens ; Big Bill & Bryan Keith ; Truth Magnum & Turbo Floyd | PIN | "$200,000" 4-Way Match | - | - | 7:30
+M | Big Boom AJ & QT Marshall | Rocky Romero & Trent Beretta | PIN | - | - | - | 12:00
+M | Eddie Kingston & HOOK | Anthony Henry & JD Drake | PIN | - | - | - | 1:50
+M | Místico & Máscara Dorada & Neón | Kazuchika Okada & Konosuke Takeshita & Hechicero | SUB | Trios Match | CMLL World Trios Championship | RETAIN | 13:45
 
 == 2025-11-27 | Collision #121: Thanksgiving
 M | PAC | Mike Bailey | def | Continental Classic - Gold League | - | -
