@@ -70,7 +70,7 @@
   .note{color:var(--muted);font-size:.85rem;margin-top:10px;font-style:italic}
 
   .controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
-  .controls input,.controls select{font:500 .95rem Inter,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 12px;outline:none}
+  .controls input,.controls select{font:500 1rem Inter,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 12px;outline:none}
   .controls input{flex:1 1 200px}
   .controls input:focus,.controls select:focus{border-color:var(--c)}
   .pills{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
@@ -107,6 +107,8 @@
   @keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
   .sheet .x{float:right;background:none;border:0;color:var(--muted);font-size:1.6rem;cursor:pointer;line-height:1}
   .sheet .big{font-family:"Bebas Neue",Impact,sans-serif;font-size:2.4rem;line-height:1}
+  .sheet .tvl{display:block;margin-top:12px;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--text);text-decoration:none;font-weight:600}
+  .ev{scroll-margin-top:80px}
   .sheet .rec{display:flex;gap:10px;margin:12px 0}
   .sheet .rec div{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}
   .sheet .rec b{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-size:1.8rem;line-height:1}
@@ -456,7 +458,7 @@ $("#mstats").innerHTML = [
   [metPeople.filter(n => HOF[n]).length, "Hall of Famers met", "var(--gold)"],
   [metPeople.filter(n => PEOPLE[n].apps.length).length, "also seen in the ring", "var(--c2)"],
 ].map(([n,l,c]) => `<div class="stat"><b style="color:${c}">${n}</b><span>${l}</span></div>`).join("");
-$("#meets").innerHTML = `<div class="tl">` + MEETS.slice().sort((a,b) => b.d - a.d).map(mt => `<div class="ev" style="--pc:#3ddc97;--pg:linear-gradient(150deg,#3ddc97,#0b3a26)"><details open>
+$("#meets").innerHTML = `<div class="tl">` + MEETS.slice().sort((a,b) => b.d - a.d).map(mt => `<div class="ev" id="ev-${mt.id}" style="--pc:#3ddc97;--pg:linear-gradient(150deg,#3ddc97,#0b3a26)"><details open>
   <summary><span class="badge"><b>🤝</b><small>${mt.d.getFullYear()}</small></span><span><div class="nm">${esc(mt.name)}</div><div class="meta">${esc(mt.dateLabel || fmtDate(mt.d))} · ${esc(mt.venue)}, ${esc(mt.city)}</div><div class="meta">Met: ${mt.people.map(x => esc(x.n)).join(", ")}</div></span><span class="chev">▾</span></summary>
   <div class="body"><div class="hl"><span class="tag">${esc(mt.type)}</span><span class="tag">${mt.people.length} met</span></div><p class="how" style="margin:0 0 6px">${esc(mt.blurb)}</p>
   ${mt.people.map(x => { const p = PEOPLE[x.n]; return `<div class="m"><div class="n">🤝</div><div><div class="res"><span class="w">${pname(x.n)}</span>${HOF[x.n] ? ` <span class="tag t">🏛️ Hall of Famer</span>` : ""}</div><div class="how">${esc(x.what)}${p.apps.length ? ` · also seen wrestle ${p.apps.length}×` : ""}</div>${x.photos ? `<div class="thumbs">${x.photos.map(ph => thumb(ph)).join("")}</div>` : ""}</div></div>`; }).join("")}
@@ -472,12 +474,22 @@ function showTab(t){
   document.querySelectorAll("section").forEach(s => s.classList.toggle("on", s.id === "t-" + t));
   const sec = document.getElementById("t-" + t); sec.querySelectorAll(".bar i").forEach(b => b.style.width = 0); grow(sec);
 }
-addEventListener("hashchange", () => showTab(location.hash.slice(1)));
+// an address such as #raw05 opens that show, for links from Wrestling Watched
+function go(){
+  const h = location.hash.slice(1), ev = EVENTS.some(e => e.id === h), box = document.getElementById("ev-" + h);
+  if (!box) { showTab(h || "overview"); return; }
+  $("#sheetbg").classList.remove("on");
+  showTab(ev ? "shows" : "meets"); box.querySelector("details").open = true;
+  box.scrollIntoView();
+}
+addEventListener("hashchange", go);
 
 /* ===== person sheet ===== */
+let WATCHED = {};
 function openPerson(n){
-  const p = PEOPLE[n]; if (!p) return;
+  const p = PEOPLE[n]; if (!p) return; const tv = WATCHED[n];
   $("#sheet").innerHTML = `<button class="x" aria-label="Close">×</button><div class="big">${esc(p.n)}</div>${HOF[p.n] ? `<div class="tag t" style="display:inline-block;margin-top:6px">🏛️ WWE Hall of Fame ${HOF[p.n].map(esc).join(", ")}</div>` : ""}
+    ${tv ? `<a class="tvl" href="/watched/wrestlers/${tv[0]}/">📺 ${tv[1] ? `${tv[1]} match${tv[1] === 1 ? "" : "es"} on Wrestling Watched` : "Page on Wrestling Watched"} →</a>` : ""}
     ${p.met ? p.met.map(x => { const ph = (x.mt.people.find(y => y.n === p.n) || {}).photos; return `<div class="appear" style="border-color:#3ddc9740"><b style="color:var(--c5)">🤝 MET</b> <span class="how">${esc(x.what)}</span><br>${esc(x.mt.name)}<br><small>${esc(x.mt.dateLabel || fmtDate(x.mt.d))} · ${esc(x.mt.venue)}, ${esc(x.mt.city)}</small>${ph ? `<div class="thumbs">${ph.map(thumb).join("")}</div>` : ""}</div>`; }).join("") : ""}
     ${MEETS.filter(mt => (mt.qa || []).includes(p.n)).map(mt => `<div class="appear"><b style="color:var(--c2)">🎤 Q&amp;A</b> ${esc(mt.name)}<br><small>${esc(mt.dateLabel || fmtDate(mt.d))} · ${esc(mt.venue)}, ${esc(mt.city)}</small>${(mt.gallery || []).filter(g => g[1].includes(p.n)).length ? `<div class="thumbs">${mt.gallery.filter(g => g[1].includes(p.n)).map(thumb).join("")}</div>` : ""}</div>`).join("")}
     ${p.apps.length ? "" : `<p class="how">Not seen in the ring yet.</p>`}<div class="rec" style="${p.apps.length ? "" : "display:none"}"><div><b>${p.apps.length}</b><span>seen</span></div><div><b style="color:var(--c5)">${p.w}</b><span>wins</span></div><div><b style="color:var(--c)">${p.l}</b><span>losses</span></div>${p.d ? `<div><b>${p.d}</b><span>draws / NC</span></div>` : ""}</div>
@@ -489,7 +501,9 @@ document.addEventListener("click", e => { const t = e.target.closest("[data-p]")
 $("#sheetbg").onclick = e => { if (e.target.id === "sheetbg" || e.target.closest(".x")) $("#sheetbg").classList.remove("on"); };
 addEventListener("keydown", e => { if (e.key === "Escape") $("#sheetbg").classList.remove("on"); });
 
-showTab(location.hash.slice(1) || "overview");
+go();
+// who has a page on Wrestling Watched: name -> [address, matches watched]. Written by watched/build_watched.py
+fetch("/watched/live.json").then(r => r.json()).then(d => { WATCHED = d; }).catch(() => {});
 </script>
 <div class="home-link" style="text-align:center;padding:28px 16px 40px;clear:both"><a href="/" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:#17161f;color:#ecebf0;border:1px solid #3a3746;text-decoration:none;font:600 15px/1.2 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;box-shadow:0 4px 14px #0003"><span aria-hidden="true">🏠</span> Back to Carl's Stats</a></div>
 </body>

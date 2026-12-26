@@ -14,6 +14,7 @@ Sources
 - rumbles.txt: every Royal Rumble entrant, with times and eliminations (the source only has the last two).
 - finishes.txt: how a match was won (pinfall, submission...), for results that don't say.
 - title_247.txt: every WWE 24/7 Championship reign.
+- watched.txt: which shows I've watched. A newer show that isn't in there stays off the site, results and all.
 - titles.json: hand-kept title history (see its _readme) used for the title pages.
 
 Files the pages share: site.js draws every page from data.json, site.css is the look. index.html is the main page with the tabs.
@@ -26,7 +27,7 @@ after adding files to results/. Any "CHECK" lines printed mean a champion walked
 who isn't the champion in the title history: a change was missed, or a result is wrong.
 """
 import json, re, sys, glob, os, collections, datetime, html, shutil, unicodedata
-from import_results import parse_aew, parse_match
+from import_results import SHOW, parse_aew, parse_match
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 START = "2019-10-02"  # the first AEW Dynamite
@@ -253,7 +254,7 @@ def add_rumbles(events):
         winner = next(x["n"] for x in r["rows"] if x["out"] == "W")
         ev, m = next((e, m) for e in events if e["date"] == r["date"] for m in e["matches"]
                      if m["type"].lower() == "royal rumble match" and winner in (m["teams"][0]["n"][0], m.get("as", {}).get(m["teams"][0]["n"][0])))
-        r["ev"], m["rr"] = ev["id"], i
+        r["ev"], m["rr"], m["rrwho"] = ev["id"], i, r["who"]
         m.pop("as", None)
         order = sorted((x for x in r["rows"] if x["out"] != "X"), key=lambda x: -99 if x["out"] == "W" else -x["out"])
         m["teams"] = [{"n": [x["n"]], "w": x["out"] == "W", "c": False, "tn": ""} for x in order]
@@ -387,8 +388,36 @@ def fixed_history(d, events):
             else: print("CHECK", e["date"], e["show"], d["name"], "defended by", champ and champ["n"], "who wasn't champion in", d["history"])
     return reigns
 
-def build_titles(events):
-    """Mark every title match with its outcome and work out each title's reigns."""
+def read_watched():
+    """watched.txt as (the date everything is watched up to, {(date, show)} watched since)."""
+    upto, since = None, set()
+    for line in open(os.path.join(HERE, "watched.txt"), encoding="utf-8"):
+        line = line.split("#")[0].strip()
+        if not line: continue
+        date, show = line.split(None, 1) if not line.startswith("all to ") else (line[7:], None)
+        datetime.date.fromisoformat(date)  # stop on a mistyped date rather than show a result too soon
+        if show is None: upto = date
+        elif show in SHOW.values(): since.add((date, show))
+        else: sys.exit(f"watched.txt: no show called {show}")
+    return upto, since
+
+def hide_unwatched(events, rumbles):
+    """Split off the shows not watched yet: (events, rumbles, hidden events). Nothing about a hidden show but its name and date reaches the site."""
+    upto, since = read_watched()
+    for s in since - {(e["date"], e["show"]) for e in events}: print("CHECK watched.txt: no results yet for", *s)
+    hidden = [e for e in events if e["date"] > upto and (e["date"], e["show"]) not in since]
+    ids = {e["id"] for e in hidden}
+    events = [e for e in events if e["id"] not in ids]
+    rumbles = [r for r in rumbles if r["ev"] not in ids]
+    at = {(r["ev"], r["who"]): i for i, r in enumerate(rumbles)}
+    for e in events:
+        for m in e["matches"]:
+            if "rr" in m: m["rr"] = at[e["id"], m.pop("rrwho")]
+    return events, rumbles, hidden
+
+def build_titles(events, hidden=()):
+    """Mark every title match with its outcome and work out each title's reigns.
+    Changes away from the matches wait too, from the first unwatched show of that company on: a title can be given up on it."""
     conf = json.load(open(os.path.join(HERE, "titles.json"), encoding="utf-8"))
     defs = conf["titles"]
     for e in events:
@@ -408,7 +437,9 @@ def build_titles(events):
             reigns.append({"champs": champs, "from": date, "def": 0, "segs": [{"n": champs, "from": date, "def": 0}], **kw})
         if d.get("start"):
             new(d["start"]["champs"], d["start"]["date"], where=d["start"]["where"])
-        todo = sorted(d.get("events", []), key=lambda x: x["date"])
+        aew = "AEW" in (d.get("co"), d.get("with"))
+        wait = min((e["date"] for e in hidden if (e["show"] in ("Dynamite", "Collision", "Rampage")) == aew), default="9")
+        todo = sorted((x for x in d.get("events", []) if x["date"] < wait), key=lambda x: x["date"])
         def off_show(x):
             if x["how"] == "partner":
                 reigns[-1]["segs"].append({"n": x["champs"], "from": x["date"], "def": 0, "note": x["note"]}); reigns[-1]["champs"] = x["champs"]
@@ -552,6 +583,38 @@ def write_pages(data):
     for i, name in TITLE_GROUPS.items(): write("titles", i, "titles", name, "titles")
     print("pages:", ", ".join(f"{len(items)} {folder}" for folder, (_, items) in pages.items()))
 
+def live_name(n):
+    """The page name for someone on the Live Events page."""
+    return LIVE_NAMES.get(n) or RENAMES.get(n, n)
+
+def by_person(names):
+    """{name on Live Events: [ids]} -> {page name: [ids]}"""
+    out = collections.defaultdict(list)
+    for n, ids in names.items(): out[live_name(n)] += [i for i in ids if i not in out[live_name(n)]]
+    return dict(sorted(out.items()))
+
+def live_events():
+    """Who was on each show in ../wrestling/index.html: ({id: name and date}, {wrestler: [show ids]}, {wrestler met: [event ids]})"""
+    shows, live, met = {}, collections.defaultdict(list), collections.defaultdict(list)
+    path = os.path.join(HERE, "..", "wrestling", "index.html")
+    if not os.path.exists(path): return shows, live, met
+    txt = open(path, encoding="utf-8").read()
+    def entries(start, stop):
+        part = txt[txt.index(start):txt.index(stop)]
+        return re.split(r"^  \{ (?=id:)", part, flags=re.M)[1:]
+    field = lambda e, k: m[1] if (m := re.search(rf'\b{k}:"([^"]*)"', e)) else ""
+    for e in entries("const EVENTS", "const MEETS"):
+        i = field(e, "id"); promo = field(e, "promo")
+        shows[i] = {"name": field(e, "name") if promo.split()[-1] in field(e, "name") else f"{promo}: {field(e, 'name')}", "date": field(e, "date")}
+        for arr in re.findall(r"\b[wl]:\[([^\]]*)\]", e):
+            for n in re.findall(r'"([^"]+)"', arr):
+                if i not in live[n]: live[n].append(i)
+    for e in entries("const MEETS", "const HOF"):
+        i = field(e, "id")
+        shows[i] = {"name": field(e, "name"), "date": field(e, "date")}
+        for n in re.findall(r'\{n:"([^"]+)"', e): met[n].append(i)
+    return shows, live, met
+
 def main():
     path = os.path.join(HERE, "data.json")
     if len(sys.argv) > 1:
@@ -577,28 +640,30 @@ def main():
     fix_teams(events)
     events.sort(key=lambda e: (e["date"], ["WWE PLE", "Raw", "SmackDown", "Dynamite", "Collision", "Rampage"].index(e["show"]) if e["show"] in ["WWE PLE","Raw","SmackDown","Dynamite","Collision","Rampage"] else 9))
     add_finishes(events)
-    titles = build_titles(events)
+    label_nights(events)
+    events, rumbles, hidden = hide_unwatched(events, rumbles)
+    titles = build_titles(events, hidden)
     for i, r in enumerate(rumbles):  # point the entrant tables at each person's page
         used = next(m for e in events if e["id"] == r["ev"] for m in e["matches"] if m.get("rr") == i).get("as", {})
         who = {v: k for k, v in used.items()}
         for x in r["rows"]:
             x["n"], x["by"] = who.get(x["n"], x["n"]), [who.get(b, b) for b in x["by"]]
-    live, met = set(), set()
-    lp = os.path.join(HERE, "..", "wrestling", "index.html")
-    if os.path.exists(lp):
-        txt = open(lp, encoding="utf-8").read()
-        for arr in re.findall(r"\b[wl]:\[([^\]]*)\]", txt): live.update(re.findall(r'"([^"]+)"', arr))
-        i, j = txt.find("const MEETS"), txt.find("const HOF")
-        if i >= 0 and j > i: met.update(re.findall(r'\{n:"([^"]+)"', txt[i:j]))
+    live_shows, live, met = live_events()
     people = json.load(open(os.path.join(HERE, "people.json"), encoding="utf-8"))
-    label_nights(events)
     past = past_rumbles()
     names = {n for e in events for m in e["matches"] for t in m["teams"] for n in t["n"] if not NOBODY.match(n)}
     names |= {r.get("id", {}).get(x["n"], x["n"]) for r in past + rumbles for x in r["rows"]}
     data = {"built": datetime.date.today().isoformat(), "events": events, "titles": titles, "rumbles": rumbles, "past": past,
-            "people": addresses(names), "groups": addresses({e["group"] for e in events if "group" in e}), "died": people["died"], "seenLive": people["seen_live"], "live": sorted({LIVE_NAMES.get(n) or RENAMES.get(n, n) for n in live}), "met": sorted({LIVE_NAMES.get(n, n) for n in met})}
+            "people": addresses(names), "groups": addresses({e["group"] for e in events if "group" in e}), "died": people["died"], "seenLive": people["seen_live"], "liveShows": live_shows,
+            "live": by_person(live), "met": by_person(met),
+            "unwatched": [{"show": e["show"], "date": e["date"], "title": e.get("label", e["title"])} for e in hidden]}
     json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     write_pages(data)
+    # for the Live Events page: the name used there -> that person's page here and how many matches I've watched
+    seen = collections.Counter(n for e in events for m in e["matches"] for n in {n for t in m["teams"] for n in t["n"]})
+    links = {n: [data["people"][live_name(n)], seen[live_name(n)]] for n in sorted({*live, *met}) if live_name(n) in data["people"]}
+    json.dump(links, open(os.path.join(HERE, "live.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    if hidden: print("not watched yet, so left out:", ", ".join(f"{e['show']} {e['date']}" for e in hidden))
     c = collections.Counter(e["show"] for e in events)
     print(len(events), "events,", sum(len(e["matches"]) for e in events), "matches", dict(c))
 

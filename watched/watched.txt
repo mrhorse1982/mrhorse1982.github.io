@@ -1,0 +1,8 @@
+# The shows I've watched. Any newer show stays off the site, with its results left out of
+# every stat, title and wrestler page, until it's added here and build_watched.py is run.
+#
+# "all to" means everything up to and including that date. After it, one line per show:
+#   2026-12-25 SmackDown
+# The names are Raw, SmackDown, WWE PLE, Dynamite, Collision.
+
+all to 2026-12-18

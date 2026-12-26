@@ -16,6 +16,8 @@ const fd = d => `${+d.slice(8,10)} ${MON[+d.slice(5,7)-1]} ${d.slice(0,4)}`;
 const initials = n => n.replace(/^The /,"").split(/[\s-]+/).map(x => x[0]).join("").slice(0,2).toUpperCase();
 const progBar = (l, r, pct, col) => `<div class="prog"><div class="top"><span>${l}</span><span>${r}</span></div><div class="bar"><i data-w="${pct}" style="background:${col}"></i></div></div>`;
 const grow = root => setTimeout(() => root.querySelectorAll(".bar i").forEach(b => b.style.width = b.dataset.w + "%"), 60);
+// for searching: no capitals, accents or punctuation, so "finn balor" finds Finn Bálor
+const flat = s => s.normalize("NFD").replace(/[\u0300-\u036f'’.]/g, "").toLowerCase().replace(/ø/g, "o").replace(/[^a-z0-9/]+/g, " ").trim();
 const AEW = ["Dynamite","Collision","Rampage"], isAEW = e => AEW.includes(e.show);
 let D, EV, P = {}, O = {}, RUM = {}, T = {}, EVID = {}, LAST, LIVE, MET, DIED;
 const and = a => a.length < 3 ? a.join(" & ") : a.slice(0,-1).join(", ") + " & " + a[a.length-1];
@@ -30,7 +32,7 @@ const toPerson = n => `${BASE}wrestlers/${D.people[n]}/`, toEvent = k => `${BASE
 fetch(BASE + "data.json").then(r => r.json()).then(init).catch(err => { console.error(err); $(PAGE ? "#page" : "#t-overview").innerHTML = '<div class="loading">Couldn\'t load the data — try refreshing.</div>'; if (!PAGE) showTab("overview"); });
 
 function init(data){
-  D = data; EV = data.events; LIVE = new Set(data.live || []); MET = new Set(data.met || []); DIED = data.died || {};
+  D = data; EV = data.events; LIVE = new Map(Object.entries(data.live)); MET = new Map(Object.entries(data.met)); DIED = data.died || {};
   EV.forEach((e, i) => { e.i = i; e.label ||= e.title; });  // "label" is there for two-night PLEs
   EV.forEach(e => { EVID[e.id] = e; e.matches.forEach((m, mi) => { m.main = mi === e.matches.length - 1; m.teams.forEach(t => t.n.forEach(n => {
     if (!D.people[n]) return;  // opponents the source doesn't name have no page
@@ -140,6 +142,7 @@ function renderOverview(){
   <div class="card"><h3 style="margin-top:0">By year</h3>${Object.entries(years).map(([y,n]) => progBar(y, n + " shows", n/maxY*100, "var(--c)")).join("")}</div></div>
   <h2>Most matches watched</h2><div class="people">${top.map(tile).join("")}</div>
   ${both.length ? `<h2>🎟️ Also seen live or met</h2><p class="sub">Wrestlers on these shows who you've seen live (🎟️) or met in person (🤝).</p><div class="people">${both.map(tile).join("")}</div>` : ""}
+  ${D.unwatched.length ? `<h2>Not watched yet</h2><div class="card">${D.unwatched.map(e => `<div class="ap"><b>${esc(e.title)}</b><br><small>${fd(e.date)}</small></div>`).join("")}<p class="how" style="margin:10px 0 0">Their results stay hidden, and out of every stat, until I've watched them.</p></div>` : ""}
   <h2>Latest watched</h2>${EV.slice(-6).reverse().map(e => epCard(e)).join("")}`;
 }
 
@@ -155,11 +158,22 @@ function setupShows(){
   let t; $("#q").oninput = () => { clearTimeout(t); t = setTimeout(() => { shown = 60; renderShows(); }, 200); };
   renderShows();
 }
+// everything a show can be found by: names, titles, the show, its city and its date written a few ways
+const showText = e => e.find ||= [...new Set([e.label, `${isAEW(e) ? "AEW" : "WWE"} ${e.show}`, e.city, e.venue, ...e.matches.flatMap(m => [m.title, ...m.teams.flatMap(t => t.n.flatMap(n => [n, used(n, m)]))])])].map(s => flat(s || "")).join(" | ");
+const showDates = e => { const [y, m, d] = e.date.split("-"), M = MONL[m-1].toLowerCase(); return e.when ||= ` ${+d} ${M} ${y} | ${M} ${+d} ${y} | ${+d} ${M.slice(0,3)} ${y} | ${M.slice(0,3)} ${+d} ${y} | ${y} ${m} ${d} | ${d}/${m}/${y} | ${+d}/${+m}/${y} | ${d}/${m}/${y.slice(2)} | ${+d}/${+m}/${y.slice(2)} `; };
+function findShows(list, text){
+  const q = flat(text).replace(/\b(\d+)(st|nd|rd|th)\b/g, "$1");
+  if (!q) return list;
+  // a number has to match whole, so 8 April doesn't find the 18th or 28th
+  const has = (e, w) => (/^\d+$/.test(w) ? ` ${showText(e)} `.includes(` ${w} `) : showText(e).includes(w)) || showDates(e).includes(/\d$/.test(w) ? ` ${w} ` : ` ${w}`);
+  // the words together if any show has them, otherwise shows with every word somewhere
+  const whole = list.filter(e => has(e, q));
+  return whole.length ? whole : list.filter(e => q.split(" ").every(w => has(e, w)));
+}
 function renderShows(){
-  const q = $("#q").value.toLowerCase().trim();
-  const list = EV.filter(e => (sf === "All" || e.show === sf) && (yf === "All" || e.date.startsWith(yf)) &&
-    (!q || e.label.toLowerCase().includes(q) || e.matches.some(m => m.teams.some(t => t.n.some(n => n.toLowerCase().includes(q) || used(n, m).toLowerCase().includes(q))) || (m.title || "").toLowerCase().includes(q)))).reverse();
-  $("#scount").textContent = `${list.length} show${list.length === 1 ? "" : "s"}${q ? ` featuring “${q}”` : ""} · tap one for the full card`;
+  const q = $("#q").value.trim();
+  const list = findShows(EV.filter(e => (sf === "All" || e.show === sf) && (yf === "All" || e.date.startsWith(yf))), q).reverse();
+  $("#scount").textContent = `${list.length} show${list.length === 1 ? "" : "s"}${q ? ` for “${q}”` : ""} · tap one for the full card`;
   let html = "", last = "";
   list.slice(0, shown).forEach(e => { const k = e.date.slice(0,7); if (k !== last) { html += `<div class="month">${MONL[+k.slice(5)-1]} ${k.slice(0,4)}</div>`; last = k; } html += epCard(e, !!q && list.length <= 3); });
   if (list.length > shown) html += `<button class="more" id="more">Show more (${list.length - shown} left)</button>`;
@@ -274,16 +288,19 @@ function renderRumble(id){
 }
 
 /* ---------- wrestlers ---------- */
+let wn = 60;
 function renderPeople(){
-  const q = $("#wq").value.toLowerCase().trim(), s = $("#ws").value, c = $("#wc").value;
+  const q = flat($("#wq").value), s = $("#ws").value, c = $("#wc").value;
   const inn = p => { const a = AEW.some(x => p.shows[x]), w = O[p.n] || Object.keys(p.shows).some(x => !AEW.includes(x)); return c === "old" ? O[p.n] : !c || (c === "both" ? a && w : c === "aew" ? a : w); };
-  const list = [...Object.values(P), ...Object.values(O)].filter(inn).filter(p => !q || p.n.toLowerCase().includes(q) || aka(p).some(k => k.toLowerCase().includes(q)));
+  const list = [...Object.values(P), ...Object.values(O)].filter(inn).filter(p => !q || [p.n, ...aka(p)].some(k => flat(k).includes(q)));
   const pct = p => p.w / Math.max(1, p.w + p.l);
   list.sort(s === "az" ? (a,b) => a.n.localeCompare(b.n) : s === "wins" ? (a,b) => b.w - a.w : s === "pct" ? (a,b) => ((b.a.length >= 10) - (a.a.length >= 10)) || pct(b) - pct(a) : (a,b) => b.a.length - a.a.length);
   // people with no matches watched go last, most Rumbles first
   if (s !== "az") list.sort((a,b) => !!O[a.n] - !!O[b.n] || (O[a.n] ? rrCount(b.n) - rrCount(a.n) || rrTime(b.n) - rrTime(a.n) : 0));
   $("#wcount").textContent = `${plural(list.length, "wrestler")} · 👑 only in Rumbles before ${OLD} · 🎟️ also seen live · 🤝 met · † has died · tap a name for their page`;
-  $("#wlist").innerHTML = list.map(tile).join("");
+  $("#wlist").innerHTML = list.slice(0, wn).map(tile).join("");
+  $("#wmore").innerHTML = list.length > wn ? `<button class="more">Show more (${(list.length - wn).toLocaleString("en-GB")} left)</button>` : "";
+  $("#wmore").onclick = e => { if (e.target.closest(".more")) { wn += 100; renderPeople(); } };
 }
 
 /* ---------- titles ---------- */
@@ -369,7 +386,9 @@ function pager(el, list, n, row){
 
 /* ---------- wrestler page ---------- */
 const memorial = g => g ? `<div class="card memorial"><b>† Died ${longDate(g.date)}, aged ${g.age}</b><div class="how">${g.note ? `${esc(g.note)} ` : ""}<a class="lk" href="${esc(g.src)}" rel="noopener">Source</a></div></div>` : "";
-const seenMet = n => LIVE.has(n) || MET.has(n) ? `<div class="how">${LIVE.has(n) ? '🎟️ <a class="lk" href="/wrestling/">Seen live</a> ' : ""}${MET.has(n) ? "🤝 Met in person" : ""}</div>` : "";
+// links to the shows on Live Events, which opens the one after the #
+const liveLinks = ids => ids.map(i => `<a class="lk" href="/wrestling/#${i}">${esc(D.liveShows[i].name)}</a>, ${fd(D.liveShows[i].date)}`).join("<br>");
+const seenMet = n => `${LIVE.has(n) ? `<div class="how livel"><b>🎟️ Seen live</b><br>${liveLinks(LIVE.get(n))}</div>` : ""}${MET.has(n) ? `<div class="how livel"><b>🤝 Met in person</b><br>${liveLinks(MET.get(n))}</div>` : ""}`;
 // "2019", or "2019 men's" for someone who has been in both the men's and women's Rumbles
 const rrYear = (r, n) => r.date.slice(0,4) + (new Set(RUM[n].map(o => o.r.who)).size > 1 ? ` ${r.who}'s` : "");
 function rumbleTable(n){
@@ -481,7 +500,7 @@ function renderMemoriam(){
     const also = [...new Set([...(g.aka ? [g.aka] : []), ...past[g.n].map(o => o.x.n).filter(n => n !== g.n)])];
     return card(g.n, `<a class="lk" href="${toPerson(g.n)}">${esc(g.n)}</a>`, g, also.length ? `Also ${esc(also.join(", "))}` : "", rumbled(g.n)); });
   const live = (D.seenLive || []).slice().sort(newest).map(g => card(g.n, g.id ? `<a class="lk" href="${toPerson(g.id)}">${esc(g.n)}</a>` : esc(g.n), g, g.aka ? `Also ${esc(g.aka)}` : "",
-    `<h3 style="margin:0 0 4px">🎟️ Seen live</h3>${g.seen.map(([d, t]) => `<div>${esc(t)}<br><small>${fd(d)}</small></div>`).join("")}${past[g.id] ? `<div style="margin-top:10px">${rumbled(g.id)}</div>` : ""}`));
+    `<h3 style="margin:0 0 4px">🎟️ Seen live</h3>${g.seen.map(([d, t]) => { const i = Object.keys(D.liveShows).find(k => D.liveShows[k].date === d); return i ? `<div><a class="lk" href="/wrestling/#${i}">${esc(t)}</a><br><small>${fd(d)}</small></div>` : `<div>${esc(t)}<br><small>${fd(d)}</small></div>`; }).join("")}${past[g.id] ? `<div style="margin-top:10px">${rumbled(g.id)}</div>` : ""}`));
   $("#t-memoriam").innerHTML = `<h2 style="margin-top:14px">In Memoriam</h2><p class="sub">Remembering the wrestlers I've watched who are no longer with us.</p>
     <h2>From the shows</h2><div class="mems">${watched.join("")}</div>
     ${live.length ? `<h2>Seen live</h2><p class="how">From my <a class="lk" href="/wrestling/">Live Events</a>.</p><div class="mems">${live.join("")}</div>` : ""}
@@ -505,7 +524,7 @@ history.scrollRestoration = "manual";
 const FIELDS = ["q", "wq", "wc", "ws"];
 addEventListener("pagehide", () => {
   if (here === null) return;
-  const s = {scrolls}; if (!PAGE) Object.assign(s, {sf, yf, shown, pgroup, pyf, rwho, rsort, rdec, fields:FIELDS.map(f => $("#" + f).value)});
+  const s = {scrolls}; if (!PAGE) Object.assign(s, {sf, yf, shown, wn, pgroup, pyf, rwho, rsort, rdec, fields:FIELDS.map(f => $("#" + f).value)});
   try { sessionStorage.setItem(KEEP, JSON.stringify(s)); } catch {}
 });
 addEventListener("scroll", () => { if (here !== null) scrolls[here] = scrollY; }, {passive:true});
@@ -516,11 +535,11 @@ function startPage(){
   scrollTo(0, scrolls.page || 0); here = "page";
 }
 function startHub(){
-  if (kept.fields) { ({sf, yf, shown, pgroup, pyf, rwho, rsort, rdec} = kept); FIELDS.forEach((f, i) => $("#" + f).value = kept.fields[i]); }
+  if (kept.fields) { ({sf, yf, shown, wn = 60, pgroup, pyf, rwho, rsort, rdec} = kept); FIELDS.forEach((f, i) => $("#" + f).value = kept.fields[i]); }
   renderOverview(); setupShows(); renderPLEs(); renderRumbles(); renderPeople(); renderTitles(); renderMemoriam();
   $("#pgf").onclick = e => { const b = e.target.closest(".pill"); if (b) { pgroup = b.dataset.g; pyf = "All"; renderPLEs(); } };
   $("#pyf").onclick = e => { const b = e.target.closest(".pill"); if (b) { pyf = b.dataset.y; renderPLEs(); } };
-  $("#wq").oninput = renderPeople; $("#ws").onchange = renderPeople; $("#wc").onchange = renderPeople;
+  $("#wq").oninput = $("#ws").onchange = $("#wc").onchange = () => { wn = 60; renderPeople(); };
   document.addEventListener("click", e => { const a = e.target.closest("a[href]"); if (a && a.hash && a.pathname === location.pathname) clicked = a.hash !== location.hash; });
   addEventListener("hashchange", route);
   route();
