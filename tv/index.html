@@ -188,7 +188,7 @@
 </head>
 <body>
 <div class="wrap">
-  <nav class="site" aria-label="Carl's Stats"><a href="../">🏠 Home</a><a href="../football/">⚽ Football</a><a href="../movies/">🎬 Films</a><a class="me" href="./">📺 TV</a><a href="../Concerts/">🎸 Gigs</a><a href="../wrestling/">🤼 Wrestling</a><a href="../travels/">✈️ Travels</a></nav>
+  <nav class="site" aria-label="Carl's Stats"><a href="../">🏠 Home</a><a href="../football/">⚽ Football</a><a href="../movies/">🎬 Films</a><a class="me" href="./">📺 TV</a><a href="../Concerts/">🎸 Gigs</a><a href="../wrestling/">🤼 Live Events</a><a href="../watched/">🏆 Wrestling Watched</a><a href="../travels/">✈️ Travels</a></nav>
   <h1>TV <span>Stats</span></h1>
   <p class="sub">Every show I've watched, from my <a href="https://www.serializd.com/user/MrHorse1982/profile" style="color:var(--c)">Serializd</a> diary.</p>
 
@@ -208,6 +208,7 @@
     <div class="watch" id="now"></div>
     <h2>Totals</h2>
     <div class="stats" id="stats"></div>
+    <p class="note" id="statsnote"></p>
     <h2>Favourite shows</h2>
     <div class="row" id="favs"></div>
     <h2>Recently finished</h2>
@@ -255,7 +256,7 @@
     <div class="card">
       <h3 style="margin-top:0">Episodes watched per year</h3>
       <div class="yearbars" id="epyears"></div>
-      <p class="note">A logged season counts all its episodes in the year I logged it, plus episodes of shows I'm partway through. 2019–2022 are the AEW seasons I logged afterwards.</p>
+      <p class="note">Weekly wrestling counts in the year it aired. Any other season counts in the year I logged it, plus episodes of shows I'm partway through. 2019–2022 are the AEW seasons I logged afterwards.</p>
     </div>
     <div class="card" style="margin-top:16px">
       <h3 style="margin-top:0">Hours watched per year</h3>
@@ -323,7 +324,8 @@
    To add a show: add it to SHOWS. To log a season: add a line to DIARY
    as  date|show|season  (show name must match SHOWS exactly).
    ===================================================================== */
-const PROFILE = { time: "3m 13d 4h", hours: 3*30*24 + 13*24 + 4, episodes: 2394, shows: 66, seasons: 162, ratings: 140, joined: "Sep 2023", user: "MrHorse1982" };
+// What my Serializd profile showed on that date. Only the ratings and the note under Totals use it: the totals are added up from the diary below.
+const PROFILE = { asOf: "14 Dec 2026", episodes: 2394, seasons: 162, ratings: 140 };
 
 const GENRES = {
   "Wrestling":   {emo:"🤼", col:["#c0182b","#3a0710"]},
@@ -710,7 +712,10 @@ Below|Limited Series|6
 East of Eden|Limited Series|7
 The Arena|Season 1|10
 `.trim().split("\n").map(l => { const [n,s,c] = l.split("|"); return [n + "|" + s, +c]; }));
-DIARY.forEach(e => e.ep = EPISODES[e.k] || 0);
+/* AIRED — add the season number to get the year, for the weekly wrestling shows, whose episodes count in the year they aired
+   however late the season is logged. (Raw's seasons are already named by year.) Everything else counts in the year logged. */
+const AIRED = {"Raw":0, "WWE Friday Night SmackDown":1998, "AEW Dynamite":2018, "AEW Collision":2022, "AEW Rampage":2020};
+DIARY.forEach(e => { e.ep = EPISODES[e.k] || 0; const n = +String(e.s).match(/\d+/)?.[0]; e.yr = e.n in AIRED && n ? AIRED[e.n] + n : e.date.getFullYear(); });
 const noCount = DIARY.filter(e => !EPISODES[e.k]).map(e => e.k);
 if (noCount.length) console.warn("Diary seasons with no episode count:", noCount);
 
@@ -862,7 +867,7 @@ const isLogged = (n, s) => DIARY.some(e => e.n === n && seasonNo(e.s) === season
 const noon = d => new Date(d + "T12:00:00");
 let LIVE = {};         // show → [{d, name}] aired, from TVmaze
 let PROGRESS = [];     // seasons under way, saved numbers topped up with LIVE
-let EPLOG = [];        // every episode watched, dated by when it was logged (finished) or last aired/updated (under way)
+let EPLOG = [];        // every episode watched, dated by when it was logged (finished) or last aired/updated (under way); yr = the year its episodes count in
 let events = [];       // big events watched
 function recalc(){
   const prog = SAVED_PROGRESS.map(p => ({...p}));
@@ -889,7 +894,7 @@ function recalc(){
   const groups = {};
   events.forEach(e => { const k = e.n + "|" + e.d.slice(0,4); (groups[k] = groups[k] || []).push(e); });
   for (const [k, l] of Object.entries(groups)) { const [n, y] = k.split("|"); prog.push({d:l.map(e => e.d).sort().at(-1), n, s:y, ep:l.length, of:0, note:`${l.length} event${l.length === 1 ? "" : "s"}`}); }
-  PROGRESS = prog.filter(p => !isLogged(p.n, p.s)).map(p => ({...p, date:noon(p.d)})).sort((a,b) => a.date - b.date);
+  PROGRESS = prog.filter(p => !isLogged(p.n, p.s)).map(p => ({...p, date:noon(p.d), yr:+p.d.slice(0,4)})).sort((a,b) => a.date - b.date);
   EPLOG = [...DIARY, ...PROGRESS];
   SHOWS.forEach(s => {
     s.prog = PROGRESS.filter(e => e.n === s.n);
@@ -899,7 +904,8 @@ function recalc(){
 const noTime = SHOWS.filter(s => !RUNTIME[s.n]).map(s => s.n);
 if (noTime.length) console.warn("Shows with no running time (45 min assumed):", noTime);
 const mins = e => e.ep * (RUNTIME[e.n] || 45);
-const inYear = y => e => e.date.getFullYear() === y;
+const inYear = y => e => e.yr === y;                             // episodes and hours
+const loggedIn = y => e => e.date.getFullYear() === y;         // seasons finished
 const epYear = y => EPLOG.filter(inYear(y)).reduce((t,e) => t + e.ep, 0);
 const hrs = list => list.reduce((t,e) => t + mins(e), 0) / 60;
 
@@ -934,17 +940,21 @@ function poster(s, sub, img){
 document.addEventListener("click", e => { const p = e.target.closest("[data-n]"); if (p && !p.closest(".hero")) location.hash = "show-" + slugify(p.dataset.n); });
 
 /* ===== overview ===== */
-const yearsActive = (Date.now() - new Date("2023-09-27")) / (365.25*864e5);
-const renderTotals = () => $("#stats").innerHTML = statTiles([
-  [PROFILE.time, `watching TV — about ${fmt(PROFILE.hours)} hours`, "var(--c)"],
-  [fmt(PROFILE.episodes), "episodes watched", "var(--c4)"],
+const COUNT_FROM = 2023;   // first year of the weekly and yearly averages; before that only AEW is logged
+const span = h => { h = Math.round(h); return [[Math.floor(h/720),"m"], [Math.floor(h%720/24),"d"], [h%24,"h"]].filter(x => x[0]).map(x => x.join("")).join(" "); };   // a month is 30 days, like Serializd
+const sumEps = list => list.reduce((t,e) => t + e.ep, 0);
+function renderTotals(){ $("#stats").innerHTML = statTiles([
+  [span(hrs(EPLOG)), `watching TV — about ${fmt(hrs(EPLOG))} hours`, "var(--c)"],
+  [fmt(sumEps(EPLOG)), "episodes watched", "var(--c4)"],
   [watched.length, "shows watched", "var(--c2)"],
-  [PROFILE.seasons, "seasons", "var(--c3)"],
-  [PROFILE.ratings, "ratings given", "var(--c5)"],
+  [DIARY.length, "seasons finished", "var(--c3)"],
+  [PROFILE.ratings, "ratings given on Serializd", "var(--c5)"],
   [fmt(epYear(new Date().getFullYear())), `episodes watched in ${new Date().getFullYear()}`, "#ffa24d"],
   ["≈" + fmt(hrs(EPLOG.filter(inYear(new Date().getFullYear())))), `hours watched in ${new Date().getFullYear()}`, "#7ee0ff"],
-  [fmt(PROFILE.hours / (PROFILE.episodes)*60) + "<small> min</small>", "average episode", "#ff8fc7"],
+  [fmt(hrs(EPLOG) / sumEps(EPLOG) * 60) + "<small> min</small>", "average episode", "#ff8fc7"],
 ]);
+$("#statsnote").textContent = `Added up from my diary, the shows I'm partway through and the wrestling events, so it grows by itself. My Serializd profile had ${fmt(PROFILE.episodes)} episodes and ${PROFILE.seasons} seasons on ${PROFILE.asOf}.`;
+}
 $("#favs").innerHTML = SHOWS.filter(s => s.fav).sort((a,b) => a.fav - b.fav).map(s => poster(s, `#${s.fav} favourite`)).join("");
 const seasonName = s => /^(\d{4}|Season|Series)/.test(s) ? s : s || "";
 function renderNow(){
@@ -953,7 +963,7 @@ function renderNow(){
     const th = s.img ? `<img class="th" src="posters/${s.img}" alt="">` : `<span class="th" style="background:linear-gradient(160deg,${G.col[0]},${G.col[1]})">${G.emo}</span>`;
     let line = "Started, no episodes noted yet", bar = "";
     if (p && p.of) { const left = p.of - p.ep; line = `${esc(p.s)} · ${p.ep} of ${p.of} episodes, ${left} to go`; bar = `<div class="bar"><i data-w="${p.ep / p.of * 100}" style="background:var(--c5)"></i></div>`; }
-    else if (p) line = `${esc(seasonName(p.s))} · ${p.ep} episodes<br>${esc(p.note)}`;
+    else if (p) line = `${esc(seasonName(p.s))} · ${p.ep} episode${p.ep === 1 ? "" : "s"}<br>${esc(p.note)}`;
     else if (s.log.length) line = `Last finished: ${esc(s.log.at(-1).s)}`;
     return `<a class="wcard" href="#show-${slugify(s.n)}">${th}<span><span class="n">${esc(s.n)}</span><div class="m">${line}</div>${bar}</span></a>`;
   };
@@ -970,12 +980,13 @@ recentLog.forEach(e => { const k = e.d.slice(0,7); perMonth[k] = (perMonth[k]||0
 const bestMonth = Object.entries(perMonth).sort((a,b) => b[1]-a[1])[0];
 const bm = bestMonth[0].split("-");
 const genreCount = Object.keys(GENRES).map(g => [g, watched.filter(s => s.g === g).length]).sort((a,b) => b[1]-a[1]);
+function renderFacts(){ const l = EPLOG.filter(e => e.yr >= COUNT_FROM), days = hrs(l) / 24, yrs = (Date.now() - new Date(`${COUNT_FROM}-01-01`)) / (365.25*864e5);
 $("#facts").innerHTML = statTiles([
-  [fmt(PROFILE.hours/24), `days of TV — that's ${(PROFILE.hours/24/yearsActive).toFixed(0)} days a year since joining`, "var(--c)"],
-  [fmt(PROFILE.episodes / (yearsActive*52)), "episodes a week on average", "var(--c4)"],
+  [fmt(days), `days of TV since ${COUNT_FROM} — that's ${fmt(days/yrs)} days a year`, "var(--c)"],
+  [fmt(sumEps(l) / (yrs*365.25/7)), `episodes a week on average since ${COUNT_FROM}`, "var(--c4)"],
   [bestMonth[1], `seasons finished in ${MONTHS_LONG[+bm[1]-1]} ${bm[0]} — the busiest month`, "var(--c2)"],
   [`${GENRES[genreCount[0][0]].emo} ${genreCount[0][1]}`, `${genreCount[0][0].toLowerCase()} shows — the top genre`, "var(--c3)"],
-]);
+]); }
 
 /* ===== tabs ===== */
 let current = null;
@@ -1030,7 +1041,7 @@ renderDiary();
 
 /* ===== stats ===== */
 function renderCounts(){
-  const ys = [...new Set(EPLOG.map(e => e.date.getFullYear()))].sort((a,b) => a-b);
+  const ys = [...new Set(EPLOG.map(e => e.yr))].sort((a,b) => a-b);
   const bars = (sel, f, col) => { const v = ys.map(y => [y, f(y)]), max = Math.max(...v.map(x => x[1])); $(sel).innerHTML = v.map(([y,n]) => `<div><b>${fmt(n)}</b><i data-h="${n/max*100}" style="background:${y < 2023 ? "#ffffff26" : col}"></i><span>${y}</span></div>`).join(""); };
   bars("#epyears", epYear, "#ffa24d");
   bars("#hryears", y => hrs(EPLOG.filter(inYear(y))), "#7ee0ff");
@@ -1115,7 +1126,7 @@ $("#yearf").innerHTML += years.map(y => `<option value="${y}">Watched in ${y}</o
 /* ===== EPISODE LOG =====
    One line per episode watched:  date|show|season number|episode number
    e.g. 2026-11-30|Monster: The Lizzie Borden Story|1|4
-   Shows with lines here get an Episodes list on their show page. */
+   A show gets an Episodes list on its page once a whole season (or all of the current one so far) is here. */
 const EP_WATCHED = {};
 `
 2026-12-21|WWE Friday Night SmackDown|28|51
@@ -1128,7 +1139,9 @@ function renderShowPage(s){
   const G = GENRES[s.g] || GENRES.Drama;
   const d = x => `${x.getDate()} ${MONTHS[x.getMonth()]} ${x.getFullYear()}`;
   const span = s.first && s.last && s.log.length > 1 ? Math.round((s.last - s.first) / 864e5) : 0;
-  const eps = (EP_WATCHED[s.n] || []).sort((a,b) => a[0].localeCompare(b[0]));
+  // only show the list once it covers a whole season, or everything so far of one under way
+  const ticked = EP_WATCHED[s.n] || [], whole = [...s.log, ...s.prog].some(p => p.ep && ticked.filter(e => seasonNo(p.s) === e[1]).length >= p.ep);
+  const eps = whole ? [...ticked].sort((a,b) => a[0].localeCompare(b[0])) : [];
   const epDays = new Set(eps.map(e => e[0])).size;
   const more = watched.filter(x => x.g === s.g && x !== s).sort((a,b) => (b.last||0) - (a.last||0)).slice(0, 10);
   $("#t-show").innerHTML = `<a class="backbtn" href="#shows">← All shows</a>
@@ -1157,13 +1170,13 @@ function renderShowPage(s){
 const DAYS_SHORT = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
 
 /* ===== year in review ===== */
-const reviewYears = () => [...new Set(EPLOG.map(e => e.date.getFullYear()))].filter(y => y >= 2023).sort((a,b) => b-a);
+const reviewYears = () => [...new Set(EPLOG.map(e => e.yr))].filter(y => y >= 2023).sort((a,b) => b-a);
 // newest year with a finished season in it, so 1 January doesn't open on an empty year
 let ry = Math.max(...DIARY.map(e => e.date.getFullYear()));
 $("#rfilter").onclick = e => { const b = e.target.closest(".pill"); if (!b) return; ry = +b.dataset.y; renderReview(); growBars($("#t-review")); };
 function renderReview(){
   $("#rfilter").innerHTML = reviewYears().map(y => `<button class="pill${y === ry ? " on" : ""}" data-y="${y}">${y}</button>`).join("");
-  const all = EPLOG.filter(inYear(ry)), done = DIARY.filter(inYear(ry)).sort((a,b) => a.date - b.date);
+  const all = EPLOG.filter(inYear(ry)), done = DIARY.filter(loggedIn(ry)).sort((a,b) => a.date - b.date);
   const day = x => `${x.getDate()} ${MONTHS_LONG[x.getMonth()]}`, pl = (n, w) => `${w}${n === 1 ? "" : "s"}`;
   const sums = Object.values(all.reduce((m,e) => { const o = m[e.n] = m[e.n] || {s:byName[e.n], ep:0, min:0}; o.ep += e.ep; o.min += mins(e); return m; }, {})).filter(o => o.s && o.ep);
   const hours = hrs(all), fresh = watched.filter(s => s.first?.getFullYear() === ry);
@@ -1172,7 +1185,7 @@ function renderReview(){
   const evs = events.filter(e => +e.d.slice(0,4) === ry).length;
   const byG = Object.keys(GENRES).map(g => [g, sums.filter(o => o.s.g === g).reduce((t,o) => t + o.min, 0) / 60]).filter(g => g[1]).sort((a,b) => b[1]-a[1]);
   const favs = sums.filter(o => o.s.fav).sort((a,b) => a.s.fav - b.s.fav);
-  const mostSeasons = watched.map(s => [s, s.log.filter(inYear(ry)).length]).sort((a,b) => b[1]-a[1])[0];
+  const mostSeasons = watched.map(s => [s, s.log.filter(loggedIn(ry)).length]).sort((a,b) => b[1]-a[1])[0];
   $("#rbody").innerHTML = `
     <div class="big"><b>${fmt(all.reduce((t,e) => t + e.ep, 0))}</b><p>episodes watched in ${ry}${ry === new Date().getFullYear() ? " so far" : ""}. That's about ${fmt(hours)} hours, or ${fmt(hours/24)} full days of TV.</p></div>
     <div class="stats" style="margin-top:14px">${statTiles([
@@ -1192,9 +1205,9 @@ function renderReview(){
     <div class="card">${byG.map(([g,h]) => progBar(`${GENRES[g].emo} ${g}`, `${fmt(h)} hrs · ${Math.round(h/hours*100) || "<1"}%`, h/byG[0][1]*100, gcols(g))).join("")}</div>
     ${done.length ? `<h2>Everything I finished</h2><p class="count">From ${esc(done[0].n)} on ${day(done[0].date)} to ${esc(done.at(-1).n)} on ${day(done.at(-1).date)}.</p>
     <div class="grid">${done.map(e => poster(byName[e.n], `${e.s} · ${e.date.getDate()} ${MONTHS[e.date.getMonth()]}`, e.p)).join("")}</div>` : ""}
-    <p class="note">A season counts in the year I logged it. Hours are an estimate from each show's usual running time.</p>`;
+    <p class="note">Seasons finished go by the date I logged them. Weekly wrestling episodes count in the year they aired. Hours are an estimate from each show's usual running time.</p>`;
 }
-function renderCounted(){ renderTotals(); renderNow(); renderCounts(); renderReview(); }
+function renderCounted(){ renderTotals(); renderFacts(); renderNow(); renderCounts(); renderReview(); }
 renderCounted();
 
 /* ===== new wrestling episodes from TVmaze ===== */

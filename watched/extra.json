@@ -6800,5 +6800,126 @@
    }
   ],
   "src": "wwe.com / results sites"
+ },
+ {
+  "id": "x-smackdown-2026-12-25",
+  "date": "2026-12-25",
+  "show": "SmackDown",
+  "title": "SmackDown #1427",
+  "city": "Washington, D.C.",
+  "venue": "Capital One Arena",
+  "matches": [
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Tatum Paxley defeats Nia Jax",
+    "teams": [
+     {
+      "n": [
+       "Tatum Paxley"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Nia Jax"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Tiffany Stratton defeats Paige",
+    "teams": [
+     {
+      "n": [
+       "Tiffany Stratton"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Paige"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "Very Nice, Very Evil Street Fight",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Danhausen defeats Ricky Saints",
+    "teams": [
+     {
+      "n": [
+       "Danhausen"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Ricky Saints"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   },
+   {
+    "type": "12-Man Tag Team Match",
+    "title": "",
+    "nc": false,
+    "dur": null,
+    "desc": "Cody Rhodes & Kevin Owens & Trick Williams & Finn Bálor & Montez Ford & Angelo Dawkins defeats Damian Priest & Gunther & Baron Corbin & Johnny Gargano & Erik & Ivar",
+    "teams": [
+     {
+      "n": [
+       "Cody Rhodes",
+       "Kevin Owens",
+       "Trick Williams",
+       "Finn Bálor",
+       "Montez Ford",
+       "Angelo Dawkins"
+      ],
+      "w": true,
+      "c": false,
+      "tn": ""
+     },
+     {
+      "n": [
+       "Damian Priest",
+       "Gunther",
+       "Baron Corbin",
+       "Johnny Gargano",
+       "Erik",
+       "Ivar"
+      ],
+      "w": false,
+      "c": false,
+      "tn": ""
+     }
+    ]
+   }
+  ],
+  "src": "wwe.com / results sites"
  }
 ]
