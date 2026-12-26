@@ -38,7 +38,8 @@
   .stat small{font-size:1.3rem;color:var(--muted)}
   .stat span{color:var(--muted);font-size:.86rem}
   .two{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-top:16px}
-  @media(max-width:760px){.two{grid-template-columns:1fr}}
+  @media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+  .card,.stat{min-width:0}
   .globe-wrap{position:relative;aspect-ratio:1;max-width:460px;margin:0 auto;touch-action:none;cursor:grab}
   .globe-wrap canvas{width:100%;height:100%;display:block}
   .hint{color:var(--muted);font-size:.8rem;text-align:center;margin-top:6px}
@@ -137,7 +138,8 @@
   details.grp .body .flag{padding:8px 10px;gap:9px}
   details.grp .sub2{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;font-weight:600;margin:14px 0 8px}
   .flag.todo.pickable{cursor:pointer}
-  .yrs{display:flex;align-items:flex-end;gap:4px;height:230px;margin-top:6px}
+  .yrs{display:flex;align-items:flex-end;gap:4px;height:230px;margin-top:6px;min-width:0}
+  @media(max-width:520px){.yrs{gap:2px}.yr .n{font-size:.6rem}.yr .l{font-size:.56rem}}
   .yr{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;cursor:pointer;background:none;border:0;padding:0;color:inherit;font:inherit}
   .yr[disabled]{cursor:default}
   .yr .n{font-size:.72rem;font-weight:700;color:var(--muted);margin-bottom:3px}
@@ -226,6 +228,14 @@
   .badge.lock .bi{background:#ffffff0a;box-shadow:0 0 0 2px #ffffff1a;filter:grayscale(1);opacity:.6}
   .badge.lock{border-style:dashed}
   .badge .bar{height:5px;margin-top:6px}
+  @media(pointer:coarse),(max-width:600px){
+    .pill,nav.tabs a,.chipb,.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+    .ent{min-height:44px}
+    .mapctl button{width:44px;height:44px}
+    .controls input,.controls select{min-height:44px;font-size:16px}
+  }
+  body.hasback .home-link{padding-bottom:100px!important}
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
   #backbtn{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:8;font:700 .95rem Inter,sans-serif;color:#0c0b10;background:var(--c);border:0;border-radius:999px;padding:12px 20px;box-shadow:0 6px 20px #0008;cursor:pointer;transition:opacity .2s,transform .2s;white-space:nowrap}
   #backbtn.on{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
   #backbtn:focus-visible{outline:2px solid #fff;outline-offset:2px}
@@ -401,8 +411,8 @@
 <div id="tip"></div>
 <button id="backbtn" type="button"></button>
 
-<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<script src="lib/d3.min.js"></script>
+<script src="lib/topojson-client.min.js"></script>
 <script>
 /* =====================================================================
    DATA — to add a place, add a line here.
@@ -616,6 +626,13 @@ const MATCHES = [
  ["2026-11-08","Italy","Inter Milan","2–0","Como","Serie A"],
 ];
 
+/* US states on each US trip, by the trip's start month */
+const STATE_TRIPS = {
+ "2008-07": ["California","Nevada"],
+ "2009-09": ["Nevada"],
+ "2018-10": ["Nevada","Alabama","Arizona","Arkansas","Colorado","Georgia","Kansas","Maryland","Mississippi","New Jersey","New York","North Carolina","Oklahoma","Pennsylvania","South Carolina","Tennessee","Utah","Virginia","District of Columbia"],
+};
+
 /* reference lists */
 const ALL_STATES = [ // name, flag code, census region
  ["Alabama","al","South"],["Alaska","ak","West"],["Arizona","az","West"],["Arkansas","ar","South"],["California","ca","West"],["Colorado","co","West"],["Connecticut","ct","Northeast"],["Delaware","de","South"],["Florida","fl","South"],["Georgia","ga","South"],["Hawaii","hi","West"],["Idaho","id","West"],["Illinois","il","Midwest"],["Indiana","in","Midwest"],["Iowa","ia","Midwest"],["Kansas","ks","Midwest"],["Kentucky","ky","South"],["Louisiana","la","South"],["Maine","me","Northeast"],["Maryland","md","South"],["Massachusetts","ma","Northeast"],["Michigan","mi","Midwest"],["Minnesota","mn","Midwest"],["Mississippi","ms","South"],["Missouri","mo","Midwest"],["Montana","mt","West"],["Nebraska","ne","Midwest"],["Nevada","nv","West"],["New Hampshire","nh","Northeast"],["New Jersey","nj","Northeast"],["New Mexico","nm","West"],["New York","ny","Northeast"],["North Carolina","nc","South"],["North Dakota","nd","Midwest"],["Ohio","oh","Midwest"],["Oklahoma","ok","South"],["Oregon","or","West"],["Pennsylvania","pa","Northeast"],["Rhode Island","ri","Northeast"],["South Carolina","sc","South"],["South Dakota","sd","Midwest"],["Tennessee","tn","South"],["Texas","tx","South"],["Utah","ut","West"],["Vermont","vt","Northeast"],["Virginia","va","South"],["Washington","wa","West"],["West Virginia","wv","South"],["Wisconsin","wi","Midwest"],["Wyoming","wy","West"],["District of Columbia","dc","South"]
@@ -657,7 +674,9 @@ const INLINE_FLAGS = {
 
 /* ===== helpers ===== */
 const $ = s => document.querySelector(s);
-const flagURL = f => INLINE_FLAGS[f] || `https://flagcdn.com/w80/${f}.png`;
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+const smooth = () => calm.matches ? "auto" : "smooth";
+const flagURL = f => INLINE_FLAGS[f] || `flags/${f}.png`; // flags are kept in travels/flags
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g,"");
 const img = f => `<img src="${flagURL(f)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`;
@@ -686,6 +705,8 @@ MX.forEach(m => { const t = TL.find(t => t.name === m.name && m.date.slice(0,7) 
 const dLabel = d => `${+d.slice(8)} ${ymLabel(d.slice(0,7))}`;
 COUNTRIES.forEach(c => { c.matches = MX.filter(m => m.name === c.name); });
 COUNTRIES.forEach(c => { c.trips = TL.filter(t => t.name === c.name); c.firstYM = c.trips[0]?.from || ""; c.lastYM = c.trips.length ? c.trips[c.trips.length - 1].from : ""; });
+TL.forEach(t => { if (t.name === "United States" && STATE_TRIPS[t.from]) t.states = STATE_TRIPS[t.from]; });
+const stateTrips = s => TL.filter(t => t.states && t.states.includes(s));
 const tripLine = c => c.trips.length ? `${c.trips.length} visit${c.trips.length > 1 ? "s" : ""} · first ${ymLabel(c.firstYM)}${c.trips.length > 1 ? ` · last ${ymLabel(c.lastYM)}` : ""}${c.matches.length ? ` · ⚽ ${c.matches.length} match${c.matches.length > 1 ? "es" : ""}` : ""}` : "";
 
 const growBars = root => setTimeout(() => root.querySelectorAll(".bar i").forEach(b => b.style.width = b.dataset.w + "%"), 60);
@@ -727,11 +748,11 @@ const contSlug = c => c.toLowerCase().replace(/ /g, "-");
 (function facts(){
   const abroad = COUNTRIES.filter(c => !c.home);
   const top = (k, dir) => [...abroad].sort((a,b) => dir * (a[k] - b[k]))[0];
-  const far = top("mi",-1), near = top("mi",1), big = top("area",-1), small = top("area",1);
+  const far = top("mi",-1), near = [...abroad].filter(c => !c.uk).sort((a,b) => a.mi - b.mi)[0], big = top("area",-1), small = top("area",1);
   const totalMi = abroad.filter(c => !c.uk).reduce((a,c) => a + c.mi, 0) * 2;
   const rows = [
     ["Furthest from Coventry", far.name, far.flag, `${fmt(far.mi)} miles to the capital`, far.name],
-    ["Closest abroad", near.name, near.flag, `${fmt(near.mi)} miles to the capital`, near.name],
+    ["Closest outside the UK", near.name, near.flag, `${fmt(near.mi)} miles to the capital`, near.name],
     ["Biggest", big.name, big.flag, `${fmt(big.area)} km²`, big.name],
     ["Smallest", small.name, small.flag, `${fmt(small.area)} km² — smaller than Coventry`, small.name],
     ...(() => { if (!TL.length) return [];
@@ -783,7 +804,7 @@ COUNTRIES.forEach(c => c.map.forEach(k => { const key = /^\d+$/.test(k) ? "id:" 
 const matchCountry = f => keyToCountry.get("id:" + f.id) || keyToCountry.get("n:" + norm(f.properties.name));
 const fLabel = f => { const c = matchCountry(f); return c ? (c.uk ? "United Kingdom" : c.name) : f.properties.name; };
 const cache = {};
-const getJSON = u => cache[u] || (cache[u] = d3.json("https://cdn.jsdelivr.net/npm/" + u));
+const getJSON = u => cache[u] || (cache[u] = d3.json("lib/" + u.split("/").pop())); // map files are kept in travels/lib
 
 /* ===== globe (overview) ===== */
 (async function globe(){
@@ -824,7 +845,7 @@ const getJSON = u => cache[u] || (cache[u] = d3.json("https://cdn.jsdelivr.net/n
     .on("end", () => { dragging = false; box.style.cursor = ""; }));
   (function tick(t){
     const dt = Math.min(t - last, 100); last = t;
-    if (!dragging && current === "overview" && !document.hidden) { rot[0] += dt * 0.008; draw(); }
+    if (!dragging && !calm.matches && current === "overview" && !document.hidden) { rot[0] += dt * 0.008; draw(); }
     requestAnimationFrame(tick);
   })(performance.now());
   draw();
@@ -840,7 +861,7 @@ function ensureWorldMap(){
     let w50;
     try { w50 = await getJSON("world-atlas@2/countries-50m.json"); } catch(e) { box.querySelector(".loading").textContent = "Map couldn't load — try refreshing."; return; }
     box.querySelector(".loading").remove();
-    const W = 960, H = 540;
+    const W = 960, H = innerWidth < 600 ? 900 : 540; // taller box on phones so zoomed views fill the screen
     const feats = topojson.feature(w50, w50.objects.countries).features.filter(f => f.properties.name !== "Antarctica");
     const proj = d3.geoNaturalEarth1().fitExtent([[4,4],[W-4,H-4]], {type:"FeatureCollection", features:feats});
     const path = d3.geoPath(proj);
@@ -861,7 +882,7 @@ function ensureWorldMap(){
     const zoom = d3.zoom().scaleExtent([1, 120]).translateExtent([[0,0],[W,H]])
       .on("zoom", e => { g.attr("transform", e.transform); dots.attr("r", 3.5 / Math.sqrt(e.transform.k)); });
     svg.call(zoom);
-    const zoomTo = (lonlat, k) => { const [x,y] = proj(lonlat); svg.transition().duration(900).call(zoom.transform, d3.zoomIdentity.translate(W/2,H/2).scale(k).translate(-x,-y)); };
+    const zoomTo = (lonlat, k) => { const [x,y] = proj(lonlat); svg.transition().duration(calm.matches ? 0 : 900).call(zoom.transform, d3.zoomIdentity.translate(W/2,H/2).scale(k).translate(-x,-y)); };
     $("#zin").onclick = () => svg.transition().duration(300).call(zoom.scaleBy, 1.8);
     $("#zout").onclick = () => svg.transition().duration(300).call(zoom.scaleBy, 1/1.8);
     const VIEWS = { europe: [[14,53],4.6], balkans: [[20.5,43],12], asia: [[102,15],6], asiaall: [[88,32],2.6], americas: [[-90,30],2.4], namerica: [[-95,40],2.6], africa: [[18,2],2.4], samerica: [[-60,-20],2.6], oceania: [[150,-22],3.2] };
@@ -945,7 +966,7 @@ function ensureWorldMap(){
       const step = () => {
         paint(y);
         if (y >= Y1) { timer = setTimeout(() => { timer = 1; wm.stopReplay(); }, 2200); return; }
-        y++; timer = setTimeout(step, y === Y0 ? 900 : 1100);
+        y++; timer = setTimeout(step, calm.matches ? 1600 : y === Y0 ? 900 : 1100);
       };
       timer = setTimeout(step, 400);
     };
@@ -964,9 +985,9 @@ function rememberSpot(){
   if (!current) return;
   backSpot = {tab: location.hash.slice(1) || current, y: window.scrollY};
   const label = current === "place" ? curPlace : TAB_NAMES[current];
-  const b = $("#backbtn"); b.textContent = `← Back to ${label || "where I was"}`; b.classList.add("on");
+  const b = $("#backbtn"); b.textContent = `← Back to ${label || "where I was"}`; b.classList.add("on"); document.body.classList.add("hasback");
 }
-function clearBack(){ backSpot = null; $("#backbtn").classList.remove("on"); }
+function clearBack(){ backSpot = null; $("#backbtn").classList.remove("on"); document.body.classList.remove("hasback"); }
 $("#backbtn").onclick = () => {
   if (!backSpot) return;
   const {tab, y} = backSpot; clearBack();
@@ -980,7 +1001,7 @@ function openCountry(name){
   rememberSpot();
   location.hash = "c-" + placeSlug(name);
   showTab("c-" + placeSlug(name));
-  window.scrollTo({top: $("#tabs").offsetTop, behavior:"smooth"});
+  window.scrollTo({top: $("#tabs").offsetTop, behavior:smooth()});
 }
 async function showOnMap(name){
   rememberSpot();
@@ -988,7 +1009,7 @@ async function showOnMap(name){
   showTab("map");
   await ensureWorldMap();
   if (wm.focus) wm.focus(name);
-  window.scrollTo({top: $("#tabs").offsetTop, behavior:"smooth"});
+  window.scrollTo({top: $("#tabs").offsetTop, behavior:smooth()});
 }
 
 /* ===== timeline ===== */
@@ -1020,7 +1041,7 @@ let tlShow = "all";
   const max = Math.max(...Object.values(perYear).map(v => v.all));
   $("#yrchart").innerHTML = Object.entries(perYear).map(([y,v]) =>
     `<button class="yr" data-y="${y}" ${v.all ? "" : "disabled"} title="${y}: ${v.all} visits, ${v.nw} new">${v.all ? `<span class="n">${v.all}</span>` : ""}<span class="col" data-h="${v.all / max * 185}"><i class="nw" style="flex:${v.nw}"></i><i class="rp" style="flex:${v.all - v.nw}"></i></span><span class="l">'${y.slice(2)}</span></button>`).join("");
-  $("#yrchart").onclick = e => { const b = e.target.closest(".yr:not([disabled])"); if (!b) return; tlShow = "all"; $("#tq").value = ""; $("#tmode").value = ""; document.querySelectorAll("#tshow .pill").forEach(x => x.classList.toggle("on", x.dataset.s === "all")); renderTimeline(); document.getElementById("y" + b.dataset.y)?.scrollIntoView({behavior:"smooth"}); };
+  $("#yrchart").onclick = e => { const b = e.target.closest(".yr:not([disabled])"); if (!b) return; tlShow = "all"; $("#tq").value = ""; $("#tmode").value = ""; document.querySelectorAll("#tshow .pill").forEach(x => x.classList.toggle("on", x.dataset.s === "all")); renderTimeline(); document.getElementById("y" + b.dataset.y)?.scrollIntoView({behavior:smooth()}); };
   const modeCount = {}; abroad.forEach(t => [...t.modes].forEach(m => modeCount[m] = (modeCount[m] || 0) + 1));
   const mcols = {p:"var(--c2)", c:"var(--c3)", t:"var(--c4)", b:"#b48cff", f:"#ff8fc7"};
   $("#modebars").innerHTML = Object.keys(MODES).filter(m => modeCount[m]).map(m => progBar(`${MODES[m][0]} ${MODES[m][1]}`, `${modeCount[m]} visit${modeCount[m] > 1 ? "s" : ""}`, modeCount[m] / abroad.length * 100, mcols[m])).join("")
@@ -1077,6 +1098,7 @@ function renderPlace(name){
     const n = arr.length - i;
     return `<div class="visit"><div class="w">${tripWhen(t)}<small>${t.first ? "first visit" : `visit ${n} of ${arr.length}`}</small></div><div>
       <div class="how">${t.where ? `<b>${esc(t.where)}</b> · ` : ""}${modeWords(t.modes)}</div>
+      ${t.states ? (() => { const n = t.states.filter(x => x !== "District of Columbia").length; return `<div class="with">${n} state${n > 1 ? "s" : ""}${n < t.states.length ? " + D.C." : ""}: ${t.states.map(x => esc(stLabel(x))).join(", ")}</div>`; })() : ""}
       ${t.matches ? `<div class="mlist" style="margin-top:6px;color:var(--c);font-weight:600;font-size:.88rem">${t.matches.map(m => `⚽ ${esc(m.home)} ${m.score} ${esc(m.away)} <small style="color:var(--muted);font-weight:500">· ${dLabel(m.date)} · ${esc(m.comp)}</small>`).join("<br>")}</div>` : ""}
       ${others.length ? `<div class="with">Same month: ${others.map(chipBtn).join("")}</div>` : ""}</div></div>`;
   }).join("");
@@ -1204,7 +1226,7 @@ $("#regions").innerHTML = REGIONS.map(r => {
   const done = all.filter(s => visitedStates.has(s[0])).length;
   return `<div class="card">${progBar(r, `${done} / ${all.length}`, done/all.length*100, "var(--c2)").replace('class="prog"','class="prog" style="margin:0"')}<div class="chips">${all.map(s => `<span class="chip${visitedStates.has(s[0]) ? " y" : ""}">${s[0]}</span>`).join("")}</div></div>`;
 }).join("");
-$("#slist").innerHTML = STATES_VISITED.map(s => `<button class="flag" data-s="${esc(s)}">${img("us-" + stateCode[s])}<div><div class="n">${esc(stLabel(s))}</div><div class="m">${stateRegion[s]}</div></div></button>`).join("");
+$("#slist").innerHTML = STATES_VISITED.map(s => `<button class="flag" data-s="${esc(s)}">${img("us-" + stateCode[s])}<div><div class="n">${esc(stLabel(s))}</div><div class="m">${stateRegion[s]}${stateTrips(s).length ? " · " + stateTrips(s).map(t => t.from.slice(0,4)).join(", ") : ""}</div></div></button>`).join("");
 
 let us = null;
 function ensureUSMap(){
@@ -1231,12 +1253,12 @@ function ensureUSMap(){
     us.select = name => {
       paths.classed("sel", f => f.properties.name === name);
       const v = visitedStates.has(name);
-      $("#usinfo").innerHTML = `${img("us-" + stateCode[name])}<div><div class="nm">${esc(stLabel(name))} <span class="tag ${v ? "y" : "n"}">${v ? "VISITED" : "NOT YET"}</span></div><div class="meta">${stateRegion[name]}${v ? "" : " · one for the list?"}</div></div>`;
+      $("#usinfo").innerHTML = `${img("us-" + stateCode[name])}<div><div class="nm">${esc(stLabel(name))} <span class="tag ${v ? "y" : "n"}">${v ? "VISITED" : "NOT YET"}</span></div><div class="meta">${stateRegion[name]}${v ? (stateTrips(name).length ? ` · visited ${stateTrips(name).map(t => tripWhen(t)).join(", ")}` : "") : " · one for the list?"}</div></div>`;
     };
   })();
   return us.ready;
 }
-$("#slist").onclick = async e => { const b = e.target.closest(".flag"); if (!b) return; await ensureUSMap(); if (us.select) us.select(b.dataset.s); $("#usmap").scrollIntoView({behavior:"smooth", block:"center"}); };
+$("#slist").onclick = async e => { const b = e.target.closest(".flag"); if (!b) return; await ensureUSMap(); if (us.select) us.select(b.dataset.s); $("#usmap").scrollIntoView({behavior:smooth(), block:"center"}); };
 
 /* ===== still to go ===== */
 const uefaLeft = UEFA.filter(u => !visitedNames.has(u[0]));
@@ -1290,7 +1312,7 @@ $("#spinbtn").onclick = () => {
     else { btn.disabled = false; pick.style.color = "var(--c)"; setTimeout(() => pick.style.color = "", 1200); }
   })();
 };
-$("#togolists").onclick = e => { const t = e.target.closest(".flag.pickable"); if (!t) return; showPick(t.dataset.n, t.dataset.f, "Picked from the list"); window.scrollTo({top: $("#tabs").offsetTop, behavior:"smooth"}); };
+$("#togolists").onclick = e => { const t = e.target.closest(".flag.pickable"); if (!t) return; showPick(t.dataset.n, t.dataset.f, "Picked from the list"); window.scrollTo({top: $("#tabs").offsetTop, behavior:smooth()}); };
 
 /* ===== continents ===== */
 let contCurrent = "Europe", contShow = "all";
@@ -1336,7 +1358,7 @@ function renderContinent(){
 function openContinent(c){
   contCurrent = c; contShow = "all";
   if (current === "continents") renderContinent(); else { rememberSpot(); location.hash = "continents"; showTab("continents"); }
-  window.scrollTo({top: $("#tabs").offsetTop, behavior:"smooth"});
+  window.scrollTo({top: $("#tabs").offsetTop, behavior:smooth()});
 }
 
 /* start */
